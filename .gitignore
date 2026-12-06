@@ -1,0 +1,7 @@
+_review/
+images/_old_fix/
+images/_fix_applied.txt
+images/passage_*_s*.jpg
+sd/map/
+*.lock
+indexnormal.html
