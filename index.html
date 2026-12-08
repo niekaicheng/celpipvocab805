@@ -15606,9 +15606,21 @@
     }
 
     // 单词朗读（保留原有逻辑，朗读单词时自动停止全文朗读）
+    // 点单词 / 例句朗读前：只暂停全文朗读，保留当前句子位置（不跳回第一句）
+    function pauseForWord() {
+      fullReadState.utt = null;
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      if (fullReadState.status === 'playing') fullReadState.status = 'paused';
+      state.speakingId = null;
+      document.querySelectorAll('.word-span').forEach(el => el.classList.remove('word-speaking'));
+      updateSpeakingUI();
+      updateFullReadButtons();
+      try { paintLoop(); } catch (e) { }
+    }
+
     function speak(text, btnId = null) {
       if (!('speechSynthesis' in window)) return;
-      stopSpeech();
+      pauseForWord();
       if (btnId && state.speakingId === btnId) {
         state.speakingId = null;
         updateSpeakingUI();
@@ -15650,14 +15662,18 @@
     // 切换全文朗读：播放 / 暂停 / 继续
     function toggleFullRead() {
       if (!('speechSynthesis' in window)) return;
-      if (loopOne || readOnce) { loopOne = false; readOnce = false; paintLoop(); }
+      if (readOnce) { readOnce = false; }
+      repIdx = -1; repCount = 0; // 重新开始计重复次数
 
       if (fullReadState.status === 'idle') {
         window.speechSynthesis.cancel();
         state.speakingId = null;
+        // 从当前选中的句子（上一句 / 下一句 / 导航里点的那句）开始读
+        const n = fullReadState.sentences.length;
+        const start = Math.min(Math.max(typeof picCurrent === 'function' ? picCurrent() : 0, 0), Math.max(n - 1, 0));
         fullReadState.status = 'playing';
-        fullReadState.currentIdx = 0;
-        speakSentenceAt(0);
+        fullReadState.currentIdx = start;
+        speakSentenceAt(start);
       } else if (fullReadState.status === 'playing') {
         fullReadState.status = 'paused';
         window.speechSynthesis.cancel();
@@ -15665,6 +15681,7 @@
         fullReadState.status = 'playing';
         speakSentenceAt(fullReadState.currentIdx);
       }
+      try { paintLoop(); } catch (e) { }
       updateFullReadButtons();
     }
 
@@ -15683,6 +15700,7 @@
       updateFullReadButtons();
 
       const utt = new SpeechSynthesisUtterance(sentObj.text);
+      fullReadState.utt = utt;
       utt.lang = state.accent;
       utt.rate = state.rate;
       const preferred = getPreferredVoice();
@@ -15690,17 +15708,19 @@
 
       // 逐词高亮监听
       utt.onboundary = (event) => {
+        if (fullReadState.utt !== utt) return;
         if (event.name === 'word') {
           highlightWordByCharIndex(idx, event.charIndex);
         }
       };
 
       utt.onend = () => {
+        if (fullReadState.utt !== utt) return; // 已被跳句 / 暂停打断的旧句子
         if (fullReadState.status !== 'playing') return;
         if (loopOne) {
           repCount++;
           paintLoop();
-          if (repMax && repCount >= repMax) { pauseAtSentence(idx); return; }
+          if (repMax && repCount >= repMax) { pauseAtSentence(idx, true); return; } // 读够次数：停在这句，重复模式保持开启
           setTimeout(() => { if (fullReadState.status === 'playing' && fullReadState.currentIdx === idx) speakSentenceAt(idx); }, repGap);
         } else if (readOnce) {
           readOnce = false;
@@ -15711,6 +15731,7 @@
       };
 
       utt.onerror = () => {
+        if (fullReadState.utt !== utt) return;
         if (fullReadState.status === 'playing') {
           stopSpeech();
         }
@@ -15749,6 +15770,7 @@
     }
 
     function stopSpeech() {
+      fullReadState.utt = null;
       if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       state.speakingId = null;
       fullReadState.status = 'idle';
@@ -15852,8 +15874,8 @@
 
     // ===== 看图模式 =====
     const PIC_KEY = 'maple_pic_mode_v1';
-    let picMode = false;
-    try { picMode = localStorage.getItem(PIC_KEY) === '1'; } catch (e) { }
+    let picMode = true;   // 默认看图模式；用户切回普通模式后会记住
+    try { picMode = localStorage.getItem(PIC_KEY) !== '0'; } catch (e) { }
 
     function updateHeaderHeight() {
       const h = document.querySelector('header');
@@ -15938,7 +15960,7 @@
         <div class="max-w-[1700px] mx-auto space-y-3">
           <div class="flex items-center justify-between text-white">
             <div class="font-bold">🗺 The Tidewalker&#8217;s Map <span class="text-xs text-slate-300 font-normal ml-2">Tap a number or letter to see the chapters set there</span></div>
-            <div class="flex gap-2"><button id="map-lang-btn" onclick="toggleMapLang()" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-sm">中文</button><button id="map-wash-btn" onclick="toggleMapWash()" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-sm">🎨 Line art</button><button onclick="closeMap()" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-sm">✕ Close</button></div>
+            <div class="flex gap-2"><button id="map-wash-btn" onclick="toggleMapWash()" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-sm">🎨 Line art</button><button onclick="closeMap()" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-sm">✕ Close</button></div>
           </div>
           <div id="map-tabs" class="flex flex-wrap gap-2"></div>
           <div id="map-view" class="rounded-2xl overflow-hidden border border-white/10">${MAP_SVG}</div>
@@ -15956,7 +15978,6 @@
           <div class="text-[11px] text-slate-500 mt-1">${v.chs.map(chapterLabel).map(t => t.split(' · ')[0]).join('、')}</div>
         </button>`).join('');
       renderMapTabs('map');
-      try { if (localStorage.getItem('maple_map_lang') === 'zh') { m.querySelector('#map-view').classList.add('lang-zh'); m.querySelector('#map-lang-btn').textContent = 'EN'; } } catch (e) {}
       try { if (localStorage.getItem('maple_map_lineart') === '1') { m.querySelector('#map-view').classList.add('lineart'); m.querySelector('#map-wash-btn').textContent = '🎨 Colour'; } } catch (e) {}
       return m;
     }
@@ -16225,7 +16246,6 @@
       view.innerHTML = MAP_SVG;
       const svg = view.querySelector('svg');
       svg.querySelectorAll('.map-marker').forEach(g => g.removeAttribute('onclick'));
-      try { if (localStorage.getItem('maple_map_lang') === 'zh') view.classList.add('lang-zh'); } catch (e) {}
       jrDecorate(svg, upto);
       return svg;
     }
@@ -16729,7 +16749,7 @@
     })();
 
     // ===== Story Bible =====
-    const BIBLE = {"world": [["一座有两张脸的城市", "Maple Harbour 建在河口两岸。山上的 Crestview（上城）满是会自己发光的玻璃塔，住着老钱家族和权贵；山下的 Lower Harbour（下城）是码头、旧仓库和年年被淹的街道，常年罩着一层灰蓝色的雾。中间的 Maple Street 半山腰，一半的人往上看，一半的人往下看。"], ["潮光 Tidelight", "每逢涨潮，港湾深处的海沟会升起一股发光的水流。古代部落称它为「大海的呼吸」，并立下潮之仪式：从海里取多少光，就要还给大海多少东西（歌、谷物、誓言）。"], ["被打破的约定", "两百年前，Ashcombe 家族把城堡建在古老的潮之神龛上，废除了仪式，在山崖上造起光引擎，把潮光提炼成能源。上城从此灯火通明。"], ["浊潮 the Murk", "提炼剩下的残渣顺着山坡流进下城：洪水一年比一年重，墙上留下发光的水痕，街上的雾会放大人心里的情绪，愤怒甚至会从一个人传到另一个人。"], ["Halcyon 滴剂", "Ashcombe 旗下的奢侈健康品牌，用精炼潮光做成「让人平静」的高价滴剂。长期使用者会变得暴躁，攻击性还会传染给身边的人。"], ["星潮兽与潮视", "潮光暴涨、星光又特别亮的夜晚，天上会出现巨大、半透明、像蝠鲼和鲸的生物，自由地飞来飞去。大多数人看不见它们；只有在下城浊潮里长大的少数人有「潮视」，比如 Maya。它们是大海记得的、被拿走的东西。"]], "chars": [{"name": "我", "en": "The Narrator", "img": "story_28_s18.jpg", "who": "人到中年的新移民，从中国来到这座城市重新开始；在 Bayline 工程公司做初级分析员，晚上去大学上语言课。", "trait": "安静、爱观察，从小近视；反复梦见一条河。", "arc": "从站在岸上的旁观者，变成真正「纵身入河」的人：发现防洪堤预算多出四千万；在试用期、语言考试都还悬着的时候，拒绝让 Elena 替他扛，主动让 Nora 在报道上署自己的名字，被 Harbour Crest 起诉、停职；Victor 倒台后官司撤回。最后 Martin 在潮汐桥上说「那也是一次掷骰子，不同的是代价是你自己付的」，把骰子交给他。", "chs": ["prologue", "p25", "p10", "p29", "p4", "p6", "p19", "p27", "epilogue"]}, {"name": "Eleanor 姨妈", "en": "Aunt Eleanor", "img": "story_15_s1.jpg", "who": "在草原养牛农场住了四十年，刚搬进 Maple Street 半山腰的白色别墅。", "trait": "爽朗、大方、不拘小节；知道 Martin 的过去，但不说。", "arc": "故事的温暖底色。Martin 被众人冷落时，她第一个端着两碗汤坐到他身边。", "chs": ["p25", "p15", "p16", "p9"]}, {"name": "Martin Brooks", "en": "Admiral Martin Brooks", "img": "story_25_s17.jpg", "who": "退休海军上将，Maple Street 的低调慈善家，邻里守望行动的发起人，也是 Elena 的导师。", "trait": "手里总转着一对会发光的潮石骰子。1998 年他在港务局投票，同意 Ashcombe 家族扩建光引擎，换来一座从没兑现的医院。", "arc": "带着愧疚做好事 → 过去被曝光后公开认错（「我掷了骰子，代价却由别人来付」）→ 终章在桥上讲理性判断，把骰子交给「我」。", "chs": ["p25", "p12", "p1", "p14", "p16", "p9", "p27"]}, {"name": "Walter Hollis", "en": "Walter Hollis", "img": "story_7_s13.jpg", "who": "八十岁的退休测绘员，住在 Oakridge，手指上的墨渍从没洗干净过。", "trait": "「水记得它以前流过的地方。」他保存着一张比他年纪还老的地图。", "arc": "万圣节夜盗案中摔伤，铁盒被偷。铁盒找回后，地图证明城堡庄园是公共土地，潮脉线汇聚在城堡东翼下方。", "chs": ["p7", "p12", "p20"]}, {"name": "Tom Reilly", "en": "Tom Reilly", "img": "story_7_s5.jpg", "who": "住在下城边上的石头小屋，经营学校小卖部。", "trait": "踏实、能扛事：「那就解决它，一次一个问题。」", "arc": "他墙上发光的水痕是「我」第一次见到浊潮；最后在拍卖会上掌勺。", "chs": ["p7", "p11"]}, {"name": "Elena Ruiz", "en": "Elena Ruiz", "img": "story_2_s12.jpg", "who": "Bayline 工程公司新任 CEO，创过两家公司的企业家。", "trait": "坚定又有同情心；前任被 Ashcombe 收买，把公司掏空。", "arc": "重建团队、推行问责、坚持做对的工程，带着证据找到记者。", "chs": ["p2", "p3", "p14", "p10", "p26", "p8"]}, {"name": "Grace Lim", "en": "Grace Lim", "img": "story_13_s7.jpg", "who": "广场上一家平价商店的老板，是少数还为下城家庭供货的商人。", "trait": "精明、务实：不打价格战，补贴送货。", "arc": "在 Crest Retail 的打压下活了下来，第一个注意到「和防洪堤横幅一样的红色」。", "chs": ["p13", "p9"]}, {"name": "Leo Marsh", "en": "Leo Marsh", "img": "story_26_s1.jpg", "who": "Harbour Crest 设计部的年轻设计师。", "trait": "亲眼看着用滴剂的主管把愤怒传染给整层楼。", "arc": "辞职投奔 Elena，带来防洪堤只用了一半钢材的真实图纸；后来在海岸画出「泥土和草做的墙」。", "chs": ["p26", "p8"]}, {"name": "Nora Webb", "en": "Nora Webb", "img": "story_29_s2.jpg", "who": "在洗衣店楼上经营《Harbour Ledger》的编辑。", "trait": "曾因一个错误数字被起诉，从此对一切都保持怀疑。", "arc": "从查 Halcyon 的广告开始，把健康品牌、连锁店、防洪堤和选区地图串成同一个故事；也查出了 Martin 1998 年的投票。", "chs": ["p29", "p6", "p16", "p11"]}, {"name": "Professor Cho", "en": "Professor Cho", "img": "story_22_s18.jpg", "who": "大学文学院新任院长。", "trait": "相信教育公平不等于降低标准。", "arc": "拒绝只给精英私校学生的 Ashcombe 奖学金，以对话化解冲突；后来组织了慈善拍卖会，设立向所有学生开放的奖学金。", "chs": ["p22", "p21", "p20", "p11"]}, {"name": "Dr. Patel", "en": "Dr. Patel", "img": "story_21_s4.jpg", "who": "物理学家，研制小型太空天气传感器。", "trait": "「首先你得证明你的样机有真正的原创性。」", "arc": "她的传感器第一次测到星潮兽；拒绝一千万的收购，后来用传感器帮城市设计「防洪堤 + 湿地」的新方案。", "chs": ["p21", "p20", "p18", "p5", "p19"]}, {"name": "Daniel", "en": "Daniel", "img": "story_17_s8.jpg", "who": "在下城长大、爬到上城的 Harbour Crest 年轻合伙人。", "trait": "长期使用 Halcyon 滴剂；早就知道光引擎排污弄垮了六号码头的仓库，却一直沉默。", "arc": "骑车摔伤（挡泥板太响，没听见「我」的喊声）→ 扔掉滴剂 → 看 Maya 逆转 → 主动坦白作证 → 用全部身家在拍卖会上赎罪。", "chs": ["p17", "p4", "p24", "p16", "p18", "p5", "p11"]}, {"name": "Maya", "en": "Maya", "img": "story_28_s15.jpg", "who": "轮椅篮球运动员，Daniel 的童年好友，留在了下城。", "trait": "有潮视，能看见别人看不见的传球路线和星潮兽；十年前在六号码头的倒塌中受伤。", "arc": "在全国锦标赛半决赛中逆转夺冠；对 Daniel 说「那就去对一个能做点什么的人说」；最后主持拍卖会。", "chs": ["p28", "p24", "p18", "p5", "p11"]}, {"name": "Rose", "en": "Rose", "img": "story_17_s23.jpg", "who": "Daniel 的姐姐，正处于孕中期。", "trait": "嘴上不饶人，心里护着弟弟。", "arc": "在医院给 Daniel 带人参茶、剪头发、做指甲，让他重新像个人样。", "chs": ["p17"]}, {"name": "Kyle Dunn", "en": "Kyle Dunn", "img": "story_24_s24.jpg", "who": "下城长大的年轻人，NexaLink 安保团队的学徒，Maya 的老邻居。", "trait": "沉默、心虚；替上城干脏活，换一份工资。", "arc": "万圣节偷走铁盒、被警探放走 → 数据泄露中母亲的病历被卖、保险被取消，手术前两天 → 想起 Maya 的话，走进 Nora 的报社 → 出庭作证，说出铁盒就在 Victor 的塔顶。", "chs": ["p12", "p24", "p6"]}, {"name": "Victor Ashcombe", "en": "Victor Ashcombe", "img": "story_1_s8.jpg", "who": "Harbour Crest Capital 创始人，全城最受感激的慈善家。", "trait": "「从我的塔顶，我能看见下面的每一条街。」其实是冒名的持牌顾问，整个骗局的核心。", "arc": "从城市的恩人跌落为最大的恶人；他被捕那晚，上城两百年来第一次熄灯。", "chs": ["p1", "p16"]}], "parts": [{"title": "起 · 光与承诺", "text": "「我」人到中年来到 Maple Harbour，在姨妈家认识了 Martin。小屋墙上发光的水痕、只偷文件的夜盗、被偷走的铁盒和被警探放走的窃贼 Kyle，让「我」第一次看到这座城市的裂缝。下城的怒气，从这时开始一点点积攒。市政厅里，Victor Ashcombe 宣布出资修建一切，全城欢呼，只有 Martin 没有鼓掌。", "chs": [["prologue", "渡轮上的梦：年轻人骑车遇到湍急的河，转身回去；「我」却纵身入河，醒来已是中年。"], ["p25", "帮姨妈搬家，Martin 来访，手里的骰子随潮水发光。"], ["p7", "Tom 的小屋被淹，墙上留下发光的浊潮水痕；Hollis 说「水记得它流过的地方」。"], ["p12", "只偷文件的夜盗，Hollis 摔伤、铁盒被偷；守望队抓到 Kyle，Tom 认出他，警探却把他放了。"], ["dream2", "万圣节的猴子：它攻击的不是我，是那个位置。"], ["p1", "市政厅听证会，Victor 承诺出资修建电车、桥梁和防洪堤。"], ["p28", "河湾上空的全息宣传片；坐轮椅的女人说「十年前他们放的也是这张图」。"], ["p15", "电视新闻：新选区地图把下城并入上城，背后的捐款者是 Harbour Crest。"]]}, {"title": "承 · 裂缝", "text": "「我」进入 Bayline 工作，跟着 Elena 重建公司、竞标防洪堤。每个人都在不知不觉中靠近真相：Grace 被连锁店打压，「我」发现预算对不上，Leo 带来偷工减料的图纸，Nora 发现所有线索都是同一种红色；大学里 Cho 拒绝附带条件的钱，Patel 测到了天上的东西。Daniel 摔伤后，在 Maya 的比赛中开始醒悟。", "chs": [["p2", "Elena 接手被掏空的 Bayline，决定竞标防洪堤。"], ["p3", "重建团队，招募下城的学徒。"], ["p13", "Grace 在 Crest Retail 的打压下精明地活了下来。"], ["p14", "导师 Martin 的建议；Bayline 进入最后一轮，对手是 Harbour Crest。"], ["p10", "深夜核对数据，发现防洪堤预算多出四千万。"], ["p26", "Leo 讲述会传染的愤怒，带来真实图纸。"], ["p29", "Nora 发现健康品牌、连锁店、防洪堤和选区地图都是同一个故事。"], ["p22", "Cho 拒绝 Ashcombe 基金会的奖学金。"], ["p21", "Patel 的传感器测到万圣节夜空中的星潮兽，拒绝一千万收购。"], ["p17", "Daniel 在漆黑的主干道上摔伤，口袋里有一瓶 Halcyon 滴剂。"], ["memory3", "望远镜与眼镜：看得清，不等于离得近。"], ["p4", "医生说健康靠长期习惯；Daniel 扔掉滴剂。"], ["p24", "Maya 逆转夺冠；看台上的 Kyle；「那就去对一个能做点什么的人说」。"]]}, {"title": "转 · 光熄灭的夜晚", "text": "转折来自下城积攒多年的愤怒。数据泄露把成千上万下城居民的记录卖给了陌生人，Kyle 母亲的手术因此被取消，他终于开口作证；开庭那天，下城的人第一次成群走上山。人群一夜比一夜多，审计和联邦调查随之而来，Daniel 坦白作证。最后一推来自山下：操作光引擎的工人大多住在下城，他们放下工具走了出来。引擎停转，上城熄灯，雾散了，山下的人第一次看见星星。同一天，Martin 1998 年的投票被曝光，他公开认错。", "chs": [["p6", "数据泄露：Kyle 母亲的手术被取消，他走进报社；下城的人成群上山，站满法院台阶；Kyle 作证，铁盒在 Victor 的塔顶。"], ["p16", "人群一夜比一夜多；审计揭开骗局，Daniel 坦白；引擎工人罢工下山，上城熄灯、雾散星现；Martin 承认「我掷了骰子」。"]]}, {"title": "合 · 把光还给大海", "text": "找回的地图让城市收回城堡，挖出古老的潮之神龛和那句铭文。可地图挡不住洪水：议会不顾 Patel 的警告，决定重修混凝土墙。Patel 带大家去森林，找到「少取就不产生浊潮」的答案。九月一场风暴来袭，新墙挡住了浪，却把浪推上 Tom 住的那条没有墙的街，Tom 背着 Hollis 蹚水逃生，小屋被毁。Tom 那句「墙尽了它的本分，只不过是冲着我们尽的」让 Elena 拿起了 Leo 的草图。地中海的小城证明这样能过一千年。新方案（三分之一功率、盐沼加土堤、春天还海）通过了议会，在拍卖会上筹足了资金。第二年春天，下城的女孩唱起古老的潮之歌，全城第一次看见了星潮兽。最后，Martin 在潮汐桥上把骰子交给「我」。", "chs": [["p20", "城堡下的神龛与铭文；议会仍决定重修混凝土墙，Patel 的警告没人听。"], ["p18", "北方森林：只取三分之一，潮光就是干净的。"], ["p5", "营火边：浊潮也是一种径流；可这只解决了一半，挡不住风暴。"], ["p8", "海岸看见盐沼吞下浪；同一场风暴里新墙把浪推上 Tom 的街，Elena 拿起 Leo 的草图。"], ["p19", "地中海：只用潮光点灯和诊所、每年还海的小城，过了一千年。"], ["p9", "新方案在议会通过；城堡开门的嘉年华，姨妈坐到 Martin 身边。"], ["p11", "拍卖会：Daniel 用全部身家买下配饰，资金凑齐。"], ["p23", "星光下的歌：全城第一次看见星潮兽。"], ["p27", "潮汐桥：Martin 讲理性判断，把骰子交给「我」。"], ["epilogue", "挡泥板「卡拉卡拉」的年轻人听不见，每个人都要找到自己的河。"]]}], "theme": "一个健康的社会，需要有责任感的个人、公平的制度、诚实的企业、互助的社区，以及对自然和历史的尊重。故事里每一条线都在回答 Martin 提出的问题：这座城市为什么连最基本的事都做不好？答案是：上面的人拿走了太多，却忘了还；而每个普通人都要决定，是转身回到岸上，还是纵身跳进那条河。", "dreams": [["梦一 · 河与自行车（序章 / 尾声）", "年轻人选择回到真实，「我」选择投身洪流，两种选择都不是错，只是代价不同：跳下去的人，醒来已是中年。尾声里，「我」追着挡泥板坏了的年轻人喊，他听不见。领悟没法被告知，每个人都要自己找到那条河。"], ["梦二 · 万圣节的猴子", "「它攻击的不是我，是那个位置」：伤害落在下城这个地方，而不是某个人身上。被拒绝的屏障对应路灯和防洪堤；被自称警察保护的卧底，对应被警探放走的窃贼；星光下天上的怪物，就是后来全城看见的星潮兽。"], ["记忆三 · 望远镜与眼镜", "戴上眼镜后，世界变得清楚而渺小。Victor 用望远镜看得见每一条街，却从没走近过；第 20 章「我」亲眼透过他的望远镜看了一次，然后走下塔，走回街上。有些看不见、看不懂的东西，没法靠自己一个人解决，需要 Patel 的传感器和 Maya 的潮视；而当城市只取大海愿意给的，所有人都能用肉眼看见。"]], "clues": [["Martin 的潮石骰子", "第 1 章随潮水发光", "第 20 章曝光 1998 年的投票；第 29 章交给「我」"], ["被放走的窃贼 Kyle", "第 3 章 Tom 认出他；第 18 章坐在看台上", "第 19 章母亲被出卖后，他出庭作证"], ["只偷文件的夜盗", "第 3 章从不拿首饰", "第 19 章：在为数据库收集居民的房契和信件"], ["后屋的房客", "第 2 章 Hollis 说他总打听地图", "第 19 章被 Kyle 供出，成为证人"], ["下城的怒气", "第 6 章的砖头；第 12 章码头的叫喊", "第 19 章人群上山；第 20 章工人罢工、引擎停转"], ["水记得", "第 2 章 Hollis：水记得它流过的地方", "第 24 章被淹的街原来是一条小溪"], ["没有路灯的主干道", "第 3 章路灯坏了两年", "第 16 章 Daniel 在这里摔伤"], ["绯红色标志", "第 4 章 Victor 的徽章", "第 13 章 Nora：全是同一种红色"], ["对不上的数字", "第 11 章预算多出四千万的「潮光稳定」", "第 20 章审计：那是藏在防洪堤里、穿过城堡山脊的新取水管道"], ["铁盒为什么被偷", "第 3 章只丢了一个装旧地图的铁盒", "第 20 章：只有那份测绘图能证明山脊是公共土地，挡住新管道"], ["放走 Kyle 的警探", "第 3 章「他为我们工作」", "第 20 章被捕：拿了 NexaLink 六年的钱"], ["没建成的医院", "第 2 章 Tom：九八年答应的医院还在等", "第 20 章 Martin 认错，替 Kyle 的母亲付了手术费"], ["被重画的选区", "第 6 章下城选票被并入上城", "第 20 章法案撤回；第 26 章下城议员在席，议会通过新方案"], ["天上的怪物", "梦二结尾", "第 15 章传感器测到；第 28 章全城看见"], ["望远镜", "记忆三：童年的望远镜、Victor 从塔顶俯视", "第 20 章「我」透过 Victor 的黄铜望远镜看见小得可怜的下城，然后走下楼梯、走回那些街道"], ["看不见的东西", "第 15 章传感器测到看不见的轨迹；第 22 章只有 Maya 和传感器看得见", "第 28 章全城用肉眼看见星潮兽：「世界一点也不小」"], ["挡泥板", "第 16 章 Daniel 没听见喊声", "尾声：「我」喊年轻人，他听不见"], ["「我」的那一跳", "序章：梦里纵身入河；第 13 章「我的试用期还没过」", "第 17 章署名；第 25 章「第一次看见了岸」；第 29 章「代价是你自己付的」"]], "en": {"world": [["A City with Two Faces", "Maple Harbour sits on both banks of a river mouth. Up the hill, Crestview is full of glass towers that glow by themselves, home to old money and the powerful. Down below, Lower Harbour is docks, old warehouses and streets that flood every year, wrapped in a grey-blue fog. Halfway up, on Maple Street, half the people look up and half look down."], ["Tidelight", "At every high tide a glowing current rises from a trench deep in the harbour. The ancient tribes called it \"the breath of the sea\" and kept the Tide Rite: whatever light you take from the sea, you must give something back — a song, grain, a vow."], ["The Broken Promise", "Two hundred years ago the Ashcombe family built their castle on top of the old tide shrine, abolished the rite, and raised light engines on the cliff to refine tidelight into power. Crestview has blazed with light ever since."], ["The Murk", "The leftovers of refining run downhill into Lower Harbour. The floods get worse every year, the walls carry glowing waterlines, and the fog in the streets amplifies whatever people feel — anger can even spread from one person to the next."], ["Halcyon Drops", "A luxury wellness brand owned by the Ashcombes: expensive \"calming\" drops made from refined tidelight. Long-term users turn irritable, and their aggression spreads to the people around them."], ["Star-Whales and Tide-Sight", "On nights when the tide surges and the stars are bright, huge translucent creatures like mantas and whales drift through the sky. Most people cannot see them; only a few who grew up in the Murk of Lower Harbour have \"tide-sight\", like Maya. They are what the sea remembers — the things that were taken."]], "chars": [{"name": "Me (the narrator)", "en": "我（叙述者）", "img": "story_28_s18.jpg", "who": "A middle-aged newcomer from China, starting over in the city; junior analyst at Bayline Engineering, language classes at the university at night.", "trait": "Quiet and observant, short-sighted since childhood; keeps dreaming of a river.", "arc": "From an onlooker standing on the bank to someone who truly jumps in: finds the extra forty million in the floodwall budget; while still on probation with a language exam ahead, refuses to let Elena take the blame and asks Nora to print his own name as the source; gets sued and suspended; the case is dropped when Victor falls. On the Bridge of Tides Martin tells him, \"That was a roll of the dice too — the difference is, you paid for it yourself,\" and hands him the dice.", "chs": ["prologue", "p25", "p10", "p29", "p4", "p6", "p19", "p27", "epilogue"]}, {"name": "Aunt Eleanor", "en": "Eleanor 姨妈", "img": "story_15_s1.jpg", "who": "Lived on a prairie cattle ranch for forty years; has just moved into a white villa halfway up Maple Street.", "trait": "Cheerful, generous, easy-going; knows Martin's past but keeps it to herself.", "arc": "The warm heart of the story. When everyone shuns Martin, she is the first to sit beside him with two bowls of soup.", "chs": ["p25", "p15", "p16", "p9"]}, {"name": "Admiral Martin Brooks", "en": "Martin Brooks", "img": "story_25_s17.jpg", "who": "Retired navy admiral, quiet philanthropist of Maple Street, founder of the neighbourhood watch and Elena's mentor.", "trait": "Always turning a pair of glowing tide-stone dice. In 1998 he voted at the Port Authority to let the Ashcombes expand the light engines, in exchange for a hospital that was never built.", "arc": "Does good out of guilt → publicly admits it when his past is exposed (\"I rolled the dice, and other people paid\") → on the bridge, talks about measured judgment and passes the dice to the narrator.", "chs": ["p25", "p12", "p1", "p14", "p16", "p9", "p27"]}, {"name": "Walter Hollis", "en": "Walter Hollis", "img": "story_7_s13.jpg", "who": "Eighty-year-old retired surveyor in Oakridge; the ink stains on his fingers never quite washed off.", "trait": "\"Water remembers where it used to run.\" He keeps a map older than he is.", "arc": "Injured in the Halloween burglary, his iron box stolen. When it is recovered, the map proves the castle estate is public land and that the tide veins meet beneath the castle's east wing.", "chs": ["p7", "p12", "p20"]}, {"name": "Tom Reilly", "en": "Tom Reilly", "img": "story_7_s5.jpg", "who": "Lives in a stone cottage at the edge of Lower Harbour and runs the school canteen.", "trait": "Steady and dependable: \"Then fix it. One problem at a time.\"", "arc": "The glowing waterline on his wall is the narrator's first sight of the Murk; the September storm destroys his cottage; he cooks at the auction.", "chs": ["p7", "p11"]}, {"name": "Elena Ruiz", "en": "Elena Ruiz", "img": "story_2_s12.jpg", "who": "New CEO of Bayline Engineering, an entrepreneur who has founded two companies.", "trait": "Firm and compassionate; her predecessor was bought by the Ashcombes and hollowed the company out.", "arc": "Rebuilds the team, insists on accountability and doing the right engineering, takes the evidence to the press — and after the storm, takes Leo's sketch to council.", "chs": ["p2", "p3", "p14", "p10", "p26", "p8"]}, {"name": "Grace Lim", "en": "Grace Lim", "img": "story_13_s7.jpg", "who": "Owns an affordable shop on the square, one of the few merchants still supplying Lower Harbour families.", "trait": "Shrewd and practical: no price wars, subsidised delivery.", "arc": "Survives Crest Retail's squeeze and is the first to notice \"the same red as the floodwall banners\".", "chs": ["p13", "p9"]}, {"name": "Leo Marsh", "en": "Leo Marsh", "img": "story_26_s1.jpg", "who": "Young designer in Harbour Crest's design department.", "trait": "Watched a supervisor on Halcyon drops spread his rage across a whole floor.", "arc": "Quits and joins Elena, bringing the real drawings that show the floodwall used half the steel; later sketches \"a wall made of mud and grass\" on the coast.", "chs": ["p26", "p8"]}, {"name": "Nora Webb", "en": "Nora Webb", "img": "story_29_s2.jpg", "who": "Editor of the Harbour Ledger, above a laundromat.", "trait": "Once sued over a single wrong number; sceptical of everything since.", "arc": "Starting from a Halcyon ad, she ties the wellness brand, the chain stores, the floodwall and the voting map into one story — and digs up Martin's 1998 vote.", "chs": ["p29", "p6", "p16", "p11"]}, {"name": "Professor Cho", "en": "Professor Cho", "img": "story_22_s18.jpg", "who": "New dean of the Faculty of Arts.", "trait": "Believes equity in education does not mean lowering standards.", "arc": "Turns down an Ashcombe scholarship meant only for elite private-school students, defuses the conflict through dialogue, and later organises the charity auction for a scholarship open to all.", "chs": ["p22", "p21", "p20", "p11"]}, {"name": "Dr. Patel", "en": "Dr. Patel", "img": "story_21_s4.jpg", "who": "Physicist building small space-weather sensors.", "trait": "\"First you have to prove your prototype has real originality.\"", "arc": "Her sensor is the first to record the star-whales; she refuses a ten-million buyout, warns council about the concrete wall, and helps design the new floodwall-plus-wetland plan.", "chs": ["p21", "p20", "p18", "p5", "p19"]}, {"name": "Daniel", "en": "Daniel", "img": "story_17_s8.jpg", "who": "Grew up in Lower Harbour and climbed to Crestview as a young partner at Harbour Crest.", "trait": "Long-time Halcyon user; knew all along that engine waste had brought down the Pier Six warehouse, and said nothing.", "arc": "Crashes his bike (the mudguard was too loud to hear the narrator's shout) → throws away the drops → watches Maya's comeback → sees Kyle testify first and confesses → spends his whole fortune at the auction to make amends.", "chs": ["p17", "p4", "p24", "p16", "p18", "p5", "p11"]}, {"name": "Maya", "en": "Maya", "img": "story_28_s15.jpg", "who": "Wheelchair basketball player, Daniel's childhood friend, who stayed in Lower Harbour.", "trait": "Has tide-sight — sees passing lanes and star-whales others can't; injured ten years ago in the Pier Six collapse.", "arc": "Wins the national semi-final with a comeback; tells Daniel (and Kyle), \"Then say it to someone who can do something\"; hosts the auction.", "chs": ["p28", "p24", "p18", "p5", "p11"]}, {"name": "Rose", "en": "Rose", "img": "story_17_s23.jpg", "who": "Daniel's sister, in her second trimester.", "trait": "Sharp-tongued but fiercely protective of her brother.", "arc": "Brings Daniel ginseng tea, cuts his hair and does his nails in hospital until he looks human again.", "chs": ["p17"]}, {"name": "Kyle Dunn", "en": "Kyle Dunn", "img": "story_24_s24.jpg", "who": "Young man from Lower Harbour, an apprentice on NexaLink's security team, Maya's old neighbour.", "trait": "Silent and guilty; does the upper city's dirty work for a wage.", "arc": "Steals the iron box on Halloween and is let go by a detective → in the data breach his mother's medical records are sold and her insurance cancelled two days before surgery → remembers Maya's words and walks into Nora's office → testifies that the box is in Victor's tower.", "chs": ["p12", "p24", "p6"]}, {"name": "Victor Ashcombe", "en": "Victor Ashcombe", "img": "story_1_s8.jpg", "who": "Founder of Harbour Crest Capital, the city's most celebrated philanthropist.", "trait": "\"From the top of my tower, I can see every street below.\" In truth an unlicensed adviser and the centre of the whole fraud.", "arc": "Falls from the city's benefactor to its greatest villain; the night he is arrested, Crestview goes dark for the first time in two hundred years.", "chs": ["p1", "p16"]}], "parts": [{"title": "Beginning · Light and Promises", "text": "In middle age the narrator arrives in Maple Harbour and meets Martin at his aunt's house. A glowing waterline on a cottage wall, a burglar who takes only papers, a stolen iron box and a thief released by a detective show him the first cracks in the city. Lower Harbour's anger begins to build. At City Hall Victor Ashcombe promises to pay for everything; the whole city cheers — except Martin.", "chs": [["prologue", "A dream on the ferry: a young cyclist turns back at a raging river; the narrator jumps in and wakes up middle-aged."], ["p25", "Helping his aunt move in; Martin visits, his dice glowing with the tide."], ["p7", "Tom's cottage floods, leaving a glowing Murk line; Hollis says \"water remembers where it used to run\"."], ["p12", "A burglar who only takes papers; Hollis is hurt and his iron box stolen; the watch catches Kyle, Tom recognises him, a detective lets him go."], ["dream2", "The Halloween monkey: it wasn't attacking me — it was attacking the place."], ["p1", "City Hall hearing: Victor promises to fund the tram, bridges and floodwall."], ["p28", "A hologram ad over the river bend; a woman in a wheelchair says \"they showed this same picture ten years ago\"."], ["p15", "TV news: a new map merges Lower Harbour into Crestview; Harbour Crest is the donor behind it."]]}, {"title": "Development · Cracks", "text": "The narrator joins Bayline, helping Elena rebuild the company and bid for the floodwall. Everyone drifts toward the truth without knowing it: Grace is squeezed by a chain store, the narrator finds the budget doesn't add up, Leo brings drawings that cut corners, Nora finds every clue is the same red; at the university Cho rejects money with strings attached and Patel detects something in the sky. After his crash, Daniel starts to wake up at Maya's game.", "chs": [["p2", "Elena takes over the hollowed-out Bayline and decides to bid for the floodwall."], ["p3", "Rebuilding the team and hiring apprentices from Lower Harbour."], ["p13", "Grace survives Crest Retail's squeeze with smart choices."], ["p14", "Mentor Martin's advice; Bayline reaches the final round against Harbour Crest."], ["p10", "Checking data late at night: forty million too much in the floodwall budget."], ["p26", "Leo describes contagious anger and brings the real drawings."], ["p29", "Nora sees that the wellness brand, chain store, floodwall and map are one story; Elena offers her own name — the narrator, on probation, says nothing."], ["p22", "Cho turns down the Ashcombe Foundation scholarship."], ["p21", "Patel's sensor records star-whales over Halloween; she refuses ten million."], ["p17", "Daniel crashes on the dark main road with a bottle of Halcyon in his pocket."], ["memory3", "The telescope and the glasses: seeing clearly is not the same as being close."], ["p4", "The doctor says health comes from habits; Daniel throws the drops away — and the narrator puts his own name on the numbers."], ["p24", "Maya's comeback; Kyle in the stands; \"Then say it to someone who can do something.\""]]}, {"title": "Turn · The Night the Light Went Out", "text": "The turn comes from years of anger in Lower Harbour. A data breach sells thousands of residents' records to strangers; Kyle's mother loses her surgery, and he finally speaks. On the first day of the trial Lower Harbour walks up the hill. The crowd grows every night; audits and federal investigators follow; Daniel confesses. The last push comes from below: the engine crews, who mostly live in Lower Harbour, put down their tools. The engines stop, Crestview goes dark, the fog lifts, and people down the hill see the stars. The same day Martin's 1998 vote is exposed and he admits it in public.", "chs": [["p6", "The breach: Kyle's mother's surgery is cancelled and he walks into the Ledger; Lower Harbour fills the courthouse steps; Kyle testifies — the box is in Victor's tower."], ["p16", "The crowd grows; the audit exposes the fraud and the hidden pipes; Daniel confesses; the crews walk out, the towers go dark, the stars appear; Martin: \"I rolled the dice.\""]]}, {"title": "Resolution · Giving the Light Back to the Sea", "text": "The recovered map lets the city reclaim the castle, uncovering the old tide shrine and its inscription. But a map cannot stop a flood: ignoring Patel, council votes to rebuild the concrete wall. In the northern woods they learn that taking less means no Murk. In September a storm hits: the new wall holds but throws the surge up Tom's unprotected street; Tom carries Hollis out through chest-deep water and loses his cottage. His words — \"The wall did its job. It just did it to us\" — make Elena pick up Leo's sketch. A Mediterranean town proves it can work for a thousand years. The new plan (a third of the power, salt marsh and earth bank, giving back each spring) passes council and is funded at the auction. Next spring a girl from Lower Harbour sings the old tide song and the whole city sees the star-whales. Finally, on the Bridge of Tides, Martin gives the narrator the dice.", "chs": [["p20", "The shrine and inscription beneath the castle; council still votes for the concrete wall."], ["p18", "The northern woods: take only a third and the tidelight stays clean."], ["p5", "At the campfire: the Murk is runoff — but that is only half an answer; it won't stop a storm."], ["p8", "The marsh swallows the waves; the same storm throws the surge up Tom's street; Elena picks up Leo's sketch."], ["p19", "The Mediterranean: a town that lit only lamps and a clinic, gave back every year, and lasted a thousand years."], ["p9", "Council passes the plan; the castle opens for a carnival; Aunt Eleanor sits beside Martin."], ["p11", "The auction: Daniel spends everything; the plan is fully funded."], ["p23", "A song under the stars: the whole city sees the star-whales."], ["p27", "The Bridge of Tides: Martin on measured judgment, and the dice."], ["epilogue", "The young man with the rattling mudguard can't hear; everyone must find their own river."]]}], "theme": "A healthy society needs responsible individuals, fair institutions, honest businesses, communities that help each other, and respect for nature and history. Every thread of the story answers Martin's question: why can't this city get even the basics right? Because the people at the top took too much and forgot to give back — and every ordinary person has to decide whether to turn back to the shore or jump into the river.", "dreams": [["Dream One · The River and the Bicycle (Prologue / Epilogue)", "The young man chooses to return to reality; the narrator chooses to throw himself into the current. Neither choice is wrong — they just cost different things: the one who jumps wakes up middle-aged. In the epilogue the narrator shouts after a young man with a broken mudguard, who can't hear him. Understanding can't be handed over; everyone has to find their own river."], ["Dream Two · The Halloween Monkey", "\"It wasn't attacking me — it was attacking the place\": the harm lands on Lower Harbour as a place, not on any one person. The refused barrier stands for the streetlights and the floodwall; the infiltrator protected by a self-styled policeman is the burglar released by the detective; the monster in the starlit sky is the star-whales the whole city later sees."], ["Memory Three · The Telescope and the Glasses", "With glasses the world became clear — and small. Victor can see every street through his telescope but has never walked one; in Chapter 20 the narrator looks through that telescope once, then walks down the tower and back into the streets. Some things we can't see or understand alone — they need Patel's sensor and Maya's tide-sight; and when the city takes only what the sea will give, everyone can see with their own eyes."]], "clues": [["Martin's tide-stone dice", "Ch. 1 · glowing with the tide", "Ch. 20 · the 1998 vote exposed; Ch. 29 · handed to the narrator"], ["Kyle, the released burglar", "Ch. 3 · Tom recognises him; Ch. 18 · alone in the stands", "Ch. 19 · after his mother is sold out, he testifies"], ["A burglar who takes only papers", "Ch. 3 · never takes jewellery", "Ch. 19 · collecting residents' deeds for the database"], ["The lodger in the back room", "Ch. 2 · Hollis: he always asked about the maps", "Ch. 19 · named by Kyle, he becomes a witness"], ["Lower Harbour's anger", "Ch. 6 · the brick; Ch. 12 · shouting at the piers", "Ch. 19 · the crowd climbs the hill; Ch. 20 · the crews walk out"], ["Water remembers", "Ch. 2 · Hollis's saying", "Ch. 24 · the flooded street was once a creek"], ["The unlit main road", "Ch. 3 · streetlights broken for two years", "Ch. 16 · where Daniel crashes"], ["The crimson badge", "Ch. 4 · Victor's pin", "Ch. 13 · Nora: it's all the same red"], ["Numbers that don't add up", "Ch. 11 · forty million for \"tidelight stabilisation\"", "Ch. 20 · hidden intake pipes in the floodwall, under the castle ridge"], ["Why the box was stolen", "Ch. 3 · only an old map box went missing", "Ch. 20 · only that survey proves the ridge is public land"], ["The detective who let Kyle go", "Ch. 3 · \"He works for us\"", "Ch. 20 · arrested — six years on NexaLink's payroll"], ["The hospital never built", "Ch. 2 · Tom: still waiting since '98", "Ch. 20 · Martin pays for Kyle's mother's surgery"], ["The redrawn districts", "Ch. 6 · Lower Harbour's votes swallowed", "Ch. 20 · bill withdrawn; Ch. 26 · Lower Harbour's councillors help pass the plan"], ["Monsters in the sky", "End of Dream Two", "Ch. 15 · the sensor detects them; Ch. 28 · the whole city sees them"], ["The telescope", "Memory Three: the childhood telescope; Victor looking down", "Ch. 20 · the narrator looks through Victor's brass telescope, then walks back down to the streets"], ["Things unseen", "Ch. 15 · invisible tracks on the sensor; Ch. 22 · only Maya and the sensor can see", "Ch. 28 · everyone sees the star-whales: \"the world isn't small at all\""], ["The mudguard", "Ch. 16 · Daniel can't hear the shout", "Epilogue · the young man can't hear the narrator"], ["The narrator's jump", "Prologue · jumping into the river; Ch. 13 · \"I was still on probation\"", "Ch. 17 · signing his name; Ch. 25 · \"I saw the shore\"; Ch. 29 · \"you paid for it yourself\""]]}, "titles_en": {"prologue": "Prologue · Dream One (I): The River and the Bicycle", "p25": "Ch. 1 · The Villa Between Hill and Sea", "p7": "Ch. 2 · The Glowing Waterline", "p12": "Ch. 3 · The Halloween Burglar", "dream2": "Interlude · Dream Two: The Halloween Monkey", "p1": "Ch. 4 · The Man at the Top of the Tower", "p28": "Ch. 5 · Phantoms over the River Bend", "p15": "Ch. 6 · The Redrawn Map", "p2": "Ch. 7 · The Hollowed-Out Company", "p3": "Ch. 8 · Rebuilding", "p13": "Ch. 9 · The Merchant Across the Square", "p14": "Ch. 10 · A Mentor's Advice", "p10": "Ch. 11 · The Numbers Don't Add Up", "p26": "Ch. 12 · Contagious Anger", "p29": "Ch. 13 · The Crimson Clue", "p22": "Ch. 14 · The Returned Cheque", "p21": "Ch. 15 · The Halloween Data", "p17": "Ch. 16 · The Mudguard", "memory3": "Interlude · Memory Three: The Telescope and the Glasses", "p4": "Ch. 17 · The Bottle Thrown Away", "p24": "Ch. 18 · The One Who Sees the Pass", "p6": "Ch. 19 · Where the Iron Box Went", "p16": "Ch. 20 · The Tower Goes Dark", "p20": "Ch. 21 · The Shrine Beneath the Castle", "p18": "Ch. 22 · The Northern Woods", "p5": "Ch. 23 · By the Campfire", "p8": "Ch. 24 · A Wall of Mud and Grass", "p19": "Ch. 25 · Another Glowing Sea", "p9": "Ch. 26 · The Day the Castle Opened", "p11": "Ch. 27 · The Auction", "p23": "Ch. 28 · A Song Under the Stars", "p27": "Ch. 29 · The Bridge of Tides", "epilogue": "Epilogue · Dream One (II): The Mudguard"}, "images": {"hero": "story_25_s1.jpg", "world": ["story_25_s1.jpg", "story_23_s10.jpg", "story_7_s10.jpg", "story_7_s4.jpg", "story_26_s8.jpg", "story_dream2_s30.jpg"], "dreams": ["story_prologue_s11.jpg", "story_dream2_s4.jpg", "story_memory3_s13.jpg"]}};
+    const BIBLE = {"world": [["一座有两张脸的城市", "Maple Harbour 建在河口两岸。山上的 Crestview（上城）满是会自己发光的玻璃塔，住着老钱家族和权贵；山下的 Lower Harbour（下城）是码头、旧仓库和年年被淹的街道，常年罩着一层灰蓝色的雾。中间的 Maple Street 半山腰，一半的人往上看，一半的人往下看。"], ["潮光 Tidelight", "每逢涨潮，港湾深处的海沟会升起一股发光的水流。古代部落称它为「大海的呼吸」，并立下潮之仪式：从海里取多少光，就要还给大海多少东西（歌、谷物、誓言）。"], ["被打破的约定", "两百年前，Ashcombe 家族把城堡建在古老的潮之神龛上，废除了仪式，在山崖上造起光引擎，把潮光提炼成能源。上城从此灯火通明。"], ["浊潮 the Murk", "提炼剩下的残渣顺着山坡流进下城：洪水一年比一年重，墙上留下发光的水痕，街上的雾会放大人心里的情绪，愤怒甚至会从一个人传到另一个人。"], ["Halcyon 滴剂", "Ashcombe 旗下的奢侈健康品牌，用精炼潮光做成「让人平静」的高价滴剂。长期使用者会变得暴躁，攻击性还会传染给身边的人。"], ["星潮兽与潮视", "潮光暴涨、星光又特别亮的夜晚，天上会出现巨大、半透明、像蝠鲼和鲸的生物，自由地飞来飞去。大多数人看不见它们；只有在下城浊潮里长大的少数人有「潮视」，比如 Maya。它们是大海记得的、被拿走的东西。"]], "chars": [{"name": "我", "en": "The Narrator", "img": "story_28_s18.jpg", "who": "人到中年的新移民，从中国来到这座城市重新开始；在 Bayline 工程公司做初级分析员，晚上去大学上语言课。", "trait": "安静、爱观察，从小近视；反复梦见一条河。", "arc": "从站在岸上的旁观者，变成真正「纵身入河」的人：发现防洪堤预算多出四千万；在试用期、语言考试都还悬着的时候，拒绝让 Elena 替他扛，主动让 Nora 在报道上署自己的名字，被 Harbour Crest 起诉、停职；Victor 倒台后官司撤回。最后 Martin 在潮汐桥上说「那也是一次掷骰子，不同的是代价是你自己付的」，把骰子交给他。", "chs": ["prologue", "p25", "p10", "p29", "p4", "p6", "p19", "p27", "epilogue"]}, {"name": "Eleanor 姨妈", "en": "Aunt Eleanor", "img": "story_15_s1.jpg", "who": "在草原养牛农场住了四十年，刚搬进 Maple Street 半山腰的白色别墅。", "trait": "爽朗、大方、不拘小节；知道 Martin 的过去，但不说。", "arc": "故事的温暖底色。Martin 被众人冷落时，她第一个端着两碗汤坐到他身边。", "chs": ["p25", "p15", "p16", "p9"]}, {"name": "Martin Brooks", "en": "Admiral Martin Brooks", "img": "story_25_s17.jpg", "who": "退休海军上将，Maple Street 的低调慈善家，邻里守望行动的发起人，也是 Elena 的导师。", "trait": "手里总转着一对会发光的潮石骰子。1998 年他在港务局投票，同意 Ashcombe 家族扩建光引擎，换来一座从没兑现的医院。", "arc": "带着愧疚做好事 → 过去被曝光后公开认错（「我掷了骰子，代价却由别人来付」）→ 终章在桥上讲理性判断，把骰子交给「我」。", "chs": ["p25", "p12", "p1", "p14", "p16", "p9", "p27"]}, {"name": "Walter Hollis", "en": "Walter Hollis", "img": "story_7_s20.jpg", "who": "八十岁的退休测绘员，住在 Oakridge，手指上的墨渍从没洗干净过。", "trait": "「水记得它以前流过的地方。」他保存着一张比他年纪还老的地图。", "arc": "万圣节夜盗案中摔伤，铁盒被偷。铁盒找回后，地图证明城堡庄园是公共土地，潮脉线汇聚在城堡东翼下方。", "chs": ["p7", "p12", "p20"]}, {"name": "Tom Reilly", "en": "Tom Reilly", "img": "story_7_s5.jpg", "who": "住在下城边上的石头小屋，经营学校小卖部。", "trait": "踏实、能扛事：「那就解决它，一次一个问题。」", "arc": "他墙上发光的水痕是「我」第一次见到浊潮；最后在拍卖会上掌勺。", "chs": ["p7", "p11"]}, {"name": "Elena Ruiz", "en": "Elena Ruiz", "img": "story_2_s12.jpg", "who": "Bayline 工程公司新任 CEO，创过两家公司的企业家。", "trait": "坚定又有同情心；前任被 Ashcombe 收买，把公司掏空。", "arc": "重建团队、推行问责、坚持做对的工程，带着证据找到记者。", "chs": ["p2", "p3", "p14", "p10", "p26", "p8"]}, {"name": "Grace Lim", "en": "Grace Lim", "img": "story_13_s7.jpg", "who": "广场上一家平价商店的老板，是少数还为下城家庭供货的商人。", "trait": "精明、务实：不打价格战，补贴送货。", "arc": "在 Crest Retail 的打压下活了下来，第一个注意到「和防洪堤横幅一样的红色」。", "chs": ["p13", "p9"]}, {"name": "Leo Marsh", "en": "Leo Marsh", "img": "story_26_s1.jpg", "who": "Harbour Crest 设计部的年轻设计师。", "trait": "亲眼看着用滴剂的主管把愤怒传染给整层楼。", "arc": "辞职投奔 Elena，带来防洪堤只用了一半钢材的真实图纸；后来在海岸画出「泥土和草做的墙」。", "chs": ["p26", "p8"]}, {"name": "Nora Webb", "en": "Nora Webb", "img": "story_29_s2.jpg", "who": "在洗衣店楼上经营《Harbour Ledger》的编辑。", "trait": "曾因一个错误数字被起诉，从此对一切都保持怀疑。", "arc": "从查 Halcyon 的广告开始，把健康品牌、连锁店、防洪堤和选区地图串成同一个故事；也查出了 Martin 1998 年的投票。", "chs": ["p29", "p6", "p16", "p11"]}, {"name": "Professor Cho", "en": "Professor Cho", "img": "story_22_s18.jpg", "who": "大学文学院新任院长。", "trait": "相信教育公平不等于降低标准。", "arc": "拒绝只给精英私校学生的 Ashcombe 奖学金，以对话化解冲突；后来组织了慈善拍卖会，设立向所有学生开放的奖学金。", "chs": ["p22", "p21", "p20", "p11"]}, {"name": "Dr. Patel", "en": "Dr. Patel", "img": "story_21_s4.jpg", "who": "物理学家，研制小型太空天气传感器。", "trait": "「首先你得证明你的样机有真正的原创性。」", "arc": "她的传感器第一次测到星潮兽；拒绝一千万的收购，后来用传感器帮城市设计「防洪堤 + 湿地」的新方案。", "chs": ["p21", "p20", "p18", "p5", "p19"]}, {"name": "Daniel", "en": "Daniel", "img": "story_17_s8.jpg", "who": "在下城长大、爬到上城的 Harbour Crest 年轻合伙人。", "trait": "长期使用 Halcyon 滴剂；早就知道光引擎排污弄垮了六号码头的仓库，却一直沉默。", "arc": "骑车摔伤（挡泥板太响，没听见「我」的喊声）→ 扔掉滴剂 → 看 Maya 逆转 → 主动坦白作证 → 用全部身家在拍卖会上赎罪。", "chs": ["p17", "p4", "p24", "p16", "p18", "p5", "p11"]}, {"name": "Maya", "en": "Maya", "img": "story_28_s15.jpg", "who": "轮椅篮球运动员，Daniel 的童年好友，留在了下城。", "trait": "有潮视，能看见别人看不见的传球路线和星潮兽；十年前在六号码头的倒塌中受伤。", "arc": "在全国锦标赛半决赛中逆转夺冠；对 Daniel 说「那就去对一个能做点什么的人说」；最后主持拍卖会。", "chs": ["p28", "p24", "p18", "p5", "p11"]}, {"name": "Rose", "en": "Rose", "img": "story_17_s23.jpg", "who": "Daniel 的姐姐，正处于孕中期。", "trait": "嘴上不饶人，心里护着弟弟。", "arc": "在医院给 Daniel 带人参茶、剪头发、做指甲，让他重新像个人样。", "chs": ["p17"]}, {"name": "Kyle Dunn", "en": "Kyle Dunn", "img": "story_24_s24.jpg", "who": "下城长大的年轻人，NexaLink 安保团队的学徒，Maya 的老邻居。", "trait": "沉默、心虚；替上城干脏活，换一份工资。", "arc": "万圣节偷走铁盒、被警探放走 → 数据泄露中母亲的病历被卖、保险被取消，手术前两天 → 想起 Maya 的话，走进 Nora 的报社 → 出庭作证，说出铁盒就在 Victor 的塔顶。", "chs": ["p12", "p24", "p6"]}, {"name": "Victor Ashcombe", "en": "Victor Ashcombe", "img": "story_1_s8.jpg", "who": "Harbour Crest Capital 创始人，全城最受感激的慈善家。", "trait": "「从我的塔顶，我能看见下面的每一条街。」其实是冒名的持牌顾问，整个骗局的核心。", "arc": "从城市的恩人跌落为最大的恶人；他被捕那晚，上城两百年来第一次熄灯。", "chs": ["p1", "p16"]}], "parts": [{"title": "起 · 光与承诺", "text": "「我」人到中年来到 Maple Harbour，在姨妈家认识了 Martin。小屋墙上发光的水痕、只偷文件的夜盗、被偷走的铁盒和被警探放走的窃贼 Kyle，让「我」第一次看到这座城市的裂缝。下城的怒气，从这时开始一点点积攒。市政厅里，Victor Ashcombe 宣布出资修建一切，全城欢呼，只有 Martin 没有鼓掌。", "chs": [["prologue", "渡轮上的梦：年轻人骑车遇到湍急的河，转身回去；「我」却纵身入河，醒来已是中年。"], ["p25", "帮姨妈搬家，Martin 来访，手里的骰子随潮水发光。"], ["p7", "Tom 的小屋被淹，墙上留下发光的浊潮水痕；Hollis 说「水记得它流过的地方」。"], ["p12", "只偷文件的夜盗，Hollis 摔伤、铁盒被偷；守望队抓到 Kyle，Tom 认出他，警探却把他放了。"], ["dream2", "万圣节的猴子：它攻击的不是我，是那个位置。"], ["p1", "市政厅听证会，Victor 承诺出资修建电车、桥梁和防洪堤。"], ["p28", "河湾上空的全息宣传片；坐轮椅的女人说「十年前他们放的也是这张图」。"], ["p15", "电视新闻：新选区地图把下城并入上城，背后的捐款者是 Harbour Crest。"]]}, {"title": "承 · 裂缝", "text": "「我」进入 Bayline 工作，跟着 Elena 重建公司、竞标防洪堤。每个人都在不知不觉中靠近真相：Grace 被连锁店打压，「我」发现预算对不上，Leo 带来偷工减料的图纸，Nora 发现所有线索都是同一种红色；大学里 Cho 拒绝附带条件的钱，Patel 测到了天上的东西。Daniel 摔伤后，在 Maya 的比赛中开始醒悟。", "chs": [["p2", "Elena 接手被掏空的 Bayline，决定竞标防洪堤。"], ["p3", "重建团队，招募下城的学徒。"], ["p13", "Grace 在 Crest Retail 的打压下精明地活了下来。"], ["p14", "导师 Martin 的建议；Bayline 进入最后一轮，对手是 Harbour Crest。"], ["p10", "深夜核对数据，发现防洪堤预算多出四千万。"], ["p26", "Leo 讲述会传染的愤怒，带来真实图纸。"], ["p29", "Nora 发现健康品牌、连锁店、防洪堤和选区地图都是同一个故事。"], ["p22", "Cho 拒绝 Ashcombe 基金会的奖学金。"], ["p21", "Patel 的传感器测到万圣节夜空中的星潮兽，拒绝一千万收购。"], ["p17", "Daniel 在漆黑的主干道上摔伤，口袋里有一瓶 Halcyon 滴剂。"], ["memory3", "望远镜与眼镜：看得清，不等于离得近。"], ["p4", "医生说健康靠长期习惯；Daniel 扔掉滴剂。"], ["p24", "Maya 逆转夺冠；看台上的 Kyle；「那就去对一个能做点什么的人说」。"]]}, {"title": "转 · 光熄灭的夜晚", "text": "转折来自下城积攒多年的愤怒。数据泄露把成千上万下城居民的记录卖给了陌生人，Kyle 母亲的手术因此被取消，他终于开口作证；开庭那天，下城的人第一次成群走上山。人群一夜比一夜多，审计和联邦调查随之而来，Daniel 坦白作证。最后一推来自山下：操作光引擎的工人大多住在下城，他们放下工具走了出来。引擎停转，上城熄灯，雾散了，山下的人第一次看见星星。同一天，Martin 1998 年的投票被曝光，他公开认错。", "chs": [["p6", "数据泄露：Kyle 母亲的手术被取消，他走进报社；下城的人成群上山，站满法院台阶；Kyle 作证，铁盒在 Victor 的塔顶。"], ["p16", "人群一夜比一夜多；审计揭开骗局，Daniel 坦白；引擎工人罢工下山，上城熄灯、雾散星现；Martin 承认「我掷了骰子」。"]]}, {"title": "合 · 把光还给大海", "text": "找回的地图让城市收回城堡，挖出古老的潮之神龛和那句铭文。可地图挡不住洪水：议会不顾 Patel 的警告，决定重修混凝土墙。Patel 带大家去森林，找到「少取就不产生浊潮」的答案。九月一场风暴来袭，新墙挡住了浪，却把浪推上 Tom 住的那条没有墙的街，Tom 背着 Hollis 蹚水逃生，小屋被毁。Tom 那句「墙尽了它的本分，只不过是冲着我们尽的」让 Elena 拿起了 Leo 的草图。地中海的小城证明这样能过一千年。新方案（三分之一功率、盐沼加土堤、春天还海）通过了议会，在拍卖会上筹足了资金。第二年春天，下城的女孩唱起古老的潮之歌，全城第一次看见了星潮兽。最后，Martin 在潮汐桥上把骰子交给「我」。", "chs": [["p20", "城堡下的神龛与铭文；议会仍决定重修混凝土墙，Patel 的警告没人听。"], ["p18", "北方森林：只取三分之一，潮光就是干净的。"], ["p5", "营火边：浊潮也是一种径流；可这只解决了一半，挡不住风暴。"], ["p8", "海岸看见盐沼吞下浪；同一场风暴里新墙把浪推上 Tom 的街，Elena 拿起 Leo 的草图。"], ["p19", "地中海：只用潮光点灯和诊所、每年还海的小城，过了一千年。"], ["p9", "新方案在议会通过；城堡开门的嘉年华，姨妈坐到 Martin 身边。"], ["p11", "拍卖会：Daniel 用全部身家买下配饰，资金凑齐。"], ["p23", "星光下的歌：全城第一次看见星潮兽。"], ["p27", "潮汐桥：Martin 讲理性判断，把骰子交给「我」。"], ["epilogue", "挡泥板「卡拉卡拉」的年轻人听不见，每个人都要找到自己的河。"]]}], "theme": "一个健康的社会，需要有责任感的个人、公平的制度、诚实的企业、互助的社区，以及对自然和历史的尊重。故事里每一条线都在回答 Martin 提出的问题：这座城市为什么连最基本的事都做不好？答案是：上面的人拿走了太多，却忘了还；而每个普通人都要决定，是转身回到岸上，还是纵身跳进那条河。", "dreams": [["梦一 · 河与自行车（序章 / 尾声）", "年轻人选择回到真实，「我」选择投身洪流，两种选择都不是错，只是代价不同：跳下去的人，醒来已是中年。尾声里，「我」追着挡泥板坏了的年轻人喊，他听不见。领悟没法被告知，每个人都要自己找到那条河。"], ["梦二 · 万圣节的猴子", "「它攻击的不是我，是那个位置」：伤害落在下城这个地方，而不是某个人身上。被拒绝的屏障对应路灯和防洪堤；被自称警察保护的卧底，对应被警探放走的窃贼；星光下天上的怪物，就是后来全城看见的星潮兽。"], ["记忆三 · 望远镜与眼镜", "戴上眼镜后，世界变得清楚而渺小。Victor 用望远镜看得见每一条街，却从没走近过；第 20 章「我」亲眼透过他的望远镜看了一次，然后走下塔，走回街上。有些看不见、看不懂的东西，没法靠自己一个人解决，需要 Patel 的传感器和 Maya 的潮视；而当城市只取大海愿意给的，所有人都能用肉眼看见。"]], "clues": [["Martin 的潮石骰子", "第 1 章随潮水发光", "第 20 章曝光 1998 年的投票；第 29 章交给「我」"], ["被放走的窃贼 Kyle", "第 3 章 Tom 认出他；第 18 章坐在看台上", "第 19 章母亲被出卖后，他出庭作证"], ["只偷文件的夜盗", "第 3 章从不拿首饰", "第 19 章：在为数据库收集居民的房契和信件"], ["后屋的房客", "第 2 章 Hollis 说他总打听地图", "第 19 章被 Kyle 供出，成为证人"], ["下城的怒气", "第 6 章的砖头；第 12 章码头的叫喊", "第 19 章人群上山；第 20 章工人罢工、引擎停转"], ["水记得", "第 2 章 Hollis：水记得它流过的地方", "第 24 章被淹的街原来是一条小溪"], ["没有路灯的主干道", "第 3 章路灯坏了两年", "第 16 章 Daniel 在这里摔伤"], ["绯红色标志", "第 4 章 Victor 的徽章", "第 13 章 Nora：全是同一种红色"], ["对不上的数字", "第 11 章预算多出四千万的「潮光稳定」", "第 20 章审计：那是藏在防洪堤里、穿过城堡山脊的新取水管道"], ["铁盒为什么被偷", "第 3 章只丢了一个装旧地图的铁盒", "第 20 章：只有那份测绘图能证明山脊是公共土地，挡住新管道"], ["放走 Kyle 的警探", "第 3 章「他为我们工作」", "第 20 章被捕：拿了 NexaLink 六年的钱"], ["没建成的医院", "第 2 章 Tom：九八年答应的医院还在等", "第 20 章 Martin 认错，替 Kyle 的母亲付了手术费"], ["被重画的选区", "第 6 章下城选票被并入上城", "第 20 章法案撤回；第 26 章下城议员在席，议会通过新方案"], ["天上的怪物", "梦二结尾", "第 15 章传感器测到；第 28 章全城看见"], ["望远镜", "记忆三：童年的望远镜、Victor 从塔顶俯视", "第 20 章「我」透过 Victor 的黄铜望远镜看见小得可怜的下城，然后走下楼梯、走回那些街道"], ["看不见的东西", "第 15 章传感器测到看不见的轨迹；第 22 章只有 Maya 和传感器看得见", "第 28 章全城用肉眼看见星潮兽：「世界一点也不小」"], ["挡泥板", "第 16 章 Daniel 没听见喊声", "尾声：「我」喊年轻人，他听不见"], ["「我」的那一跳", "序章：梦里纵身入河；第 13 章「我的试用期还没过」", "第 17 章署名；第 25 章「第一次看见了岸」；第 29 章「代价是你自己付的」"]], "en": {"world": [["A City with Two Faces", "Maple Harbour sits on both banks of a river mouth. Up the hill, Crestview is full of glass towers that glow by themselves, home to old money and the powerful. Down below, Lower Harbour is docks, old warehouses and streets that flood every year, wrapped in a grey-blue fog. Halfway up, on Maple Street, half the people look up and half look down."], ["Tidelight", "At every high tide a glowing current rises from a trench deep in the harbour. The ancient tribes called it \"the breath of the sea\" and kept the Tide Rite: whatever light you take from the sea, you must give something back — a song, grain, a vow."], ["The Broken Promise", "Two hundred years ago the Ashcombe family built their castle on top of the old tide shrine, abolished the rite, and raised light engines on the cliff to refine tidelight into power. Crestview has blazed with light ever since."], ["The Murk", "The leftovers of refining run downhill into Lower Harbour. The floods get worse every year, the walls carry glowing waterlines, and the fog in the streets amplifies whatever people feel — anger can even spread from one person to the next."], ["Halcyon Drops", "A luxury wellness brand owned by the Ashcombes: expensive \"calming\" drops made from refined tidelight. Long-term users turn irritable, and their aggression spreads to the people around them."], ["Star-Whales and Tide-Sight", "On nights when the tide surges and the stars are bright, huge translucent creatures like mantas and whales drift through the sky. Most people cannot see them; only a few who grew up in the Murk of Lower Harbour have \"tide-sight\", like Maya. They are what the sea remembers — the things that were taken."]], "chars": [{"name": "Me (the narrator)", "en": "我（叙述者）", "img": "story_28_s18.jpg", "who": "A middle-aged newcomer from China, starting over in the city; junior analyst at Bayline Engineering, language classes at the university at night.", "trait": "Quiet and observant, short-sighted since childhood; keeps dreaming of a river.", "arc": "From an onlooker standing on the bank to someone who truly jumps in: finds the extra forty million in the floodwall budget; while still on probation with a language exam ahead, refuses to let Elena take the blame and asks Nora to print his own name as the source; gets sued and suspended; the case is dropped when Victor falls. On the Bridge of Tides Martin tells him, \"That was a roll of the dice too — the difference is, you paid for it yourself,\" and hands him the dice.", "chs": ["prologue", "p25", "p10", "p29", "p4", "p6", "p19", "p27", "epilogue"]}, {"name": "Aunt Eleanor", "en": "Eleanor 姨妈", "img": "story_15_s1.jpg", "who": "Lived on a prairie cattle ranch for forty years; has just moved into a white villa halfway up Maple Street.", "trait": "Cheerful, generous, easy-going; knows Martin's past but keeps it to herself.", "arc": "The warm heart of the story. When everyone shuns Martin, she is the first to sit beside him with two bowls of soup.", "chs": ["p25", "p15", "p16", "p9"]}, {"name": "Admiral Martin Brooks", "en": "Martin Brooks", "img": "story_25_s17.jpg", "who": "Retired navy admiral, quiet philanthropist of Maple Street, founder of the neighbourhood watch and Elena's mentor.", "trait": "Always turning a pair of glowing tide-stone dice. In 1998 he voted at the Port Authority to let the Ashcombes expand the light engines, in exchange for a hospital that was never built.", "arc": "Does good out of guilt → publicly admits it when his past is exposed (\"I rolled the dice, and other people paid\") → on the bridge, talks about measured judgment and passes the dice to the narrator.", "chs": ["p25", "p12", "p1", "p14", "p16", "p9", "p27"]}, {"name": "Walter Hollis", "en": "Walter Hollis", "img": "story_7_s20.jpg", "who": "Eighty-year-old retired surveyor in Oakridge; the ink stains on his fingers never quite washed off.", "trait": "\"Water remembers where it used to run.\" He keeps a map older than he is.", "arc": "Injured in the Halloween burglary, his iron box stolen. When it is recovered, the map proves the castle estate is public land and that the tide veins meet beneath the castle's east wing.", "chs": ["p7", "p12", "p20"]}, {"name": "Tom Reilly", "en": "Tom Reilly", "img": "story_7_s5.jpg", "who": "Lives in a stone cottage at the edge of Lower Harbour and runs the school canteen.", "trait": "Steady and dependable: \"Then fix it. One problem at a time.\"", "arc": "The glowing waterline on his wall is the narrator's first sight of the Murk; the September storm destroys his cottage; he cooks at the auction.", "chs": ["p7", "p11"]}, {"name": "Elena Ruiz", "en": "Elena Ruiz", "img": "story_2_s12.jpg", "who": "New CEO of Bayline Engineering, an entrepreneur who has founded two companies.", "trait": "Firm and compassionate; her predecessor was bought by the Ashcombes and hollowed the company out.", "arc": "Rebuilds the team, insists on accountability and doing the right engineering, takes the evidence to the press — and after the storm, takes Leo's sketch to council.", "chs": ["p2", "p3", "p14", "p10", "p26", "p8"]}, {"name": "Grace Lim", "en": "Grace Lim", "img": "story_13_s7.jpg", "who": "Owns an affordable shop on the square, one of the few merchants still supplying Lower Harbour families.", "trait": "Shrewd and practical: no price wars, subsidised delivery.", "arc": "Survives Crest Retail's squeeze and is the first to notice \"the same red as the floodwall banners\".", "chs": ["p13", "p9"]}, {"name": "Leo Marsh", "en": "Leo Marsh", "img": "story_26_s1.jpg", "who": "Young designer in Harbour Crest's design department.", "trait": "Watched a supervisor on Halcyon drops spread his rage across a whole floor.", "arc": "Quits and joins Elena, bringing the real drawings that show the floodwall used half the steel; later sketches \"a wall made of mud and grass\" on the coast.", "chs": ["p26", "p8"]}, {"name": "Nora Webb", "en": "Nora Webb", "img": "story_29_s2.jpg", "who": "Editor of the Harbour Ledger, above a laundromat.", "trait": "Once sued over a single wrong number; sceptical of everything since.", "arc": "Starting from a Halcyon ad, she ties the wellness brand, the chain stores, the floodwall and the voting map into one story — and digs up Martin's 1998 vote.", "chs": ["p29", "p6", "p16", "p11"]}, {"name": "Professor Cho", "en": "Professor Cho", "img": "story_22_s18.jpg", "who": "New dean of the Faculty of Arts.", "trait": "Believes equity in education does not mean lowering standards.", "arc": "Turns down an Ashcombe scholarship meant only for elite private-school students, defuses the conflict through dialogue, and later organises the charity auction for a scholarship open to all.", "chs": ["p22", "p21", "p20", "p11"]}, {"name": "Dr. Patel", "en": "Dr. Patel", "img": "story_21_s4.jpg", "who": "Physicist building small space-weather sensors.", "trait": "\"First you have to prove your prototype has real originality.\"", "arc": "Her sensor is the first to record the star-whales; she refuses a ten-million buyout, warns council about the concrete wall, and helps design the new floodwall-plus-wetland plan.", "chs": ["p21", "p20", "p18", "p5", "p19"]}, {"name": "Daniel", "en": "Daniel", "img": "story_17_s8.jpg", "who": "Grew up in Lower Harbour and climbed to Crestview as a young partner at Harbour Crest.", "trait": "Long-time Halcyon user; knew all along that engine waste had brought down the Pier Six warehouse, and said nothing.", "arc": "Crashes his bike (the mudguard was too loud to hear the narrator's shout) → throws away the drops → watches Maya's comeback → sees Kyle testify first and confesses → spends his whole fortune at the auction to make amends.", "chs": ["p17", "p4", "p24", "p16", "p18", "p5", "p11"]}, {"name": "Maya", "en": "Maya", "img": "story_28_s15.jpg", "who": "Wheelchair basketball player, Daniel's childhood friend, who stayed in Lower Harbour.", "trait": "Has tide-sight — sees passing lanes and star-whales others can't; injured ten years ago in the Pier Six collapse.", "arc": "Wins the national semi-final with a comeback; tells Daniel (and Kyle), \"Then say it to someone who can do something\"; hosts the auction.", "chs": ["p28", "p24", "p18", "p5", "p11"]}, {"name": "Rose", "en": "Rose", "img": "story_17_s23.jpg", "who": "Daniel's sister, in her second trimester.", "trait": "Sharp-tongued but fiercely protective of her brother.", "arc": "Brings Daniel ginseng tea, cuts his hair and does his nails in hospital until he looks human again.", "chs": ["p17"]}, {"name": "Kyle Dunn", "en": "Kyle Dunn", "img": "story_24_s24.jpg", "who": "Young man from Lower Harbour, an apprentice on NexaLink's security team, Maya's old neighbour.", "trait": "Silent and guilty; does the upper city's dirty work for a wage.", "arc": "Steals the iron box on Halloween and is let go by a detective → in the data breach his mother's medical records are sold and her insurance cancelled two days before surgery → remembers Maya's words and walks into Nora's office → testifies that the box is in Victor's tower.", "chs": ["p12", "p24", "p6"]}, {"name": "Victor Ashcombe", "en": "Victor Ashcombe", "img": "story_1_s8.jpg", "who": "Founder of Harbour Crest Capital, the city's most celebrated philanthropist.", "trait": "\"From the top of my tower, I can see every street below.\" In truth an unlicensed adviser and the centre of the whole fraud.", "arc": "Falls from the city's benefactor to its greatest villain; the night he is arrested, Crestview goes dark for the first time in two hundred years.", "chs": ["p1", "p16"]}], "parts": [{"title": "Beginning · Light and Promises", "text": "In middle age the narrator arrives in Maple Harbour and meets Martin at his aunt's house. A glowing waterline on a cottage wall, a burglar who takes only papers, a stolen iron box and a thief released by a detective show him the first cracks in the city. Lower Harbour's anger begins to build. At City Hall Victor Ashcombe promises to pay for everything; the whole city cheers — except Martin.", "chs": [["prologue", "A dream on the ferry: a young cyclist turns back at a raging river; the narrator jumps in and wakes up middle-aged."], ["p25", "Helping his aunt move in; Martin visits, his dice glowing with the tide."], ["p7", "Tom's cottage floods, leaving a glowing Murk line; Hollis says \"water remembers where it used to run\"."], ["p12", "A burglar who only takes papers; Hollis is hurt and his iron box stolen; the watch catches Kyle, Tom recognises him, a detective lets him go."], ["dream2", "The Halloween monkey: it wasn't attacking me — it was attacking the place."], ["p1", "City Hall hearing: Victor promises to fund the tram, bridges and floodwall."], ["p28", "A hologram ad over the river bend; a woman in a wheelchair says \"they showed this same picture ten years ago\"."], ["p15", "TV news: a new map merges Lower Harbour into Crestview; Harbour Crest is the donor behind it."]]}, {"title": "Development · Cracks", "text": "The narrator joins Bayline, helping Elena rebuild the company and bid for the floodwall. Everyone drifts toward the truth without knowing it: Grace is squeezed by a chain store, the narrator finds the budget doesn't add up, Leo brings drawings that cut corners, Nora finds every clue is the same red; at the university Cho rejects money with strings attached and Patel detects something in the sky. After his crash, Daniel starts to wake up at Maya's game.", "chs": [["p2", "Elena takes over the hollowed-out Bayline and decides to bid for the floodwall."], ["p3", "Rebuilding the team and hiring apprentices from Lower Harbour."], ["p13", "Grace survives Crest Retail's squeeze with smart choices."], ["p14", "Mentor Martin's advice; Bayline reaches the final round against Harbour Crest."], ["p10", "Checking data late at night: forty million too much in the floodwall budget."], ["p26", "Leo describes contagious anger and brings the real drawings."], ["p29", "Nora sees that the wellness brand, chain store, floodwall and map are one story; Elena offers her own name — the narrator, on probation, says nothing."], ["p22", "Cho turns down the Ashcombe Foundation scholarship."], ["p21", "Patel's sensor records star-whales over Halloween; she refuses ten million."], ["p17", "Daniel crashes on the dark main road with a bottle of Halcyon in his pocket."], ["memory3", "The telescope and the glasses: seeing clearly is not the same as being close."], ["p4", "The doctor says health comes from habits; Daniel throws the drops away — and the narrator puts his own name on the numbers."], ["p24", "Maya's comeback; Kyle in the stands; \"Then say it to someone who can do something.\""]]}, {"title": "Turn · The Night the Light Went Out", "text": "The turn comes from years of anger in Lower Harbour. A data breach sells thousands of residents' records to strangers; Kyle's mother loses her surgery, and he finally speaks. On the first day of the trial Lower Harbour walks up the hill. The crowd grows every night; audits and federal investigators follow; Daniel confesses. The last push comes from below: the engine crews, who mostly live in Lower Harbour, put down their tools. The engines stop, Crestview goes dark, the fog lifts, and people down the hill see the stars. The same day Martin's 1998 vote is exposed and he admits it in public.", "chs": [["p6", "The breach: Kyle's mother's surgery is cancelled and he walks into the Ledger; Lower Harbour fills the courthouse steps; Kyle testifies — the box is in Victor's tower."], ["p16", "The crowd grows; the audit exposes the fraud and the hidden pipes; Daniel confesses; the crews walk out, the towers go dark, the stars appear; Martin: \"I rolled the dice.\""]]}, {"title": "Resolution · Giving the Light Back to the Sea", "text": "The recovered map lets the city reclaim the castle, uncovering the old tide shrine and its inscription. But a map cannot stop a flood: ignoring Patel, council votes to rebuild the concrete wall. In the northern woods they learn that taking less means no Murk. In September a storm hits: the new wall holds but throws the surge up Tom's unprotected street; Tom carries Hollis out through chest-deep water and loses his cottage. His words — \"The wall did its job. It just did it to us\" — make Elena pick up Leo's sketch. A Mediterranean town proves it can work for a thousand years. The new plan (a third of the power, salt marsh and earth bank, giving back each spring) passes council and is funded at the auction. Next spring a girl from Lower Harbour sings the old tide song and the whole city sees the star-whales. Finally, on the Bridge of Tides, Martin gives the narrator the dice.", "chs": [["p20", "The shrine and inscription beneath the castle; council still votes for the concrete wall."], ["p18", "The northern woods: take only a third and the tidelight stays clean."], ["p5", "At the campfire: the Murk is runoff — but that is only half an answer; it won't stop a storm."], ["p8", "The marsh swallows the waves; the same storm throws the surge up Tom's street; Elena picks up Leo's sketch."], ["p19", "The Mediterranean: a town that lit only lamps and a clinic, gave back every year, and lasted a thousand years."], ["p9", "Council passes the plan; the castle opens for a carnival; Aunt Eleanor sits beside Martin."], ["p11", "The auction: Daniel spends everything; the plan is fully funded."], ["p23", "A song under the stars: the whole city sees the star-whales."], ["p27", "The Bridge of Tides: Martin on measured judgment, and the dice."], ["epilogue", "The young man with the rattling mudguard can't hear; everyone must find their own river."]]}], "theme": "A healthy society needs responsible individuals, fair institutions, honest businesses, communities that help each other, and respect for nature and history. Every thread of the story answers Martin's question: why can't this city get even the basics right? Because the people at the top took too much and forgot to give back — and every ordinary person has to decide whether to turn back to the shore or jump into the river.", "dreams": [["Dream One · The River and the Bicycle (Prologue / Epilogue)", "The young man chooses to return to reality; the narrator chooses to throw himself into the current. Neither choice is wrong — they just cost different things: the one who jumps wakes up middle-aged. In the epilogue the narrator shouts after a young man with a broken mudguard, who can't hear him. Understanding can't be handed over; everyone has to find their own river."], ["Dream Two · The Halloween Monkey", "\"It wasn't attacking me — it was attacking the place\": the harm lands on Lower Harbour as a place, not on any one person. The refused barrier stands for the streetlights and the floodwall; the infiltrator protected by a self-styled policeman is the burglar released by the detective; the monster in the starlit sky is the star-whales the whole city later sees."], ["Memory Three · The Telescope and the Glasses", "With glasses the world became clear — and small. Victor can see every street through his telescope but has never walked one; in Chapter 20 the narrator looks through that telescope once, then walks down the tower and back into the streets. Some things we can't see or understand alone — they need Patel's sensor and Maya's tide-sight; and when the city takes only what the sea will give, everyone can see with their own eyes."]], "clues": [["Martin's tide-stone dice", "Ch. 1 · glowing with the tide", "Ch. 20 · the 1998 vote exposed; Ch. 29 · handed to the narrator"], ["Kyle, the released burglar", "Ch. 3 · Tom recognises him; Ch. 18 · alone in the stands", "Ch. 19 · after his mother is sold out, he testifies"], ["A burglar who takes only papers", "Ch. 3 · never takes jewellery", "Ch. 19 · collecting residents' deeds for the database"], ["The lodger in the back room", "Ch. 2 · Hollis: he always asked about the maps", "Ch. 19 · named by Kyle, he becomes a witness"], ["Lower Harbour's anger", "Ch. 6 · the brick; Ch. 12 · shouting at the piers", "Ch. 19 · the crowd climbs the hill; Ch. 20 · the crews walk out"], ["Water remembers", "Ch. 2 · Hollis's saying", "Ch. 24 · the flooded street was once a creek"], ["The unlit main road", "Ch. 3 · streetlights broken for two years", "Ch. 16 · where Daniel crashes"], ["The crimson badge", "Ch. 4 · Victor's pin", "Ch. 13 · Nora: it's all the same red"], ["Numbers that don't add up", "Ch. 11 · forty million for \"tidelight stabilisation\"", "Ch. 20 · hidden intake pipes in the floodwall, under the castle ridge"], ["Why the box was stolen", "Ch. 3 · only an old map box went missing", "Ch. 20 · only that survey proves the ridge is public land"], ["The detective who let Kyle go", "Ch. 3 · \"He works for us\"", "Ch. 20 · arrested — six years on NexaLink's payroll"], ["The hospital never built", "Ch. 2 · Tom: still waiting since '98", "Ch. 20 · Martin pays for Kyle's mother's surgery"], ["The redrawn districts", "Ch. 6 · Lower Harbour's votes swallowed", "Ch. 20 · bill withdrawn; Ch. 26 · Lower Harbour's councillors help pass the plan"], ["Monsters in the sky", "End of Dream Two", "Ch. 15 · the sensor detects them; Ch. 28 · the whole city sees them"], ["The telescope", "Memory Three: the childhood telescope; Victor looking down", "Ch. 20 · the narrator looks through Victor's brass telescope, then walks back down to the streets"], ["Things unseen", "Ch. 15 · invisible tracks on the sensor; Ch. 22 · only Maya and the sensor can see", "Ch. 28 · everyone sees the star-whales: \"the world isn't small at all\""], ["The mudguard", "Ch. 16 · Daniel can't hear the shout", "Epilogue · the young man can't hear the narrator"], ["The narrator's jump", "Prologue · jumping into the river; Ch. 13 · \"I was still on probation\"", "Ch. 17 · signing his name; Ch. 25 · \"I saw the shore\"; Ch. 29 · \"you paid for it yourself\""]]}, "titles_en": {"prologue": "Prologue · Dream One (I): The River and the Bicycle", "p25": "Ch. 1 · The Villa Between Hill and Sea", "p7": "Ch. 2 · The Glowing Waterline", "p12": "Ch. 3 · The Halloween Burglar", "dream2": "Interlude · Dream Two: The Halloween Monkey", "p1": "Ch. 4 · The Man at the Top of the Tower", "p28": "Ch. 5 · Phantoms over the River Bend", "p15": "Ch. 6 · The Redrawn Map", "p2": "Ch. 7 · The Hollowed-Out Company", "p3": "Ch. 8 · Rebuilding", "p13": "Ch. 9 · The Merchant Across the Square", "p14": "Ch. 10 · A Mentor's Advice", "p10": "Ch. 11 · The Numbers Don't Add Up", "p26": "Ch. 12 · Contagious Anger", "p29": "Ch. 13 · The Crimson Clue", "p22": "Ch. 14 · The Returned Cheque", "p21": "Ch. 15 · The Halloween Data", "p17": "Ch. 16 · The Mudguard", "memory3": "Interlude · Memory Three: The Telescope and the Glasses", "p4": "Ch. 17 · The Bottle Thrown Away", "p24": "Ch. 18 · The One Who Sees the Pass", "p6": "Ch. 19 · Where the Iron Box Went", "p16": "Ch. 20 · The Tower Goes Dark", "p20": "Ch. 21 · The Shrine Beneath the Castle", "p18": "Ch. 22 · The Northern Woods", "p5": "Ch. 23 · By the Campfire", "p8": "Ch. 24 · A Wall of Mud and Grass", "p19": "Ch. 25 · Another Glowing Sea", "p9": "Ch. 26 · The Day the Castle Opened", "p11": "Ch. 27 · The Auction", "p23": "Ch. 28 · A Song Under the Stars", "p27": "Ch. 29 · The Bridge of Tides", "epilogue": "Epilogue · Dream One (II): The Mudguard"}, "images": {"hero": "story_25_s1.jpg", "world": ["story_25_s1.jpg", "story_23_s10.jpg", "story_7_s10.jpg", "story_7_s4.jpg", "story_26_s8.jpg", "story_dream2_s30.jpg"], "dreams": ["story_prologue_s11.jpg", "story_dream2_s4.jpg", "story_memory3_s13.jpg"]}};
     const ACT = [{ c: '#0f766e', zh: '起', en: 'I' }, { c: '#4338ca', zh: '承', en: 'II' }, { c: '#b91c1c', zh: '转', en: 'III' }, { c: '#b45309', zh: '合', en: 'IV' }];
     let bibleTab = 'story';
     let bibleLang = (() => { try { return localStorage.getItem('maple_bible_lang') || 'en'; } catch (e) { return 'en'; } })();
@@ -16756,6 +16776,133 @@
           <div class="p-3 text-[12.5px] leading-relaxed text-stone-600">${escHTML(s)}</div>
         </button>`;
     }
+    // ===== 人物关系图（Story Bible · Characters）=====
+    // 节点下标与 BIBLE.chars 顺序一致：0 我 1 Eleanor 2 Martin 3 Hollis 4 Tom 5 Elena 6 Grace 7 Leo 8 Nora 9 Cho 10 Patel 11 Daniel 12 Maya 13 Rose 14 Kyle 15 Victor
+    const REL_SHORT = {
+      en: ['Me', 'Aunt Eleanor', 'Martin', 'Hollis', 'Tom', 'Elena', 'Grace', 'Leo', 'Nora', 'Prof. Cho', 'Dr. Patel', 'Daniel', 'Maya', 'Rose', 'Kyle', 'Victor'],
+      zh: ['我', 'Eleanor 姨妈', 'Martin', 'Hollis', 'Tom', 'Elena', 'Grace', 'Leo', 'Nora', 'Cho 教授', 'Patel 博士', 'Daniel', 'Maya', 'Rose', 'Kyle', 'Victor']
+    };
+    const REL_POS = [[477, 248], [124, 234], [383, 394], [394, 740], [191, 420], [585, 475], [600, 112], [729, 572], [531, 639], [766, 70], [1077, 487], [925, 373], [1076, 290], [837, 224], [876, 656], [758, 404]]; // 由布局优化得到：连线交叉最少、连线不穿过头像
+    const REL_GROUP = [0, 0, 0, 1, 1, 2, 1, 2, 2, 3, 3, 4, 1, 5, 1, 4];
+    const REL_GROUPS = [
+      { c: '#d97706', en: 'Maple Street', zh: '枫树街' },
+      { c: '#0284c7', en: 'Lower Harbour & Oakridge', zh: '下港与橡树岭' },
+      { c: '#4f46e5', en: 'Bayline & the Ledger', zh: 'Bayline 与港口报' },
+      { c: '#059669', en: 'University & science', zh: '大学与科学' },
+      { c: '#b91c1c', en: 'Crestview · Harbour Crest', zh: '上城 · Harbour Crest' },
+      { c: '#78716c', en: 'Family', zh: '家人' }
+    ];
+    const REL_TYPES = {
+      family: { c: '#15803d', dash: '', en: 'Family', zh: '亲人' },
+      ally: { c: '#2563eb', dash: '', en: 'Friends & allies', zh: '朋友 / 盟友' },
+      work: { c: '#7c3aed', dash: '', en: 'Work & mentors', zh: '工作 / 师徒' },
+      secret: { c: '#b45309', dash: '2 6', en: 'Secrets & the past', zh: '秘密 / 往事' },
+      conflict: { c: '#dc2626', dash: '8 6', en: 'Conflict', zh: '冲突' }
+    };
+    const RELS = [
+      [0, 1, 'family', 'his aunt', '姨妈'],
+      [0, 5, 'work', 'his boss at Bayline', 'Bayline 的上司'],
+      [0, 8, 'ally', 'her named source', '署名的消息来源'],
+      [0, 2, 'work', 'hands him the dice', '把骰子交给他'],
+      [0, 4, 'ally', 'shows him the Murk', '让他初见 Murk'],
+      [0, 11, 'ally', 'the unheard warning', '没听见的提醒'],
+      [0, 15, 'conflict', 'sues him', '起诉他'],
+      [1, 2, 'secret', 'keeps his secret', '替他保守过去'],
+      [2, 5, 'work', 'her mentor', '她的导师'],
+      [2, 15, 'secret', 'the 1998 vote', '1998 年的投票'],
+      [2, 3, 'ally', 'neighbourhood watch', '街坊守望'],
+      [8, 2, 'secret', 'digs up his vote', '挖出他的投票'],
+      [3, 4, 'ally', 'neighbours', '邻居'],
+      [14, 3, 'conflict', 'steals his iron box', '偷走他的铁盒'],
+      [14, 15, 'conflict', 'testifies against him', '出庭指证他'],
+      [14, 12, 'ally', 'old neighbours', '老邻居'],
+      [14, 8, 'ally', 'goes to the press', '向报社作证'],
+      [5, 7, 'work', 'joins her team', '加入她的团队'],
+      [7, 15, 'conflict', 'quits, leaks the drawings', '辞职并带走真图纸'],
+      [5, 8, 'ally', 'brings her the evidence', '把证据交给她'],
+      [5, 15, 'conflict', 'rebuilds what he hollowed', '重建被掏空的公司'],
+      [11, 15, 'work', 'partner at Harbour Crest', 'Harbour Crest 合伙人'],
+      [11, 12, 'ally', 'childhood friends', '发小'],
+      [11, 13, 'family', 'brother and sister', '手足'],
+      [14, 11, 'ally', 'confesses after him', '随他坦白'],
+      [6, 15, 'conflict', 'squeezed by Crest Retail', '被 Crest Retail 挤压'],
+      [9, 15, 'conflict', 'refuses his scholarship', '拒绝他的奖学金'],
+      [9, 12, 'ally', 'charity auction', '慈善拍卖'],
+      [10, 7, 'ally', 'wetland floodwall', '湿地防洪堤'],
+      [8, 15, 'conflict', 'exposes the fraud', '揭露骗局']
+    ];
+    let relPinned = -1;
+    function relCurve(a, b, k) {
+      const [x1, y1] = REL_POS[a], [x2, y2] = REL_POS[b];
+      const mx = (x1 + x2) / 2, my = (y1 + y2) / 2, dx = x2 - x1, dy = y2 - y1;
+      const s = (k % 2 ? 1 : -1) * 0.1;
+      const cx = mx - dy * s, cy = my + dx * s;
+      return { d: `M${x1} ${y1} Q${cx.toFixed(1)} ${cy.toFixed(1)} ${x2} ${y2}`, lx: 0.25 * x1 + 0.5 * cx + 0.25 * x2, ly: 0.25 * y1 + 0.5 * cy + 0.25 * y2 };
+    }
+    function relGraphHTML(chars, F) {
+      const L = bibleLang === 'en' ? 'en' : 'zh';
+      const names = REL_SHORT[L];
+      const R = 38;
+      const edges = RELS.map(([a, b, t, en, zh], k) => {
+        const ty = REL_TYPES[t], cv = relCurve(a, b, k), lab = L === 'en' ? en : zh;
+        return `<g class="rel-e" data-a="${a}" data-b="${b}">
+          <path d="${cv.d}" fill="none" stroke="${ty.c}" stroke-width="2.4" stroke-linecap="round" ${ty.dash ? `stroke-dasharray="${ty.dash}"` : ''} opacity=".8"/>
+          <text x="${cv.lx.toFixed(1)}" y="${(cv.ly + 4).toFixed(1)}" text-anchor="middle" font-size="12.5" fill="${ty.c}" font-weight="600" stroke="#fbf7ee" stroke-width="4" paint-order="stroke" style="font-family:Inter,system-ui,sans-serif">${escHTML(lab)}</text>
+        </g>`;
+      }).join('');
+      const nodes = REL_POS.map(([x, y], i) => {
+        const g = REL_GROUPS[REL_GROUP[i]], c = chars[i] || {};
+        return `<g class="rel-n" data-i="${i}" transform="translate(${x} ${y})" onmouseenter="relFocus(${i})" onmouseleave="relFocus(-1)" onclick="relPin(${i})" style="cursor:pointer">
+          <clipPath id="relclip${i}"><circle r="${R}"/></clipPath>
+          <circle r="${R + 5}" fill="#fbf7ee" stroke="${g.c}" stroke-width="4"/>
+          <circle r="${R}" fill="#44403c"/>
+          ${c.img ? `<image href="images/${c.img}" x="${-R * 1.9}" y="${-R}" width="${R * 3.8}" height="${R * 2.2}" preserveAspectRatio="xMidYMid slice" clip-path="url(#relclip${i})"/>` : ''}
+          <text y="${R + 24}" text-anchor="middle" font-size="16" fill="#1c1917" stroke="#fbf7ee" stroke-width="5" paint-order="stroke" style="font-family:'IM Fell English',Georgia,serif">${escHTML(names[i])}</text>
+        </g>`;
+      }).join('');
+      const legendG = REL_GROUPS.map(g => `<span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-full ring-2" style="--tw-ring-color:${g.c};background:#fbf7ee"></span>${L === 'en' ? g.en : g.zh}</span>`).join('');
+      const legendT = Object.values(REL_TYPES).map(t => `<span class="inline-flex items-center gap-1.5"><svg width="26" height="8"><line x1="1" y1="4" x2="25" y2="4" stroke="${t.c}" stroke-width="2.6" stroke-linecap="round" ${t.dash ? `stroke-dasharray="${t.dash}"` : ''}/></svg>${L === 'en' ? t.en : t.zh}</span>`).join('');
+      return `<style>
+          #rel-svg .rel-e, #rel-svg .rel-n { transition: opacity .2s; }
+          #rel-svg.focus .rel-e:not(.on) { opacity: .07; }
+          #rel-svg.focus .rel-n:not(.on) { opacity: .28; }
+          #rel-svg .rel-n:hover > circle:first-of-type { stroke-width: 6; }
+        </style>
+        <section class="mb-10 rounded-3xl bg-[#fbf7ee] ring-1 ring-stone-200 shadow-sm p-4 md:p-6">
+          <div class="flex flex-wrap items-end justify-between gap-2 mb-2">
+            <h3 class="text-3xl text-stone-900" style="${F}">${L === 'en' ? 'Who’s Who in Maple Harbour' : '人物关系图'}</h3>
+            <div class="text-xs text-stone-500">${L === 'en' ? 'Hover or tap a character to see only their ties.' : '把鼠标移到人物上（或点一下），只看他的关系。'}</div>
+          </div>
+          <div class="flex flex-wrap gap-x-4 gap-y-1.5 text-[12px] text-stone-600 mb-1">${legendG}</div>
+          <div class="flex flex-wrap gap-x-4 gap-y-1.5 text-[12px] text-stone-600 mb-2">${legendT}</div>
+          <svg id="rel-svg" viewBox="40 20 1120 770" class="w-full h-auto select-none" onclick="if(event.target===this)relPin(-1)">${edges}${nodes}</svg>
+          <div id="rel-info" class="min-h-[2.5rem] text-[13.5px] text-stone-700"></div>
+        </section>`;
+    }
+    function relFocus(i) {
+      if (relPinned >= 0 && i !== relPinned) i = relPinned;
+      const svg = document.getElementById('rel-svg');
+      if (!svg) return;
+      svg.classList.toggle('focus', i >= 0);
+      svg.querySelectorAll('.rel-e').forEach(e => e.classList.toggle('on', i >= 0 && (+e.dataset.a === i || +e.dataset.b === i)));
+      const linked = new Set([i]);
+      RELS.forEach(([a, b]) => { if (a === i) linked.add(b); if (b === i) linked.add(a); });
+      svg.querySelectorAll('.rel-n').forEach(n => n.classList.toggle('on', i >= 0 && linked.has(+n.dataset.i)));
+      const info = document.getElementById('rel-info');
+      if (!info) return;
+      if (i < 0) { info.innerHTML = ''; return; }
+      const L = bibleLang === 'en' ? 'en' : 'zh', names = REL_SHORT[L];
+      const rows = RELS.filter(([a, b]) => a === i || b === i).map(([a, b, t, en, zh]) => {
+        const ty = REL_TYPES[t];
+        return `<li class="flex items-baseline gap-2"><span class="w-2.5 h-2.5 rounded-full shrink-0 translate-y-[1px]" style="background:${ty.c}"></span>
+          <span><b>${escHTML(names[a])}</b> → <b>${escHTML(names[b])}</b>: ${escHTML(L === 'en' ? en : zh)}</span></li>`;
+      }).join('');
+      info.innerHTML = `<div class="mt-2 rounded-2xl bg-white ring-1 ring-stone-200 px-4 py-3">
+          <div class="font-semibold text-stone-900 mb-1.5">${escHTML(names[i])}${relPinned === i ? (L === 'en' ? ' · pinned (tap empty space to clear)' : ' · 已固定（点空白处取消）') : ''}</div>
+          <ul class="grid sm:grid-cols-2 gap-x-6 gap-y-1">${rows}</ul></div>`;
+    }
+    function relPin(i) { relPinned = (relPinned === i) ? -1 : i; relFocus(relPinned); }
+
     function renderBible() {
       const T = BT[bibleLang], B = bibleLang === 'en' ? BIBLE.en : BIBLE, F = bFont();
       document.getElementById('bible-title').innerHTML = `<span style="${F}">${T.title}</span>`;
@@ -16784,6 +16931,8 @@
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">${p.chs.map(([id, s]) => chapterCard(id, s, ACT[i].c)).join('')}</div>
           </section>`).join('');
       } else if (bibleTab === 'chars') {
+        relPinned = -1;
+        html += relGraphHTML(B.chars, F);
         html += `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">` + B.chars.map(c => `
           <article class="rounded-3xl overflow-hidden bg-white shadow-sm ring-1 ring-stone-200 hover:shadow-xl transition flex flex-col">
             <div class="relative aspect-[4/3] bg-gradient-to-br from-slate-700 to-slate-900 overflow-hidden">
@@ -16886,7 +17035,8 @@
     function goToChapterFromBible(id) { closeBible(); selectPassage(id); }
     window.addEventListener('keydown', e => { if (e.key === 'Escape') closeBible(); });
 
-    function toggleMapLang() {
+    function toggleMapLang() { return; // maps are English only
+
       const v = document.getElementById('map-view');
       const zh = v.classList.toggle('lang-zh');
       document.getElementById('map-lang-btn').textContent = zh ? 'EN' : '中文';
@@ -17182,6 +17332,7 @@
                 <button id="full-stop-btn" onclick="stopSpeech()" disabled class="px-3 py-2 rounded-xl bg-slate-100 text-slate-400 text-xs font-semibold cursor-not-allowed transition-all">
                   ⏹ Stop
                 </button>
+                <button id="mp3-export-btn" onclick="openMp3Export()" title="Export this chapter as MP3 audio or MP4 video" class="px-3 py-2 rounded-xl bg-amber-100 text-amber-900 hover:bg-amber-200 ring-1 ring-amber-300 text-xs font-semibold transition-all">⬇ Export</button>
               </div>
               <span id="sent-progress" class="text-xs text-stone-500 font-medium"></span>
             </div>
@@ -17227,15 +17378,20 @@
     }
     let loopOne = false, readOnce = false, repCount = 0, repIdx = -1, repGap = 700;
     let repMax = (() => { try { return +localStorage.getItem('maple_rep_max') || 0; } catch (e) { return 0; } })();
-    function pauseAtSentence(idx) {
+    function pauseAtSentence(idx, keepLoop) {
       fullReadState.status = 'paused';
       fullReadState.currentIdx = idx;
-      loopOne = false;
+      if (!keepLoop) loopOne = false;
       updateFullReadButtons(); paintLoop(); syncPicCaption();
     }
     // 反复读当前句：点一下开始，再点一下停
     function toggleLoop() {
-      if (loopOne) { loopOne = false; pauseAtSentence(picCurrent()); window.speechSynthesis.cancel(); return; }
+      if (loopOne) {
+        loopOne = false;
+        if (fullReadState.status === 'playing') { pauseAtSentence(picCurrent()); window.speechSynthesis.cancel(); }
+        else paintLoop();
+        return;
+      }
       loopOne = true; readOnce = false; repIdx = -1; repCount = 0;
       paintLoop();
       jumpToSentence(picCurrent());
@@ -17250,7 +17406,11 @@
       document.querySelectorAll('.loop-btn').forEach(b => {
         b.classList.toggle('bg-amber-500', loopOne); b.classList.toggle('text-white', loopOne);
         b.classList.toggle('bg-white', !loopOne); b.classList.toggle('text-stone-700', !loopOne);
-        b.textContent = loopOne ? `⏹ Repeating · ${repCount + 1}${repMax ? ' / ' + repMax : ''}×` : '🔁 Repeat';
+        const playing = typeof fullReadState !== 'undefined' && fullReadState.status === 'playing';
+        b.textContent = !loopOne ? '🔁 Repeat'
+          : playing ? `⏹ Repeating · ${Math.min(repCount + 1, repMax || Infinity)}${repMax ? ' / ' + repMax : ''}×`
+          : '🔁 Repeat: on';
+        b.title = loopOne ? 'Repeat is on: pick a sentence (navigator, Prev, Next or Play) to repeat it. Click again to turn off.' : 'Repeat the current sentence';
       });
       document.querySelectorAll('.rep-max').forEach(b => { b.textContent = repMax ? '×' + repMax : '∞'; });
     }
@@ -17286,7 +17446,7 @@
       }
     }
     function picGoTo(i) {
-      if (fullReadState.status === 'playing') { jumpToSentence(i); return; }
+      if (loopOne || fullReadState.status === 'playing') { picIdx = i; repIdx = -1; repCount = 0; jumpToSentence(i); return; }
       picGo(i - picCurrent());
     }
     function syncPicCaption() {
@@ -17322,6 +17482,7 @@
       repIdx = -1;
       const n = (fullReadState.sentences || []).length;
       const i = Math.min(Math.max(picCurrent() + d, 0), n - 1);
+      if (loopOne) { picIdx = i; repCount = 0; jumpToSentence(i); return; } // 重复模式：换到哪句就重复哪句
       if (fullReadState.status === 'playing') { jumpToSentence(i); return; }
       picIdx = i;
       if (fullReadState.status === 'paused') fullReadState.currentIdx = i;
@@ -17384,6 +17545,1232 @@
       // 默认进入闯关模式：打开页面先看闯关地图（自由模式下不弹出）
       if (jrLock) setTimeout(openJourney, 300);
     });
+  </script>
+  <!-- ===== 一键导出本章朗读：MP3 音频 / MP4 视频（Kokoro 神经语音 + WebCodecs，全部在浏览器本地生成） ===== -->
+  <script>
+    (function () {
+      const KOKORO_URL = 'https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/dist/kokoro.web.js';
+      const LAME_URL = 'https://cdn.jsdelivr.net/npm/@breezystack/lamejs@1.2.7/dist/lamejs.js';
+      const MUXER_URL = 'https://cdn.jsdelivr.net/npm/mp4-muxer@5.2.2/build/mp4-muxer.mjs';
+      const MODEL_ID = 'onnx-community/Kokoro-82M-v1.0-ONNX';
+      const VOICES = [
+        ['af_heart', '🇺🇸 Heart · female (recommended)'],
+        ['af_bella', '🇺🇸 Bella · female'],
+        ['am_michael', '🇺🇸 Michael · male'],
+        ['am_fenrir', '🇺🇸 Fenrir · male'],
+        ['bf_emma', '🇬🇧 Emma · female'],
+        ['bm_george', '🇬🇧 George · male']
+      ];
+      // 停顿方案：sent = 句间秒数，para = 段落间秒数，echo = 每句后再留与该句等长的空白（跟读用）
+      const PAUSES = {
+        natural: { sent: 0.45, para: 1.1, echo: false, label: 'Natural (listening practice)' },
+        relaxed: { sent: 0.9, para: 1.6, echo: false, label: 'Relaxed (read along)' },
+        shadow: { sent: 0.4, para: 0.8, echo: true, label: 'Shadowing (gap after each sentence)' }
+      };
+      const PREF_KEY = 'maple_mp3_export_v1';
+
+      // 语音引擎：同一份代码既能放进后台线程（Worker）运行，也能直接在页面里运行
+      // format 'mp3' → 直接编码成 MP3；'pcm' → 返回原始音频 + 每句时间轴（给 MP4 用）
+      function createEngine(post, cfg) {
+        let tts = null, ttsDevice = '', cancelled = false, libs = null;
+        const files = {};
+        const yieldUI = () => new Promise(r => setTimeout(r, 0));
+        async function loadLibs() {
+          if (!libs) {
+            const mods = await Promise.all([import(cfg.kokoro), import(cfg.lame)]);
+            libs = { KokoroTTS: mods[0].KokoroTTS, Mp3Encoder: mods[1].Mp3Encoder };
+          }
+          return libs;
+        }
+        function loadProgress(p) {
+          if (!p || !p.file) return;
+          if (p.status === 'progress') files[p.file] = [p.loaded || 0, p.total || 0];
+          else if (p.status === 'done' && files[p.file]) files[p.file][0] = files[p.file][1];
+          let l = 0, t = 0;
+          for (const k in files) { l += files[k][0]; t += files[k][1]; }
+          post({ type: 'load', loaded: l, total: t });
+        }
+        async function hasGPU() {
+          try { const n = globalThis.navigator; return !!(n && n.gpu && await n.gpu.requestAdapter()); } catch (e) { return false; }
+        }
+        async function getTTS(device) {
+          if (tts && ttsDevice === device) return tts;
+          tts = null;
+          for (const k in files) delete files[k];
+          post({ type: 'status', stage: 'load', device: device });
+          const L = await loadLibs();
+          tts = await L.KokoroTTS.from_pretrained(cfg.model, {
+            dtype: device === 'webgpu' ? 'fp32' : 'q8',
+            device: device,
+            progress_callback: loadProgress
+          });
+          ttsDevice = device;
+          return tts;
+        }
+        function toI16(f) {
+          const o = new Int16Array(f.length);
+          for (let i = 0; i < f.length; i++) {
+            let s = f[i];
+            s = s < -1 ? -1 : (s > 1 ? 1 : s);
+            o[i] = s < 0 ? s * 0x8000 : s * 0x7FFF;
+          }
+          return o;
+        }
+        async function run(m) {
+          cancelled = false;
+          try {
+            let device = (m.engine === 'wasm') ? 'wasm' : ((await hasGPU()) ? 'webgpu' : 'wasm');
+            let eng;
+            try {
+              eng = await getTTS(device);
+              if (device === 'webgpu') await eng.generate('Ready.', { voice: m.voice, speed: 1 });
+            } catch (err) {
+              if (device === 'wasm') throw err;
+              post({ type: 'status', stage: 'gpu-fail', msg: String(err && err.message || err) });
+              device = 'wasm';
+              eng = await getTTS('wasm');
+            }
+            post({ type: 'status', stage: 'gen', device: device });
+            const SR = 24000;
+            const pcmMode = m.format === 'pcm';
+            const enc = pcmMode ? null : new libs.Mp3Encoder(1, SR, m.kbps || 64);
+            const parts = [], pcm = [], timeline = [];
+            let samples = 0;
+            const push = (f32) => {
+              if (pcmMode) pcm.push(f32);
+              else {
+                const i16 = toI16(f32);
+                for (let i = 0; i < i16.length; i += 1152) {
+                  const b = enc.encodeBuffer(i16.subarray(i, i + 1152));
+                  if (b.length) parts.push(b.slice());
+                }
+              }
+              samples += f32.length;
+            };
+            const items = m.items;
+            const t0 = Date.now();
+            for (let i = 0; i < items.length; i++) {
+              await yieldUI();
+              if (cancelled) { post({ type: 'cancelled' }); return; }
+              const it = items[i];
+              const a = await eng.generate(it.text, { voice: m.voice, speed: m.speed });
+              const start = samples / SR;
+              push(a.audio.slice());
+              const dur = a.audio.length / SR;
+              const gapSec = (it.gap || 0) + (it.echo ? dur * (m.echoMul || 1) : 0);
+              const g = Math.round(SR * gapSec);
+              if (g > 0) push(new Float32Array(g));
+              timeline.push({ start: start, speechEnd: start + dur, end: samples / SR });
+              post({ type: 'progress', i: i + 1, total: items.length, seconds: samples / SR, elapsed: (Date.now() - t0) / 1000 });
+            }
+            if (pcmMode) {
+              const all = new Float32Array(samples);
+              let o = 0;
+              for (const c of pcm) { all.set(c, o); o += c.length; }
+              post({ type: 'done', pcm: all, sampleRate: SR, timeline: timeline, seconds: samples / SR, device: device });
+            } else {
+              const tail = enc.flush();
+              if (tail.length) parts.push(tail.slice());
+              post({ type: 'done', blob: new Blob(parts, { type: 'audio/mpeg' }), seconds: samples / SR, device: device });
+            }
+          } catch (err) {
+            post({ type: 'error', msg: String(err && err.message || err) });
+          }
+        }
+        return {
+          handle(m) {
+            if (m.type === 'cancel') { cancelled = true; return; }
+            if (m.type === 'run') run(m);
+          }
+        };
+      }
+
+      let engine = null, workerBroken = false, job = null, lastUrl = '';
+      let localImgs = null; // 本地打开（file://）时，用户选择的 images 文件夹：文件名 → File
+      let prefs = { voice: '', pause: 'natural', engine: 'auto', title: true, format: 'mp3', intro: true, music: true, hi: true };
+      try { Object.assign(prefs, JSON.parse(localStorage.getItem(PREF_KEY) || '{}')); } catch (e) { }
+      function savePrefs() { try { localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); } catch (e) { } }
+
+      function $(id) { return document.getElementById(id); }
+      const sleep = ms => new Promise(r => setTimeout(r, ms));
+      function fmtTime(s) {
+        s = Math.max(0, Math.round(s));
+        const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), ss = s % 60;
+        return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(ss).padStart(2, '0');
+      }
+      function fmtMB(b) { return (b / 1048576).toFixed(b > 10485760 ? 0 : 1) + ' MB'; }
+
+      // ---------- 组装要朗读的文本（与页面全文朗读的分句、句号编号一致） ----------
+      function splitLong(t) {
+        if (t.length <= 320) return [t];
+        const out = [];
+        let rest = t;
+        while (rest.length > 320) {
+          const win = rest.slice(0, 320);
+          let cut = Math.max(win.lastIndexOf('; '), win.lastIndexOf(': '), win.lastIndexOf(' — '));
+          if (cut < 120) cut = win.lastIndexOf(', ');
+          if (cut < 120) cut = win.lastIndexOf(' ');
+          if (cut < 60) cut = 320;
+          out.push(rest.slice(0, cut + 1).trim());
+          rest = rest.slice(cut + 1).trim();
+        }
+        if (rest) out.push(rest);
+        return out;
+      }
+      function speakableTitle(p) {
+        return String(p.title || '')
+          .replace(/^Ch\.\s*/i, 'Chapter ')
+          .replace(/\s*·\s*/g, '. ')
+          .replace(/\s+/g, ' ').trim().replace(/[.!?]*$/, '.');
+      }
+      function collectItems(p, pause, withTitle) {
+        const cfg = PAUSES[pause] || PAUSES.natural;
+        const items = [];
+        if (withTitle && p.title) items.push({ text: speakableTitle(p), gap: 1.2, echo: false, sent: -1, display: p.title });
+        let sentIdx = 0, count = 0;
+        (p.paragraphs || []).forEach(para => {
+          const all = splitIntoSentences(para).map(s => s.trim()).filter(Boolean);
+          const sents = all.map((s, i) => ({ s, idx: sentIdx + i })).filter(o => /[A-Za-z0-9]/.test(o.s));
+          sentIdx += all.length;
+          sents.forEach((o, si) => {
+            count++;
+            const pieces = splitLong(o.s);
+            const lastSent = si === sents.length - 1;
+            pieces.forEach((t, k) => {
+              const lastPiece = k === pieces.length - 1;
+              items.push({
+                text: t, sent: o.idx, display: o.s,
+                gap: lastPiece ? (lastSent ? cfg.para : cfg.sent) : 0.2,
+                echo: cfg.echo && lastPiece
+              });
+            });
+          });
+        });
+        return { items, count, total: sentIdx };
+      }
+
+      // ---------- MP4：每句配图（缓慢推镜 + 换图淡入淡出）+ 英文字幕 ----------
+      async function loadBitmap(src) {
+        try {
+          if (localImgs) {
+            const f = localImgs.get(src.split('/').pop());
+            return f ? await createImageBitmap(f) : null;
+          }
+          const r = await fetch(src);
+          if (!r.ok) return null;
+          return await createImageBitmap(await r.blob());
+        } catch (e) { return null; }
+      }
+
+      // ---------- MP4 片头：本章在城市地图上的过场动画 ----------
+      const INTRO_SEC = 6.0;
+      let mapFontCache;
+      async function mapFontCss() { // 把地图字体 IM Fell English 内嵌进 SVG，栅格化时才能用上
+        if (mapFontCache !== undefined) return mapFontCache;
+        mapFontCache = '';
+        try {
+          const ctrl = new AbortController();
+          setTimeout(() => ctrl.abort(), 6000);
+          const css = await (await fetch('https://fonts.googleapis.com/css2?family=IM+Fell+English&display=swap', { signal: ctrl.signal })).text();
+          const blocks = css.split('@font-face').slice(1);
+          const latin = blocks.find(b => /U\+0000-00FF/.test(b)) || blocks[blocks.length - 1];
+          const m = latin && latin.match(/url\((https:[^)]+)\)/);
+          if (m) {
+            const u8 = new Uint8Array(await (await fetch(m[1], { signal: ctrl.signal })).arrayBuffer());
+            let bin = '';
+            for (let i = 0; i < u8.length; i += 0x8000) bin += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
+            mapFontCache = `@font-face{font-family:'IM Fell English';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,${btoa(bin)}) format('woff2');}`;
+          }
+        } catch (e) { }
+        return mapFontCache;
+      }
+
+      async function prepareIntro(j, W, H) {
+        if (typeof MAP_SVG === 'undefined' || typeof jrStopsOf !== 'function' || typeof jrPt !== 'function') return null;
+        const L = PASSAGES.map(p => p.id);
+        const idx = L.indexOf(j.pid);
+        const stops = jrStopsOf(j.pid).filter(Boolean);
+        if (!stops.length) return null;
+        let prev = idx > 0 ? jrStopsOf(L[idx - 1]).slice(-1)[0] : null;
+        if (prev === stops[0]) prev = null;
+        const holder = document.createElement('div');
+        holder.innerHTML = MAP_SVG;
+        const svgEl = holder.querySelector('svg');
+        const keys = (prev ? [prev] : []).concat(stops);
+        const pts = keys.map(k => jrPt(svgEl, k));
+
+        // 地图栅格化成 3200×2000，推镜放大时依然清晰
+        const RS = 2;
+        let svgText = MAP_SVG.replace('style="width:100%;height:auto;display:block"', '')
+          .replace('<svg ', `<svg width="${1600 * RS}" height="${1000 * RS}" `);
+        const font = await mapFontCss();
+        if (font) svgText = svgText.replace('</style>', '</style><style>' + font + '</style>');
+        const url = URL.createObjectURL(new Blob([svgText], { type: 'image/svg+xml' }));
+        const img = new Image();
+        img.src = url;
+        await img.decode();
+        const mapC = document.createElement('canvas');
+        mapC.width = 1600 * RS; mapC.height = 1000 * RS;
+        mapC.getContext('2d').drawImage(img, 0, 0, mapC.width, mapC.height);
+        URL.revokeObjectURL(url);
+        try { const vf = new VideoFrame(mapC, { timestamp: 0 }); vf.close(); } catch (e) { return null; }
+
+        // 路线：沿用闯关地图的弧线画法，采样成折线并记录每一站到达时的长度
+        const route = [], cum = [], arrive = [];
+        let len = 0;
+        const addPt = (x, y) => {
+          if (route.length) { const q = route[route.length - 1]; len += Math.hypot(x - q[0], y - q[1]); }
+          route.push([x, y]); cum.push(len);
+        };
+        addPt(pts[0][0], pts[0][1]);
+        arrive.push(0);
+        for (let sgi = 0; sgi + 1 < pts.length; sgi++) {
+          const a = pts[sgi], b = pts[sgi + 1];
+          if (a[0] !== b[0] || a[1] !== b[1]) {
+            const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = b[0] - a[0], dy = b[1] - a[1];
+            const k = (sgi % 2 ? 1 : -1) * 0.22, c = [mx - dy * k, my + dx * k];
+            for (let q = 1; q <= 48; q++) {
+              const u = q / 48, v = 1 - u;
+              addPt(v * v * a[0] + 2 * v * u * c[0] + u * u * b[0], v * v * a[1] + 2 * v * u * c[1] + u * u * b[1]);
+            }
+          }
+          arrive.push(len);
+        }
+
+        const easeF = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+        const reachT = arrive.map(a => {
+          if (!len) return 1.8;
+          const target = a / len;
+          for (let t = 1.6; t <= 3.8; t += 0.005) if (easeF(Math.min(1, (t - 1.6) / 2.2)) >= target - 1e-6) return t;
+          return 3.8;
+        });
+
+        // 镜头：从整张地图推到本章各站所在区域
+        const AR = W / H;
+        const fit = (cx, cy, w) => {
+          w = Math.min(1600, w);
+          const h = w / AR;
+          return { cx: Math.max(w / 2, Math.min(1600 - w / 2, cx)), cy: Math.max(h / 2, Math.min(1000 - h / 2, cy)), w };
+        };
+        // 让路线落在画面上方约 60% 的区域，底部留给地名卡片
+        const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+        const spanX = Math.max(...xs) - Math.min(...xs), spanY = Math.max(...ys) - Math.min(...ys);
+        const fw = Math.max(560, spanX + 360, (spanY + 160) / 0.6 * AR);
+        const end = fit((Math.max(...xs) + Math.min(...xs)) / 2, (Math.max(...ys) + Math.min(...ys)) / 2 + (fw / AR) * 0.13, fw);
+        const start = fit(800, 500, 1600);
+        const P = (typeof MAP_DATA !== 'undefined' && MAP_DATA.places) || {};
+        const names = stops.map(k => P[k] || {});
+        return {
+          mapC, RS, route, cum, arrive, reachT, len, start, end, prev: !!prev, keys, pts,
+          en: names.map(v => v.name || '').filter(Boolean).join('  →  '),
+          zh: '', // English only
+          chapter: String(j.title || '')
+        };
+      }
+
+      function drawIntro(ctx, W, H, I, tau, content, xf, fonts) {
+        const cl = x => x < 0 ? 0 : x > 1 ? 1 : x;
+        const ease = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+        const AR = W / H;
+        // 镜头
+        const zp = ease(cl((tau - 0.6) / 2.2));
+        let w = I.start.w * Math.pow(I.end.w / I.start.w, zp);
+        let cx = I.start.cx + (I.end.cx - I.start.cx) * zp, cy = I.start.cy + (I.end.cy - I.start.cy) * zp;
+        w *= 1 - 0.04 * cl((tau - 2.8) / 3.2); // 停住后继续极慢地推近
+        const h = w / AR;
+        cx = Math.max(w / 2, Math.min(1600 - w / 2, cx)); cy = Math.max(h / 2, Math.min(1000 - h / 2, cy));
+        const x0 = cx - w / 2, y0 = cy - h / 2, sc = W / w;
+        ctx.globalAlpha = 1;
+        ctx.drawImage(I.mapC, x0 * I.RS, y0 * I.RS, w * I.RS, h * I.RS, 0, 0, W, H);
+        const S = (p) => [(p[0] - x0) * sc, (p[1] - y0) * sc];
+        // 暗角
+        const vg = ctx.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, H * 0.95);
+        vg.addColorStop(0, 'rgba(40,25,10,0)'); vg.addColorStop(1, 'rgba(40,25,10,0.45)');
+        ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+
+        // 路线逐段画出
+        const hasRoute = I.len > 0;
+        const rp = hasRoute ? ease(cl((tau - 1.6) / 2.2)) : 1;
+        const Lh = rp * I.len;
+        if (hasRoute && rp > 0) {
+          ctx.save();
+          ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+          ctx.strokeStyle = 'rgba(185,28,28,0.9)'; ctx.lineWidth = 6; ctx.setLineDash([1, 14]);
+          ctx.beginPath();
+          let head = S(I.route[0]);
+          ctx.moveTo(head[0], head[1]);
+          for (let i = 1; i < I.route.length; i++) {
+            if (I.cum[i] <= Lh) { head = S(I.route[i]); ctx.lineTo(head[0], head[1]); }
+            else {
+              const u = (Lh - I.cum[i - 1]) / Math.max(1e-6, I.cum[i] - I.cum[i - 1]);
+              const a = I.route[i - 1], b = I.route[i];
+              head = S([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u]);
+              ctx.lineTo(head[0], head[1]);
+              break;
+            }
+          }
+          ctx.stroke();
+          ctx.restore();
+          if (rp < 1) { // 行进中的小红点
+            ctx.beginPath(); ctx.arc(head[0], head[1], 11, 0, Math.PI * 2);
+            ctx.fillStyle = '#b91c1c'; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = '#fff7ed'; ctx.stroke();
+          }
+        }
+        // 上一章的出发点
+        if (I.prev) {
+          const p = S(I.pts[0]);
+          ctx.beginPath(); ctx.arc(p[0], p[1], 8, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(28,26,23,0.75)'; ctx.fill(); ctx.lineWidth = 2.5; ctx.strokeStyle = '#fff7ed'; ctx.stroke();
+        }
+        // 本章各站：到达后点亮 + 脉冲光圈
+        const first = I.prev ? 1 : 0;
+        for (let i = first; i < I.pts.length; i++) {
+          const reachedAt = hasRoute ? (I.arrive[i] / I.len) : 0;
+          if (rp + 1e-6 < reachedAt) continue;
+          const tReach = I.reachT[i];
+          const age = Math.max(0, tau - tReach);
+          const pop = Math.min(1, age / 0.35);
+          const p = S(I.pts[i]);
+          for (let r = 0; r < 2; r++) {
+            const ph = ((age * 0.7) + r * 0.5) % 1;
+            ctx.beginPath(); ctx.arc(p[0], p[1], 14 + ph * 46, 0, Math.PI * 2);
+            ctx.lineWidth = 3; ctx.strokeStyle = `rgba(185,28,28,${(1 - ph) * 0.7 * pop})`; ctx.stroke();
+          }
+          ctx.beginPath(); ctx.arc(p[0], p[1], 12 * (0.6 + 0.4 * pop), 0, Math.PI * 2);
+          ctx.fillStyle = '#b91c1c'; ctx.fill(); ctx.lineWidth = 3.5; ctx.strokeStyle = '#fff7ed'; ctx.stroke();
+        }
+
+        // 地名卡片
+        const ca = cl((tau - 3.0) / 0.5);
+        if (ca > 0 && (I.en || I.chapter)) {
+          ctx.save();
+          ctx.globalAlpha = ca;
+          const lift = (1 - ease(ca)) * 24;
+          const l1 = I.chapter.toUpperCase();
+          ctx.font = `36px ${fonts.serif}`;
+          const w2 = ctx.measureText(I.en).width;
+          ctx.font = `22px 'Noto Sans SC', ${fonts.sans}`;
+          const w3 = ctx.measureText(I.zh).width;
+          ctx.font = `600 17px ${fonts.sans}`;
+          const w1 = ctx.measureText(l1).width;
+          const cw = Math.min(W - 120, Math.max(w1, w2, w3) + 130), ch = I.zh ? 150 : 118;
+          const bx = (W - cw) / 2, by = H - ch - 56 + lift;
+          ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 6;
+          ctx.fillStyle = 'rgba(246,239,220,0.95)';
+          ctx.beginPath();
+          if (ctx.roundRect) ctx.roundRect(bx, by, cw, ch, 22); else ctx.rect(bx, by, cw, ch);
+          ctx.fill();
+          ctx.shadowColor = 'transparent';
+          ctx.lineWidth = 1.5; ctx.strokeStyle = 'rgba(28,26,23,0.35)'; ctx.stroke();
+          // 红色定位针
+          const px = bx + 50, py = by + ch / 2 - 6;
+          ctx.beginPath(); ctx.arc(px, py - 6, 15, Math.PI, 0); ctx.lineTo(px, py + 22); ctx.closePath();
+          ctx.fillStyle = '#b91c1c'; ctx.fill();
+          ctx.beginPath(); ctx.arc(px, py - 6, 5.5, 0, Math.PI * 2); ctx.fillStyle = '#fff7ed'; ctx.fill();
+          const tx = bx + 86, maxW = cw - 110;
+          ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+          ctx.font = `600 17px ${fonts.sans}`; ctx.fillStyle = '#b45309';
+          ctx.fillText(l1, tx, by + 38, maxW);
+          ctx.font = `36px ${fonts.serif}`; ctx.fillStyle = '#1c1a17';
+          ctx.fillText(I.en, tx, by + 84, maxW);
+          if (I.zh) { ctx.font = `22px 'Noto Sans SC', ${fonts.sans}`; ctx.fillStyle = '#57534e'; ctx.fillText(I.zh, tx, by + 122, maxW); }
+          ctx.restore();
+        }
+        // 黑场淡入 + 结尾淡入到正片
+        if (tau < 0.6) { ctx.fillStyle = `rgba(0,0,0,${1 - tau / 0.6})`; ctx.fillRect(0, 0, W, H); }
+        if (content && xf > 0) { ctx.globalAlpha = xf; ctx.drawImage(content, 0, 0); ctx.globalAlpha = 1; }
+      }
+
+      // ---------- 片头配乐：用 WebAudio 现场合成的原创史诗短曲（D 小调 · 低音弦乐 · 铜管 · 定音鼓 · 合唱 · 钟声 · 大厅混响），和画面节点同步 ----------
+      async function renderIntroMusic(I, D, SR) {
+        const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+        if (!OAC) return null;
+        const ctx = new OAC(1, Math.round(D * SR), SR);
+        const mtof = m => 440 * Math.pow(2, (m - 69) / 12);
+
+        // 总线：干声 + 石厅混响 → 压缩 → 总音量（开头淡入、结尾淡出）
+        const comp = ctx.createDynamicsCompressor();
+        comp.threshold.value = -18; comp.ratio.value = 3; comp.attack.value = 0.01; comp.release.value = 0.3;
+        const master = ctx.createGain();
+        master.gain.setValueAtTime(0, 0);
+        master.gain.linearRampToValueAtTime(0.26, 0.5);
+        master.gain.setValueAtTime(0.26, D - 1.1);
+        master.gain.linearRampToValueAtTime(0, D - 0.06);
+        comp.connect(master); master.connect(ctx.destination);
+        const out = ctx.createGain();
+        out.connect(comp);
+        const irLen = Math.round(SR * 3.2), ir = ctx.createBuffer(1, irLen, SR), ird = ir.getChannelData(0);
+        for (let i = 0; i < irLen; i++) ird[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / irLen, 3.2);
+        const rev = ctx.createConvolver(); rev.buffer = ir;
+        const wet = ctx.createGain(); wet.gain.value = 0.5;
+        out.connect(rev); rev.connect(wet); wet.connect(comp);
+
+        const nb = ctx.createBuffer(1, SR * 2, SR), nd = nb.getChannelData(0);
+        for (let i = 0; i < nd.length; i++) nd[i] = Math.random() * 2 - 1;
+        const env = (g, t0, attack, peak, hold, release) => {
+          g.gain.setValueAtTime(0, t0);
+          g.gain.linearRampToValueAtTime(peak, t0 + attack);
+          g.gain.setValueAtTime(peak, Math.max(t0 + attack, hold));
+          g.gain.linearRampToValueAtTime(0, Math.max(t0 + attack, hold) + release);
+        };
+        const vib = (t0, t1, rate, depth, targets) => {
+          const l = ctx.createOscillator(); l.frequency.value = rate;
+          const lg = ctx.createGain(); lg.gain.value = depth;
+          l.connect(lg); targets.forEach(o => lg.connect(o.detune));
+          l.start(t0); l.stop(t1);
+        };
+
+        // 弦乐 / 低音长音：多个略失谐的锯齿波 + 低通 + 慢起慢收 + 揉弦
+        function strings(t0, t1, notes, gain, cutoff, attack, release, cutoffTo) {
+          const g = ctx.createGain(); env(g, t0, attack, gain, t1, release);
+          const f = ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.setValueAtTime(cutoff, t0); f.Q.value = 0.7;
+          if (cutoffTo) f.frequency.linearRampToValueAtTime(cutoffTo, t1);
+          f.connect(g); g.connect(out);
+          const oscs = [];
+          for (const m of notes) for (const det of [-8, 0, 8]) {
+            const o = ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.value = mtof(m); o.detune.value = det;
+            o.connect(f); o.start(t0); o.stop(t1 + release + 0.05); oscs.push(o);
+          }
+          vib(t0, t1 + release + 0.05, 5, 7, oscs);
+        }
+        // 合唱 "aah"：锯齿波经过两个元音共振峰
+        function choir(t0, t1, notes, gain) {
+          const g = ctx.createGain(); env(g, t0, 0.7, gain, t1, 0.8);
+          g.connect(out);
+          const f1 = ctx.createBiquadFilter(); f1.type = 'bandpass'; f1.frequency.value = 730; f1.Q.value = 6;
+          const f2 = ctx.createBiquadFilter(); f2.type = 'bandpass'; f2.frequency.value = 1090; f2.Q.value = 7;
+          f1.connect(g); f2.connect(g);
+          const oscs = [];
+          for (const m of notes) for (const det of [-11, 4, 12]) {
+            const o = ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.value = mtof(m); o.detune.value = det;
+            o.connect(f1); o.connect(f2); o.start(t0); o.stop(t1 + 0.9); oscs.push(o);
+          }
+          vib(t0, t1 + 0.9, 4.6, 9, oscs);
+        }
+        // 铜管：滤波器随起音打开，带延迟揉音
+        function brass(t0, t1, m, gain) {
+          const g = ctx.createGain(); env(g, t0, 0.09, gain, t1, 0.3);
+          const f = ctx.createBiquadFilter(); f.type = 'lowpass'; f.Q.value = 1.2;
+          f.frequency.setValueAtTime(280, t0);
+          f.frequency.exponentialRampToValueAtTime(2000, t0 + 0.16);
+          f.frequency.exponentialRampToValueAtTime(1150, t0 + 0.5);
+          f.connect(g); g.connect(out);
+          const oscs = [];
+          for (const det of [-5, 5]) {
+            const o = ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.value = mtof(m); o.detune.value = det;
+            o.connect(f); o.start(t0); o.stop(t1 + 0.35); oscs.push(o);
+          }
+          vib(t0 + 0.3, t1 + 0.35, 5.4, 10, oscs);
+        }
+        // 定音鼓
+        function timp(t, m, gain) {
+          const f0 = mtof(m);
+          const o = ctx.createOscillator(); o.type = 'sine';
+          o.frequency.setValueAtTime(f0 * 1.07, t); o.frequency.exponentialRampToValueAtTime(f0, t + 0.06);
+          const g = ctx.createGain(); g.gain.setValueAtTime(0.0001, t);
+          g.gain.exponentialRampToValueAtTime(gain, t + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, t + 1.8);
+          o.connect(g); g.connect(out); o.start(t); o.stop(t + 1.85);
+          const o2 = ctx.createOscillator(); o2.type = 'sine'; o2.frequency.value = f0 * 1.5;
+          const g2 = ctx.createGain(); g2.gain.setValueAtTime(0.0001, t);
+          g2.gain.exponentialRampToValueAtTime(gain * 0.3, t + 0.006); g2.gain.exponentialRampToValueAtTime(0.0001, t + 0.7);
+          o2.connect(g2); g2.connect(out); o2.start(t); o2.stop(t + 0.75);
+          const s = ctx.createBufferSource(); s.buffer = nb;
+          const bf = ctx.createBiquadFilter(); bf.type = 'bandpass'; bf.frequency.value = 180; bf.Q.value = 1;
+          const gn = ctx.createGain(); gn.gain.setValueAtTime(0.0001, t);
+          gn.gain.exponentialRampToValueAtTime(gain * 0.6, t + 0.004); gn.gain.exponentialRampToValueAtTime(0.0001, t + 0.12);
+          s.connect(bf); bf.connect(gn); gn.connect(out); s.start(t, Math.random()); s.stop(t + 0.15);
+        }
+        // 锣 / 大镲：长尾噪声 + 不和谐泛音
+        function gong(t, gain) {
+          const s = ctx.createBufferSource(); s.buffer = nb;
+          const bf = ctx.createBiquadFilter(); bf.type = 'bandpass'; bf.frequency.value = 520; bf.Q.value = 0.6;
+          const g = ctx.createGain(); g.gain.setValueAtTime(0.0001, t);
+          g.gain.exponentialRampToValueAtTime(gain, t + 0.03); g.gain.exponentialRampToValueAtTime(0.0001, t + 2.9);
+          s.connect(bf); bf.connect(g); g.connect(out); s.start(t); s.stop(t + 2.95);
+          [1, 1.48, 2.13, 2.76, 3.9].forEach((r, k) => {
+            const o = ctx.createOscillator(); o.frequency.value = 98 * r;
+            const og = ctx.createGain(); og.gain.setValueAtTime(0.0001, t);
+            og.gain.exponentialRampToValueAtTime(gain * 0.25 / (k + 1), t + 0.05); og.gain.exponentialRampToValueAtTime(0.0001, t + 2.8);
+            o.connect(og); og.connect(out); o.start(t); o.stop(t + 2.85);
+          });
+        }
+        // 教堂钟声：不和谐泛音列，长衰减
+        function bell(t, m, gain) {
+          const base = mtof(m);
+          [[0.5, .55, 3.2], [1, 1, 2.8], [1.19, .45, 2.1], [1.5, .3, 1.7], [2, .35, 1.4], [2.52, .16, 1.0], [3, .1, .8]].forEach(([r, a, dcy]) => {
+            const o = ctx.createOscillator(); o.frequency.value = base * r;
+            const g = ctx.createGain(); g.gain.setValueAtTime(0.0001, t);
+            g.gain.exponentialRampToValueAtTime(gain * a, t + 0.004); g.gain.exponentialRampToValueAtTime(0.0001, t + dcy);
+            o.connect(g); g.connect(out); o.start(t); o.stop(t + dcy + 0.05);
+          });
+        }
+        // 低沉的风声（镜头推进）
+        function wind(t0, t1, gain) {
+          const s = ctx.createBufferSource(); s.buffer = nb; s.loop = true;
+          const bf = ctx.createBiquadFilter(); bf.type = 'bandpass'; bf.Q.value = 1.4;
+          bf.frequency.setValueAtTime(180, t0); bf.frequency.exponentialRampToValueAtTime(1300, t1);
+          const g = ctx.createGain(); g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(gain, t1 - 0.05); g.gain.linearRampToValueAtTime(0, t1 + 0.05);
+          s.connect(bf); bf.connect(g); g.connect(out); s.start(t0); s.stop(t1 + 0.1);
+        }
+        // 竖琴 / 鲁特琴拨弦
+        function pluck(t, m, gain) {
+          const o = ctx.createOscillator(); o.type = 'triangle'; o.frequency.value = mtof(m);
+          const g = ctx.createGain(); g.gain.setValueAtTime(0.0001, t);
+          g.gain.exponentialRampToValueAtTime(gain, t + 0.004); g.gain.exponentialRampToValueAtTime(0.0001, t + 1.3);
+          o.connect(g); g.connect(out); o.start(t); o.stop(t + 1.35);
+        }
+
+        // ===== 编排（D 小调：Dm → B♭ → F → A）=====
+        const IMPACT = 2.8;
+        // 低音提琴根音
+        strings(0.0, 1.4, [38, 26], 0.16, 320, 0.6, 0.25);          // D
+        strings(1.4, 2.8, [34, 22], 0.16, 320, 0.15, 0.2);          // B♭
+        strings(IMPACT, 4.2, [41, 29], 0.2, 380, 0.05, 0.25);       // F
+        strings(4.2, D, [33, 21], 0.18, 360, 0.1, 0.3);             // A
+        // 弦乐和弦（推镜时滤波逐渐打开 = 渐强）
+        strings(0.1, 1.4, [50, 53, 57], 0.05, 650, 0.9, 0.3);
+        strings(1.4, 2.8, [50, 53, 58, 62], 0.055, 700, 0.2, 0.25, 1500);
+        strings(IMPACT, 4.2, [48, 53, 57, 60, 65], 0.06, 1700, 0.04, 0.3);
+        strings(4.2, 4.8, [50, 52, 57, 64], 0.055, 1300, 0.12, 0.15);   // A sus4
+        strings(4.8, D, [49, 52, 57, 64], 0.055, 1300, 0.08, 0.4);      // A
+        // 合唱从镜头落地开始涌起
+        choir(IMPACT, 4.2, [65, 69, 72], 0.05);
+        choir(4.2, D, [61, 64, 69], 0.05);
+        // 铜管旋律：A – B♭ – D | C – A | E – C#（落地后加低八度加厚）
+        [[0.6, 1.35, 57], [1.4, 2.05, 58], [2.1, 2.75, 62], [IMPACT, 3.5, 60], [3.55, 4.15, 57], [4.2, 4.8, 64], [4.85, 5.7, 61]]
+          .forEach(([a, b, m], k) => { brass(a, b, m, 0.085); if (a >= IMPACT) brass(a, b, m - 12, 0.06); });
+        // 定音鼓：单击 → 推镜时滚奏渐强 → 落地重击
+        timp(0.05, 38, 0.35);
+        timp(0.6, 38, 0.55);
+        timp(1.4, 34, 0.55);
+        for (let t = 1.9, k = 0; t < IMPACT - 0.03; t += 0.065, k++) timp(t, 33, 0.08 + 0.42 * (t - 1.9) / (IMPACT - 1.9));
+        timp(IMPACT, 38, 1.0);
+        timp(4.2, 33, 0.6);
+        timp(5.0, 33, 0.4);
+        // 落地：超低音冲击 + 锣
+        const boom = ctx.createOscillator(); boom.frequency.setValueAtTime(70, IMPACT); boom.frequency.exponentialRampToValueAtTime(32, IMPACT + 0.9);
+        const bg = ctx.createGain(); bg.gain.setValueAtTime(0.0001, IMPACT); bg.gain.exponentialRampToValueAtTime(0.7, IMPACT + 0.01); bg.gain.exponentialRampToValueAtTime(0.0001, IMPACT + 1.4);
+        boom.connect(bg); bg.connect(out); boom.start(IMPACT); boom.stop(IMPACT + 1.45);
+        gong(IMPACT, 0.28);
+        wind(1.2, IMPACT, 0.12);
+        // 路线到达每一站：一声低沉的教堂钟
+        const first = I.prev ? 1 : 0;
+        const bellNotes = [62, 57, 55, 50];
+        for (let i = first; i < I.reachT.length; i++) {
+          const t = I.reachT[i];
+          if (t < D - 0.7) bell(t, bellNotes[(i - first) % bellNotes.length], 0.2);
+        }
+        // 地名卡片升起：缓慢的竖琴分解和弦
+        [53, 57, 60, 65, 69, 72].forEach((m, k) => pluck(3.0 + k * 0.11, m, 0.06));
+
+        const buf = await ctx.startRendering();
+        return buf.getChannelData(0);
+      }
+
+      // ---------- 字幕里高亮全书 805 个核心词（和网页同样的匹配规则：整词、长词优先、不重叠） ----------
+      let VOCAB_RES = null;
+      function vocabRanges(text) {
+        if (!VOCAB_RES) {
+          const words = new Map();
+          (typeof PASSAGES !== 'undefined' ? PASSAGES : []).forEach(p => (p.vocab || []).forEach(v => {
+            if (v && v.word) words.set(String(v.word).toLowerCase(), String(v.word));
+          }));
+          VOCAB_RES = [...words.values()].sort((a, b) => b.length - a.length).map(w => {
+            const esc = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            return new RegExp('\\b(' + esc + ')\\b', 'gi');
+          });
+        }
+        const out = [];
+        for (const re of VOCAB_RES) {
+          re.lastIndex = 0;
+          let m;
+          while ((m = re.exec(text)) !== null) {
+            const s = m.index, e = s + m[0].length;
+            if (!out.some(r => !(e <= r.s || s >= r.e))) out.push({ s, e });
+          }
+        }
+        return out.sort((a, b) => a.s - b.s);
+      }
+
+      async function buildMp4(j, pcm, srIn, timeline, onProgress) {
+        if (typeof VideoEncoder === 'undefined' || typeof AudioEncoder === 'undefined') {
+          throw new Error('This browser cannot encode video (WebCodecs). Please use the latest Chrome or Edge.');
+        }
+        const { Muxer, ArrayBufferTarget } = await import(MUXER_URL);
+        const W = 1280, H = 720, FPS = 24, SR = 48000;
+
+        let vc = null;
+        for (const [codec, mux, name] of [['avc1.640028', 'avc', 'H.264'], ['avc1.4d0028', 'avc', 'H.264'], ['avc1.42001f', 'avc', 'H.264'], ['vp09.00.31.08', 'vp9', 'VP9'], ['av01.0.05M.08', 'av1', 'AV1']]) {
+          const c = { codec, width: W, height: H, bitrate: 2000000, framerate: FPS };
+          try { if ((await VideoEncoder.isConfigSupported(c)).supported) { vc = { cfg: c, mux, name }; break; } } catch (e) { }
+        }
+        if (!vc) throw new Error('No video encoder is available in this browser.');
+        let ac = null;
+        for (const [codec, mux, name] of [['mp4a.40.2', 'aac', 'AAC'], ['opus', 'opus', 'Opus']]) {
+          const c = { codec, sampleRate: SR, numberOfChannels: 1, bitrate: 96000 };
+          try { if ((await AudioEncoder.isConfigSupported(c)).supported) { ac = { cfg: c, mux, name }; break; } } catch (e) { }
+        }
+        if (!ac) throw new Error('No audio encoder is available in this browser.');
+        j.codecs = vc.name + ' + ' + ac.name;
+        let intro = null;
+        if (j.intro) {
+          onProgress(0, 0, 'Preparing the map intro…');
+          try { intro = await prepareIntro(j, W, H); } catch (e) { intro = null; }
+          if (!intro) j.introSkipped = true;
+        }
+        const D = intro ? INTRO_SEC : 0;
+
+        const muxer = new Muxer({
+          target: new ArrayBufferTarget(),
+          video: { codec: vc.mux, width: W, height: H, frameRate: FPS },
+          audio: { codec: ac.mux, numberOfChannels: 1, sampleRate: SR },
+          fastStart: 'in-memory',
+          firstTimestampBehavior: 'offset'
+        });
+        let encErr = null;
+
+        // ---- 音频：24 kHz → 48 kHz 线性重采样后编码 ----
+        const ratio = SR / srIn;
+        const n0 = Math.floor(pcm.length * ratio);
+        const lead = Math.round(D * SR); // 片头期间静音
+        const n = n0 + lead;
+        const up = new Float32Array(n);
+        for (let i = 0; i < n0; i++) {
+          const x = i / ratio, i0 = Math.floor(x), fr = x - i0;
+          const a = pcm[i0] || 0, b = (i0 + 1 < pcm.length) ? pcm[i0 + 1] : a;
+          up[lead + i] = a + (b - a) * fr;
+        }
+        if (intro && j.music) {
+          try {
+            const mus = await renderIntroMusic(intro, D, SR);
+            if (mus) for (let i = 0; i < Math.min(lead, mus.length); i++) up[i] += mus[i];
+          } catch (e) { j.musicSkipped = true; }
+        }
+        const aenc = new AudioEncoder({ output: (c, meta) => muxer.addAudioChunk(c, meta), error: e => { encErr = e; } });
+        aenc.configure(ac.cfg);
+        for (let i = 0; i < n; i += 4800) {
+          const len = Math.min(4800, n - i);
+          const ad = new AudioData({ format: 'f32-planar', sampleRate: SR, numberOfFrames: len, numberOfChannels: 1, timestamp: Math.round(i / SR * 1e6), data: up.subarray(i, i + len) });
+          aenc.encode(ad); ad.close();
+        }
+        await aenc.flush(); aenc.close();
+        if (encErr) throw encErr;
+
+        // ---- 画面时间轴：每段从这句开始到下一句开始 ----
+        const total = n0 / SR;
+        const segs = timeline.map((tl, k) => ({
+          t0: tl.start, t1: k + 1 < timeline.length ? timeline[k + 1].start : total,
+          item: j.items[k], key: null, bmp: null, lines: null, size: 0
+        }));
+        const cache = new Map();
+        let prevKey = null, prevBmp = null;
+        for (const sg of segs) {
+          let got = false;
+          for (const s of (sg.item.imgs || [])) {
+            if (!s) continue;
+            if (!cache.has(s)) cache.set(s, await loadBitmap(s));
+            if (cache.get(s)) { sg.key = s; sg.bmp = cache.get(s); got = true; break; }
+          }
+          if (!got) { sg.key = prevKey; sg.bmp = prevBmp; }
+          prevKey = sg.key; prevBmp = sg.bmp;
+        }
+        const firstWithImg = segs.find(s => s.bmp);
+        if (!firstWithImg && j.needImages) throw new Error('No images could be read. If you opened the page as a local file, choose this project\'s images folder.');
+        for (const sg of segs) { if (!sg.bmp && firstWithImg) { sg.key = firstWithImg.key; sg.bmp = firstWithImg.bmp; } else break; }
+        // 同一张图连续的几句合成一个“镜头”，镜头内连续推镜，换镜头时淡入
+        const runs = [];
+        for (const sg of segs) {
+          const last = runs[runs.length - 1];
+          if (last && last.key === sg.key) last.t1 = sg.t1;
+          else runs.push({ key: sg.key, bmp: sg.bmp, t0: sg.t0, t1: sg.t1, dir: runs.length % 2 });
+        }
+
+        const cv = document.createElement('canvas');
+        cv.width = W; cv.height = H;
+        const g = cv.getContext('2d');
+        const serifEl = document.querySelector('.serif');
+        const SERIF = serifEl ? getComputedStyle(serifEl).fontFamily : 'Georgia, "Times New Roman", serif';
+        const SANS = getComputedStyle(document.body).fontFamily || 'system-ui, sans-serif';
+        const outCv = intro ? document.createElement('canvas') : null;
+        const og = outCv ? outCv.getContext('2d') : null;
+        if (outCv) { outCv.width = W; outCv.height = H; }
+
+        function wrap(text, maxW) {
+          const words = String(text).split(/\s+/);
+          const lines = [];
+          let cur = '';
+          for (const w of words) {
+            const t = cur ? cur + ' ' + w : w;
+            if (g.measureText(t).width > maxW && cur) { lines.push(cur); cur = w; } else cur = t;
+          }
+          if (cur) lines.push(cur);
+          return lines;
+        }
+        // 按词换行，同时记住每个词在原句里的位置，好把核心词单独上色
+        function wrapTok(text, maxW) {
+          const toks = [];
+          const re = /\S+/g;
+          let m;
+          while ((m = re.exec(text)) !== null) toks.push({ str: m[0], s: m.index, e: m.index + m[0].length });
+          const lines = [];
+          let cur = null;
+          for (const tk of toks) {
+            const t = cur ? cur.str + ' ' + tk.str : tk.str;
+            if (cur && g.measureText(t).width > maxW) { lines.push(cur); cur = { str: tk.str, toks: [tk] }; }
+            else if (cur) { cur.str = t; cur.toks.push(tk); }
+            else cur = { str: tk.str, toks: [tk] };
+          }
+          if (cur) lines.push(cur);
+          return lines;
+        }
+        function layoutCaption(sg) {
+          const text = String(sg.item.display || sg.item.text);
+          let size = 38;
+          for (; size >= 24; size -= 2) {
+            g.font = `${size}px ${SERIF}`;
+            sg.lines = wrapTok(text, W - 180);
+            if (sg.lines.length <= 3) break;
+          }
+          sg.size = size;
+          sg.hi = j.hi ? vocabRanges(text) : [];
+        }
+        // 画一行字幕：普通词白色，核心词金色加下划线；整行仍然居中
+        function drawCaptionLine(line, cx, y, hi, size) {
+          if (!hi.length) { g.textAlign = 'center'; g.fillText(line.str, cx, y); return; }
+          const inHi = pos => hi.some(r => pos >= r.s && pos < r.e);
+          const groups = [];
+          const push = (ch, on) => {
+            const last = groups[groups.length - 1];
+            if (last && last.on === on) last.t += ch; else groups.push({ t: ch, on });
+          };
+          line.toks.forEach((tk, k) => {
+            if (k > 0) push(' ', inHi(tk.s - 1) && inHi(tk.s));
+            for (let c = 0; c < tk.str.length; c++) push(tk.str[c], inHi(tk.s + c));
+          });
+          g.textAlign = 'left';
+          let x = cx - g.measureText(line.str).width / 2;
+          for (const gr of groups) {
+            const w = g.measureText(gr.t).width;
+            g.fillStyle = gr.on ? '#fcd34d' : '#fff';
+            g.fillText(gr.t, x, y);
+            if (gr.on && gr.t.trim()) {
+              const sb = g.shadowBlur; g.shadowBlur = 0;
+              g.fillRect(x, y + size * 0.16, w, Math.max(2, Math.round(size * 0.07)));
+              g.shadowBlur = sb;
+            }
+            x += w;
+          }
+          g.fillStyle = '#fff';
+        }
+        function drawRun(run, t, alpha) {
+          if (!run || !run.bmp) return;
+          const p = Math.min(1, Math.max(0, (t - run.t0) / Math.max(0.5, run.t1 - run.t0)));
+          const b = run.bmp;
+          const s = Math.max(W / b.width, H / b.height) * (1.02 + 0.08 * p);
+          const dw = b.width * s, dh = b.height * s;
+          const px = (dw - W) * (run.dir ? 0.3 + 0.4 * p : 0.7 - 0.4 * p);
+          const py = (dh - H) * 0.45;
+          g.globalAlpha = alpha;
+          g.drawImage(b, -px, -py, dw, dh);
+          g.globalAlpha = 1;
+        }
+        function roundRect(x, y, w, h, r) {
+          g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r);
+          g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath();
+        }
+        function render(t, sg, ri) {
+          // 背景
+          const bg = g.createLinearGradient(0, 0, 0, H);
+          bg.addColorStop(0, '#1c1917'); bg.addColorStop(1, '#0c0a09');
+          g.fillStyle = bg; g.fillRect(0, 0, W, H);
+          const run = runs[ri];
+          const FADE = 0.6;
+          if (ri > 0 && t - run.t0 < FADE) { drawRun(runs[ri - 1], t, 1); drawRun(run, t, (t - run.t0) / FADE); }
+          else drawRun(run, t, 1);
+
+          if (sg.item.sent < 0) {
+            // 标题卡
+            g.fillStyle = 'rgba(0,0,0,0.5)'; g.fillRect(0, 0, W, H);
+            g.textAlign = 'center'; g.textBaseline = 'middle';
+            g.font = `500 22px ${SANS}`; g.fillStyle = '#fcd34d';
+            g.fillText(String(j.subtitle || 'Maple Harbour').toUpperCase(), W / 2, H / 2 - 80);
+            g.font = `56px ${SERIF}`; g.fillStyle = '#fff';
+            const tl = wrap(j.title, W - 200);
+            tl.forEach((l, i) => g.fillText(l, W / 2, H / 2 + (i - (tl.length - 1) / 2) * 70));
+            return;
+          }
+          // 字幕
+          if (!sg.lines) layoutCaption(sg);
+          const lh = sg.size * 1.38;
+          const boxH = sg.lines.length * lh + 56;
+          const grad = g.createLinearGradient(0, H - boxH - 90, 0, H);
+          grad.addColorStop(0, 'rgba(0,0,0,0)'); grad.addColorStop(0.45, 'rgba(0,0,0,0.62)'); grad.addColorStop(1, 'rgba(0,0,0,0.85)');
+          g.fillStyle = grad; g.fillRect(0, H - boxH - 90, W, boxH + 90);
+          g.font = `${sg.size}px ${SERIF}`; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+          g.shadowColor = 'rgba(0,0,0,0.8)'; g.shadowBlur = 8; g.fillStyle = '#fff';
+          const y0 = H - boxH + 28 + sg.size;
+          sg.lines.forEach((l, i) => drawCaptionLine(l, W / 2, y0 + i * lh, sg.hi || [], sg.size));
+          g.shadowBlur = 0;
+          // 左上角章节名 + 右上角句号
+          g.font = `600 17px ${SANS}`; g.textBaseline = 'middle';
+          const badge = String(j.title);
+          const bw = Math.min(W - 220, g.measureText(badge).width + 32);
+          g.fillStyle = 'rgba(0,0,0,0.5)'; roundRect(24, 22, bw, 36, 18); g.fill();
+          g.fillStyle = '#fde68a'; g.textAlign = 'left'; g.fillText(badge, 40, 40, bw - 32);
+          const num = `${sg.item.sent + 1} / ${j.total}`;
+          const nw = g.measureText(num).width + 32;
+          g.fillStyle = 'rgba(0,0,0,0.5)'; roundRect(W - 24 - nw, 22, nw, 36, 18); g.fill();
+          g.fillStyle = '#fff'; g.textAlign = 'center'; g.fillText(num, W - 24 - nw / 2, 40);
+        }
+
+        // ---- 逐帧编码 ----
+        const venc = new VideoEncoder({ output: (c, meta) => muxer.addVideoChunk(c, meta), error: e => { encErr = e; } });
+        venc.configure(vc.cfg);
+        const frames = Math.max(1, Math.ceil((D + total) * FPS));
+        let si = 0, ri = 0;
+        const t0 = Date.now();
+        for (let f = 0; f < frames; f++) {
+          if (j.cancelled) { try { venc.close(); } catch (e) { } const c = new Error('cancelled'); c.name = 'Cancel'; throw c; }
+          if (encErr) throw encErr;
+          const t = f / FPS;
+          const tc = Math.max(0, t - D); // 正片时间
+          while (si < segs.length - 1 && tc >= segs[si].t1) si++;
+          while (ri < runs.length - 1 && tc >= runs[ri].t1) ri++;
+          let src = cv;
+          if (intro && t < D) {
+            const xf = Math.max(0, (t - (D - 0.7)) / 0.7);
+            if (xf > 0) render(tc, segs[si], ri);
+            drawIntro(og, W, H, intro, t, xf > 0 ? cv : null, xf, { serif: SERIF, sans: SANS });
+            src = outCv;
+          } else render(tc, segs[si], ri);
+          const frame = new VideoFrame(src, { timestamp: Math.round(t * 1e6), duration: Math.round(1e6 / FPS) });
+          venc.encode(frame, { keyFrame: f % (FPS * 5) === 0 });
+          frame.close();
+          while (venc.encodeQueueSize > 6) await sleep(4);
+          if (f % 24 === 0) { onProgress(f / frames, (Date.now() - t0) / 1000); await sleep(0); }
+        }
+        await venc.flush(); venc.close();
+        if (encErr) throw encErr;
+        muxer.finalize();
+        return new Blob([muxer.target.buffer], { type: 'video/mp4' });
+      }
+
+      // ---------- 弹窗 ----------
+      function ensureModal() {
+        if ($('mp3-modal')) return;
+        const el = document.createElement('div');
+        el.id = 'mp3-modal';
+        el.className = 'fixed inset-0 z-[90] hidden items-center justify-center bg-black/50 backdrop-blur-sm p-4';
+        el.innerHTML = `
+          <div class="w-full max-w-md rounded-3xl bg-white shadow-2xl ring-1 ring-stone-200 overflow-hidden max-h-[95vh] overflow-y-auto">
+            <div class="px-6 pt-5 pb-3 flex items-start justify-between gap-3">
+              <div class="min-w-0">
+                <div class="text-[10.5px] tracking-[0.25em] uppercase text-amber-700">Export · MP3 / MP4</div>
+                <h3 class="serif text-xl text-stone-900 leading-tight mt-1">Export this chapter</h3>
+                <div id="mp3-chapter" class="text-xs text-stone-500 mt-1 truncate"></div>
+              </div>
+              <button onclick="closeMp3Export()" class="shrink-0 w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-500">✕</button>
+            </div>
+            <div id="mp3-form" class="px-6 pb-2 space-y-3 text-sm">
+              <label class="flex items-center justify-between gap-3"><span class="text-stone-600">Format</span>
+                <select id="mp3-format" class="w-56 rounded-xl ring-1 ring-stone-300 bg-white px-2 py-1.5 text-sm">
+                  <option value="mp3">MP3 audio</option><option value="mp4">MP4 video (images + subtitles)</option>
+                </select></label>
+              <label class="flex items-center justify-between gap-3"><span class="text-stone-600">Voice</span>
+                <select id="mp3-voice" class="w-56 rounded-xl ring-1 ring-stone-300 bg-white px-2 py-1.5 text-sm"></select></label>
+              <label class="flex items-center justify-between gap-3"><span class="text-stone-600">Speed</span>
+                <select id="mp3-speed" class="w-56 rounded-xl ring-1 ring-stone-300 bg-white px-2 py-1.5 text-sm">
+                  <option value="0.75">0.75x</option><option value="0.9">0.9x</option><option value="1">1.0x</option><option value="1.1">1.1x</option><option value="1.2">1.2x</option>
+                </select></label>
+              <label class="flex items-center justify-between gap-3"><span class="text-stone-600">Pauses</span>
+                <select id="mp3-pause" class="w-56 rounded-xl ring-1 ring-stone-300 bg-white px-2 py-1.5 text-sm"></select></label>
+              <label class="flex items-center justify-between gap-3"><span class="text-stone-600">Engine</span>
+                <select id="mp3-engine" class="w-56 rounded-xl ring-1 ring-stone-300 bg-white px-2 py-1.5 text-sm">
+                  <option value="auto">Auto (GPU if available, faster)</option><option value="wasm">CPU only (most compatible)</option>
+                </select></label>
+              <label class="flex items-center gap-2 text-stone-600"><input id="mp3-title" type="checkbox" class="accent-amber-600"> Read the chapter title first</label>
+              <label id="mp3-intro-row" class="flex items-center gap-2 text-stone-600"><input id="mp3-intro" type="checkbox" class="accent-amber-600"> Video intro: map animation for this chapter (~6 s)</label>
+              <label id="mp3-music-row" class="flex items-center gap-2 text-stone-600 pl-6"><input id="mp3-music" type="checkbox" class="accent-amber-600"> Intro music (original, epic)</label>
+              <label id="mp3-hi-row" class="flex items-center gap-2 text-stone-600"><input id="mp3-hi" type="checkbox" class="accent-amber-600"> Highlight the 805 vocabulary words in the subtitles</label>
+              <p id="mp3-note" class="text-[11.5px] leading-5 text-stone-500 bg-amber-50/80 rounded-xl px-3 py-2"></p>
+              <input id="mp3-imgdir" type="file" webkitdirectory multiple class="hidden">
+            </div>
+            <div id="mp3-run" class="px-6 pb-2 hidden">
+              <div class="h-2.5 rounded-full bg-stone-100 overflow-hidden"><div id="mp3-bar" class="h-full bg-amber-500 transition-all" style="width:0%"></div></div>
+              <div id="mp3-status" class="mt-2 text-xs text-stone-600 min-h-[1.25rem]"></div>
+            </div>
+            <div id="mp3-result" class="px-6 pb-2 hidden">
+              <audio id="mp3-audio" controls class="w-full mt-1"></audio>
+              <video id="mp3-video" controls playsinline class="w-full mt-1 rounded-xl bg-black hidden"></video>
+              <div id="mp3-result-info" class="mt-1 text-xs text-stone-500"></div>
+            </div>
+            <div class="px-6 py-4 flex items-center justify-end gap-2 bg-stone-50 border-t border-stone-200 mt-3">
+              <a id="mp3-download" class="hidden px-4 py-2 rounded-xl bg-emerald-600 text-white text-sm font-semibold hover:brightness-110">⬇ Download again</a>
+              <button id="mp3-cancel" onclick="cancelMp3Export()" class="hidden px-4 py-2 rounded-xl bg-stone-200 text-stone-700 text-sm font-semibold hover:bg-stone-300">Cancel</button>
+              <button id="mp3-start" onclick="startMp3Export()" class="px-4 py-2 rounded-xl bg-stone-900 text-amber-100 text-sm font-semibold hover:bg-stone-800">Start export</button>
+            </div>
+          </div>`;
+        document.body.appendChild(el);
+        el.addEventListener('click', e => { if (e.target === el) closeMp3Export(); });
+        $('mp3-voice').innerHTML = VOICES.map(v => `<option value="${v[0]}">${v[1]}</option>`).join('');
+        $('mp3-pause').innerHTML = Object.keys(PAUSES).map(k => `<option value="${k}">${PAUSES[k].label}</option>`).join('');
+        $('mp3-format').addEventListener('change', paintNote);
+        $('mp3-intro').addEventListener('change', paintNote);
+        $('mp3-imgdir').addEventListener('change', e => {
+          const map = new Map();
+          for (const f of e.target.files) {
+            if (!/\.(jpe?g|png|webp)$/i.test(f.name)) continue;
+            const rel = f.webkitRelativePath || f.name;
+            if (!map.has(f.name) || /(^|\/)images\/[^/]+$/.test(rel)) map.set(f.name, f);
+          }
+          e.target.value = '';
+          if (!map.size) { failJob('No images in that folder. Please choose this project\'s images folder.'); return; }
+          localImgs = map;
+          startMp3Export();
+        });
+      }
+      function paintNote() {
+        const mp4 = $('mp3-format').value === 'mp4';
+        $('mp3-intro-row').classList.toggle('hidden', !mp4);
+        $('mp3-music-row').classList.toggle('hidden', !mp4 || !$('mp3-intro').checked);
+        $('mp3-hi-row').classList.toggle('hidden', !mp4);
+        let t = 'The voice model downloads on first use (about 90 MB for CPU, 310 MB for GPU) and is cached by the browser afterwards. Audio and video are made entirely on your computer; no text or images are uploaded.';
+        if (mp4) {
+          t += ' MP4 is 1280×720: each sentence shows its own image (slow zoom, crossfades) with the sentence as a subtitle. Needs the latest Chrome or Edge.';
+          if (location.protocol === 'file:' && !localImgs) t += ' Because the page was opened as a local file, you will be asked once to choose the images folder. The browser calls it an "upload", but the images are only read on your computer.';
+        }
+        $('mp3-note').textContent = t;
+      }
+
+      function isOpen() { const m = $('mp3-modal'); return m && !m.classList.contains('hidden'); }
+      // 弹窗打开时，空格 / 方向键只作用于弹窗，不触发页面的全文朗读和翻句
+      window.addEventListener('keydown', e => {
+        if (!isOpen()) return;
+        if (e.code === 'Space' || e.key === 'ArrowLeft' || e.key === 'ArrowRight' || e.key === 'r' || e.key === 'R') e.stopImmediatePropagation();
+        if (e.key === 'Escape') closeMp3Export();
+      }, true);
+
+      function setView(v) { // 'form' | 'run' | 'done'
+        $('mp3-form').classList.toggle('hidden', v === 'run');
+        $('mp3-run').classList.toggle('hidden', v === 'form' && !$('mp3-status').dataset.err);
+        $('mp3-result').classList.toggle('hidden', v !== 'done');
+        $('mp3-download').classList.toggle('hidden', v !== 'done');
+        $('mp3-cancel').classList.toggle('hidden', v !== 'run');
+        $('mp3-start').classList.toggle('hidden', v === 'run');
+        $('mp3-start').textContent = v === 'done' ? 'Export again' : 'Start export';
+      }
+      function setStatus(text, pct, isErr) {
+        const s = $('mp3-status');
+        s.textContent = text;
+        s.dataset.err = isErr ? '1' : '';
+        s.className = 'mt-2 text-xs min-h-[1.25rem] ' + (isErr ? 'text-rose-600' : 'text-stone-600');
+        if (pct != null) $('mp3-bar').style.width = Math.max(0, Math.min(100, pct)) + '%';
+      }
+      function paintBtn() {
+        const b = $('mp3-export-btn');
+        if (!b) return;
+        b.textContent = (job && job.pct != null) ? `⬇ ${Math.floor(job.pct)}%` : '⬇ Export';
+      }
+
+      window.openMp3Export = function () {
+        ensureModal();
+        const p = getActivePassage();
+        if (!p) return;
+        if (!job) {
+          $('mp3-format').value = prefs.format === 'mp4' ? 'mp4' : 'mp3';
+          $('mp3-voice').value = prefs.voice || (state.accent === 'en-GB' ? 'bf_emma' : 'af_heart');
+          $('mp3-speed').value = String(state.rate);
+          $('mp3-pause').value = prefs.pause;
+          $('mp3-engine').value = prefs.engine;
+          $('mp3-title').checked = !!prefs.title;
+          $('mp3-intro').checked = prefs.intro !== false;
+          $('mp3-music').checked = prefs.music !== false;
+          $('mp3-hi').checked = prefs.hi !== false;
+          paintNote();
+          const { count } = collectItems(p, 'natural', false);
+          const words = (p.paragraphs || []).join(' ').split(/\s+/).filter(Boolean).length;
+          $('mp3-chapter').textContent = `${p.title} · ${count} sentences · ~${words} words`;
+          const sameDone = !$('mp3-result').classList.contains('hidden') && $('mp3-modal').dataset.pid === p.id;
+          if (!sameDone) { $('mp3-status').dataset.err = ''; $('mp3-status').textContent = ''; $('mp3-bar').style.width = '0%'; setView('form'); }
+        }
+        const m = $('mp3-modal');
+        m.classList.remove('hidden'); m.classList.add('flex');
+      };
+      window.closeMp3Export = function () {
+        const m = $('mp3-modal');
+        if (m) { m.classList.add('hidden'); m.classList.remove('flex'); }
+        const v = $('mp3-video'); if (v) v.pause();
+      };
+      window.cancelMp3Export = function () {
+        if (!job) return;
+        job.cancelled = true;
+        if (engine) engine.send({ type: 'cancel' });
+        setStatus('Cancelling…', null);
+      };
+
+      function getEngine() {
+        if (engine) return engine;
+        const cfg = { kokoro: KOKORO_URL, lame: LAME_URL, model: MODEL_ID };
+        // 直接双击打开（file://）时 Chrome 不允许后台线程，直接在页面里生成
+        if (location.protocol !== 'file:' && !workerBroken) {
+          try {
+            const src = 'const createEngine = ' + createEngine.toString() + ';\n' +
+              'const eng = createEngine(m => postMessage(m), ' + JSON.stringify(cfg) + ');\n' +
+              'self.onmessage = e => eng.handle(e.data);\n';
+            const w = new Worker(URL.createObjectURL(new Blob([src], { type: 'text/javascript' })));
+            w.onmessage = e => onEngineMsg(e.data);
+            w.onerror = e => {
+              if (e && e.preventDefault) e.preventDefault();
+              try { w.terminate(); } catch (x) { }
+              engine = null; workerBroken = true;
+              if (job && job.msg) {
+                setStatus('Background thread unavailable, generating in the page instead…', 1);
+                getEngine().send(job.msg);
+              }
+            };
+            engine = { send: m => w.postMessage(m), inPage: false };
+            return engine;
+          } catch (err) { workerBroken = true; }
+        }
+        const eng = createEngine(m => onEngineMsg(m), cfg);
+        engine = { send: m => eng.handle(m), inPage: true };
+        return engine;
+      }
+
+      function failJob(msg) {
+        job = null; paintBtn();
+        setView('form');
+        $('mp3-run').classList.remove('hidden');
+        setStatus('❌ ' + msg, 0, true);
+      }
+      function cancelledUI() {
+        job = null; paintBtn();
+        setView('form');
+        $('mp3-run').classList.remove('hidden');
+        setStatus('Cancelled.', 0);
+      }
+      function finishJob(j, blob, seconds) {
+        job = null; paintBtn();
+        if (lastUrl) URL.revokeObjectURL(lastUrl);
+        lastUrl = URL.createObjectURL(blob);
+        const a = $('mp3-download');
+        a.href = lastUrl; a.download = j.filename;
+        const isVid = j.format === 'mp4';
+        $('mp3-audio').classList.toggle('hidden', isVid);
+        $('mp3-video').classList.toggle('hidden', !isVid);
+        if (isVid) { $('mp3-audio').removeAttribute('src'); $('mp3-video').src = lastUrl; }
+        else { $('mp3-video').removeAttribute('src'); $('mp3-audio').src = lastUrl; }
+        $('mp3-result-info').textContent = `${j.filename} · length ${fmtTime(seconds)} · ${fmtMB(blob.size)}${j.codecs ? ' · ' + j.codecs : ''}` +
+          (j.introSkipped ? ' (map intro failed and was skipped)' : '') +
+          (j.codecs && !/H\.264/.test(j.codecs) ? ' (no H.264 encoder in this browser, so ' + j.codecs + ' was used; plays in Chrome and VLC)' : '');
+        $('mp3-modal').dataset.pid = j.pid;
+        setStatus('✅ Done. The download has started.', 100);
+        setView('done');
+        $('mp3-run').classList.remove('hidden');
+        const dl = document.createElement('a');
+        dl.href = lastUrl; dl.download = j.filename;
+        document.body.appendChild(dl); dl.click(); dl.remove();
+      }
+
+      function onEngineMsg(m) {
+        if (!job) return;
+        const span = job.format === 'mp4' ? 50 : 95;
+        if (m.type === 'status') {
+          if (m.stage === 'load') setStatus(m.device === 'webgpu' ? 'Loading the voice model (GPU)…' : 'Loading the voice model (CPU)…', 2);
+          else if (m.stage === 'gpu-fail') setStatus('GPU unavailable, switching to the CPU model…', 2);
+          else if (m.stage === 'gen') { job.device = m.device; job.pct = 5; setStatus('Generating speech…', 5); paintBtn(); }
+        } else if (m.type === 'load') {
+          if (m.total > 0) setStatus(`Downloading voice model ${fmtMB(m.loaded)} / ${fmtMB(m.total)} (one-time)`, 5 * m.loaded / m.total);
+        } else if (m.type === 'progress') {
+          const pct = 5 + span * m.i / m.total;
+          job.pct = pct;
+          const eta = m.elapsed / m.i * (m.total - m.i);
+          setStatus(`${job.format === 'mp4' ? '① Speech' : 'Generating'} ${m.i} / ${m.total} parts · audio ${fmtTime(m.seconds)} · about ${fmtTime(eta)} left${job.device === 'webgpu' ? ' · GPU' : ' · CPU'}`, pct);
+          paintBtn();
+        } else if (m.type === 'cancelled') {
+          cancelledUI();
+        } else if (m.type === 'error') {
+          failJob('Generation failed: ' + m.msg);
+        } else if (m.type === 'done') {
+          const j = job;
+          if (j.format !== 'mp4') { finishJob(j, m.blob, m.seconds); return; }
+          j.pct = 55; paintBtn();
+          setStatus('② Speech done, building the video…', 55);
+          buildMp4(j, m.pcm, m.sampleRate, m.timeline, (p, el, note) => {
+            if (job !== j) return;
+            if (note) { setStatus('② ' + note, j.pct); return; }
+            j.pct = 55 + 45 * p;
+            const eta = p > 0.02 ? el / p * (1 - p) : 0;
+            setStatus(`② Building video ${Math.round(p * 100)}%${eta ? ' · about ' + fmtTime(eta) + ' left' : ''}`, j.pct);
+            paintBtn();
+          }).then(blob => { if (job === j) finishJob(j, blob, m.seconds + (j.intro && !j.introSkipped ? INTRO_SEC : 0)); })
+            .catch(err => {
+              if (job !== j) return;
+              if (err && err.name === 'Cancel') cancelledUI();
+              else failJob('Video build failed: ' + (err && err.message || err));
+            });
+        }
+      }
+
+      window.startMp3Export = function () {
+        if (job) return;
+        const p = getActivePassage();
+        if (!p) return;
+        prefs.format = $('mp3-format').value;
+        prefs.voice = $('mp3-voice').value;
+        prefs.pause = $('mp3-pause').value;
+        prefs.engine = $('mp3-engine').value;
+        prefs.title = $('mp3-title').checked;
+        prefs.intro = $('mp3-intro').checked;
+        prefs.music = $('mp3-music').checked;
+        prefs.hi = $('mp3-hi').checked;
+        savePrefs();
+        const isVid = prefs.format === 'mp4';
+        if (isVid && typeof VideoEncoder === 'undefined') { failJob(window.isSecureContext ? 'This browser cannot encode video (WebCodecs). Please use the latest Chrome or Edge.' : 'Video encoding only works on https, localhost or a local file. Please open the page from GitHub Pages (https).'); return; }
+        // 本地直接打开时，浏览器不允许把页面图片编码进视频，需要用户选一次 images 文件夹
+        if (isVid && location.protocol === 'file:' && !localImgs) {
+          setView('form');
+          $('mp3-run').classList.remove('hidden');
+          setStatus('Choose this project\'s images folder (read on your computer, nothing is uploaded)…', 0);
+          $('mp3-imgdir').click();
+          return;
+        }
+        const speed = parseFloat($('mp3-speed').value) || 1;
+        const { items, count, total } = collectItems(p, prefs.pause, prefs.title);
+        if (!items.length) { failJob('This chapter has no English sentences to read.'); return; }
+        if (isVid) {
+          const first = items.find(it => it.sent >= 0);
+          for (const it of items) {
+            const s = it.sent >= 0 ? it.sent : (first ? first.sent : 0);
+            it.imgs = [getSentenceImageSrc(s), getFallbackImageSrc()];
+          }
+        }
+        const safe = s => String(s).replace(/[^A-Za-z0-9 ._-]+/g, ' ').trim().replace(/\s+/g, '_');
+        const filename = `Maple_Harbour_${safe(p.id)}_${prefs.voice}_${speed}x${prefs.pause === 'shadow' ? '_shadowing' : ''}.${isVid ? 'mp4' : 'mp3'}`;
+        job = {
+          pid: p.id, filename, pct: 0, device: '', format: prefs.format, items, count, total,
+          title: p.title, subtitle: p.subtitle, needImages: !!p.img, cancelled: false,
+          intro: isVid && prefs.intro !== false,
+          music: prefs.music !== false,
+          hi: isVid && prefs.hi !== false
+        };
+        job.msg = {
+          type: 'run', items: items.map(it => ({ text: it.text, gap: it.gap, echo: it.echo })),
+          voice: prefs.voice, speed, engine: prefs.engine, kbps: 64, echoMul: 1,
+          format: isVid ? 'pcm' : 'mp3'
+        };
+        setView('run');
+        setStatus('Starting the voice engine…', 1);
+        paintBtn();
+        try {
+          const eng = getEngine();
+          if (eng.inPage) setStatus('Starting the voice engine (running in the page, it may lag a little)…', 1);
+          eng.send(job.msg);
+        } catch (err) {
+          failJob('Could not start the voice engine: ' + (err && err.message || err));
+        }
+      };
+    })();
   </script>
 </body>
 
