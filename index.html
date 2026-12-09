@@ -30388,7 +30388,7 @@
 
       let engine = null, workerBroken = false, job = null, lastUrl = '';
       let localImgs = null; // 本地打开（file://）时，用户选择的 image2 文件夹（或项目文件夹）：相对路径 → File
-      let prefs = { voice: '', pause: 'natural', engine: 'auto', title: true, format: 'mp3', intro: true, music: true };
+      let prefs = { voice: '', pause: 'natural', engine: 'auto', title: true, format: 'mp3', intro: true, music: true, hi: true };
       try { Object.assign(prefs, JSON.parse(localStorage.getItem(PREF_KEY) || '{}')); } catch (e) { }
       function savePrefs() { try { localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); } catch (e) { } }
 
@@ -30870,6 +30870,27 @@
         return buf.getChannelData(0);
       }
 
+      // ---------- 字幕里高亮本章的核心词（805 + CLB7·159 + PDF·540；和网页同样的规则：整词、长词优先、不重叠） ----------
+      const VOCAB_RES = {};
+      function vocabRanges(text, pid) {
+        if (!VOCAB_RES[pid]) {
+          const p = PASSAGES.find(x => x.id === pid);
+          VOCAB_RES[pid] = (p ? p.vocab || [] : []).filter(v => v && v.word).sort((a, b) => b.word.length - a.word.length).map(v => ({
+            re: new RegExp('\\b(' + String(v.word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')\\b', 'gi'), extra: !!v.src
+          }));
+        }
+        const out = [];
+        for (const { re, extra } of VOCAB_RES[pid]) {
+          re.lastIndex = 0;
+          let m;
+          while ((m = re.exec(text)) !== null) {
+            const s = m.index, e = s + m[0].length;
+            if (!out.some(r => !(e <= r.s || s >= r.e))) out.push({ s, e, extra });
+          }
+        }
+        return out.sort((a, b) => a.s - b.s);
+      }
+
       async function buildMp4(j, pcm, srIn, timeline, onProgress) {
         if (typeof VideoEncoder === 'undefined' || typeof AudioEncoder === 'undefined') {
           throw new Error('This browser cannot encode video (WebCodecs). Please use the latest Chrome or Edge.');
@@ -30992,14 +31013,63 @@
           if (cur) lines.push(cur);
           return lines;
         }
+        // 按词换行，同时记住每个词在原句里的位置，好把核心词单独上色
+        function wrapTok(text, maxW) {
+          const toks = [];
+          const re = /\S+/g;
+          let m;
+          while ((m = re.exec(text)) !== null) toks.push({ str: m[0], s: m.index, e: m.index + m[0].length });
+          const lines = [];
+          let cur = null;
+          for (const tk of toks) {
+            const t = cur ? cur.str + ' ' + tk.str : tk.str;
+            if (cur && g.measureText(t).width > maxW) { lines.push(cur); cur = { str: tk.str, toks: [tk] }; }
+            else if (cur) { cur.str = t; cur.toks.push(tk); }
+            else cur = { str: tk.str, toks: [tk] };
+          }
+          if (cur) lines.push(cur);
+          return lines;
+        }
         function layoutCaption(sg) {
+          const text = String(sg.item.display || sg.item.text);
           let size = 38;
           for (; size >= 24; size -= 2) {
             g.font = `${size}px ${SERIF}`;
-            sg.lines = wrap(sg.item.display || sg.item.text, W - 180);
+            sg.lines = wrapTok(text, W - 180);
             if (sg.lines.length <= 3) break;
           }
           sg.size = size;
+          sg.hi = j.hi ? vocabRanges(text, j.pid) : [];
+        }
+        // 画一行字幕：普通词白色，核心词金色加下划线（159 / 540 新词用虚线下划线，和网页一致）；整行仍然居中
+        function drawCaptionLine(line, cx, y, hi, size) {
+          if (!hi.length) { g.textAlign = 'center'; g.fillText(line.str, cx, y); return; }
+          const at = pos => hi.find(r => pos >= r.s && pos < r.e);
+          const groups = [];
+          const push = (ch, r) => {
+            const last = groups[groups.length - 1];
+            if (last && last.r === r) last.t += ch; else groups.push({ t: ch, r });
+          };
+          line.toks.forEach((tk, k) => {
+            if (k > 0) { const a = at(tk.s - 1), b = at(tk.s); push(' ', a && a === b ? a : null); }
+            for (let c = 0; c < tk.str.length; c++) push(tk.str[c], at(tk.s + c) || null);
+          });
+          g.textAlign = 'left';
+          let x = cx - g.measureText(line.str).width / 2;
+          const uh = Math.max(2, Math.round(size * 0.07)), uy = y + size * 0.16;
+          for (const gr of groups) {
+            const w = g.measureText(gr.t).width;
+            g.fillStyle = gr.r ? '#fcd34d' : '#fff';
+            g.fillText(gr.t, x, y);
+            if (gr.r && gr.t.trim()) {
+              const sb = g.shadowBlur; g.shadowBlur = 0;
+              if (gr.r.extra) { const d = Math.max(3, uh * 1.6); for (let dx = 0; dx < w; dx += d * 2) g.fillRect(x + dx, uy, Math.min(d, w - dx), uh); }
+              else g.fillRect(x, uy, w, uh);
+              g.shadowBlur = sb;
+            }
+            x += w;
+          }
+          g.fillStyle = '#fff';
         }
         function drawRun(run, t, alpha) {
           if (!run || !run.bmp) return;
@@ -31053,7 +31123,7 @@
           g.font = `${sg.size}px ${SERIF}`; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
           g.shadowColor = 'rgba(0,0,0,0.8)'; g.shadowBlur = 8; g.fillStyle = '#fff';
           const y0 = H - boxH + 28 + sg.size;
-          sg.lines.forEach((l, i) => g.fillText(l, W / 2, y0 + i * lh));
+          sg.lines.forEach((l, i) => drawCaptionLine(l, W / 2, y0 + i * lh, sg.hi || [], sg.size));
           g.shadowBlur = 0;
           // 左上角章节名 + 右上角句号
           g.font = `600 17px ${SANS}`; g.textBaseline = 'middle';
@@ -31135,6 +31205,7 @@
               <label class="flex items-center gap-2 text-stone-600"><input id="mp3-title" type="checkbox" class="accent-amber-600"> Read the chapter title first</label>
               <label id="mp3-intro-row" class="flex items-center gap-2 text-stone-600"><input id="mp3-intro" type="checkbox" class="accent-amber-600"> Video intro: map animation for this chapter (~6 s)</label>
               <label id="mp3-music-row" class="flex items-center gap-2 text-stone-600 pl-6"><input id="mp3-music" type="checkbox" class="accent-amber-600"> Intro music (original, epic)</label>
+              <label id="mp3-hi-row" class="flex items-center gap-2 text-stone-600"><input id="mp3-hi" type="checkbox" class="accent-amber-600"> Highlight this chapter's vocabulary in the subtitles (gold; dotted underline = CLB7·159 / PDF·540)</label>
               <p id="mp3-note" class="text-[11.5px] leading-5 text-stone-500 bg-amber-50/80 rounded-xl px-3 py-2"></p>
               <input id="mp3-imgdir" type="file" webkitdirectory multiple class="hidden">
             </div>
@@ -31175,6 +31246,7 @@
         const mp4 = $('mp3-format').value === 'mp4';
         $('mp3-intro-row').classList.toggle('hidden', !mp4);
         $('mp3-music-row').classList.toggle('hidden', !mp4 || !$('mp3-intro').checked);
+        $('mp3-hi-row').classList.toggle('hidden', !mp4);
         let t = 'The voice model downloads on first use (about 90 MB for CPU, 310 MB for GPU) and is cached by the browser afterwards. Audio and video are made entirely on your computer; no text or images are uploaded.';
         if (mp4) {
           t += ' MP4 is 1280×720: each sentence shows its own image (slow zoom, crossfades) with the sentence as a subtitle. Needs the latest Chrome or Edge.';
@@ -31226,6 +31298,7 @@
           $('mp3-title').checked = !!prefs.title;
           $('mp3-intro').checked = prefs.intro !== false;
           $('mp3-music').checked = prefs.music !== false;
+          $('mp3-hi').checked = prefs.hi !== false;
           paintNote();
           const { count } = collectItems(p, 'natural', false);
           const words = (p.paragraphs || []).join(' ').split(/\s+/).filter(Boolean).length;
@@ -31363,6 +31436,7 @@
         prefs.title = $('mp3-title').checked;
         prefs.intro = $('mp3-intro').checked;
         prefs.music = $('mp3-music').checked;
+        prefs.hi = $('mp3-hi').checked;
         savePrefs();
         const isVid = prefs.format === 'mp4';
         if (isVid && typeof VideoEncoder === 'undefined') { failJob(window.isSecureContext ? 'This browser cannot encode video (WebCodecs). Please use the latest Chrome or Edge.' : 'Video encoding only works on https, localhost or a local file. Please open the page from GitHub Pages (https).'); return; }
@@ -31394,7 +31468,8 @@
           pid: p.id, filename, pct: 0, device: '', format: prefs.format, items, count, total,
           title: p.title, subtitle: p.subtitle, needImages: !!p.img, cancelled: false,
           intro: isVid && prefs.intro !== false,
-          music: prefs.music !== false
+          music: prefs.music !== false,
+          hi: isVid && prefs.hi !== false
         };
         job.msg = {
           type: 'run', items: items.map(it => ({ text: it.text, gap: it.gap, echo: it.echo })),
