@@ -1,10 +1,5 @@
-_review/
-images/_old_fix/
-images/_fix_applied.txt
-images/passage_*_s*.jpg
-sd/map/
+_to_delete/
 *.lock
-indexnormal.html
 # v3 work folders and local generation state (not part of the site)
 Claude outputs/
 image2/_plate_sample/
