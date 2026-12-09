@@ -30387,7 +30387,7 @@
       }
 
       let engine = null, workerBroken = false, job = null, lastUrl = '';
-      let localImgs = null; // 本地打开（file://）时，用户选择的 images 文件夹：文件名 → File
+      let localImgs = null; // 本地打开（file://）时，用户选择的 image2 文件夹（或项目文件夹）：相对路径 → File
       let prefs = { voice: '', pause: 'natural', engine: 'auto', title: true, format: 'mp3', intro: true, music: true };
       try { Object.assign(prefs, JSON.parse(localStorage.getItem(PREF_KEY) || '{}')); } catch (e) { }
       function savePrefs() { try { localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); } catch (e) { } }
@@ -30454,7 +30454,9 @@
       async function loadBitmap(src) {
         try {
           if (localImgs) {
-            const f = localImgs.get(src.split('/').pop());
+            // match the page path exactly (image2/story_…), so v2 pictures in images/ or backups in image2/_… are never used
+            let f = localImgs.get(src);
+            if (!f) for (const [rel, file] of localImgs) { if (rel.endsWith('/' + src)) { f = file; break; } }
             return f ? await createImageBitmap(f) : null;
           }
           const r = await fetch(src);
@@ -30951,7 +30953,7 @@
           prevKey = sg.key; prevBmp = sg.bmp;
         }
         const firstWithImg = segs.find(s => s.bmp);
-        if (!firstWithImg && j.needImages) throw new Error('No images could be read. If you opened the page as a local file, choose this project\'s images folder.');
+        if (!firstWithImg && j.needImages) throw new Error('No images could be read. If you opened the page as a local file, choose this project\'s image2 folder.');
         for (const sg of segs) { if (!sg.bmp && firstWithImg) { sg.key = firstWithImg.key; sg.bmp = firstWithImg.bmp; } else break; }
         // 同一张图连续的几句合成一个“镜头”，镜头内连续推镜，换镜头时淡入
         const runs = [];
@@ -31161,11 +31163,10 @@
           const map = new Map();
           for (const f of e.target.files) {
             if (!/\.(jpe?g|png|webp)$/i.test(f.name)) continue;
-            const rel = f.webkitRelativePath || f.name;
-            if (!map.has(f.name) || /(^|\/)images\/[^/]+$/.test(rel)) map.set(f.name, f);
+            map.set((f.webkitRelativePath || f.name).replace(/\\/g, '/'), f);
           }
           e.target.value = '';
-          if (!map.size) { failJob('No images in that folder. Please choose this project\'s images folder.'); return; }
+          if (![...map.keys()].some(k => /(^|\/)image2\/story_[^/]+$/.test(k))) { failJob('No v3 story pictures in that folder. Please choose the image2 folder of this project.'); return; }
           localImgs = map;
           startMp3Export();
         });
@@ -31177,7 +31178,7 @@
         let t = 'The voice model downloads on first use (about 90 MB for CPU, 310 MB for GPU) and is cached by the browser afterwards. Audio and video are made entirely on your computer; no text or images are uploaded.';
         if (mp4) {
           t += ' MP4 is 1280×720: each sentence shows its own image (slow zoom, crossfades) with the sentence as a subtitle. Needs the latest Chrome or Edge.';
-          if (location.protocol === 'file:' && !localImgs) t += ' Because the page was opened as a local file, you will be asked once to choose the images folder. The browser calls it an "upload", but the images are only read on your computer.';
+          if (location.protocol === 'file:' && !localImgs) t += ' Because the page was opened as a local file, you will be asked once to choose this project\'s image2 folder (the v3 pictures). The browser calls it an "upload", but the images are only read on your computer.';
         }
         $('mp3-note').textContent = t;
       }
@@ -31365,11 +31366,11 @@
         savePrefs();
         const isVid = prefs.format === 'mp4';
         if (isVid && typeof VideoEncoder === 'undefined') { failJob(window.isSecureContext ? 'This browser cannot encode video (WebCodecs). Please use the latest Chrome or Edge.' : 'Video encoding only works on https, localhost or a local file. Please open the page from GitHub Pages (https).'); return; }
-        // 本地直接打开时，浏览器不允许把页面图片编码进视频，需要用户选一次 images 文件夹
+        // 本地直接打开时，浏览器不允许把页面图片编码进视频，需要用户选一次 image2 文件夹
         if (isVid && location.protocol === 'file:' && !localImgs) {
           setView('form');
           $('mp3-run').classList.remove('hidden');
-          setStatus('Choose this project\'s images folder (read on your computer, nothing is uploaded)…', 0);
+          setStatus('Choose this project\'s image2 folder (read on your computer, nothing is uploaded)…', 0);
           $('mp3-imgdir').click();
           return;
         }
