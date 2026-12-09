@@ -15,3 +15,5 @@ image2_full/
 image2/.compressed.json
 image2/places/*_a.jpg
 image2/places/*_b.jpg
+image2/_cand/
+cand_review.html
