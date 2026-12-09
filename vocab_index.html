@@ -57,7 +57,7 @@
   <div class="top">
     <h1><small>Maple Harbour v3 · CELPIP 805 + 683</small>词汇总览</h1>
     <input id="q" type="search" placeholder="搜单词、中文释义或故事句子…（快捷键 /）" autocomplete="off">
-    <a class="back" href="index_v3.html" target="v3story">← 回到故事</a>
+    <a class="back" href="index.html" target="v3story">← 回到故事</a>
   </div>
   <div class="filters" id="filters"></div>
 </header>
@@ -82,7 +82,7 @@ function tg(w) { const t = w.t || ''; return { pos: t[0], topic: t[1], use: t[2]
 function rxEsc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
 function markEn(s, form) { return esc(s).replace(new RegExp(`\\b(${rxEsc(esc(form))})\\b`, 'i'), '<mark>$1</mark>'); }
 function markZh(s, sp) { if (!sp) return esc(s); const i = s.indexOf(sp); return i < 0 ? esc(s) : esc(s.slice(0, i)) + '<mark>' + esc(sp) + '</mark>' + esc(s.slice(i + sp.length)); }
-function link(w, o) { return `index_v3.html#${encodeURIComponent(CH[w.c].id)}&s=${o[0]}&w=${encodeURIComponent(w.w)}`; }
+function link(w, o) { return `index.html#${encodeURIComponent(CH[w.c].id)}&s=${o[0]}&w=${encodeURIComponent(w.w)}`; }
 
 function sel(k, label, opts) {
   return `<select data-k="${k}" class="${F[k] ? 'on' : ''}"><option value="">${label}：全部</option>${opts.map(([v, n]) => `<option value="${v}"${F[k] === String(v) ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select>`;

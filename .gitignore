@@ -16,3 +16,7 @@ sd/plate_done.json
 sd/plate_done2.json
 sd/plate_sig_old.json
 sd/gemini_cache.json
+image2_full/
+image2/.compressed.json
+image2/places/*_a.jpg
+image2/places/*_b.jpg

@@ -86,7 +86,7 @@
 <div class="strip" id="strip"></div>
 <div class="legend">
   <b>镜头 / 场景 / 🎲 换一版 / 补充提示词</b> 改了以后要重画（卡片右上角会标“需重画”），保存后双击 <b>sd\14_apply_storyboard.bat</b>。
-  <b>📝 备注</b>只是记录，点“📋 汇总备注”可一次复制全部发给 Claude。<b>转场、运镜、停留、起始句</b> 保存后刷新 index_v3.html 就生效（图片模式朗读和 MP4 导出都会用）。
+  <b>📝 备注</b>只是记录，点“📋 汇总备注”可一次复制全部发给 Claude。<b>转场、运镜、停留、起始句</b> 保存后刷新 index.html 就生效（图片模式朗读和 MP4 导出都会用）。
   “停留”是这个镜头最后一句读完后多停几秒。
 </div>
 <main id="cards"></main>
@@ -237,7 +237,7 @@ function toast(t, ms = 4500) { const el = document.getElementById('toast'); el.t
 async function writeFile(dir, name, text) { const fh = await dir.getFileHandle(name, { create: true }); const w = await fh.createWritable(); await w.write(text); await w.close(); }
 async function save() {
   const json = JSON.stringify(SB, null, 1);
-  const js = '// written by storyboard.html — transitions, camera moves, holds and shot starts for index_v3.html\nwindow.V3_STORYBOARD = ' + json + ';\n';
+  const js = '// written by storyboard.html — transitions, camera moves, holds and shot starts for index.html\nwindow.V3_STORYBOARD = ' + json + ';\n';
   if (window.showDirectoryPicker) {
     try {
       if (!dirHandle) {
@@ -245,9 +245,9 @@ async function save() {
         if (h && (await h.requestPermission({ mode: 'readwrite' })) === 'granted') dirHandle = h;
       }
       if (!dirHandle) {
-        toast('请选择项目文件夹 celpipvocab805（index_v3.html 所在的文件夹）', 8000);
+        toast('请选择项目文件夹 celpipvocab805（index.html 所在的文件夹）', 8000);
         dirHandle = await window.showDirectoryPicker({ id: 'celpip-v3', mode: 'readwrite' });
-        try { await dirHandle.getFileHandle('index_v3.html'); } catch (e) { dirHandle = null; toast('这个文件夹里没有 index_v3.html，请选 celpipvocab805 文件夹'); return; }
+        try { await dirHandle.getFileHandle('index.html'); } catch (e) { dirHandle = null; toast('这个文件夹里没有 index.html，请选 celpipvocab805 文件夹'); return; }
         idbSet('dir', dirHandle);
       }
       await writeFile(dirHandle, 'storyboard.js', js);
@@ -256,7 +256,7 @@ async function save() {
       try { localStorage.removeItem(KEY); } catch (e) {}
       window.V3_STORYBOARD = JSON.parse(json);
       const [, r] = counts();
-      toast(r ? `已保存。${r} 张需重画：双击 sd\\14_apply_storyboard.bat。转场等刷新 index_v3.html 即生效。` : '已保存。刷新 index_v3.html 即生效。', 9000);
+      toast(r ? `已保存。${r} 张需重画：双击 sd\\14_apply_storyboard.bat。转场等刷新 index.html 即生效。` : '已保存。刷新 index.html 即生效。', 9000);
       location.reload();
       return;
     } catch (e) { if (e && e.name === 'AbortError') return; console.warn(e); }
