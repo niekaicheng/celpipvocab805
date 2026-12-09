@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple Harbour v3 · 分镜台</title>
+<script src="sd/storyboard_data.js"></script>
+<script src="storyboard.js" onerror="void 0"></script>
+<style>
+  :root { --ink:#1c1917; --mut:#78716c; --line:#e7e5e4; --bg:#f5f1ea; --card:#fff; --acc:#b45309; --teal:#115e59; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, "Microsoft YaHei", "PingFang SC", sans-serif; background:var(--bg); color:var(--ink); }
+  header { position:sticky; top:0; z-index:20; background:#1c1917; color:#fafaf9; padding:10px 18px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  header h1 { font: 600 17px Georgia, serif; margin:0 12px 0 0; letter-spacing:.02em; }
+  header select, header button { font:inherit; font-size:13px; border-radius:10px; border:0; padding:7px 12px; }
+  header select { background:#292524; color:#fafaf9; max-width:340px; }
+  .btn { background:#44403c; color:#fafaf9; cursor:pointer; }
+  .btn:hover { background:#57534e; }
+  .btn.pri { background:#f59e0b; color:#1c1917; font-weight:700; }
+  .btn.pri:hover { background:#fbbf24; }
+  #status { font-size:12px; color:#d6d3d1; margin-left:auto; }
+  #status b { color:#fcd34d; }
+  .strip { display:flex; gap:6px; overflow-x:auto; padding:12px 18px; background:#292524; }
+  .strip .th { position:relative; flex:0 0 auto; width:118px; cursor:pointer; border-radius:8px; overflow:hidden; outline:2px solid transparent; }
+  .strip .th img { width:100%; aspect-ratio:1344/768; object-fit:cover; display:block; background:#44403c; }
+  .strip .th .k { position:absolute; left:4px; top:4px; font-size:10px; background:#000a; color:#fff; padding:1px 5px; border-radius:4px; }
+  .strip .th.chg { outline-color:#f59e0b; }
+  .strip .tr { flex:0 0 auto; align-self:center; font-size:11px; color:#a8a29e; width:22px; text-align:center; }
+  main { padding:16px 18px 80px; display:grid; grid-template-columns:repeat(auto-fill,minmax(360px,1fr)); gap:14px; }
+  .card { background:var(--card); border-radius:16px; box-shadow:0 1px 2px #0001; border:1px solid var(--line); overflow:hidden; display:flex; flex-direction:column; }
+  .card.chg { border-color:#f59e0b; box-shadow:0 0 0 2px #fde68a; }
+  .card .pic { position:relative; background:#292524; }
+  .card .pic img { width:100%; aspect-ratio:1344/768; object-fit:cover; display:block; }
+  .card .pic .miss { aspect-ratio:1344/768; display:flex; align-items:center; justify-content:center; color:#a8a29e; font-size:13px; }
+  .tag { position:absolute; top:8px; font-size:11px; padding:2px 8px; border-radius:6px; background:#000b; color:#fff; }
+  .tag.l { left:8px; } .tag.r { right:8px; background:#b45309; display:none; }
+  .card.redraw .tag.r { display:block; }
+  .body { padding:10px 12px 12px; display:flex; flex-direction:column; gap:8px; }
+  .range { font-size:12px; color:var(--mut); }
+  .en { font: 15px/1.45 Georgia, serif; }
+  .en .more { display:block; font-size:12.5px; color:var(--mut); margin-top:4px; }
+  .zh { font-size:13px; color:#57534e; }
+  .ctl { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
+  .ctl label { display:flex; flex-direction:column; gap:2px; font-size:11px; color:var(--mut); }
+  .ctl select, .ctl input { font:inherit; font-size:12.5px; padding:5px 6px; border-radius:8px; border:1px solid #d6d3d1; background:#fafaf9; color:var(--ink); width:100%; }
+  .ctl .changed { border-color:#f59e0b; background:#fffbeb; }
+  .ctl .wide { grid-column: span 2; }
+  .note { display:flex; flex-direction:column; gap:3px; font-size:11px; color:var(--mut); }
+  .note textarea, .adv input { font:inherit; font-size:13px; padding:6px 8px; border-radius:8px; border:1px solid #d6d3d1; background:#fffdf7; color:var(--ink); width:100%; resize:vertical; }
+  .adv summary { font-size:11px; color:var(--mut); cursor:pointer; }
+  .adv input { margin-top:4px; }
+  .reroll { font:inherit; font-size:12.5px; padding:5px 6px; border-radius:8px; border:1px solid #d6d3d1; background:#fafaf9; cursor:pointer; }
+  .reroll.changed { border-color:#f59e0b; background:#fffbeb; }
+  #notesOut { position:fixed; inset:10% 10%; z-index:70; background:#fff; border-radius:16px; box-shadow:0 20px 60px #0006; padding:16px; display:none; flex-direction:column; gap:8px; }
+  #notesOut.on { display:flex; }
+  #notesOut textarea { flex:1; font:13px/1.6 system-ui, "Microsoft YaHei", sans-serif; border:1px solid #d6d3d1; border-radius:10px; padding:10px; }
+  .legend { font-size:12px; color:var(--mut); padding:10px 18px 0; line-height:1.7; }
+  .legend b { color:var(--ink); }
+  /* preview */
+  #pv { position:fixed; inset:0; z-index:50; background:#000; display:none; }
+  #pv.on { display:block; }
+  #pv .stage { position:absolute; inset:0; overflow:hidden; background:#000; }
+  #pv .stage img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; }
+  #pv .cap { position:absolute; left:0; right:0; bottom:0; padding:60px 10% 36px; text-align:center; color:#fff;
+             background:linear-gradient(transparent, #000c 55%); font: 26px/1.4 Georgia, serif; text-shadow:0 2px 8px #000; }
+  #pv .cap small { display:block; font: 15px/1.5 system-ui, "Microsoft YaHei", sans-serif; color:#e7e5e4; margin-top:6px; }
+  #pv .hud { position:absolute; top:14px; left:16px; right:16px; display:flex; justify-content:space-between; color:#fff; font-size:13px; }
+  #pv .hud button { background:#fff2; color:#fff; border:0; border-radius:10px; padding:6px 12px; cursor:pointer; margin-left:6px; }
+  @keyframes sb-push { from { transform:scale(1.0); } to { transform:scale(1.1); } }
+  @keyframes sb-pull { from { transform:scale(1.1); } to { transform:scale(1.0); } }
+  @keyframes sb-panl { from { transform:scale(1.1) translateX(3%); } to { transform:scale(1.1) translateX(-3%); } }
+  @keyframes sb-panr { from { transform:scale(1.1) translateX(-3%); } to { transform:scale(1.1) translateX(3%); } }
+  #toast { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:#1c1917; color:#fff; padding:10px 16px; border-radius:12px; font-size:13px; display:none; z-index:60; max-width:90vw; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Maple Harbour v3 · 分镜台</h1>
+  <select id="chap"></select>
+  <button class="btn" onclick="preview()">▶ 预览本章</button>
+  <button class="btn" onclick="resetChapter()">↺ 撤销本章改动</button>
+  <button class="btn" onclick="showNotes()">📋 汇总备注</button>
+  <button class="btn pri" onclick="save()">💾 保存分镜</button>
+  <span id="status"></span>
+</header>
+<div class="strip" id="strip"></div>
+<div class="legend">
+  <b>镜头 / 场景 / 🎲 换一版 / 补充提示词</b> 改了以后要重画（卡片右上角会标“需重画”），保存后双击 <b>sd\14_apply_storyboard.bat</b>。
+  <b>📝 备注</b>只是记录，点“📋 汇总备注”可一次复制全部发给 Claude。<b>转场、运镜、停留、起始句</b> 保存后刷新 index_v3.html 就生效（图片模式朗读和 MP4 导出都会用）。
+  “停留”是这个镜头最后一句读完后多停几秒。
+</div>
+<main id="cards"></main>
+
+<div id="pv">
+  <div class="stage" id="pvStage"></div>
+  <div class="hud"><span id="pvInfo"></span><span><button onclick="pvToggle()" id="pvPause">⏸ 暂停</button><button onclick="pvClose()">✕ 关闭</button></span></div>
+  <div class="cap" id="pvCap"></div>
+</div>
+<div id="toast"></div>
+<div id="notesOut"><div style="display:flex;justify-content:space-between;align-items:center"><b>全部修改备注</b>
+  <span><button class="btn" style="background:#f59e0b;color:#1c1917;border:0;border-radius:8px;padding:6px 12px" onclick="copyNotes()">复制</button>
+  <button class="btn" style="border:0;border-radius:8px;padding:6px 12px;margin-left:6px" onclick="document.getElementById('notesOut').classList.remove('on')">关闭</button></span></div>
+  <textarea id="notesText" readonly></textarea></div>
+
+<script>
+const D = window.SB_DATA;
+const SHOTS = [['wide','全景'],['mwide','中远景'],['medium','中景'],['close','特写'],['insert','物品特写'],['keep','按原描述']];
+const TRS = [['fade','淡入淡出'],['cut','硬切'],['dissolve','慢溶'],['black','黑场过渡']];
+const MVS = [['auto','自动慢推'],['push','推近'],['pull','拉远'],['panl','向左移'],['panr','向右移'],['none','静止']];
+const KEY = 'v3_storyboard_draft';
+let SB = {};                         // saved + draft edits: { chapterId: { fileNo: {shot, place, tr, mv, hold, start} } }
+try { SB = JSON.parse(JSON.stringify(window.V3_STORYBOARD || {})); } catch (e) {}
+try { const d = JSON.parse(localStorage.getItem(KEY) || 'null'); if (d && d.data) SB = d.data; } catch (e) {}
+const SAVED = JSON.stringify(window.V3_STORYBOARD || {});
+let cur = D.chapters[0].id;
+const stamp = Date.now();
+
+function chap() { return D.chapters.find(c => c.id === cur); }
+function ent(c, f) { return ((SB[c.id] || {})[f]) || {}; }
+function setv(c, f, k, v, def) {
+  SB[c.id] = SB[c.id] || {}; const e = SB[c.id][f] = SB[c.id][f] || {};
+  if (v === def || (k !== 'place' && (v === '' || v === null)) || ((k === 'hold' || k === 'reroll') && !(+v))) delete e[k]; else e[k] = v;
+  if (!Object.keys(e).length) delete SB[c.id][f];
+  if (!Object.keys(SB[c.id]).length) delete SB[c.id];
+  try { localStorage.setItem(KEY, JSON.stringify({ t: Date.now(), data: SB })); } catch (e2) {}
+}
+function startOf(c, i) { const s = c.shots[i]; return ent(c, s.f).start || s.k; }
+function rangeOf(c, i) {
+  const a = startOf(c, i), b = i < c.shots.length - 1 ? startOf(c, i + 1) - 1 : c.en.length;
+  return [a, Math.max(a, b)];
+}
+function needsRedraw(c, s) { const e = ent(c, s.f); return ('shot' in e && e.shot !== s.shot) || ('place' in e && e.place !== s.place) || !!e.add || !!e.neg || !!e.reroll; }
+function esc(t) { return String(t).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m])); }
+function opts(list, val) { return list.map(([v, n]) => `<option value="${v}"${v === val ? ' selected' : ''}>${n}</option>`).join(''); }
+function placeOpts(val) {
+  let h = `<option value=""${!val ? ' selected' : ''}>无（只按文字生成）</option>`;
+  for (const g of D.groups) h += `<optgroup label="${g.no} · ${g.name}">` + g.sets.map(([id, zh]) => `<option value="${id}"${id === val ? ' selected' : ''}>${zh}</option>`).join('') + '</optgroup>';
+  return h;
+}
+function placeName(id) { for (const g of D.groups) for (const [i, zh] of g.sets) if (i === id) return zh; return '只按文字'; }
+function shotName(v) { return (SHOTS.find(s => s[0] === v) || [, v])[1]; }
+
+function renderChapters() {
+  document.getElementById('chap').innerHTML = D.chapters.map(c => {
+    const n = Object.keys(SB[c.id] || {}).length;
+    return `<option value="${c.id}"${c.id === cur ? ' selected' : ''}>${esc(c.title)}${n ? '  ✎' + n : ''}</option>`;
+  }).join('');
+}
+function render() {
+  const c = chap();
+  const strip = [], cards = [];
+  c.shots.forEach((s, i) => {
+    const e = ent(c, s.f), [a, b] = rangeOf(c, i);
+    const shot = e.shot || s.shot, place = 'place' in e ? e.place : s.place;
+    const tr = e.tr || 'fade', mv = e.mv || 'auto', hold = e.hold || 0;
+    const chg = Object.keys(e).length > 0, redraw = needsRedraw(c, s);
+    const src = `image2/story_${c.img}_s${s.f}.jpg?v=${stamp}`;
+    if (i) strip.push(`<div class="tr" title="${(TRS.find(t => t[0] === tr) || [])[1]}">${{ fade: '◐', cut: '|', dissolve: '≈', black: '■' }[tr]}</div>`);
+    strip.push(`<div class="th${chg ? ' chg' : ''}" onclick="document.getElementById('c${i}').scrollIntoView({behavior:'smooth',block:'center'})"><img src="${src}" loading="lazy" onerror="this.style.visibility='hidden'"><span class="k">${i + 1} · ${shotName(shot)}${e.note ? ' 📝' : ''}</span></div>`);
+    const prevStart = i ? startOf(c, i - 1) + 1 : 1, nextStart = i < c.shots.length - 1 ? startOf(c, i + 1) - 1 : c.en.length;
+    const startOpts = [];
+    if (i === 0) startOpts.push([1, '第 1 句']);
+    else for (let k = prevStart; k <= nextStart; k++) startOpts.push([k, `第 ${k} 句`]);
+    const more = c.en.slice(a, b).map(t => esc(t)).join(' ');
+    cards.push(`<div class="card${chg ? ' chg' : ''}${redraw ? ' redraw' : ''}" id="c${i}">
+      <div class="pic"><img src="${src}" loading="lazy" onerror="this.outerHTML='<div class=miss>还没画好</div>'">
+        <span class="tag l">镜头 ${i + 1} · ${shotName(shot)} · ${esc(placeName(place))}</span><span class="tag r">需重画</span></div>
+      <div class="body">
+        <div class="range">第 ${a}${b > a ? '–' + b : ''} 句 · 图 s${s.f}</div>
+        <div class="en">${esc(c.en[a - 1] || '')}${more ? `<span class="more">${more}</span>` : ''}</div>
+        <div class="zh">${esc(c.zh[a - 1] || '')}</div>
+        <div class="ctl">
+          <label>镜头<select class="${'shot' in e ? 'changed' : ''}" onchange="chgv(${i},'shot',this.value,'${s.shot}')">${opts(SHOTS, shot)}</select></label>
+          <label class="wide">场景<select class="${'place' in e ? 'changed' : ''}" onchange="chgv(${i},'place',this.value||null,${JSON.stringify(s.place)})">${placeOpts(place)}</select></label>
+          <label>转场（进入）<select class="${'tr' in e ? 'changed' : ''}" onchange="chgv(${i},'tr',this.value,'fade')">${opts(TRS, tr)}</select></label>
+          <label>运镜<select class="${'mv' in e ? 'changed' : ''}" onchange="chgv(${i},'mv',this.value,'auto')">${opts(MVS, mv)}</select></label>
+          <label>停留 +秒<input type="number" min="0" max="10" step="0.5" value="${hold}" class="${'hold' in e ? 'changed' : ''}" onchange="chgv(${i},'hold',Math.max(0,Math.min(10,+this.value||0)),0)"></label>
+          <label class="wide">起始句（这张图从哪句开始出现）<select class="${'start' in e ? 'changed' : ''}" ${i === 0 ? 'disabled' : ''} onchange="chgv(${i},'start',+this.value,${s.k})">${opts(startOpts, a)}</select></label>
+          <label>重画<button type="button" class="reroll${e.reroll ? ' changed' : ''}" onclick="chgv(${i},'reroll',${(e.reroll || 0) + 1},0)" title="同样的描述换一版重画">🎲 换一版${e.reroll ? ' ×' + e.reroll : ''}</button></label>
+        </div>
+        <label class="note">📝 修改备注（写给自己或 Claude，不影响画图）
+          <textarea rows="2" placeholder="例如：Eleanor 应该更老一点；桌上要有那封信；光线太暗" onchange="chgv(${i},'note',this.value.trim(),'')">${esc(e.note || '')}</textarea></label>
+        <details class="adv"${e.add || e.neg ? ' open' : ''}><summary>补充提示词（英文，可选，会重画）</summary>
+          <input placeholder="要加的内容，如: an old letter on the table" value="${esc(e.add || '')}" onchange="chgv(${i},'add',this.value.trim(),'')">
+          <input placeholder="不要出现的内容，如: glasses, beard" value="${esc(e.neg || '')}" onchange="chgv(${i},'neg',this.value.trim(),'')">
+        </details>
+      </div></div>`);
+  });
+  document.getElementById('strip').innerHTML = strip.join('');
+  document.getElementById('cards').innerHTML = cards.join('');
+  status();
+}
+function chgv(i, k, v, def) {
+  const c = chap(), s = c.shots[i];
+  if (k === 'place' && v === null && def === null) v = def;
+  setv(c, s.f, k, v, def);
+  render(); renderChapters();
+}
+function counts() {
+  let n = 0, r = 0;
+  for (const c of D.chapters) for (const s of c.shots) { if (Object.keys(ent(c, s.f)).length) n++; if (needsRedraw(c, s)) r++; }
+  return [n, r];
+}
+function status() {
+  const [n, r] = counts(), dirty = JSON.stringify(SB) !== SAVED;
+  document.getElementById('status').innerHTML = n ? `已调整 <b>${n}</b> 个镜头，其中 <b>${r}</b> 张需重画${dirty ? ' · <b>未保存</b>' : ' · 已保存'}` : '还没有改动';
+}
+function resetChapter() {
+  if (!SB[cur]) return;
+  delete SB[cur];
+  try { localStorage.setItem(KEY, JSON.stringify({ t: Date.now(), data: SB })); } catch (e) {}
+  render(); renderChapters();
+}
+
+// ---------- notes ----------
+function notesText() {
+  const out = [];
+  for (const c of D.chapters) c.shots.forEach((s, i) => {
+    const e = ent(c, s.f); if (!e.note) return;
+    const [a] = rangeOf(c, i);
+    out.push(`【${c.title}】镜头 ${i + 1}（story_${c.img}_s${s.f}.jpg，第 ${a} 句）\n  原句：${c.en[a - 1] || ''}\n  备注：${e.note}`);
+  });
+  return out.length ? `共 ${out.length} 条备注：\n\n` + out.join('\n\n') : '还没有备注。在卡片的“📝 修改备注”里写下想怎么改。';
+}
+function showNotes() { document.getElementById('notesText').value = notesText(); document.getElementById('notesOut').classList.add('on'); }
+async function copyNotes() {
+  const t = document.getElementById('notesText'); t.select();
+  try { await navigator.clipboard.writeText(t.value); toast('已复制，粘贴给 Claude 即可'); } catch (e) { document.execCommand('copy'); toast('已复制'); }
+}
+
+// ---------- save ----------
+let dirHandle = null;
+function idb() { return new Promise((ok, no) => { const r = indexedDB.open('v3-storyboard', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); }); }
+async function idbGet(k) { try { const db = await idb(); return await new Promise(ok => { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => ok(q.result); q.onerror = () => ok(null); }); } catch (e) { return null; } }
+async function idbSet(k, v) { try { const db = await idb(); db.transaction('kv', 'readwrite').objectStore('kv').put(v, k); } catch (e) {} }
+function toast(t, ms = 4500) { const el = document.getElementById('toast'); el.textContent = t; el.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => el.style.display = 'none', ms); }
+async function writeFile(dir, name, text) { const fh = await dir.getFileHandle(name, { create: true }); const w = await fh.createWritable(); await w.write(text); await w.close(); }
+async function save() {
+  const json = JSON.stringify(SB, null, 1);
+  const js = '// written by storyboard.html — transitions, camera moves, holds and shot starts for index_v3.html\nwindow.V3_STORYBOARD = ' + json + ';\n';
+  if (window.showDirectoryPicker) {
+    try {
+      if (!dirHandle) {
+        const h = await idbGet('dir');
+        if (h && (await h.requestPermission({ mode: 'readwrite' })) === 'granted') dirHandle = h;
+      }
+      if (!dirHandle) {
+        toast('请选择项目文件夹 celpipvocab805（index_v3.html 所在的文件夹）', 8000);
+        dirHandle = await window.showDirectoryPicker({ id: 'celpip-v3', mode: 'readwrite' });
+        try { await dirHandle.getFileHandle('index_v3.html'); } catch (e) { dirHandle = null; toast('这个文件夹里没有 index_v3.html，请选 celpipvocab805 文件夹'); return; }
+        idbSet('dir', dirHandle);
+      }
+      await writeFile(dirHandle, 'storyboard.js', js);
+      const sd = await dirHandle.getDirectoryHandle('sd', { create: true });
+      await writeFile(sd, 'storyboard.json', json);
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      window.V3_STORYBOARD = JSON.parse(json);
+      const [, r] = counts();
+      toast(r ? `已保存。${r} 张需重画：双击 sd\\14_apply_storyboard.bat。转场等刷新 index_v3.html 即生效。` : '已保存。刷新 index_v3.html 即生效。', 9000);
+      location.reload();
+      return;
+    } catch (e) { if (e && e.name === 'AbortError') return; console.warn(e); }
+  }
+  for (const [name, text] of [['storyboard.js', js], ['storyboard.json', json]]) {
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain' })); a.download = name; a.click();
+  }
+  toast('已下载 storyboard.js 和 storyboard.json：把 storyboard.js 放进项目文件夹，storyboard.json 放进 sd 文件夹。', 12000);
+}
+
+// ---------- preview ----------
+let pv = null;
+function secsFor(t) { return Math.max(1.6, t.split(/\s+/).length / 2.6 + 0.5); }
+function preview() {
+  const c = chap(), seq = [];
+  c.shots.forEach((s, i) => {
+    const e = ent(c, s.f), [a, b] = rangeOf(c, i);
+    for (let k = a; k <= b; k++) seq.push({ i, f: s.f, k, tr: e.tr || 'fade', mv: e.mv || 'auto', t: secsFor(c.en[k - 1] || '') + (k === b ? (e.hold || 0) : 0) });
+  });
+  if (!seq.length) return;
+  pv = { c, seq, n: 0, paused: false, timer: null, shown: null };
+  document.getElementById('pv').classList.add('on');
+  document.getElementById('pvStage').innerHTML = '';
+  pvStep();
+}
+function pvShow(item) {
+  const st = document.getElementById('pvStage');
+  const img = new Image();
+  img.src = `image2/story_${pv.c.img}_s${item.f}.jpg?v=${stamp}`;
+  const dur = { cut: 0, fade: 0.6, dissolve: 1.5, black: 0.5 }[item.tr];
+  const mv = item.mv === 'auto' ? (item.i % 2 ? 'panr' : 'push') : item.mv;
+  const old = [...st.querySelectorAll('img')];
+  const go = () => {
+    img.style.transition = `opacity ${dur}s ease`;
+    img.style.animation = mv === 'none' ? 'none' : `sb-${mv} 14s ease-out forwards`;
+    st.appendChild(img);
+    if (item.tr === 'black') { old.forEach(o => { o.style.transition = 'opacity .5s'; o.style.opacity = 0; }); setTimeout(() => { img.style.opacity = 1; }, 500); }
+    else requestAnimationFrame(() => requestAnimationFrame(() => { img.style.opacity = 1; }));
+    setTimeout(() => old.forEach(o => o.remove()), (dur + 0.6) * 1000);
+  };
+  if (item.tr === 'cut') { img.style.opacity = 1; img.style.animation = mv === 'none' ? 'none' : `sb-${mv} 14s ease-out forwards`; st.appendChild(img); old.forEach(o => o.remove()); }
+  else go();
+}
+function pvStep() {
+  if (!pv) return;
+  const item = pv.seq[pv.n];
+  if (!item) { pvClose(); return; }
+  if (pv.shown !== item.f) { pvShow(item); pv.shown = item.f; }
+  document.getElementById('pvCap').innerHTML = `${esc(pv.c.en[item.k - 1] || '')}<small>${esc(pv.c.zh[item.k - 1] || '')}</small>`;
+  document.getElementById('pvInfo').textContent = `${pv.c.title} · 镜头 ${item.i + 1}/${pv.c.shots.length} · 第 ${item.k} 句`;
+  pv.timer = setTimeout(() => { pv.n++; pvStep(); }, item.t * 1000);
+}
+function pvToggle() {
+  if (!pv) return;
+  pv.paused = !pv.paused;
+  document.getElementById('pvPause').textContent = pv.paused ? '▶ 继续' : '⏸ 暂停';
+  if (pv.paused) clearTimeout(pv.timer); else pvStep();
+}
+function pvClose() { if (pv) clearTimeout(pv.timer); pv = null; document.getElementById('pv').classList.remove('on'); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') pvClose(); if (e.key === ' ' && pv) { e.preventDefault(); pvToggle(); } });
+
+document.getElementById('chap').onchange = e => { cur = e.target.value; render(); window.scrollTo(0, 0); };
+renderChapters(); render();
+</script>
+</body>
+</html>

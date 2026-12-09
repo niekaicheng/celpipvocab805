@@ -1,0 +1,1122 @@
+[
+ {
+  "file": "places/city_overview_a.jpg",
+  "chapter": "Maple Harbour overview",
+  "note": "城市全景",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), wide view of Maple Harbour at dusk from the bay: Crestview hill on the left crowned by glowing glass towers with one tallest tower topped by a round glass room and a scarlet light, a street of old white villas halfway up, Lower Harbour below in grey fog with old brick warehouses and wooden piers, the bay glowing faint blue-white, a long old stone arch bridge joining the two sides, a grey stone castle on the far ridge, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 280431492
+ },
+ {
+  "file": "places/city_overview_b.jpg",
+  "chapter": "Maple Harbour overview",
+  "note": "城市全景",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), wide view of Maple Harbour at dusk from the bay: Crestview hill on the left crowned by glowing glass towers with one tallest tower topped by a round glass room and a scarlet light, a street of old white villas halfway up, Lower Harbour below in grey fog with old brick warehouses and wooden piers, the bay glowing faint blue-white, a long old stone arch bridge joining the two sides, a grey stone castle on the far ridge, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 163469884
+ },
+ {
+  "file": "places/ferry_landing_a.jpg",
+  "chapter": "1 Ferry Landing",
+  "note": "渡轮码头",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a weathered timber ferry dock at the foot of the hill, a small white-and-green passenger ferry tied up at an iron ramp, tarred wooden pilings, coiled ropes, gulls, morning mist on a faintly glowing bay, glass towers on the hill behind, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 525844409
+ },
+ {
+  "file": "places/ferry_landing_b.jpg",
+  "chapter": "1 Ferry Landing",
+  "note": "渡轮码头",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a weathered timber ferry dock at the foot of the hill, a small white-and-green passenger ferry tied up at an iron ramp, tarred wooden pilings, coiled ropes, gulls, morning mist on a faintly glowing bay, glass towers on the hill behind, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 106884621
+ },
+ {
+  "file": "places/villa_a.jpg",
+  "chapter": "2 Eleanor's Villa",
+  "note": "Eleanor 的别墅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a white three-storey Victorian villa halfway up a steep hill, steep grey slate roof with one round attic window, wrap-around wooden porch with worn steps and a brass door strip, overgrown garden with a crooked gate, the sea and Lower Harbour visible far below, warm lamplight in the windows, autumn evening, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 250948503
+ },
+ {
+  "file": "places/villa_b.jpg",
+  "chapter": "2 Eleanor's Villa",
+  "note": "Eleanor 的别墅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a white three-storey Victorian villa halfway up a steep hill, steep grey slate roof with one round attic window, wrap-around wooden porch with worn steps and a brass door strip, overgrown garden with a crooked gate, the sea and Lower Harbour visible far below, warm lamplight in the windows, autumn evening, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 402422319
+ },
+ {
+  "file": "places/villa_attic_a.jpg",
+  "chapter": "2 Villa attic room",
+  "note": "别墅阁楼",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small sloped-ceiling attic bedroom in an old villa, one round window looking out to the sea, narrow bed, a desk with a notebook and a lamp, stacked books, wooden floorboards, warm lamp light and blue night outside, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1001378254
+ },
+ {
+  "file": "places/villa_attic_b.jpg",
+  "chapter": "2 Villa attic room",
+  "note": "别墅阁楼",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small sloped-ceiling attic bedroom in an old villa, one round window looking out to the sea, narrow bed, a desk with a notebook and a lamp, stacked books, wooden floorboards, warm lamp light and blue night outside, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 581337210
+ },
+ {
+  "file": "places/tom_cottage_a.jpg",
+  "chapter": "3 Tom's Cottage",
+  "note": "Tom 的石头小屋",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a low grey fieldstone cottage with a red wooden door at the very end of a narrow lane, small garden wall, a faint perfectly level glowing waterline stain along the stone wall, thick grey fog rolling in from the end of the street, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1157697055
+ },
+ {
+  "file": "places/tom_cottage_b.jpg",
+  "chapter": "3 Tom's Cottage",
+  "note": "Tom 的石头小屋",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a low grey fieldstone cottage with a red wooden door at the very end of a narrow lane, small garden wall, a faint perfectly level glowing waterline stain along the stone wall, thick grey fog rolling in from the end of the street, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1544052647
+ },
+ {
+  "file": "places/oakridge_a.jpg",
+  "chapter": "4 Oakridge",
+  "note": "Oakridge 主干道",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a long main road at night in an old neighbourhood, a row of dead unlit streetlights, dark terraced brick houses, one lit window, wet asphalt reflecting a distant glow, deep shadows, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 2030577869
+ },
+ {
+  "file": "places/oakridge_b.jpg",
+  "chapter": "4 Oakridge",
+  "note": "Oakridge 主干道",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a long main road at night in an old neighbourhood, a row of dead unlit streetlights, dark terraced brick houses, one lit window, wet asphalt reflecting a distant glow, deep shadows, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1610709361
+ },
+ {
+  "file": "places/city_hall_a.jpg",
+  "chapter": "5 City Hall",
+  "note": "市政厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a neoclassical sandstone city hall with a green copper dome, tall columns and wide stone steps, a clock above the entrance, a broad paved plaza in front, overcast daylight, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 490781570
+ },
+ {
+  "file": "places/city_hall_b.jpg",
+  "chapter": "5 City Hall",
+  "note": "市政厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a neoclassical sandstone city hall with a green copper dome, tall columns and wide stone steps, a clock above the entrance, a broad paved plaza in front, overcast daylight, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 71952958
+ },
+ {
+  "file": "places/city_hall_chamber_a.jpg",
+  "chapter": "5 Council chamber",
+  "note": "市政厅议事厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a wood-panelled council chamber, curved rows of councillor desks with microphones, a raised dais, public gallery seats, tall windows, a green copper dome ceiling, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 362984777
+ },
+ {
+  "file": "places/city_hall_chamber_b.jpg",
+  "chapter": "5 Council chamber",
+  "note": "市政厅议事厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a wood-panelled council chamber, curved rows of councillor desks with microphones, a raised dais, public gallery seats, tall windows, a green copper dome ceiling, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 212591861
+ },
+ {
+  "file": "places/pier_six_a.jpg",
+  "chapter": "6 Pier Six",
+  "note": "河湾与六号码头",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a river bend meeting the harbour, a derelict collapsed wooden pier with rotting foundations, abandoned brick warehouses with shattered windows, weeds and broken glass, a new grey concrete floodwall section under construction, grey sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 536258197
+ },
+ {
+  "file": "places/pier_six_b.jpg",
+  "chapter": "6 Pier Six",
+  "note": "河湾与六号码头",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a river bend meeting the harbour, a derelict collapsed wooden pier with rotting foundations, abandoned brick warehouses with shattered windows, weeds and broken glass, a new grey concrete floodwall section under construction, grey sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 117438257
+ },
+ {
+  "file": "places/bayline_a.jpg",
+  "chapter": "7 Bayline Shipyard",
+  "note": "Bayline 工程公司",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), an old red-brick shipyard building with tall arched windows on the waterfront, a rusting gantry crane and an old slipway, the top two floors lit as a modern engineering office, harbour water in front, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 211446071
+ },
+ {
+  "file": "places/bayline_b.jpg",
+  "chapter": "7 Bayline Shipyard",
+  "note": "Bayline 工程公司",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), an old red-brick shipyard building with tall arched windows on the waterfront, a rusting gantry crane and an old slipway, the top two floors lit as a modern engineering office, harbour water in front, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 361969807
+ },
+ {
+  "file": "places/bayline_office_a.jpg",
+  "chapter": "7 Bayline office",
+  "note": "Bayline 办公室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an engineering office inside an old red-brick shipyard, exposed brick walls and iron beams, tall arched windows onto the harbour, long desks with screens and drawings, a glowing holographic floodwall model on a central table, a glass-walled corner office, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1499735725
+ },
+ {
+  "file": "places/bayline_office_b.jpg",
+  "chapter": "7 Bayline office",
+  "note": "Bayline 办公室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an engineering office inside an old red-brick shipyard, exposed brick walls and iron beams, tall arched windows onto the harbour, long desks with screens and drawings, a glowing holographic floodwall model on a central table, a glass-walled corner office, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1080915729
+ },
+ {
+  "file": "places/yacht_a.jpg",
+  "chapter": "Gala yacht",
+  "note": "晚宴游艇",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a large luxury yacht moored in the bay at night, its deck strung with scarlet lights reflected in black water, a polished deck rail, a melting ice sculpture on a table, glass towers glowing on the hill behind, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 655133727
+ },
+ {
+  "file": "places/yacht_b.jpg",
+  "chapter": "Gala yacht",
+  "note": "晚宴游艇",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a large luxury yacht moored in the bay at night, its deck strung with scarlet lights reflected in black water, a polished deck rail, a melting ice sculpture on a table, glass towers glowing on the hill behind, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1040571815
+ },
+ {
+  "file": "places/grace_store_a.jpg",
+  "chapter": "8 Grace's Store",
+  "note": "Grace 的商店",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a small cobbled square in Lower Harbour: a narrow old corner grocery with yellow awnings, crates of vegetables and hand-written price boards outside, across the square a bright modern chain supermarket with glowing white shelves, grey fog, evening, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 15196500
+ },
+ {
+  "file": "places/grace_store_b.jpg",
+  "chapter": "8 Grace's Store",
+  "note": "Grace 的商店",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a small cobbled square in Lower Harbour: a narrow old corner grocery with yellow awnings, crates of vegetables and hand-written price boards outside, across the square a bright modern chain supermarket with glowing white shelves, grey fog, evening, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 435073260
+ },
+ {
+  "file": "places/pier_road_a.jpg",
+  "chapter": "Pier Road",
+  "note": "码头路",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a wet harbour street in Lower Harbour, a row of boarded-up smokehouses, a pawn shop window glowing soft blue, dock cranes and fishing boats behind, long concrete steps climbing the hill into fog, grey Murk fog hanging low, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1765868911
+ },
+ {
+  "file": "places/pier_road_b.jpg",
+  "chapter": "Pier Road",
+  "note": "码头路",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a wet harbour street in Lower Harbour, a row of boarded-up smokehouses, a pawn shop window glowing soft blue, dock cranes and fishing boats behind, long concrete steps climbing the hill into fog, grey Murk fog hanging low, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1883788503
+ },
+ {
+  "file": "places/clinic_a.jpg",
+  "chapter": "Pier Road clinic",
+  "note": "码头路诊所",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small cramped harbour clinic, a row of narrow beds with curtains, old medical equipment, a diesel generator humming by the back door, one warm light in a dark street seen through the window, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 616319535
+ },
+ {
+  "file": "places/clinic_b.jpg",
+  "chapter": "Pier Road clinic",
+  "note": "码头路诊所",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small cramped harbour clinic, a row of narrow beds with curtains, old medical equipment, a diesel generator humming by the back door, one warm light in a dark street seen through the window, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1035279255
+ },
+ {
+  "file": "places/tower_a.jpg",
+  "chapter": "9 Harbour Crest Tower",
+  "note": "Harbour Crest 大厦",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), the tallest glass skyscraper on top of Crestview hill, sleek and dark, crowned by a round glass observation room glowing with a scarlet crest light, smaller towers around it, the city and bay far below, night, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 626775487
+ },
+ {
+  "file": "places/tower_b.jpg",
+  "chapter": "9 Harbour Crest Tower",
+  "note": "Harbour Crest 大厦",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), the tallest glass skyscraper on top of Crestview hill, sleek and dark, crowned by a round glass observation room glowing with a scarlet crest light, smaller towers around it, the city and bay far below, night, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1012040711
+ },
+ {
+  "file": "places/tower_room_a.jpg",
+  "chapter": "9 Tower-top room",
+  "note": "大厦顶层圆厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an enormous round glass room at the top of a skyscraper, the whole city visible below on every side, an old brass telescope on a stand in the centre, a wall of screens showing twelve industrial engines with green, amber and red lines, a tea table, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1179396163
+ },
+ {
+  "file": "places/tower_room_b.jpg",
+  "chapter": "9 Tower-top room",
+  "note": "大厦顶层圆厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an enormous round glass room at the top of a skyscraper, the whole city visible below on every side, an old brass telescope on a stand in the centre, a wall of screens showing twelve industrial engines with green, amber and red lines, a tea table, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1598388731
+ },
+ {
+  "file": "places/ledger_a.jpg",
+  "chapter": "10 The Harbour Ledger",
+  "note": "Harbour Ledger 报社",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a narrow old brick building with a laundromat on the ground floor, steamed-up windows and washing machines, above it a cluttered small newsroom with desks, stacks of paper and a wall covered with clippings and ads, lit at night, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 715143745
+ },
+ {
+  "file": "places/ledger_b.jpg",
+  "chapter": "10 The Harbour Ledger",
+  "note": "Harbour Ledger 报社",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a narrow old brick building with a laundromat on the ground floor, steamed-up windows and washing machines, above it a cluttered small newsroom with desks, stacks of paper and a wall covered with clippings and ads, lit at night, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 866741245
+ },
+ {
+  "file": "places/faculty_arts_a.jpg",
+  "chapter": "11 Faculty of Arts",
+  "note": "文学院",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), an ivy-covered Gothic stone university building on a hill, arched doorway, old trees, autumn leaves, warm afternoon light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1436389921
+ },
+ {
+  "file": "places/faculty_arts_b.jpg",
+  "chapter": "11 Faculty of Arts",
+  "note": "文学院",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), an ivy-covered Gothic stone university building on a hill, arched doorway, old trees, autumn leaves, warm afternoon light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1284817829
+ },
+ {
+  "file": "places/patel_lab_a.jpg",
+  "chapter": "12 Patel's Laboratory",
+  "note": "Patel 的实验室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a university marine laboratory, glass tanks of seawater, a glass sphere instrument with something moving like mercury inside, charts and graphs on whiteboards without text, a big window over the glowing bay, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1067557470
+ },
+ {
+  "file": "places/patel_lab_b.jpg",
+  "chapter": "12 Patel's Laboratory",
+  "note": "Patel 的实验室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a university marine laboratory, glass tanks of seawater, a glass sphere instrument with something moving like mercury inside, charts and graphs on whiteboards without text, a big window over the glowing bay, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 648606698
+ },
+ {
+  "file": "places/hospital_a.jpg",
+  "chapter": "13 The Hospital",
+  "note": "大学医院",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a modern white university hospital on a hill, glass entrance and ambulance bay, a long road climbing up to it from the harbour, evening, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 340571384
+ },
+ {
+  "file": "places/hospital_b.jpg",
+  "chapter": "13 The Hospital",
+  "note": "大学医院",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a modern white university hospital on a hill, glass entrance and ambulance bay, a long road climbing up to it from the harbour, evening, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 222684496
+ },
+ {
+  "file": "places/arena_a.jpg",
+  "chapter": "14 The Arena",
+  "note": "体育馆",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an old harbour sports hall, worn wooden basketball court, leaking roof with buckets on the floor, wooden bleachers, high windows, low hanging lights, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 2040145091
+ },
+ {
+  "file": "places/arena_b.jpg",
+  "chapter": "14 The Arena",
+  "note": "体育馆",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an old harbour sports hall, worn wooden basketball court, leaking roof with buckets on the floor, wooden bleachers, high windows, low hanging lights, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1620276603
+ },
+ {
+  "file": "places/courthouse_a.jpg",
+  "chapter": "15 Courthouse",
+  "note": "法院",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a granite courthouse with tall columns and broad steps, bronze doors, a plaza in front, grey sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 429383496
+ },
+ {
+  "file": "places/courthouse_b.jpg",
+  "chapter": "15 Courthouse",
+  "note": "法院",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a granite courthouse with tall columns and broad steps, bronze doors, a plaza in front, grey sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 10391296
+ },
+ {
+  "file": "places/castle_a.jpg",
+  "chapter": "16 Ashcombe Castle",
+  "note": "Ashcombe 城堡",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a grey stone castle with round towers on a high ridge overlooking the city and the bay, long drive lined with old trees, once-grand terraced gardens beginning to decay, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1564935240
+ },
+ {
+  "file": "places/castle_b.jpg",
+  "chapter": "16 Ashcombe Castle",
+  "note": "Ashcombe 城堡",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a grey stone castle with round towers on a high ridge overlooking the city and the bay, long drive lined with old trees, once-grand terraced gardens beginning to decay, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1145984512
+ },
+ {
+  "file": "places/shrine_a.jpg",
+  "chapter": "16 Tide shrine",
+  "note": "城堡下的潮汐神龛",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a round stone chamber deep beneath a castle reached by worn stone steps, a shallow round pool glowing faintly blue-white in the centre, ancient carved stone fragments around it, faint glowing veins running into the pool, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 16890848
+ },
+ {
+  "file": "places/shrine_b.jpg",
+  "chapter": "16 Tide shrine",
+  "note": "城堡下的潮汐神龛",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a round stone chamber deep beneath a castle reached by worn stone steps, a shallow round pool glowing faintly blue-white in the centre, ancient carved stone fragments around it, faint glowing veins running into the pool, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 403237480
+ },
+ {
+  "file": "places/bridge_a.jpg",
+  "chapter": "17 Bridge of Tides",
+  "note": "潮汐桥",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), an old stone arch bridge with iron lamp posts and a worn stone rail spanning the bay between a hill of glass towers and a foggy old harbour, the water below glowing faintly blue-white, dusk, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 141445276
+ },
+ {
+  "file": "places/bridge_b.jpg",
+  "chapter": "17 Bridge of Tides",
+  "note": "潮汐桥",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), an old stone arch bridge with iron lamp posts and a worn stone rail spanning the bay between a hill of glass towers and a foggy old harbour, the water below glowing faintly blue-white, dusk, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 291969316
+ },
+ {
+  "file": "places/engines_a.jpg",
+  "chapter": "18 The Light Engines",
+  "note": "光引擎",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), huge industrial refinery domes on the shore glowing blue-white, enormous intake pipes drinking seawater, a humming grey metal fence running into the sea, dark sludge and grey fog flowing downhill from them toward the old harbour, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 204578513
+ },
+ {
+  "file": "places/engines_b.jpg",
+  "chapter": "18 The Light Engines",
+  "note": "光引擎",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), huge industrial refinery domes on the shore glowing blue-white, enormous intake pipes drinking seawater, a humming grey metal fence running into the sea, dark sludge and grey fog flowing downhill from them toward the old harbour, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 356044653
+ },
+ {
+  "file": "places/northern_woods_a.jpg",
+  "chapter": "A The Northern Woods",
+  "note": "北方森林",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a dense northern conifer forest meeting a clean quiet cove, rocky shore, clear water glowing softly along the tideline, mist between the trees, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1396329617
+ },
+ {
+  "file": "places/northern_woods_b.jpg",
+  "chapter": "A The Northern Woods",
+  "note": "北方森林",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a dense northern conifer forest meeting a clean quiet cove, rocky shore, clear water glowing softly along the tideline, mist between the trees, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1244863789
+ },
+ {
+  "file": "places/salt_marsh_a.jpg",
+  "chapter": "B The Coastal Reserve",
+  "note": "海岸保护区",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a wide grey-green salt marsh with winding tidal channels, tall reeds, a long wooden walkway, a beaver dam, a heron in the distance, bleak morning, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1704645331
+ },
+ {
+  "file": "places/salt_marsh_b.jpg",
+  "chapter": "B The Coastal Reserve",
+  "note": "海岸保护区",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a wide grey-green salt marsh with winding tidal channels, tall reeds, a long wooden walkway, a beaver dam, a heron in the distance, bleak morning, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 2090042219
+ },
+ {
+  "file": "places/mediterranean_a.jpg",
+  "chapter": "C Across the Ocean",
+  "note": "地中海海岸",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a small Mediterranean harbour town of whitewashed houses on cliffs, painted fishing boats, a lively quay with cafés, a network of stone channels along the coast, the sea glowing faintly blue-white at dusk, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1691681481
+ },
+ {
+  "file": "places/mediterranean_b.jpg",
+  "chapter": "C Across the Ocean",
+  "note": "地中海海岸",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a small Mediterranean harbour town of whitewashed houses on cliffs, painted fishing boats, a lively quay with cafés, a network of stone channels along the coast, the sea glowing faintly blue-white at dusk, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 2111591293
+ },
+ {
+  "file": "places/dream_river_a.jpg",
+  "chapter": "D Dream River and School",
+  "note": "梦里的河与学校",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), dreamlike, soft surreal glow, a cold river with stepping stones, a bicycle lying on the far bank, an old school building beyond under a starry sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1633028365
+ },
+ {
+  "file": "places/dream_river_b.jpg",
+  "chapter": "D Dream River and School",
+  "note": "梦里的河与学校",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), dreamlike, soft surreal glow, a cold river with stepping stones, a bicycle lying on the far bank, an old school building beyond under a starry sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 2019514545
+ },
+ {
+  "file": "places/villa_kitchen_a.jpg",
+  "chapter": "2 Villa kitchen",
+  "note": "别墅厨房",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a cosy old seaside villa kitchen and hallway, worn wooden table with a checked cloth, old tiled stove, mismatched chairs, sea window with thin curtains, brass door fittings, warm amber lamplight, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 48472909
+ },
+ {
+  "file": "places/villa_kitchen_b.jpg",
+  "chapter": "2 Villa kitchen",
+  "note": "别墅厨房",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a cosy old seaside villa kitchen and hallway, worn wooden table with a checked cloth, old tiled stove, mismatched chairs, sea window with thin curtains, brass door fittings, warm amber lamplight, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 468382457
+ },
+ {
+  "file": "places/cottage_kitchen_a.jpg",
+  "chapter": "3 Tom's kitchen",
+  "note": "Tom 的厨房",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small damp stone cottage kitchen, a perfectly level faint glowing blue waterline stain halfway up the plaster wall, old sink and pipes, boxes stacked on chairs, swollen wooden door, cold grey light from a small window, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 536611343
+ },
+ {
+  "file": "places/cottage_kitchen_b.jpg",
+  "chapter": "3 Tom's kitchen",
+  "note": "Tom 的厨房",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small damp stone cottage kitchen, a perfectly level faint glowing blue waterline stain halfway up the plaster wall, old sink and pipes, boxes stacked on chairs, swollen wooden door, cold grey light from a small window, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 116743095
+ },
+ {
+  "file": "places/grace_interior_a.jpg",
+  "chapter": "8 Inside Grace's Store",
+  "note": "Grace 的店内",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small crowded corner grocery, narrow aisles of tins and rice sacks, an old wooden counter with a cash register and a teapot, hand-written price cards, yellow awning visible through the front window onto a foggy square, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 879511117
+ },
+ {
+  "file": "places/grace_interior_b.jpg",
+  "chapter": "8 Inside Grace's Store",
+  "note": "Grace 的店内",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small crowded corner grocery, narrow aisles of tins and rice sacks, an old wooden counter with a cash register and a teapot, hand-written price cards, yellow awning visible through the front window onto a foggy square, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 761599993
+ },
+ {
+  "file": "places/lecture_hall_a.jpg",
+  "chapter": "11 Lecture hall",
+  "note": "文学院讲堂",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an old wood-panelled university lecture hall, tiered wooden benches, tall Gothic windows with autumn light, a lectern and a large blackboard without writing, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1973930299
+ },
+ {
+  "file": "places/lecture_hall_b.jpg",
+  "chapter": "11 Lecture hall",
+  "note": "文学院讲堂",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an old wood-panelled university lecture hall, tiered wooden benches, tall Gothic windows with autumn light, a lectern and a large blackboard without writing, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1823381635
+ },
+ {
+  "file": "places/courtroom_a.jpg",
+  "chapter": "15 Courtroom",
+  "note": "法庭",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a high-ceilinged granite courtroom, judge's bench, witness box, jury seats, a packed public gallery of wooden benches, tall windows, grey daylight, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 474879123
+ },
+ {
+  "file": "places/courtroom_b.jpg",
+  "chapter": "15 Courtroom",
+  "note": "法庭",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a high-ceilinged granite courtroom, judge's bench, witness box, jury seats, a packed public gallery of wooden benches, tall windows, grey daylight, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 88556843
+ },
+ {
+  "file": "places/castle_hall_a.jpg",
+  "chapter": "16 Castle great hall",
+  "note": "城堡大厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a castle great hall, stone walls hung with old family portraits, tall arched windows, a long table, glass display cases, chandeliers, cold grey light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1049107059
+ },
+ {
+  "file": "places/castle_hall_b.jpg",
+  "chapter": "16 Castle great hall",
+  "note": "城堡大厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a castle great hall, stone walls hung with old family portraits, tall arched windows, a long table, glass display cases, chandeliers, cold grey light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 662784971
+ },
+ {
+  "file": "places/villa_porch_a.jpg",
+  "chapter": "2 Villa porch",
+  "note": "别墅门廊",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a deep wooden villa porch close-up, white painted railings and posts, two worn wicker chairs and a small table, a brass door strip on the open front door, warm doorway light, the sea and fog far below beyond the railing, dusk, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 790472098
+ },
+ {
+  "file": "places/villa_porch_b.jpg",
+  "chapter": "2 Villa porch",
+  "note": "别墅门廊",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a deep wooden villa porch close-up, white painted railings and posts, two worn wicker chairs and a small table, a brass door strip on the open front door, warm doorway light, the sea and fog far below beyond the railing, dusk, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 907342878
+ },
+ {
+  "file": "places/hollis_study_a.jpg",
+  "chapter": "4 Hollis's study",
+  "note": "Hollis 的书房",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an old surveyor's cluttered study and bedroom, walls covered with hand-drawn maps and survey charts, drafting table with brass instruments, narrow bed with a quilt, ink bottles, green-shaded lamp, night window, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1095171419
+ },
+ {
+  "file": "places/hollis_study_b.jpg",
+  "chapter": "4 Hollis's study",
+  "note": "Hollis 的书房",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an old surveyor's cluttered study and bedroom, walls covered with hand-drawn maps and survey charts, drafting table with brass instruments, narrow bed with a quilt, ink bottles, green-shaded lamp, night window, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1481616611
+ },
+ {
+  "file": "places/ledger_newsroom_a.jpg",
+  "chapter": "10 Ledger newsroom",
+  "note": "Ledger 编辑部",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a cramped small-town newsroom above a laundromat, two cluttered desks with lamps and old computers, piles of newspapers, one wall covered with pinned scarlet ads, flyers and clippings, a window with steamed glass, night, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1524229706
+ },
+ {
+  "file": "places/ledger_newsroom_b.jpg",
+  "chapter": "10 Ledger newsroom",
+  "note": "Ledger 编辑部",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a cramped small-town newsroom above a laundromat, two cluttered desks with lamps and old computers, piles of newspapers, one wall covered with pinned scarlet ads, flyers and clippings, a window with steamed glass, night, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1137752054
+ },
+ {
+  "file": "places/saltline_interior_a.jpg",
+  "chapter": "8 Inside Saltline",
+  "note": "Saltline 店内",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a narrow harbour pawn shop glowing soft blue, glass counter full of small glowing grey-blue vials, watches and rings in trays, a queue line on worn floorboards, wet street visible through the door, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1911574426
+ },
+ {
+  "file": "places/saltline_interior_b.jpg",
+  "chapter": "8 Inside Saltline",
+  "note": "Saltline 店内",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a narrow harbour pawn shop glowing soft blue, glass counter full of small glowing grey-blue vials, watches and rings in trays, a queue line on worn floorboards, wet street visible through the door, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1761156654
+ },
+ {
+  "file": "places/yacht_deck_a.jpg",
+  "chapter": "7 Yacht deck",
+  "note": "游艇甲板",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), on the deck of a luxury yacht at night, polished teak deck and chrome rail, strings of scarlet lights overhead, cocktail tables with white cloths, a melting ice sculpture, black water and glowing towers behind, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1169537737
+ },
+ {
+  "file": "places/yacht_deck_b.jpg",
+  "chapter": "7 Yacht deck",
+  "note": "游艇甲板",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), on the deck of a luxury yacht at night, polished teak deck and chrome rail, strings of scarlet lights overhead, cocktail tables with white cloths, a melting ice sculpture, black water and glowing towers behind, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1555884925
+ },
+ {
+  "file": "places/ferry_waiting_a.jpg",
+  "chapter": "1 Ferry waiting room",
+  "note": "渡轮候船室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small wooden ferry terminal waiting room, rows of worn benches, big windows onto the dock and a white-and-green ferry, a ticket window, a wall clock, misty light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1130575348
+ },
+ {
+  "file": "places/ferry_waiting_b.jpg",
+  "chapter": "1 Ferry waiting room",
+  "note": "渡轮候船室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small wooden ferry terminal waiting room, rows of worn benches, big windows onto the dock and a white-and-green ferry, a ticket window, a wall clock, misty light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1516921932
+ },
+ {
+  "file": "places/villa_parlour_a.jpg",
+  "chapter": "2 Villa parlour",
+  "note": "别墅客厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an old villa sitting room, faded floral armchairs by a fireplace, a painting of a sailing ship above the mantel, bookshelves, lace curtains, a bay window over the sea, warm lamplight, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 592605711
+ },
+ {
+  "file": "places/villa_parlour_b.jpg",
+  "chapter": "2 Villa parlour",
+  "note": "别墅客厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an old villa sitting room, faded floral armchairs by a fireplace, a painting of a sailing ship above the mantel, bookshelves, lace curtains, a bay window over the sea, warm lamplight, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 979051447
+ },
+ {
+  "file": "places/cottage_parlour_a.jpg",
+  "chapter": "3 Tom's front room",
+  "note": "Tom 的前厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small stone cottage front room, low beamed ceiling, an old sofa with a crocheted blanket, family photos, a wood stove, a red door ajar onto a foggy lane, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1045289809
+ },
+ {
+  "file": "places/cottage_parlour_b.jpg",
+  "chapter": "3 Tom's front room",
+  "note": "Tom 的前厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small stone cottage front room, low beamed ceiling, an old sofa with a crocheted blanket, family photos, a wood stove, a red door ajar onto a foggy lane, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 658803445
+ },
+ {
+  "file": "places/oakridge_hall_a.jpg",
+  "chapter": "4 Oakridge community hall",
+  "note": "Oakridge 社区厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small neighbourhood community hall, folding chairs, a trestle table with a ballot box and flasks of tea, flashlights in a crate, a notice board, fluorescent and lamp light, dark windows, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1844709101
+ },
+ {
+  "file": "places/oakridge_hall_b.jpg",
+  "chapter": "4 Oakridge community hall",
+  "note": "Oakridge 社区厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small neighbourhood community hall, folding chairs, a trestle table with a ballot box and flasks of tea, flashlights in a crate, a notice board, fluorescent and lamp light, dark windows, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1962760025
+ },
+ {
+  "file": "places/city_hall_lobby_a.jpg",
+  "chapter": "5 City Hall lobby",
+  "note": "市政厅大堂",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a grand marble city hall lobby, sweeping staircase, brass railings, tall windows, a green copper dome skylight, benches along the walls, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 250574273
+ },
+ {
+  "file": "places/city_hall_lobby_b.jpg",
+  "chapter": "5 City Hall lobby",
+  "note": "市政厅大堂",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a grand marble city hall lobby, sweeping staircase, brass railings, tall windows, a green copper dome skylight, benches along the walls, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 400958589
+ },
+ {
+  "file": "places/committee_room_a.jpg",
+  "chapter": "5 Committee room",
+  "note": "市政厅委员会室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a wood-panelled committee room, long oval table with leather chairs, water jugs, a big window over the harbour, portraits of old mayors, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 770192543
+ },
+ {
+  "file": "places/committee_room_b.jpg",
+  "chapter": "5 Committee room",
+  "note": "市政厅委员会室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a wood-panelled committee room, long oval table with leather chairs, water jugs, a big window over the harbour, portraits of old mayors, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 887186727
+ },
+ {
+  "file": "places/warehouse_interior_a.jpg",
+  "chapter": "6 Inside the warehouse",
+  "note": "废弃仓库内",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a huge abandoned brick warehouse on a river, broken skylights, puddles, rusted beams, shattered glass, light shafts through fog, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 220756024
+ },
+ {
+  "file": "places/warehouse_interior_b.jpg",
+  "chapter": "6 Inside the warehouse",
+  "note": "废弃仓库内",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a huge abandoned brick warehouse on a river, broken skylights, puddles, rusted beams, shattered glass, light shafts through fog, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 337717648
+ },
+ {
+  "file": "places/bayline_meeting_a.jpg",
+  "chapter": "7 Bayline meeting room",
+  "note": "Bayline 会议室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a glass-walled meeting room inside an old brick shipyard office, long table, a whiteboard without writing, floodwall model, view of cranes through an arched window, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 116786416
+ },
+ {
+  "file": "places/bayline_meeting_b.jpg",
+  "chapter": "7 Bayline meeting room",
+  "note": "Bayline 会议室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a glass-walled meeting room inside an old brick shipyard office, long table, a whiteboard without writing, floodwall model, view of cranes through an arched window, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 536827224
+ },
+ {
+  "file": "places/elena_office_a.jpg",
+  "chapter": "7 Elena's office",
+  "note": "Elena 的办公室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small glass-walled corner office in an old brick building, a desk stacked with neat papers, a coffee machine, a rolled drawing, arched window over the harbour, late evening, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 65152267
+ },
+ {
+  "file": "places/elena_office_b.jpg",
+  "chapter": "7 Elena's office",
+  "note": "Elena 的办公室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small glass-walled corner office in an old brick building, a desk stacked with neat papers, a coffee machine, a rolled drawing, arched window over the harbour, late evening, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 451638451
+ },
+ {
+  "file": "places/grace_backroom_a.jpg",
+  "chapter": "8 Grace's back room",
+  "note": "Grace 的后屋",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small grocery back room, shelves of boxes and rice sacks, a tiny table with a teapot and two cups, a calendar, a narrow window onto a foggy stairwell, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 526080080
+ },
+ {
+  "file": "places/grace_backroom_b.jpg",
+  "chapter": "8 Grace's back room",
+  "note": "Grace 的后屋",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small grocery back room, shelves of boxes and rice sacks, a tiny table with a teapot and two cups, a calendar, a narrow window onto a foggy stairwell, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 106039800
+ },
+ {
+  "file": "places/tower_lobby_a.jpg",
+  "chapter": "9 Tower lobby",
+  "note": "大厦大堂",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a vast dark marble skyscraper lobby, a glowing scarlet crest on the wall, polished floor, glass revolving doors, a reception desk, night, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1549588396
+ },
+ {
+  "file": "places/tower_lobby_b.jpg",
+  "chapter": "9 Tower lobby",
+  "note": "大厦大堂",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a vast dark marble skyscraper lobby, a glowing scarlet crest on the wall, polished floor, glass revolving doors, a reception desk, night, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1163232788
+ },
+ {
+  "file": "places/tower_boardroom_a.jpg",
+  "chapter": "9 Tower boardroom",
+  "note": "大厦会议厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a high skyscraper boardroom, long black table, leather chairs, floor-to-ceiling windows over the night city, a scarlet crest on the wall, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 624057959
+ },
+ {
+  "file": "places/tower_boardroom_b.jpg",
+  "chapter": "9 Tower boardroom",
+  "note": "大厦会议厅",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a high skyscraper boardroom, long black table, leather chairs, floor-to-ceiling windows over the night city, a scarlet crest on the wall, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1010503647
+ },
+ {
+  "file": "places/ledger_archive_a.jpg",
+  "chapter": "10 Ledger archive",
+  "note": "Ledger 档案室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a cramped newspaper archive back room, metal shelves of bound newspapers and boxes, a small old printing press, a single hanging bulb, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1087084684
+ },
+ {
+  "file": "places/ledger_archive_b.jpg",
+  "chapter": "10 Ledger archive",
+  "note": "Ledger 档案室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a cramped newspaper archive back room, metal shelves of bound newspapers and boxes, a small old printing press, a single hanging bulb, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1505937716
+ },
+ {
+  "file": "places/library_hall_a.jpg",
+  "chapter": "11 Library reading room",
+  "note": "图书馆阅览室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an old university library reading room, long oak tables with green lamps, tall bookcases, Gothic windows, a gallery balcony, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1836044026
+ },
+ {
+  "file": "places/library_hall_b.jpg",
+  "chapter": "11 Library reading room",
+  "note": "图书馆阅览室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an old university library reading room, long oak tables with green lamps, tall bookcases, Gothic windows, a gallery balcony, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1952882502
+ },
+ {
+  "file": "places/dean_office_a.jpg",
+  "chapter": "11 Dean's office",
+  "note": "院长办公室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a book-lined university office, a big old desk, a thermos and teacups, an armchair, ivy at the window, warm afternoon light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1277242893
+ },
+ {
+  "file": "places/dean_office_b.jpg",
+  "chapter": "11 Dean's office",
+  "note": "院长办公室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a book-lined university office, a big old desk, a thermos and teacups, an armchair, ivy at the window, warm afternoon light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1428717489
+ },
+ {
+  "file": "places/lab_sensor_room_a.jpg",
+  "chapter": "12 Sensor room",
+  "note": "传感器室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a dark basement sensor room, a wall of monitors with graphs without text, cables, a glass tank of glowing seawater, a narrow high window, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 2027804041
+ },
+ {
+  "file": "places/lab_sensor_room_b.jpg",
+  "chapter": "12 Sensor room",
+  "note": "传感器室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a dark basement sensor room, a wall of monitors with graphs without text, cables, a glass tank of glowing seawater, a narrow high window, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1641317429
+ },
+ {
+  "file": "places/clinic_corridor_a.jpg",
+  "chapter": "13 Clinic corridor",
+  "note": "诊所走廊",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a narrow worn clinic corridor, plastic chairs along the wall, old equipment, flickering ceiling light, a nurses' station, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 215782069
+ },
+ {
+  "file": "places/clinic_corridor_b.jpg",
+  "chapter": "13 Clinic corridor",
+  "note": "诊所走廊",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a narrow worn clinic corridor, plastic chairs along the wall, old equipment, flickering ceiling light, a nurses' station, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 366330641
+ },
+ {
+  "file": "places/arena_corridor_a.jpg",
+  "chapter": "14 Arena corridor",
+  "note": "体育馆走廊",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an old sports hall corridor outside the locker rooms, painted cinderblock walls, a bench, team photos, a buzzing light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 964983060
+ },
+ {
+  "file": "places/arena_corridor_b.jpg",
+  "chapter": "14 Arena corridor",
+  "note": "体育馆走廊",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an old sports hall corridor outside the locker rooms, painted cinderblock walls, a bench, team photos, a buzzing light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 546121900
+ },
+ {
+  "file": "places/court_corridor_a.jpg",
+  "chapter": "15 Court corridor",
+  "note": "法院走廊",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a long marble courthouse corridor, wooden benches, tall windows, bronze doors to a courtroom, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 587131548
+ },
+ {
+  "file": "places/court_corridor_b.jpg",
+  "chapter": "15 Court corridor",
+  "note": "法院走廊",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a long marble courthouse corridor, wooden benches, tall windows, bronze doors to a courtroom, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1006091044
+ },
+ {
+  "file": "places/visiting_room_a.jpg",
+  "chapter": "15 Police visiting room",
+  "note": "探视室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a bare police visiting room, a glass partition with telephones, two plastic chairs, grey walls, harsh light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 47013414
+ },
+ {
+  "file": "places/visiting_room_b.jpg",
+  "chapter": "15 Police visiting room",
+  "note": "探视室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a bare police visiting room, a glass partition with telephones, two plastic chairs, grey walls, harsh light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 465833890
+ },
+ {
+  "file": "places/castle_gallery_a.jpg",
+  "chapter": "16 Portrait gallery",
+  "note": "城堡画廊",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a long castle portrait gallery, oil portraits of an old family in gilt frames, red carpet, tall windows, cold light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1040531056
+ },
+ {
+  "file": "places/castle_gallery_b.jpg",
+  "chapter": "16 Portrait gallery",
+  "note": "城堡画廊",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a long castle portrait gallery, oil portraits of an old family in gilt frames, red carpet, tall windows, cold light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 655126488
+ },
+ {
+  "file": "places/castle_kitchen_a.jpg",
+  "chapter": "16 Castle kitchen",
+  "note": "城堡厨房",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a huge old castle kitchen, stone walls, copper pots, a long wooden table, a big range with steaming pots, warm light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1494260705
+ },
+ {
+  "file": "places/castle_kitchen_b.jpg",
+  "chapter": "16 Castle kitchen",
+  "note": "城堡厨房",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a huge old castle kitchen, stone walls, copper pots, a long wooden table, a big range with steaming pots, warm light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1075432037
+ },
+ {
+  "file": "places/engine_control_a.jpg",
+  "chapter": "18 Engine control room",
+  "note": "光引擎控制室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an industrial control room, wall of glowing monitors and dials, a big window onto huge glowing refinery domes and pipes, steel walkways, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1403418125
+ },
+ {
+  "file": "places/engine_control_b.jpg",
+  "chapter": "18 Engine control room",
+  "note": "光引擎控制室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of an industrial control room, wall of glowing monitors and dials, a big window onto huge glowing refinery domes and pipes, steel walkways, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1252992945
+ },
+ {
+  "file": "places/log_cabin_a.jpg",
+  "chapter": "A Log cabin",
+  "note": "林中木屋",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a rustic log cabin by a northern cove, wood stove, bunk beds, maps pinned on the wall, a window onto spruce forest and a glowing shore, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 434637259
+ },
+ {
+  "file": "places/log_cabin_b.jpg",
+  "chapter": "A Log cabin",
+  "note": "林中木屋",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a rustic log cabin by a northern cove, wood stove, bunk beds, maps pinned on the wall, a window onto spruce forest and a glowing shore, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 14768243
+ },
+ {
+  "file": "places/quay_cafe_a.jpg",
+  "chapter": "C Quayside café",
+  "note": "码头咖啡馆",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small Mediterranean quayside café, tiled floor, little marble tables, open doors onto painted boats and glowing water, evening lamps, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1798401011
+ },
+ {
+  "file": "places/quay_cafe_b.jpg",
+  "chapter": "C Quayside café",
+  "note": "码头咖啡馆",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small Mediterranean quayside café, tiled floor, little marble tables, open doors onto painted boats and glowing water, evening lamps, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1916287563
+ },
+ {
+  "file": "places/ship_cabin_a.jpg",
+  "chapter": "C Freighter cabin",
+  "note": "货船舱",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small old freight ship cabin, narrow bunks, a round porthole showing a stormy sea, a fold-down table, a swinging lamp, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 2057962851
+ },
+ {
+  "file": "places/ship_cabin_b.jpg",
+  "chapter": "C Freighter cabin",
+  "note": "货船舱",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), interior of a small old freight ship cabin, narrow bunks, a round porthole showing a stormy sea, a fold-down table, a swinging lamp, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 1671648475
+ },
+ {
+  "file": "places/dream_classroom_a.jpg",
+  "chapter": "D Dream classroom",
+  "note": "梦里的教室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), dreamlike, soft surreal glow, interior of an old school classroom at night, rows of wooden desks and seats by tall windows, starlight outside, slightly blurred edges, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 746259218
+ },
+ {
+  "file": "places/dream_classroom_b.jpg",
+  "chapter": "D Dream classroom",
+  "note": "梦里的教室",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), dreamlike, soft surreal glow, interior of an old school classroom at night, rows of wooden desks and seats by tall windows, starlight outside, slightly blurred edges, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 896684726
+ },
+ {
+  "file": "places/childhood_seaside_a.jpg",
+  "chapter": "E Childhood Seaside",
+  "note": "童年的海边",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a small East Asian seaside town promenade in the early 2000s, an old concrete seawall, a coin-operated telescope on the promenade, fishing boats, warm late afternoon, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 479901973
+ },
+ {
+  "file": "places/childhood_seaside_b.jpg",
+  "chapter": "E Childhood Seaside",
+  "note": "童年的海边",
+  "prompt": "(modern day 2020s coastal city of Maple Harbour with glowing tidelight technology:1.1), a small East Asian seaside town promenade in the early 2000s, an old concrete seawall, a coin-operated telescope on the promenade, fishing boats, warm late afternoon, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (warm amber and teal palette with glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, silhouette of people, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, bad anatomy, nsfw",
+  "seed": 93579433
+ }
+]

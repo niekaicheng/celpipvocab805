@@ -5,6 +5,7 @@ Usage:
   python batch_generate.py prompts_01.json --only story_25_s1.jpg
   python batch_generate.py prompts_01.json --overwrite   # redo existing images
   python batch_generate.py prompts_01.json --new-seed    # random seed (try another version)
+  python batch_generate.py prompts_v3.json --out image2  # save into another folder (v3 story)
 
 ComfyUI must already be running (2_start_comfyui.bat).
 Images are saved as JPG into the "images" folder next to this "sd" folder.
@@ -64,7 +65,11 @@ def main():
     ap.add_argument("--only", help="file name(s) to generate, comma-separated")
     ap.add_argument("--overwrite", action="store_true")
     ap.add_argument("--new-seed", action="store_true")
+    ap.add_argument("--out", help="output folder next to this sd folder (default: images)")
     a = ap.parse_args()
+    global IMAGES
+    if a.out:
+        IMAGES = os.path.normpath(os.path.join(HERE, "..", a.out))
 
     try:
         http("/system_stats")

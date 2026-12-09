@@ -1,0 +1,794 @@
+[
+ {
+  "file": "chars/narrator_a.jpg",
+  "chapter": "Story Bible",
+  "note": "我",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, quiet observant expression, (background: interior of a small sloped-ceiling attic bedroom in an old villa, one round window looking out to the sea, narrow bed:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 501833590,
+  "width": 1152,
+  "height": 896,
+  "place": "villa_attic",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/narrator_b.jpg",
+  "chapter": "Story Bible",
+  "note": "我",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, quiet observant expression, (background: interior of a small sloped-ceiling attic bedroom in an old villa, one round window looking out to the sea, narrow bed:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 81792714,
+  "width": 1152,
+  "height": 896,
+  "place": "villa_attic",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/eleanor_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Eleanor",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, warm shrewd smile, (background: interior of an old villa sitting room, faded floral armchairs by a fireplace, a painting of a sailing ship above the mantel:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1507249912,
+  "width": 1152,
+  "height": 896,
+  "place": "villa_parlour",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/eleanor_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Eleanor",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, warm shrewd smile, (background: interior of an old villa sitting room, faded floral armchairs by a fireplace, a painting of a sailing ship above the mantel:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1088397136,
+  "width": 1152,
+  "height": 896,
+  "place": "villa_parlour",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/martin_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Martin Brooks",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, dignified kind eyes, a pair of green stone dice in his hand, (background: a deep wooden villa porch close-up, white painted railings and posts, two worn wicker chairs and a small table:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 807722548,
+  "width": 1152,
+  "height": 896,
+  "place": "villa_porch",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/martin_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Martin Brooks",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, dignified kind eyes, a pair of green stone dice in his hand, (background: a deep wooden villa porch close-up, white painted railings and posts, two worn wicker chairs and a small table:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 690851724,
+  "width": 1152,
+  "height": 896,
+  "place": "villa_porch",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/hollis_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Walter Hollis",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (small frail bald man around 80 with a white fringe of hair, round wire glasses:1.3), tweed waistcoat, ink-stained fingers, holding a rolled survey map, (background: interior of an old surveyor's cluttered study and bedroom, walls covered with hand-drawn maps and survey charts, drafting table with brass instruments:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1430856838,
+  "width": 1152,
+  "height": 896,
+  "place": "hollis_study",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/hollis_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Walter Hollis",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (small frail bald man around 80 with a white fringe of hair, round wire glasses:1.3), tweed waistcoat, ink-stained fingers, holding a rolled survey map, (background: interior of an old surveyor's cluttered study and bedroom, walls covered with hand-drawn maps and survey charts, drafting table with brass instruments:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1279292730,
+  "width": 1152,
+  "height": 896,
+  "place": "hollis_study",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/tom_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Tom Reilly",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (broad-shouldered man around 50, reddish-brown beard, flat cap:1.3), rolled-up sleeves, cook's apron, friendly tired face, (background: interior of a small damp stone cottage kitchen, a perfectly level faint glowing blue waterline stain halfway up the plaster wall, old sink and pipes:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1474457985,
+  "width": 1152,
+  "height": 896,
+  "place": "cottage_kitchen",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/tom_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Tom Reilly",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (broad-shouldered man around 50, reddish-brown beard, flat cap:1.3), rolled-up sleeves, cook's apron, friendly tired face, (background: interior of a small damp stone cottage kitchen, a perfectly level faint glowing blue waterline stain halfway up the plaster wall, old sink and pipes:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1324032197,
+  "width": 1152,
+  "height": 896,
+  "place": "cottage_kitchen",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/elena_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Elena Ruiz",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (Latina woman around 42, dark wavy hair tied back, sharp tired eyes:1.3), charcoal blazer over a black turtleneck, arms folded, determined, (background: interior of a small glass-walled corner office in an old brick building, a desk stacked with neat papers, a coffee machine:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 856982057,
+  "width": 1152,
+  "height": 896,
+  "place": "elena_office",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/elena_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Elena Ruiz",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (Latina woman around 42, dark wavy hair tied back, sharp tired eyes:1.3), charcoal blazer over a black turtleneck, arms folded, determined, (background: interior of a small glass-walled corner office in an old brick building, a desk stacked with neat papers, a coffee machine:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 706597781,
+  "width": 1152,
+  "height": 896,
+  "place": "elena_office",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/grace_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Grace Lim",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (small Chinese-Canadian woman around 50, short black bob, reading glasses on a beaded chain:1.3), olive cardigan, standing behind a wooden shop counter, (background: interior of a small crowded corner grocery, narrow aisles of tins and rice sacks, an old wooden counter with a cash register and a teapot:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 498345518,
+  "width": 1152,
+  "height": 896,
+  "place": "grace_interior",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/grace_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Grace Lim",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (small Chinese-Canadian woman around 50, short black bob, reading glasses on a beaded chain:1.3), olive cardigan, standing behind a wooden shop counter, (background: interior of a small crowded corner grocery, narrow aisles of tins and rice sacks, an old wooden counter with a cash register and a teapot:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 79525778,
+  "width": 1152,
+  "height": 896,
+  "place": "grace_interior",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/leo_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Leo Marsh",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (thin young man around 27, messy light brown hair, tired eyes:1.3), grey hoodie, nervous half smile, laptop under his arm, (background: interior of an engineering office inside an old red-brick shipyard, exposed brick walls and iron beams, tall arched windows onto the harbour:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1800116538,
+  "width": 1152,
+  "height": 896,
+  "place": "bayline_office",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/leo_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Leo Marsh",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (thin young man around 27, messy light brown hair, tired eyes:1.3), grey hoodie, nervous half smile, laptop under his arm, (background: interior of an engineering office inside an old red-brick shipyard, exposed brick walls and iron beams, tall arched windows onto the harbour:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1916979342,
+  "width": 1152,
+  "height": 896,
+  "place": "bayline_office",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/nora_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Nora Webb",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.3), worn tan trench coat, pen in hand, sharp curious look, (background: interior of a cramped small-town newsroom above a laundromat, two cluttered desks with lamps and old computers, piles of newspapers:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1353061011,
+  "width": 1152,
+  "height": 896,
+  "place": "ledger_newsroom",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/nora_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Nora Webb",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.3), worn tan trench coat, pen in hand, sharp curious look, (background: interior of a cramped small-town newsroom above a laundromat, two cluttered desks with lamps and old computers, piles of newspapers:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1236222763,
+  "width": 1152,
+  "height": 896,
+  "place": "ledger_newsroom",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/cho_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Prof. Cho",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (small Korean-Canadian woman around 50, silver-streaked black bob:1.3), grey cardigan, calm thoughtful expression, holding a teacup, (background: interior of a book-lined university office, a big old desk, a thermos and teacups:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 460445246,
+  "width": 1152,
+  "height": 896,
+  "place": "dean_office",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/cho_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Prof. Cho",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (small Korean-Canadian woman around 50, silver-streaked black bob:1.3), grey cardigan, calm thoughtful expression, holding a teacup, (background: interior of a book-lined university office, a big old desk, a thermos and teacups:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 41453442,
+  "width": 1152,
+  "height": 896,
+  "place": "dean_office",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/patel_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Dr. Patel",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (Indian-Canadian woman around 41, long black braid, a pencil behind each ear:1.3), white lab coat over a mustard sweater, holding a glowing glass sphere, (background: interior of a university marine laboratory, glass tanks of seawater, a glass sphere instrument with something moving like mercury inside:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 943032576,
+  "width": 1152,
+  "height": 896,
+  "place": "patel_lab",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/patel_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Dr. Patel",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (Indian-Canadian woman around 41, long black braid, a pencil behind each ear:1.3), white lab coat over a mustard sweater, holding a glowing glass sphere, (background: interior of a university marine laboratory, glass tanks of seawater, a glass sphere instrument with something moving like mercury inside:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 557635912,
+  "width": 1152,
+  "height": 896,
+  "place": "patel_lab",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/daniel_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Daniel",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (man around 34, light brown skin, short dark hair:1.3), expensive grey suit, polished but uneasy expression, (background: interior of a high skyscraper boardroom, long black table, leather chairs:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 173883168,
+  "width": 1152,
+  "height": 896,
+  "place": "tower_boardroom",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/daniel_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Daniel",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (man around 34, light brown skin, short dark hair:1.3), expensive grey suit, polished but uneasy expression, (background: interior of a high skyscraper boardroom, long black table, leather chairs:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 324300456,
+  "width": 1152,
+  "height": 896,
+  "place": "tower_boardroom",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/maya_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Maya",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (athletic woman around 29, dark hair with a short undercut, strong arms:1.3), team jersey, sitting in a sports wheelchair holding a basketball, confident grin, (background: interior of an old harbour sports hall, worn wooden basketball court, leaking roof with buckets on the floor:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1040406879,
+  "width": 1152,
+  "height": 896,
+  "place": "arena",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/maya_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Maya",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (athletic woman around 29, dark hair with a short undercut, strong arms:1.3), team jersey, sitting in a sports wheelchair holding a basketball, confident grin, (background: interior of an old harbour sports hall, worn wooden basketball court, leaking roof with buckets on the floor:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 654969063,
+  "width": 1152,
+  "height": 896,
+  "place": "arena",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/rose_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Rose",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (woman around 37, light brown skin, dark hair in a bun:1.3), blue nurse scrubs, stethoscope, kind exhausted face, (background: interior of a small cramped harbour clinic, a row of narrow beds with curtains, old medical equipment:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 453451722,
+  "width": 1152,
+  "height": 896,
+  "place": "clinic",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/rose_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Rose",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (woman around 37, light brown skin, dark hair in a bun:1.3), blue nurse scrubs, stethoscope, kind exhausted face, (background: interior of a small cramped harbour clinic, a row of narrow beds with curtains, old medical equipment:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 34492022,
+  "width": 1152,
+  "height": 896,
+  "place": "clinic",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/kyle_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Kyle Dunn",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (thin young man around 20, gaunt face, faint grey-blue frost ring around his pupils:1.3), grey work jacket, hunched, haunted eyes, (background: a wet harbour street in Lower Harbour, a row of boarded-up smokehouses, a pawn shop window glowing soft blue:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1476684148,
+  "width": 1152,
+  "height": 896,
+  "place": "pier_road",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/kyle_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Kyle Dunn",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (thin young man around 20, gaunt face, faint grey-blue frost ring around his pupils:1.3), grey work jacket, hunched, haunted eyes, (background: a wet harbour street in Lower Harbour, a row of boarded-up smokehouses, a pawn shop window glowing soft blue:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1091385548,
+  "width": 1152,
+  "height": 896,
+  "place": "pier_road",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/victor_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Victor Ashcombe",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (broad-shouldered man in his sixties, silver hair swept back, calm heavy face:1.3), long dark coat with a glowing crimson crest pin, cold confident stare, (background: interior of an enormous round glass room at the top of a skyscraper, the whole city visible below on every side, an old brass telescope on a stand in the centre:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1523018206,
+  "width": 1152,
+  "height": 896,
+  "place": "tower_room",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/victor_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Victor Ashcombe",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (broad-shouldered man in his sixties, silver hair swept back, calm heavy face:1.3), long dark coat with a glowing crimson crest pin, cold confident stare, (background: interior of an enormous round glass room at the top of a skyscraper, the whole city visible below on every side, an old brass telescope on a stand in the centre:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1137588330,
+  "width": 1152,
+  "height": 896,
+  "place": "tower_room",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/marco_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Marco Ruiz",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (handsome man around 38, sunburnt tan, dark wavy hair, charming smile:1.3), expensive navy suit, confident salesman pose, (background: interior of a glass-walled meeting room inside an old brick shipyard office, long table, a whiteboard without writing:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 374432215,
+  "width": 1152,
+  "height": 896,
+  "place": "bayline_meeting",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/marco_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Marco Ruiz",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (handsome man around 38, sunburnt tan, dark wavy hair, charming smile:1.3), expensive navy suit, confident salesman pose, (background: interior of a glass-walled meeting room inside an old brick shipyard office, long table, a whiteboard without writing:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 257437807,
+  "width": 1152,
+  "height": 896,
+  "place": "bayline_meeting",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/julian_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Julian Hale",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (tall man around 50, silver at the temples, warm politician smile:1.3), grey suit, flag pin on the lapel, (background: interior of a wood-panelled council chamber, curved rows of councillor desks with microphones, a raised dais:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1298692035,
+  "width": 1152,
+  "height": 896,
+  "place": "city_hall_chamber",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/julian_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Julian Hale",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (tall man around 50, silver at the temples, warm politician smile:1.3), grey suit, flag pin on the lapel, (background: interior of a wood-panelled council chamber, curved rows of councillor desks with microphones, a raised dais:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1415652987,
+  "width": 1152,
+  "height": 896,
+  "place": "city_hall_chamber",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/rourke_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Cole Rourke",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (heavy-set police detective around 50, crew cut, chewing gum, sceptical squint:1.3), rumpled brown suit, police badge on his belt, (background: a wet harbour street in Lower Harbour, a row of boarded-up smokehouses, a pawn shop window glowing soft blue:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1905878170,
+  "width": 1152,
+  "height": 896,
+  "place": "pier_road",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/rourke_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Cole Rourke",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (heavy-set police detective around 50, crew cut, chewing gum, sceptical squint:1.3), rumpled brown suit, police badge on his belt, (background: a wet harbour street in Lower Harbour, a row of boarded-up smokehouses, a pawn shop window glowing soft blue:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1754281254,
+  "width": 1152,
+  "height": 896,
+  "place": "pier_road",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/mags_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Mags Calloway",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (woman around 55, dyed auburn hair, hard tired face:1.3), long fur coat, rings on her fingers, holding a small glowing grey vial, (background: interior of a narrow harbour pawn shop glowing soft blue, glass counter full of small glowing grey-blue vials, watches and rings in trays:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 291966703,
+  "width": 1152,
+  "height": 896,
+  "place": "saltline_interior",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/mags_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Mags Calloway",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (woman around 55, dyed auburn hair, hard tired face:1.3), long fur coat, rings on her fingers, holding a small glowing grey vial, (background: interior of a narrow harbour pawn shop glowing soft blue, glass counter full of small glowing grey-blue vials, watches and rings in trays:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 141451095,
+  "width": 1152,
+  "height": 896,
+  "place": "saltline_interior",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/linda_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Linda Dunn",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (thin tired woman around 50, grey-faced:1.3), shop apron, worried gentle eyes, hand on her chest, (background: interior of a small grocery back room, shelves of boxes and rice sacks, a tiny table with a teapot and two cups:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1848411968,
+  "width": 1152,
+  "height": 896,
+  "place": "grace_backroom",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/linda_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Linda Dunn",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (thin tired woman around 50, grey-faced:1.3), shop apron, worried gentle eyes, hand on her chest, (background: interior of a small grocery back room, shelves of boxes and rice sacks, a tiny table with a teapot and two cups:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1998968456,
+  "width": 1152,
+  "height": 896,
+  "place": "grace_backroom",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/sean_a.jpg",
+  "chapter": "Story Bible",
+  "note": "Sean",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (big quiet man around 40, short hair, stubble:1.3), orange engine-maintenance overalls, toolbox in hand, steady look, (background: interior of an industrial control room, wall of glowing monitors and dials, a big window onto huge glowing refinery domes and pipes:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1823384633,
+  "width": 1152,
+  "height": 896,
+  "place": "engine_control",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ },
+ {
+  "file": "chars/sean_b.jpg",
+  "chapter": "Story Bible",
+  "note": "Sean",
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), contemporary clothing, (character portrait, a single person, waist-up, three-quarter view facing the viewer, face clearly visible and well lit, centred:1.3), (big quiet man around 40, short hair, stubble:1.3), orange engine-maintenance overalls, toolbox in hand, steady look, (background: interior of an industrial control room, wall of glowing monitors and dials, a big window onto huge glowing refinery domes and pipes:0.75), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)",
+  "negative": "text, letters, words, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, two people, crowd, multiple faces, back view, face hidden, nsfw",
+  "seed": 1973941637,
+  "width": 1152,
+  "height": 896,
+  "place": "engine_control",
+  "denoise": 0.86,
+  "zoom": [
+   0.45,
+   0.65
+  ],
+  "char": true,
+  "shot": "portrait"
+ }
+]

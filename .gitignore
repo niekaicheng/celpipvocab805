@@ -5,3 +5,14 @@ images/passage_*_s*.jpg
 sd/map/
 *.lock
 indexnormal.html
+# v3 work folders and local generation state (not part of the site)
+Claude outputs/
+image2/_plate_sample/
+image2/_story_prev/
+image2/_story_textonly/
+image2/vocab_before_gemini/
+sd/*_done.json
+sd/plate_done.json
+sd/plate_done2.json
+sd/plate_sig_old.json
+sd/gemini_cache.json
