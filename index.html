@@ -27864,6 +27864,15 @@
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved) masteredSet = new Set(JSON.parse(saved));
     } catch (e) { }
+    // "不会" marks, shared with vocab_index.html (词汇总览)
+    const UNKNOWN_KEY = 'v3_celpip_reading_unknown_v1';
+    let unknownSet = new Set();
+    try { unknownSet = new Set(JSON.parse(localStorage.getItem(UNKNOWN_KEY) || '[]')); } catch (e) { }
+    window.addEventListener('storage', e => {
+      if (e.key !== STORAGE_KEY && e.key !== UNKNOWN_KEY) return;
+      try { masteredSet = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]')); unknownSet = new Set(JSON.parse(localStorage.getItem(UNKNOWN_KEY) || '[]')); } catch (err) { }
+      try { updateProgress(); renderPassage(); } catch (err) { }
+    });
 
     let state = {
       activeTab: 'prologue',
@@ -29602,8 +29611,16 @@
 
     function toggleMastered(wordKey) {
       if (masteredSet.has(wordKey)) masteredSet.delete(wordKey);
-      else masteredSet.add(wordKey);
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...masteredSet])); } catch (e) { }
+      else { masteredSet.add(wordKey); unknownSet.delete(wordKey); }
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...masteredSet])); localStorage.setItem(UNKNOWN_KEY, JSON.stringify([...unknownSet])); } catch (e) { }
+      updateProgress();
+      renderPassage();
+    }
+
+    function toggleUnknown(wordKey) {
+      if (unknownSet.has(wordKey)) unknownSet.delete(wordKey);
+      else { unknownSet.add(wordKey); masteredSet.delete(wordKey); }
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...masteredSet])); localStorage.setItem(UNKNOWN_KEY, JSON.stringify([...unknownSet])); } catch (e) { }
       updateProgress();
       renderPassage();
     }
@@ -29782,7 +29799,7 @@
 
       const vocabHTML = p.vocab.map((v, vi) => {
         const key = `${p.id}:${v.word}`;
-        const isMastered = masteredSet.has(key);
+        const isMastered = masteredSet.has(key), isUnknown = !isMastered && unknownSet.has(key);
         const safeW = v.word.replace(/'/g, "\\'");
         const exHTML = (v.ex || []).map((pair, i) => `
               <div class="text-xs leading-relaxed flex gap-1.5">
@@ -29793,7 +29810,7 @@
                 </div>
               </div>`).join('');
         return `
-          <div data-vw="${escAttr(v.word.toLowerCase())}" class="vocab-card group rounded-2xl overflow-hidden flex flex-col shadow-sm hover:shadow-xl transition ring-1 ${isMastered ? 'bg-emerald-50 ring-emerald-300' : 'bg-white ring-stone-200'}">
+          <div data-vw="${escAttr(v.word.toLowerCase())}" class="vocab-card group rounded-2xl overflow-hidden flex flex-col shadow-sm hover:shadow-xl transition ring-1 ${isMastered ? 'bg-emerald-50 ring-emerald-300' : isUnknown ? 'bg-rose-50 ring-rose-300' : 'bg-white ring-stone-200'}">
             ${v.vimg ? `<div class="relative aspect-[9/7] bg-stone-200 overflow-hidden"><img src="${v.vimg}" alt="${escAttr(v.word)}" loading="lazy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.parentNode.style.display='none'" />${isMastered ? '<span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-bold">✓ MASTERED</span>' : ''}</div>` : ''}
             <div class="p-4 space-y-2.5">
               <div class="flex items-center justify-between gap-2">
@@ -29805,6 +29822,7 @@
                 <div class="flex items-center gap-1.5 shrink-0">
                   <button data-speak-id="v-${key}" onclick="speak('${safeW}', 'v-${key}')" class="px-2 py-1 rounded-lg bg-amber-50 text-amber-800 hover:bg-stone-900 hover:text-white text-xs font-semibold transition-all">🔊</button>
                   <button onclick="toggleMastered('${key}')" class="px-2 py-1 rounded-lg text-xs font-semibold transition-all ${isMastered ? 'bg-emerald-100 text-emerald-700' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'}">${isMastered ? '✓' : 'Got it'}</button>
+                  <button onclick="toggleUnknown('${key}')" title="不会（和词汇总览同步）" class="px-2 py-1 rounded-lg text-xs font-semibold transition-all ${isUnknown ? 'bg-rose-500 text-white' : 'bg-slate-100 text-slate-500 hover:bg-rose-100 hover:text-rose-700'}">✗</button>
                 </div>
               </div>
               ${exHTML ? `<div class="space-y-1.5 pt-1 border-t border-slate-100">${exHTML}</div>` : ''}

@@ -48,6 +48,25 @@
   .others.on { display:flex; }
   .others a { color:inherit; text-decoration:none; }
   .others a:hover .en { text-decoration:underline; }
+  .card.st-k { border-color:#86efac; box-shadow:0 0 0 2px #bbf7d0; }
+  .card.st-u { border-color:#fda4af; box-shadow:0 0 0 2px #fecdd3; }
+  .mk { margin-left:auto; display:flex; gap:5px; }
+  .mk button { font:inherit; font-size:12px; font-weight:700; padding:4px 9px; border-radius:999px; border:1px solid #d6d3d1; background:#fff; color:#57534e; cursor:pointer; }
+  .mk .bk.on { background:#16a34a; border-color:#16a34a; color:#fff; }
+  .mk .bu.on { background:#e11d48; border-color:#e11d48; color:#fff; }
+  .mk .bk:hover:not(.on) { background:#f0fdf4; } .mk .bu:hover:not(.on) { background:#fff1f2; }
+  .stat { display:flex; gap:6px; align-items:center; flex-wrap:wrap; margin-top:8px; font-size:12.5px; }
+  .stat .chip { font:inherit; font-size:12.5px; font-weight:700; padding:5px 11px; border-radius:999px; border:1px solid #d6d3d1; background:#fff; cursor:pointer; color:#44403c; }
+  .stat .chip.on { background:#1c1917; color:#fff; border-color:#1c1917; }
+  .stat .c-k b { color:#16a34a; } .stat .c-u b { color:#e11d48; } .stat .chip.on b { color:inherit; }
+  .bar { flex:0 0 160px; height:8px; border-radius:99px; background:#e7e5e4; overflow:hidden; display:flex; }
+  .bar i { display:block; height:100%; } .bar .k { background:#22c55e; } .bar .u { background:#fb7185; }
+  .stat .sp { flex:1; }
+  .stat .tool { font:inherit; font-size:12px; padding:5px 10px; border-radius:10px; border:1px solid #d6d3d1; background:#fff; color:#44403c; cursor:pointer; }
+  .stat .tool.on { background:#fffbeb; border-color:#d97706; }
+  body.cover .mean, body.cover .story .zh { filter:blur(6px); cursor:pointer; transition:filter .15s; user-select:none; }
+  body.cover .card.reveal .mean, body.cover .card.reveal .story .zh { filter:none; }
+  .hint { font-size:11.5px; color:var(--mut); }
   .empty { grid-column:1/-1; text-align:center; color:var(--mut); padding:60px 0; }
   #moreBtn { grid-column:1/-1; justify-self:center; font:inherit; padding:10px 18px; border-radius:999px; border:1px solid #d6d3d1; background:#fff; cursor:pointer; }
 </style>
@@ -60,6 +79,7 @@
     <a class="back" href="index.html" target="v3story">← 回到故事</a>
   </div>
   <div class="filters" id="filters"></div>
+  <div class="stat" id="stat"></div>
 </header>
 <main id="list"></main>
 
@@ -75,6 +95,20 @@ const NAMES = {
 const W = DATA.words, CH = DATA.chapters;
 const F = { topic: '', use: '', lvl: '', pos: '', src: '', ch: '', sort: 'book' };
 let SHOW = 60;
+F.st = F.st || '';
+const MK = 'v3_celpip_reading_mastered_v1', UK = 'v3_celpip_reading_unknown_v1';   // MK is shared with the story page's "Got it"
+let MS = new Set(), US = new Set(), COVER = false;
+function loadMarks() {
+  try { MS = new Set(JSON.parse(localStorage.getItem(MK) || '[]')); } catch (e) { MS = new Set(); }
+  try { US = new Set(JSON.parse(localStorage.getItem(UK) || '[]')); } catch (e) { US = new Set(); }
+  MS.forEach(k => US.delete(k));
+}
+function saveMarks() { try { localStorage.setItem(MK, JSON.stringify([...MS])); localStorage.setItem(UK, JSON.stringify([...US])); } catch (e) {} }
+loadMarks();
+try { COVER = localStorage.getItem('v3_vidx_cover') === '1'; } catch (e) {}
+function wkey(w) { return CH[w.c].id + ':' + w.w; }
+function st(w) { const k = wkey(w); return MS.has(k) ? 'k' : US.has(k) ? 'u' : ''; }
+const ST_NAME = { k: '会', u: '不会', '': '未标记' };
 try { Object.assign(F, JSON.parse(localStorage.getItem('v3_vidx_f') || '{}')); } catch (e) {}
 
 function esc(t) { return String(t).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m])); }
@@ -95,7 +129,7 @@ function renderFilters() {
     `<select data-k="sort"><option value="book"${F.sort === 'book' ? ' selected' : ''}>按故事顺序</option><option value="az"${F.sort === 'az' ? ' selected' : ''}>按字母</option><option value="lvl"${F.sort === 'lvl' ? ' selected' : ''}>按难度</option></select>` +
     `<button id="reset">清除筛选</button><button id="csv">⬇ 导出当前结果</button><span id="count"></span>`;
   document.querySelectorAll('#filters select').forEach(s => s.onchange = () => { F[s.dataset.k] = s.value; SHOW = 60; save(); renderFilters(); render(); });
-  document.getElementById('reset').onclick = () => { Object.assign(F, { topic: '', use: '', lvl: '', pos: '', src: '', ch: '' }); document.getElementById('q').value = ''; SHOW = 60; save(); renderFilters(); render(); };
+  document.getElementById('reset').onclick = () => { Object.assign(F, { topic: '', use: '', lvl: '', pos: '', src: '', ch: '', st: '' }); document.getElementById('q').value = ''; SHOW = 60; save(); renderFilters(); render(); };
   document.getElementById('csv').onclick = exportCsv;
 }
 function save() { try { localStorage.setItem('v3_vidx_f', JSON.stringify(F)); } catch (e) {} }
@@ -110,6 +144,7 @@ function filtered() {
     if (F.pos && t.pos !== F.pos) return false;
     if (F.src && w.src !== F.src) return false;
     if (F.ch !== '' && String(w.c) !== F.ch) return false;
+    if (F.st) { const s = st(w); if (F.st === 'nu' ? s === 'k' : F.st === 'n' ? s !== '' : s !== F.st) return false; }
     if (q && !(w.w.toLowerCase().includes(q) || w.m.toLowerCase().includes(q) || w.o.some(o => o[1].toLowerCase().includes(q) || o[2].includes(q)))) return false;
     return true;
   });
@@ -122,10 +157,11 @@ function filtered() {
 function card(w) {
   const t = tg(w), o = w.o[0], c = CH[w.c];
   const others = w.o.slice(1).map(x => `<a href="${link(w, x)}" target="v3story"><div class="story"><div class="ch">第 ${x[0] + 1} 句</div><div class="en">${markEn(x[1], x[3])}</div><div class="zh">${markZh(x[2], x[4])}</div></div></a>`).join('');
-  return `<article class="card">
+  const s = st(w), k = esc(wkey(w));
+  return `<article class="card${s ? ' st-' + s : ''}" data-k="${k}">
     <div class="pic">${w.img ? `<img src="${esc(w.img)}" loading="lazy" alt="" onerror="this.remove()">` : ''}<span class="src">${NAMES.src[w.src]}</span></div>
     <div class="body">
-      <div class="wrow"><span class="word">${esc(w.w)}</span><button class="say" title="朗读" onclick="say('${esc(w.w).replace(/'/g, "\\'")}')">🔊</button></div>
+      <div class="wrow"><span class="word">${esc(w.w)}</span><button class="say" title="朗读" onclick="say('${esc(w.w).replace(/'/g, "\\'")}')">🔊</button><span class="mk"><button class="bk${s === 'k' ? ' on' : ''}" title="会（快捷键 1）" onclick="mark(this, 'k')">✓ 会</button><button class="bu${s === 'u' ? ' on' : ''}" title="不会（快捷键 2）" onclick="mark(this, 'u')">✗ 不会</button></span></div>
       <div class="mean">${esc(w.m)}</div>
       ${t.pos ? `<div class="tags"><span class="tag">${NAMES.pos[t.pos]}</span><span class="tag t-topic">${NAMES.topic[t.topic]}</span><span class="tag u-${t.use}">${NAMES.use[t.use]}</span><span class="tag l-${t.lvl}">${'●'.repeat(+t.lvl)}${'○'.repeat(3 - t.lvl)} ${NAMES.lvl[t.lvl]}</span></div>` : ''}
       ${o ? `<div class="story"><div class="ch">${esc(c.t)} · 第 ${o[0] + 1} 句</div><div class="en">${markEn(o[1], o[3])}</div><div class="zh">${markZh(o[2], o[4])}</div></div>` : ''}
@@ -135,25 +171,83 @@ function card(w) {
 }
 function render() {
   const r = filtered();
+  renderStat();
   document.getElementById('count').textContent = `${r.length} / ${W.length} 个词`;
   const list = document.getElementById('list');
   list.innerHTML = r.length ? r.slice(0, SHOW).map(card).join('') + (r.length > SHOW ? `<button id="moreBtn">再显示 ${Math.min(60, r.length - SHOW)} 个（共 ${r.length}）</button>` : '') : '<div class="empty">没有符合条件的词。</div>';
   const mb = document.getElementById('moreBtn');
   if (mb) mb.onclick = () => { SHOW += 60; render(); };
 }
+function renderStat() {
+  const base = W.filter(w => !F.ch || String(w.c) === F.ch);
+  let k = 0, u = 0; base.forEach(w => { const s = st(w); if (s === 'k') k++; else if (s === 'u') u++; });
+  const n = base.length - k - u, pc = x => (100 * x / (base.length || 1)).toFixed(1);
+  const chip = (v, cls, label, num) => `<button class="chip ${cls}${F.st === v ? ' on' : ''}" data-st="${v}">${label} <b>${num}</b></button>`;
+  document.getElementById('stat').innerHTML =
+    `<span class="hint">${F.ch ? '本章' : '全部'}掌握：</span><span class="bar" title="会 ${pc(k)}% · 不会 ${pc(u)}%"><i class="k" style="width:${pc(k)}%"></i><i class="u" style="width:${pc(u)}%"></i></span>` +
+    chip('', '', '全部', base.length) + chip('k', 'c-k', '✓ 会', k) + chip('u', 'c-u', '✗ 不会', u) + chip('n', '', '未标记', n) + chip('nu', '', '还没掌握', u + n) +
+    `<span class="sp"></span><button class="tool${COVER ? ' on' : ''}" id="cover" title="遮住中文释义和翻译，点一下卡片上的释义再看（快捷键 H）">🙈 遮住释义</button>` +
+    `<button class="tool" id="bk" title="把会/不会记录下载成文件，换电脑或换浏览器时恢复">💾 备份记录</button><button class="tool" id="rs">📂 恢复记录</button>` +
+    `<span class="hint">鼠标放在卡片上按 1 = 会，2 = 不会</span>`;
+  document.querySelectorAll('#stat .chip').forEach(b => b.onclick = () => { F.st = b.dataset.st; SHOW = 60; save(); render(); });
+  document.getElementById('cover').onclick = toggleCover;
+  document.getElementById('bk').onclick = backup;
+  document.getElementById('rs').onclick = restore;
+}
+function mark(btn, v) {
+  const card = btn.closest('.card'), k = card.dataset.k;
+  const cur = MS.has(k) ? 'k' : US.has(k) ? 'u' : '';
+  MS.delete(k); US.delete(k);
+  const nv = cur === v ? '' : v;
+  if (nv === 'k') MS.add(k); else if (nv === 'u') US.add(k);
+  saveMarks();
+  card.classList.remove('st-k', 'st-u'); if (nv) card.classList.add('st-' + nv);
+  card.querySelector('.bk').classList.toggle('on', nv === 'k'); card.querySelector('.bu').classList.toggle('on', nv === 'u');
+  renderStat();   // the card stays until the next filter change, so a mis-click can be undone
+}
+function toggleCover() { COVER = !COVER; document.body.classList.toggle('cover', COVER); try { localStorage.setItem('v3_vidx_cover', COVER ? '1' : '0'); } catch (e) {} renderStat(); }
+function backup() {
+  const d = { app: 'maple-harbour-v3', saved: new Date().toISOString(), mastered: [...MS], unknown: [...US] };
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1)], { type: 'application/json' }));
+  a.download = `Maple_Harbour_v3_掌握记录_${d.saved.slice(0, 10)}.json`; a.click();
+}
+function restore() {
+  const inp = document.createElement('input'); inp.type = 'file'; inp.accept = '.json,application/json';
+  inp.onchange = () => { const f = inp.files[0]; if (!f) return; f.text().then(t => {
+    try {
+      const d = JSON.parse(t); if (!Array.isArray(d.mastered) || !Array.isArray(d.unknown)) throw 0;
+      d.unknown.forEach(k => { if (!MS.has(k)) US.add(k); }); d.mastered.forEach(k => { US.delete(k); MS.add(k); });
+      saveMarks(); render(); alert(`已恢复：会 ${d.mastered.length} 个，不会 ${d.unknown.length} 个（和现有记录合并）`);
+    } catch (e) { alert('这个文件不是掌握记录备份'); }
+  }); };
+  inp.click();
+}
 function say(t) {
   try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-CA'; u.rate = 0.9; speechSynthesis.speak(u); } catch (e) {}
 }
 function exportCsv() {
   const q = x => `"${String(x).replace(/"/g, '""')}"`;
-  const rows = filtered().map(w => { const t = tg(w), o = w.o[0] || []; return [w.w, NAMES.pos[t.pos] || '', w.m, NAMES.topic[t.topic] || '', NAMES.use[t.use] || '', NAMES.lvl[t.lvl] || '', NAMES.src[w.src], CH[w.c].t, o[1] || '', o[2] || '']; });
-  const csv = '\ufeff' + [['单词', '词性', '释义', '主题', '考试用途', '难度', '来源', '章节', '故事例句', '中文'].map(q).join(',')].concat(rows.map(r => r.map(q).join(','))).join('\r\n');
+  const rows = filtered().map(w => { const t = tg(w), o = w.o[0] || []; return [w.w, ST_NAME[st(w)], NAMES.pos[t.pos] || '', w.m, NAMES.topic[t.topic] || '', NAMES.use[t.use] || '', NAMES.lvl[t.lvl] || '', NAMES.src[w.src], CH[w.c].t, o[1] || '', o[2] || '']; });
+  const csv = '\ufeff' + [['单词', '掌握', '词性', '释义', '主题', '考试用途', '难度', '来源', '章节', '故事例句', '中文'].map(q).join(',')].concat(rows.map(r => r.map(q).join(','))).join('\r\n');
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' })); a.download = 'Maple_Harbour_v3_词汇筛选.csv'; a.click();
 }
 let qt;
 document.getElementById('q').addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { SHOW = 60; render(); }, 150); });
 document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement.tagName !== 'INPUT') { e.preventDefault(); document.getElementById('q').focus(); } });
 window.addEventListener('scroll', () => { const mb = document.getElementById('moreBtn'); if (mb && mb.getBoundingClientRect().top < innerHeight + 300) { SHOW += 60; render(); } }, { passive: true });
+let hoverCard = null;
+document.getElementById('list').addEventListener('mouseover', e => { hoverCard = e.target.closest('.card'); });
+document.getElementById('list').addEventListener('mouseleave', () => { hoverCard = null; });
+document.getElementById('list').addEventListener('click', e => {
+  if (COVER && e.target.closest('.mean, .story .zh')) { e.preventDefault(); e.target.closest('.card').classList.toggle('reveal'); }
+});
+document.addEventListener('keydown', e => {
+  if (document.activeElement.tagName === 'INPUT' || e.ctrlKey || e.metaKey || e.altKey) return;
+  if ((e.key === '1' || e.key === '2') && hoverCard && document.contains(hoverCard)) { mark(hoverCard.querySelector(e.key === '1' ? '.bk' : '.bu'), e.key === '1' ? 'k' : 'u'); }
+  else if (e.code === 'KeyH') toggleCover();
+});
+window.addEventListener('storage', e => { if (e.key === MK || e.key === UK) { loadMarks(); render(); } });   // marked in the story page in another tab
+document.body.classList.toggle('cover', COVER);
 renderFilters(); render();
 </script>
 </body>
