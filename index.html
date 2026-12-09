@@ -225,7 +225,7 @@
             class="px-3 py-1.5 rounded-full text-xs font-semibold ring-1 ring-stone-300 bg-white/70 text-stone-700 hover:bg-white">
             Hide meanings
           </button>
-          <button id="open-vidx-btn" onclick="openVocabIndex()" title="词汇总览 · 快捷键 W" class="px-3 py-1.5 rounded-full text-xs font-semibold ring-1 ring-stone-300 bg-white/70 text-stone-700 hover:bg-white">📚 词汇总览</button>
+          <button id="open-vidx-btn" onclick="openVocabIndex()" title="Word Index · key W" class="px-3 py-1.5 rounded-full text-xs font-semibold ring-1 ring-stone-300 bg-white/70 text-stone-700 hover:bg-white">📚 Word Index</button>
           <button onclick="toggleShortcutHelp()" title="快捷键一览 · ?" class="px-2.5 py-1.5 rounded-full text-xs font-semibold ring-1 ring-stone-300 bg-white/70 text-stone-700 hover:bg-white">⌨ ?</button>
           <button onclick="toggleHeader()" title="收起头部 · 快捷键 H" class="whitespace-nowrap px-2.5 py-1.5 rounded-full text-xs font-semibold ring-1 ring-stone-300 bg-white/70 text-stone-700 hover:bg-white">▴ 收起 <kbd class="ml-1 px-1 rounded bg-black/10 text-[10px] font-mono">H</kbd></button>
         </div>
@@ -29822,7 +29822,7 @@
                 <div class="flex items-center gap-1.5 shrink-0">
                   <button data-speak-id="v-${key}" onclick="speak('${safeW}', 'v-${key}')" class="px-2 py-1 rounded-lg bg-amber-50 text-amber-800 hover:bg-stone-900 hover:text-white text-xs font-semibold transition-all">🔊</button>
                   <button onclick="toggleMastered('${key}')" class="px-2 py-1 rounded-lg text-xs font-semibold transition-all ${isMastered ? 'bg-emerald-100 text-emerald-700' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'}">${isMastered ? '✓' : 'Got it'}</button>
-                  <button onclick="toggleUnknown('${key}')" title="不会（和词汇总览同步）" class="px-2 py-1 rounded-lg text-xs font-semibold transition-all ${isUnknown ? 'bg-rose-500 text-white' : 'bg-slate-100 text-slate-500 hover:bg-rose-100 hover:text-rose-700'}">✗</button>
+                  <button onclick="toggleUnknown('${key}')" title="Not yet (synced with the Word Index)" class="px-2 py-1 rounded-lg text-xs font-semibold transition-all ${isUnknown ? 'bg-rose-500 text-white' : 'bg-slate-100 text-slate-500 hover:bg-rose-100 hover:text-rose-700'}">✗</button>
                 </div>
               </div>
               ${exHTML ? `<div class="space-y-1.5 pt-1 border-t border-slate-100">${exHTML}</div>` : ''}
@@ -30188,7 +30188,7 @@
       ['Space', '全文朗读：播放 / 暂停 / 继续'], ['R', '重复当前句：开 / 关'], ['← / →', '上一句 / 下一句'],
       ['[ / ]', '上一章 / 下一章'], ['P', 'Picture view 看图模式'], ['T', '显示 / 隐藏翻译'], ['N', '隐藏 / 显示释义'],
       ['A', '切换口音 US → CA → UK'], ['S', '切换语速 0.75 → 1.0 → 1.2'], ['M', '地图'], ['B', 'Story Bible 故事设定'],
-      ['J', 'Journey 旅程'], ['V', 'Tide review 复习'], ['C', 'Clues 线索'], ['W', '词汇总览（按筛选找词和故事）'], ['H', '收起 / 展开头部'], ['?', '快捷键一览'], ['Esc', '关闭弹窗']
+      ['J', 'Journey 旅程'], ['V', 'Tide review 复习'], ['C', 'Clues 线索'], ['W', 'Word Index 词汇总览'], ['H', '收起 / 展开头部'], ['?', '快捷键一览'], ['Esc', '关闭弹窗']
     ];
     function toggleShortcutHelp(force) {
       let el = document.getElementById('kbd-help');
