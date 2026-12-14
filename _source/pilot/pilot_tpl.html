@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maple Harbour · Three Timelines (pilot)</title>
+<style>
+:root{--ink:#1c1917;--mut:#78716c;--line:#e7e5e4;--bg:#f5f1ea}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+header{max-width:1400px;margin:0 auto;padding:20px 24px 4px}
+h1{font-family:Georgia,serif;font-weight:500;font-size:32px;margin:0}h1 small{display:block;font:700 11px Inter,system-ui;letter-spacing:.14em;text-transform:uppercase;color:#b45309;margin-bottom:4px}
+.lead{color:#57534e;font-size:14px;line-height:1.6;max-width:1000px;margin:8px 0 0}
+.bar{max-width:1400px;margin:0 auto;padding:12px 24px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;position:sticky;top:0;background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
+.bar button{font:inherit;font-size:13px;font-weight:600;padding:7px 13px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.bar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.legend{font-size:12px;color:var(--mut);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.legend span{padding:1px 7px;border-radius:6px}
+.cols{max-width:1400px;margin:0 auto;padding:16px 24px 60px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:1000px){.cols{grid-template-columns:1fr}}
+.col{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 18px 22px}
+.col h2{margin:0;font-family:Georgia,serif;font-weight:500;font-size:24px}.col h2 small{font:600 12px Inter,system-ui;color:var(--mut);margin-left:6px}
+.lvl{display:inline-block;margin-top:6px;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:99px}
+.clear .lvl{background:#e0f2fe;color:#0369a1}.tide .lvl{background:#fef3c7;color:#92400e}.light .lvl{background:#ede9fe;color:#5b21b6}
+.note{font-size:12.5px;color:#57534e;line-height:1.55;margin:10px 0 12px;padding:10px 12px;background:#fafaf9;border-radius:10px}
+.stats{font-size:12px;color:var(--mut);margin-bottom:12px;line-height:1.7}.stats b{color:var(--ink)}
+.epi{font-style:italic;color:#57534e;font-size:14px;line-height:1.6;border-left:3px solid #d6d3d1;padding-left:10px;margin:8px 0 14px}
+.s{font-size:15.5px;line-height:1.75;margin:0 0 8px;cursor:pointer;border-radius:6px}.s:hover{background:#fafaf9}
+.zh{font-size:13px;color:#78716c;line-height:1.6;margin:-4px 0 10px}body.nozh .zh{display:none}
+.t{font-weight:700;border-bottom:2px solid;cursor:pointer}
+.clear .t{color:#0369a1;border-color:#7dd3fc}.tide .t{color:#b45309;border-color:#fcd34d}.light .t{color:#6d28d9;border-color:#c4b5fd}
+.w{border-bottom:1px dashed #a8a29e}
+body.lens .l2{background:#e0f2fe}body.lens .l3{background:#fde68a}body.lens .l4{background:#fdba74}body.lens .l5{background:#fca5a5}
+body.lens .t{background:none}
+.echo{margin-top:6px;background:#f5f3ff;border-radius:8px;padding:2px 6px}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#1c1917;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;display:none;z-index:9}
+.design{max-width:1400px;margin:0 auto;padding:0 24px 50px}.design .box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;font-size:14px;line-height:1.7;color:#44403c}
+.design h3{margin:0 0 8px;font-family:Georgia,serif;font-weight:500;font-size:20px}
+</style></head><body>
+<header><h1><small>Maple Harbour · pilot</small>One evening, three timelines</h1>
+<p class="lead">The same arrival at Eleanor's house, told in three parallel timelines. Each timeline only uses words up to its level, so a higher timeline also repeats the words of the lower ones. The last lines of each chapter are a glimpse of another timeline: the thread the standing readings will follow later.</p></header>
+<div class="bar"><button id="zhBtn" class="on">中文 translation</button><button id="lensBtn">Level lens</button>
+<span class="legend" id="legend"><span>A1–A2</span><span style="background:#e0f2fe">B1</span><span style="background:#fde68a">B2</span><span style="background:#fdba74">C1</span><span style="background:#fca5a5">C2+</span> · <u style="text-decoration:none;border-bottom:2px solid #7dd3fc;font-weight:700">bold</u> = words to learn · <span style="border-bottom:1px dashed #a8a29e;padding:0">dashed</span> = the world's own words (fog, tide, dice, attic) · click a sentence or word to hear it</span></div>
+<div class="cols" id="cols"></div>
+<div class="design"><div class="box"><h3>How the timelines connect</h3>
+<b>Where they split.</b> The dream at the river: the boy turns back (Clear Harbour), stops on the stones halfway (Tide Harbour) or jumps (Tidelight). The same people live in all three, with different lives.<br>
+<b>How they meet.</b> In every timeline Cho holds standing readings; when Maya speaks for the creatures she sees another timeline. The six pieces are spread across the timelines, so the picture is only complete when you have read more than one.<br>
+<b>Echoes.</b> The same moment comes back at three levels: the lights on the hill are “tall towers full of light” (B1), “half-built towers … finished and full of light” (B2), and “towers glowing” (Tidelight). Reading across them shows how a simple word grows into a richer one, which is useful for writing.<br>
+<b>Downward compatible.</b> Each chapter is checked word by word: Clear Harbour has 0 words above B1, Tide Harbour 0 above B2 (besides the four world words, explained on first use).</div></div>
+<div class="toast" id="toast"></div>
+<script>
+const W = __W__, S = __S__, M = __M__;
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-CA';u.rate=.92;speechSynthesis.speak(u)}catch(e){}}
+function toast(t){const el=document.getElementById('toast');el.textContent=t;el.style.display='block';clearTimeout(window._tt);window._tt=setTimeout(()=>el.style.display='none',2600)}
+function row(r,last){const html=r.en.map(([t,c])=>c==='t'?`<span class="t" data-w="${esc(t.trim())}">${esc(t.trimEnd())}</span>${t.endsWith(' ')?' ':''}`:c?`<span class="${c}">${esc(t.trimEnd())}</span>${t.endsWith(' ')?' ':''}`:esc(t)).join('');
+  const plain=r.en.map(x=>x[0]).join('');return `<p class="s${last?' echo':''}" data-say="${esc(plain)}">${html}</p><p class="zh">${esc(r.zh)}</p>`}
+document.getElementById('cols').innerHTML=W.map(w=>{const st=S[w.key];
+  const stats=st?`<b>${st.words}</b> words · <b>${st.hit.length}</b> words to learn · above ${w.key==='clear'?'B1':'B2'}: <b>${Object.keys(st.bad).length}</b><br>${Object.entries(st.levels).filter(([k,v])=>v).map(([k,v])=>`${k} ${v}`).join(' · ')}`:`<b>${w.targets.length}</b> word-book words in this chapter`;
+  return `<section class="col ${w.key}"><h2>${w.name}<small>${w.zh}</small></h2><span class="lvl">${w.level}</span><div class="note">${w.note}</div><div class="stats">${stats}</div>
+  <div class="epi">${esc(w.epi.en)}<div class="zh" style="margin:4px 0 0">${esc(w.epi.zh)}</div></div>${w.rows.map((r,i)=>row(r,i>=w.rows.length-(w.key==='light'?1:2))).join('')}</section>`}).join('');
+document.getElementById('cols').addEventListener('click',e=>{const t=e.target.closest('.t');if(t){e.stopPropagation();const w=t.dataset.w;say(w);const m=M[w.toLowerCase()];toast(m?`${w} · ${m}`:w);return}
+  const s=e.target.closest('.s');if(s)say(s.dataset.say)});
+document.getElementById('zhBtn').onclick=e=>{document.body.classList.toggle('nozh');e.target.classList.toggle('on')};
+document.getElementById('lensBtn').onclick=e=>{document.body.classList.toggle('lens');e.target.classList.toggle('on')};
+</script></body></html>

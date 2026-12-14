@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clear Harbour · A1–B1 line</title>
+<style>
+:root{--ink:#1c1917;--mut:#78716c;--line:#e7e5e4;--bg:#f5f1ea;--tide:#0369a1;--tideL:#e0f2fe;--ok:#15803d;--no:#b91c1c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+a{color:inherit}
+header{max-width:860px;margin:0 auto;padding:22px 20px 6px}
+.kick{font:700 11px Inter,system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--tide)}
+h1{font-family:Georgia,serif;font-weight:500;font-size:34px;margin:4px 0 2px}
+.sub{color:#57534e;font-size:14px;line-height:1.55}
+.links{font-size:13px;margin-top:8px;display:flex;gap:14px;flex-wrap:wrap}.links a{color:#57534e}
+.total{margin-top:12px;display:flex;align-items:center;gap:10px;font-size:13px;color:#57534e}
+.bar{flex:1;max-width:340px;height:8px;background:#e7e5e4;border-radius:99px;overflow:hidden;display:flex}
+.bar i{display:block;height:100%}.bar .k{background:var(--ok)}.bar .u{background:#f87171}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs{max-width:860px;margin:0 auto;padding:10px 20px;display:flex;gap:6px;overflow-x:auto}
+.tab{flex:0 0 auto;font:inherit;font-size:13px;font-weight:600;padding:6px 10px 8px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;min-width:44px;text-align:center}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tab .mb{height:3px;border-radius:2px;background:#e7e5e4;margin-top:4px;overflow:hidden}.tab .mb i{display:block;height:100%;background:var(--ok)}
+.tools{max-width:860px;margin:0 auto;padding:0 20px 10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--mut)}
+.tools button{font:inherit;font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:9px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.tools button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+main{max-width:860px;margin:0 auto;padding:18px 20px 90px}
+.chead .m{font:700 11px Inter,system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.chead h2{font-family:Georgia,serif;font-weight:500;font-size:28px;margin:4px 0 0}.chead .zh2{color:var(--mut);font-size:15px;margin-top:2px}
+.chead .meta{font-size:12.5px;color:var(--mut);margin-top:6px}
+.words{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:16px 0 20px}
+.words h3{margin:0 0 6px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.chips:last-child{margin-bottom:0}
+.chip{font-size:13px;padding:3px 9px;border-radius:99px;border:1px solid var(--line);background:#fafaf9;cursor:pointer}
+.chip.new{border-color:#7dd3fc;background:var(--tideL)}
+.chip.k{border-color:#86efac;background:#dcfce7;color:#166534}.chip.u{border-color:#fca5a5;background:#fee2e2;color:#991b1b}
+.para{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px 6px;margin-bottom:14px}
+.s{font-size:17px;line-height:1.8;margin:0 0 4px;cursor:pointer;border-radius:6px;padding:0 4px}.s:hover{background:#fafaf9}.s.say{background:#fef9c3}
+.zh{font-size:13.5px;color:#78716c;line-height:1.6;margin:0 4px 12px}body.nozh .zh{display:none}
+.t{font-weight:700;cursor:pointer;border-bottom:2px solid}
+.tn{color:var(--tide);border-color:#7dd3fc}.tr{color:#075985;border-bottom-style:dotted;border-color:#0ea5e9}
+.t.k{color:var(--ok);border-color:#86efac}.t.u{color:var(--no);border-color:#fca5a5;background:#fff1f2}
+body.hidek .t.k{color:inherit;font-weight:inherit;border-color:transparent}
+.w{border-bottom:1px dashed #a8a29e;cursor:pointer}
+body.lens .l2{background:#e0f2fe}body.lens .l3{background:#fde68a}body.lens .l4{background:#fdba74}body.lens .l5{background:#fca5a5}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:20px}
+.pager button{font:inherit;font-size:14px;font-weight:600;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.pager button:disabled{opacity:.35;cursor:default}
+.toast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:#1c1917;color:#fff;border-radius:16px;padding:12px 14px;display:none;z-index:9;min-width:300px;max-width:92vw;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast .w1{font-family:Georgia,serif;font-size:21px}.toast .mn{font-size:14px;color:#d6d3d1;margin:3px 0 10px}
+.toast .row{display:flex;gap:8px}.toast button{font:inherit;font-size:13px;font-weight:600;border:0;border-radius:9px;padding:7px 11px;cursor:pointer}
+.bk{background:#16a34a;color:#fff}.bu{background:#dc2626;color:#fff}.bs{background:#44403c;color:#fff}.bx{background:transparent;color:#a8a29e;margin-left:auto}
+.toast .on{outline:2px solid #fff}
+.legend{font-size:12px;color:var(--mut)}
+</style></head><body>
+<header>
+<div class="kick">Maple Harbour · parallel timeline</div>
+<h1>Clear Harbour</h1>
+<div class="sub">The boy turned back. In 1998 Martin said no, so there are no engines, no towers and no fog: only a clear sky, a glowing bay and the old marsh. Words up to B1; the bold words are high-frequency words from your word book.</div>
+<div class="links"><a href="index.html">← Tidelight (the main story)</a><a href="tide.html">Tide Harbour (B2)</a><a href="timelines_pilot.html">Three timelines (pilot)</a></div>
+<div class="total"><span id="totTxt"></span><span class="bar" id="totBar"></span></div>
+</header>
+<nav><div class="tabs" id="tabs"></div>
+<div class="tools"><button id="zhB" class="on">中文</button><button id="lensB">Level lens</button><button id="hideB">Hide known</button>
+<span class="legend"><b style="color:var(--tide)">bold</b> new · <b style="color:#075985;border-bottom:2px dotted #0ea5e9">dotted</b> review · click a sentence to hear it · ← → chapters · 1 Known · 2 Not yet</span></div></nav>
+<main id="main"></main>
+<div class="toast" id="toast"><div class="w1" id="tw"></div><div class="mn" id="tm"></div>
+<div class="row"><button class="bs" id="tSay">▶ Say</button><button class="bk" id="tK">Known · 1</button><button class="bu" id="tU">Not yet · 2</button><button class="bx" id="tX">✕</button></div></div>
+<script>
+const D = __DATA__;
+const KEY = 'clear_marks_v1', CKEY = 'clear_chapter_v1';
+let marks = {}; try { marks = JSON.parse(localStorage.getItem(KEY) || '{}') } catch (e) {}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(marks)) } catch (e) {} }
+let cur = 1; try { const c = +localStorage.getItem(CKEY); if (c >= 0 && c < D.ch.length) cur = c } catch (e) {}
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function say(t, el) { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-CA'; u.rate = .92;
+  if (el) { el.classList.add('say'); u.onend = u.onerror = () => el.classList.remove('say') } speechSynthesis.speak(u) } catch (e) {} }
+const st = w => marks[w] || '';
+function chProg(c) { const ws = c.new; const k = ws.filter(w => st(w) === 'k').length; return { k, n: ws.length } }
+function tabs() {
+  document.getElementById('tabs').innerHTML = D.ch.map(c => { const p = chProg(c);
+    return `<button class="tab${c.n === cur ? ' on' : ''}" data-n="${c.n}" title="${esc(c.title)}">${c.n ? c.n : 'Prologue'}${p.n ? `<div class="mb"><i style="width:${100 * p.k / p.n}%"></i></div>` : ''}</button>` }).join('');
+  const k = D.all.filter(w => st(w) === 'k').length, u = D.all.filter(w => st(w) === 'u').length, n = D.all.length;
+  document.getElementById('totTxt').textContent = `${k} known · ${u} not yet · ${n - k - u} unmarked · of ${n} words`;
+  document.getElementById('totBar').innerHTML = `<i class="k" style="width:${100 * k / n}%"></i><i class="u" style="width:${100 * u / n}%"></i>`;
+}
+function tok(s) { if (s.length === 1) return esc(s[0]); const [txt, c, w] = s, tr = txt.trimEnd(), sp = txt.slice(tr.length);
+  if (c === 'tn' || c === 'tr') return `<span class="t ${c} ${st(w)}" data-w="${w}">${esc(tr)}</span>${sp}`;
+  if (c === 'w') return `<span class="w" data-w="${w}">${esc(tr)}</span>${sp}`;
+  return `<span class="${c}">${esc(tr)}</span>${sp}` }
+function chips(ws, cls) { return ws.map(w => `<span class="chip ${cls} ${st(w)}" data-w="${w}">${w}</span>`).join('') }
+function render() {
+  const c = D.ch[cur]; tabs();
+  document.getElementById('main').innerHTML = `<div class="chead"><div class="m">${c.month || 'Dream'}</div><h2>${esc(c.title)}</h2><div class="zh2">${esc(c.zh)}</div><div class="meta">${c.words} words${c.new.length ? ` · ${c.new.length} new · ${c.rev.length} review` : ''}</div></div>
+  ${c.new.length || c.rev.length ? `<div class="words">${c.new.length ? `<h3>New in this chapter</h3><div class="chips">${chips(c.new, 'new')}</div>` : ''}${c.rev.length ? `<h3>Review</h3><div class="chips">${chips(c.rev, '')}</div>` : ''}</div>` : '<div style="height:16px"></div>'}
+  ${c.paras.map(p => `<div class="para">${p.map(s => `<p class="s" data-say="${esc(s.say)}">${s.en.map(tok).join('')}</p><p class="zh">${esc(s.zh)}</p>`).join('')}</div>`).join('')}
+  <div class="pager"><button id="prev" ${cur === 0 ? 'disabled' : ''}>← ${cur > 0 ? esc(D.ch[cur - 1].title.split('·')[0].trim()) : ''}</button><button id="next" ${cur === D.ch.length - 1 ? 'disabled' : ''}>${cur < D.ch.length - 1 ? esc(D.ch[cur + 1].title.split('·')[0].trim()) : ''} →</button></div>`;
+  document.getElementById('prev').onclick = () => go(cur - 1); document.getElementById('next').onclick = () => go(cur + 1);
+}
+function go(n) { if (n < 0 || n >= D.ch.length) return; cur = n; try { localStorage.setItem(CKEY, n) } catch (e) {} hide(); render(); window.scrollTo(0, 0) }
+let tw = null;
+function show(w) { tw = w; document.getElementById('tw').textContent = w; document.getElementById('tm').textContent = D.m[w] || '';
+  const world = !D.all.includes(w); document.getElementById('tK').style.display = document.getElementById('tU').style.display = world ? 'none' : '';
+  paintT(); document.getElementById('toast').style.display = 'block'; say(w) }
+function paintT() { document.getElementById('tK').classList.toggle('on', st(tw) === 'k'); document.getElementById('tU').classList.toggle('on', st(tw) === 'u') }
+function hide() { tw = null; document.getElementById('toast').style.display = 'none' }
+function mark(v) { if (!tw || !D.all.includes(tw)) return; if (marks[tw] === v) delete marks[tw]; else marks[tw] = v; save(); paintT();
+  document.querySelectorAll(`[data-w="${tw}"]`).forEach(el => { el.classList.remove('k', 'u'); if (marks[tw]) el.classList.add(marks[tw]) }); tabs() }
+document.getElementById('tabs').addEventListener('click', e => { const b = e.target.closest('.tab'); if (b) go(+b.dataset.n) });
+document.getElementById('main').addEventListener('click', e => { const t = e.target.closest('[data-w]'); if (t) { e.stopPropagation(); show(t.dataset.w); return }
+  const s = e.target.closest('.s'); if (s) say(s.dataset.say, s) });
+document.getElementById('tK').onclick = () => mark('k'); document.getElementById('tU').onclick = () => mark('u');
+document.getElementById('tSay').onclick = () => tw && say(tw); document.getElementById('tX').onclick = hide;
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') return;
+  if (e.key === 'ArrowRight') go(cur + 1); else if (e.key === 'ArrowLeft') go(cur - 1);
+  else if (tw && e.key === '1') mark('k'); else if (tw && e.key === '2') mark('u'); else if (e.key === 'Escape') hide() });
+for (const [id, cls] of [['zhB', 'nozh'], ['lensB', 'lens'], ['hideB', 'hidek']]) document.getElementById(id).onclick = e => { document.body.classList.toggle(cls); e.currentTarget.classList.toggle('on') };
+render();
+</script></body></html>

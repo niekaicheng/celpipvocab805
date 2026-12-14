@@ -5063,7 +5063,7 @@
   "file": "vocab/x_underestimate.jpg",
   "chapter": "Ch. 13 · The Scarlet Clue",
   "note": "underestimate",
-  "sentence": "Nora, sharp-faced and famous for her skepticism, had once been sued over one wrong number and never again dared underestimate a typo; it was the trait Elena loved most, and the one they fought about.",
+  "sentence": "Nora, sharp-faced and famous for her skepticism, had once been sued over one wrong number and never again dared underestimate a typo; it was the trait Elena trusted most, and the one they fought about.",
   "from_shot": "story_p29_s5.jpg",
   "negative": "text, letters, words, caption, speech bubble, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, nsfw",
   "seed": 1469214386,
@@ -5077,7 +5077,7 @@
    0.45,
    0.65
   ],
-  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), (a clear single scene that shows the meaning of the word 'underestimate': Nora, sharp-faced and famous for her skepticism, had once been sued over one wrong number and never again dared underestimate a typo; it was the trait Elena loved most, and the one they fought about.:1.25), (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.2), worn tan trench coat, (background: interior of a cramped newspaper archive back room, metal shelves of bound newspapers and boxes, a small old printing press:0.7), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)"
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), (a clear single scene that shows the meaning of the word 'underestimate': Nora, sharp-faced and famous for her skepticism, had once been sued over one wrong number and never again dared underestimate a typo; it was the trait Elena trusted most, and the one they fought about.:1.25), (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.2), worn tan trench coat, (background: interior of a cramped newspaper archive back room, metal shelves of bound newspapers and boxes, a small old printing press:0.7), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)"
  },
  {
   "file": "vocab/x_explicitly.jpg",
@@ -11138,7 +11138,7 @@
   "file": "vocab/x_sat_on_the_fence.jpg",
   "chapter": "Ch. 28 · Another Glowing Sea",
   "note": "sat on the fence",
-  "sentence": "On the fifth night Nora talked about Elena: \"I almost lost her to that bottle, and I had my own, the story; I sat on the fence too long, and I don't want to dwell on it, I want to make up for it.\"",
+  "sentence": "On the fifth night Nora talked about Elena: \"I almost lost my oldest friend to that bottle, and I had my own, the story; I sat on the fence too long, and I don't want to dwell on it, I want to make up for it.\"",
   "from_shot": "story_p19_s10.jpg",
   "negative": "text, letters, words, caption, speech bubble, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, nsfw",
   "seed": 223257057,
@@ -11147,13 +11147,13 @@
   "char": true,
   "shot": "vocab",
   "place": null,
-  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), (a clear single scene that shows the meaning of the word 'sat on the fence': On the fifth night Nora talked about Elena: \"I almost lost her to that bottle, and I had my own, the story; I sat on the fence too long, and I don't want to dwell on it, I want to make up for it.\":1.25), (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.2), worn tan trench coat, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)"
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), (a clear single scene that shows the meaning of the word 'sat on the fence': On the fifth night Nora talked about Elena: \"I almost lost my oldest friend to that bottle, and I had my own, the story; I sat on the fence too long, and I don't want to dwell on it, I want to make up for it.\":1.25), (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.2), worn tan trench coat, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)"
  },
  {
   "file": "vocab/x_make_up_for.jpg",
   "chapter": "Ch. 28 · Another Glowing Sea",
   "note": "make up for",
-  "sentence": "On the fifth night Nora talked about Elena: \"I almost lost her to that bottle, and I had my own, the story; I sat on the fence too long, and I don't want to dwell on it, I want to make up for it.\"",
+  "sentence": "On the fifth night Nora talked about Elena: \"I almost lost my oldest friend to that bottle, and I had my own, the story; I sat on the fence too long, and I don't want to dwell on it, I want to make up for it.\"",
   "from_shot": "story_p19_s10.jpg",
   "negative": "text, letters, words, caption, speech bubble, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, nsfw",
   "seed": 2082840263,
@@ -11162,13 +11162,13 @@
   "char": true,
   "shot": "vocab",
   "place": null,
-  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), (a clear single scene that shows the meaning of the word 'make up for': On the fifth night Nora talked about Elena: \"I almost lost her to that bottle, and I had my own, the story; I sat on the fence too long, and I don't want to dwell on it, I want to make up for it.\":1.25), (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.2), worn tan trench coat, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)"
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), (a clear single scene that shows the meaning of the word 'make up for': On the fifth night Nora talked about Elena: \"I almost lost my oldest friend to that bottle, and I had my own, the story; I sat on the fence too long, and I don't want to dwell on it, I want to make up for it.\":1.25), (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.2), worn tan trench coat, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)"
  },
  {
   "file": "vocab/x_dwell_on.jpg",
   "chapter": "Ch. 28 · Another Glowing Sea",
   "note": "dwell on",
-  "sentence": "On the fifth night Nora talked about Elena: \"I almost lost her to that bottle, and I had my own, the story; I sat on the fence too long, and I don't want to dwell on it, I want to make up for it.\"",
+  "sentence": "On the fifth night Nora talked about Elena: \"I almost lost my oldest friend to that bottle, and I had my own, the story; I sat on the fence too long, and I don't want to dwell on it, I want to make up for it.\"",
   "from_shot": "story_p19_s10.jpg",
   "negative": "text, letters, words, caption, speech bubble, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, nsfw",
   "seed": 1120436522,
@@ -11177,7 +11177,7 @@
   "char": true,
   "shot": "vocab",
   "place": null,
-  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), (a clear single scene that shows the meaning of the word 'dwell on': On the fifth night Nora talked about Elena: \"I almost lost her to that bottle, and I had my own, the story; I sat on the fence too long, and I don't want to dwell on it, I want to make up for it.\":1.25), (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.2), worn tan trench coat, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)"
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), (a clear single scene that shows the meaning of the word 'dwell on': On the fifth night Nora talked about Elena: \"I almost lost my oldest friend to that bottle, and I had my own, the story; I sat on the fence too long, and I don't want to dwell on it, I want to make up for it.\":1.25), (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.2), worn tan trench coat, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (cool slate and teal palette with glowing blue-white accents:1.2)"
  },
  {
   "file": "vocab/x_rowing.jpg",
@@ -12573,7 +12573,7 @@
   "file": "vocab/x_reminiscent.jpg",
   "chapter": "Ch. 31 · A Song Under the Stars",
   "note": "reminiscent",
-  "sentence": "The interaction was easy, and someone played a waltz reminiscent of Eleanor's harbour dances while Elena and Nora danced, badly, laughing.",
+  "sentence": "The interaction was easy, and someone played a waltz reminiscent of Eleanor's harbour dances while Elena danced with Martin, badly, laughing.",
   "from_shot": "story_p23_s42.jpg",
   "negative": "text, letters, words, caption, speech bubble, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, nsfw",
   "seed": 420878743,
@@ -12587,13 +12587,13 @@
    0.45,
    0.65
   ],
-  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), (a clear single scene that shows the meaning of the word 'reminiscent': The interaction was easy, and someone played a waltz reminiscent of Eleanor's harbour dances while Elena and Nora danced, badly, laughing.:1.25), (Latina woman around 42, dark wavy hair tied back, sharp tired eyes:1.2), charcoal blazer over a black turtleneck, (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.2), worn tan trench coat, (background: a grey stone castle with round towers on a high ridge overlooking the city and the bay, long drive lined with old trees, once-grand terraced gardens beginning to decay:0.7), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)"
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), (a clear single scene that shows the meaning of the word 'reminiscent': The interaction was easy, and someone played a waltz reminiscent of Eleanor's harbour dances while Elena danced with Martin, badly, laughing.:1.25), (Latina woman around 42, dark wavy hair tied back, sharp tired eyes:1.2), charcoal blazer over a black turtleneck, (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.2), worn tan trench coat, (background: a grey stone castle with round towers on a high ridge overlooking the city and the bay, long drive lined with old trees, once-grand terraced gardens beginning to decay:0.7), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)"
  },
  {
   "file": "vocab/x_interaction.jpg",
   "chapter": "Ch. 31 · A Song Under the Stars",
   "note": "interaction",
-  "sentence": "The interaction was easy, and someone played a waltz reminiscent of Eleanor's harbour dances while Elena and Nora danced, badly, laughing.",
+  "sentence": "The interaction was easy, and someone played a waltz reminiscent of Eleanor's harbour dances while Elena danced with Martin, badly, laughing.",
   "from_shot": "story_p23_s42.jpg",
   "negative": "text, letters, words, caption, speech bubble, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed hands, extra fingers, distorted face, bad anatomy, cropped head, nsfw",
   "seed": 932052392,
@@ -12607,7 +12607,7 @@
    0.45,
    0.65
   ],
-  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), (a clear single scene that shows the meaning of the word 'interaction': The interaction was easy, and someone played a waltz reminiscent of Eleanor's harbour dances while Elena and Nora danced, badly, laughing.:1.25), (Latina woman around 42, dark wavy hair tied back, sharp tired eyes:1.2), charcoal blazer over a black turtleneck, (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.2), worn tan trench coat, (background: a grey stone castle with round towers on a high ridge overlooking the city and the bay, long drive lined with old trees, once-grand terraced gardens beginning to decay:0.7), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)"
+  "prompt": "(modern day 2020s coastal city with glowing tidelight technology:1.1), (a clear single scene that shows the meaning of the word 'interaction': The interaction was easy, and someone played a waltz reminiscent of Eleanor's harbour dances while Elena danced with Martin, badly, laughing.:1.25), (Latina woman around 42, dark wavy hair tied back, sharp tired eyes:1.2), charcoal blazer over a black turtleneck, (Black Canadian woman around 44, curly hair with grey streaks pulled back, reading glasses pushed up:1.2), worn tan trench coat, (background: a grey stone castle with round towers on a high ridge overlooking the city and the bay, long drive lined with old trees, once-grand terraced gardens beginning to decay:0.7), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, rich atmosphere, graphic-novel storytelling, (warm amber and teal palette with glowing blue-white accents:1.2)"
  },
  {
   "file": "vocab/x_maladaptive.jpg",

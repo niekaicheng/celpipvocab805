@@ -1,0 +1,31 @@
+##
+[1] In October Leo took me to Dr. Patel's laboratory, in a basement where the engines' hum could not reach. || 十月，Leo 带我去了 Patel 博士的实验室，在一个引擎的嗡嗡声传不到的地下室里。
+##
+[3] Patel, quick and dry, an astrobiologist by training, showed us her prototype: a glass sphere in which something moved like mercury when tidelight passed through. || Patel 思维敏捷，说话干脆，科班出身的天体生物学家；她给我们看她的原型机：一个玻璃球，潮光穿过时，里面有东西像水银一样流动。
+Infrared and mid-infrared sensors ringed it, and a single filament of light curled inside, filamentous as a root. || 红外和中红外传感器围着它排成一圈，球里蜷着一缕光丝，细得像根须。
+##
+[6] "Every engine company claims a patent," she said, "but few have any originality; they're all imitation of the first Ashcombe design, and that design had a cardinal flaw." || "每家引擎公司都声称自己有专利，"她说，"可没几家有原创性；它们都是在模仿最早的 Ashcombe 设计，而那个设计有一个根本缺陷。"
+##
+[10] Her chart showed two lines over ten years: tidelight in the bay, measured at the same interval each night, falling ten percent a year, and the engines' needs rising thirty. || 她的图表上有两条线，跨度十年：海湾里的潮光，每晚按同样的间隔测量，每年下降百分之十；而引擎的需求每年上升百分之三十。
+##
+[15] "The correlation is not subtle, the link is causal, and the intrinsic problem is in the equation," she said. || "这种相关性一点也不隐晦，是因果关系，根本问题出在方程式里，"她说。
+"The input is a natural substance, light stored in the lipid of a living microbe, and microbial life grows back slowly." || "输入的是一种天然物质，储存在活微生物脂质里的光；而微生物的生命恢复得很慢。"
+"My grandmother's viticulture taught me that the soil keeps score; three years, and every new pipe brings up more Murk than light." || "我祖母种葡萄，葡萄栽培教会我：土地记着每一笔账；三年之后，每根新管道抽上来的雾渣都会比光多。"
+##
+[23] Leo asked what would happen then. || Leo 问到那时会怎样。
+##
+[25] "In a hypothetical world, the lights go out; that's my hypothesis, and I've seen it replicate in every empirical test." || "在假设的世界里，灯会熄灭；这是我的假说，我在每一次实证测试里都看到它重现。"
+"Each insertion of a pipe buys a year, each ignition costs twice the last, and the pumps stir up sulphurous mud that makes algae proliferate." || "每插入一根管道就能换来一年，每点燃一台引擎代价就翻一倍；那些泵还搅起含硫的淤泥，让藻类疯长。"
+"I cut and paste these numbers into report after report, and nobody wants to be the guinea pig who reads one aloud." || "我把这些数字复制粘贴进一份又一份报告，可没人愿意当那只把它念出来的小白鼠。"
+##
+[32] On Halloween night her sensor recorded a sequence of huge pulses over the bay that did not correspond to any storm. || 万圣节夜里，她的传感器在海湾上空记录到一连串巨大的脉冲，与任何风暴都对不上。
+They were no meteor shower, no radioactivity, no random perturbation, but slow patterns, like a vortex, or the circumnutation of a vine. || 它们不是流星雨，不是放射性，也不是随机的扰动，而是缓慢的规律运动，像漩涡，又像藤蔓的回旋运动。
+##
+[36] "Something alive and very large is moving through the light, an unprecedented reading, fainter every year," she said, and I thought of my dream. || "有个活着的、非常巨大的东西在光里移动，这是前所未有的读数，一年比一年微弱，"她说；我想起了那个梦。
+##
+[40] A week later, Marco offered ten million dollars for the patent and her expertise, "for a partner who prefers to stay external." || 一周后，Marco 出价一千万美元买这项专利和她的专业知识，"为一位希望置身事外的合伙人"。
+His pitch was electrified: her data was flawed, he insisted, and he would buy it, and mass-produce her sensor by extrusion. || 他的推销激情澎湃：他坚称她的数据有缺陷，却又要买下它，还要用挤压成型批量生产她的传感器。
+##
+[46] Patel said no. || Patel 拒绝了。
+##
+[47] "They're desperate," she said, shelving the sphere like a staple she could not live without; "they'd rather buy my sensor than look at it." || "他们急了，"她说着把玻璃球放回架子，像放回一样离不开的必需品，"他们宁愿买下我的传感器，也不愿看一眼它。"

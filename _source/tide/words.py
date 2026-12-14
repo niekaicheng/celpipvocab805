@@ -1,0 +1,6 @@
+STORY="maglev, probation, scone, clung, exempt, hiss, hologram, shard, sunburnt, burly, cellar, frail, plaster, scarf, sludge, vial, spat, crest, lapel, boardwalk, headset, murk, plazas, frontal, aground, obedience, crate, stairwell, laundromat, windowsill, excellence, disinfectant, dusk, forearm, mudguard, badge, camel, sling, vault, gust, boyhood, shone, broth, reef, heron, quartet, stubborn, reconciliation, wreckage, hoarding, knelt"
+B2="tender, repertoire, distribution, regime, behalf, turnover, portfolio, embryo, prominent, priest, grip, par, recession, consent, fiscal, render, circuit, modest, seize, constitutional, deputy, induce, consensus, gross, intent, editorial, coalition, activist, particle, raid, clip, discrimination, stun, spectrum, monument, continent, thoroughly, allegation, blast, sympathy, venue, endorse, constitution, congressional, democrat, hedge, nomination, fig, nasty, dividend, essence, bundle, toss, stance, lad, counterpart, donor, commodity, verse, inventory, boast, legislative, suite, ideology, cathedral, practitioner, speculation, completion, respondent, ma, mold, tick, instruct, plaintiff, intimate, worship, solely, compliance, inhabitant, superb, partially"
+B1="proposal, committee, conduct"
+AC="ion, finite"
+A="quadrillion"
+G={k:[w.strip() for w in v.split(',')] for k,v in dict(story=STORY,b2=B2,b1=B1,ac=AC,a=A).items()}

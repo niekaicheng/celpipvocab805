@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple Harbour · Word Index</title>
+<style>
+  :root { --ink:#1c1917; --mut:#78716c; --line:#e7e5e4; --bg:#f6f1e8; --acc:#b45309; --hl:#e7f0ec; --hlb:#5eae9f; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family: system-ui, "Microsoft YaHei", "PingFang SC", sans-serif; }
+  header { position:sticky; top:0; z-index:10; background:#fbf8f2ee; backdrop-filter: blur(6px); border-bottom:1px solid var(--line); padding:12px 20px 10px; }
+  .top { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  h1 { margin:0; font: 600 22px/1.2 Georgia, "Times New Roman", serif; letter-spacing:.01em; }
+  h1 small { display:block; font: 600 10.5px/1.6 system-ui; letter-spacing:.22em; text-transform:uppercase; color:var(--mut); }
+  #q { flex:1; min-width:220px; max-width:440px; font:inherit; font-size:15px; padding:9px 14px; border-radius:999px; border:1px solid #d6d3d1; background:#fff; outline:none; }
+  #q:focus { border-color:#d97706; box-shadow:0 0 0 3px #fde68a88; }
+  .back { margin-left:auto; font-size:13px; color:#44403c; text-decoration:none; padding:7px 12px; border-radius:999px; border:1px solid #d6d3d1; background:#fff; }
+  .back:hover { background:#fff7ed; }
+  .filters { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:10px; }
+  .filters select, .filters button { font:inherit; font-size:12.5px; padding:6px 9px; border-radius:10px; border:1px solid #d6d3d1; background:#fff; color:#44403c; cursor:pointer; }
+  .filters select.on { border-color:#d97706; background:#fffbeb; }
+  #count { font-size:12.5px; color:var(--mut); margin-left:4px; }
+  main { padding:18px 20px 60px; display:grid; grid-template-columns:repeat(auto-fill, minmax(330px, 1fr)); gap:14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 1px 2px #0000000a; }
+  .card .pic { position:relative; aspect-ratio: 1152/896; background:#e7e5e4; overflow:hidden; }
+  .card .pic img { width:100%; height:100%; object-fit:cover; display:block; }
+  .card .src { position:absolute; left:8px; top:8px; font-size:10.5px; font-weight:700; padding:2px 7px; border-radius:6px; background:#000a; color:#fff; }
+  .body { padding:12px 14px 14px; display:flex; flex-direction:column; gap:7px; flex:1; }
+  .wrow { display:flex; align-items:baseline; gap:8px; }
+  .word { font: 600 22px/1.15 Georgia, serif; }
+  .say { border:0; background:#f5f5f4; border-radius:999px; width:28px; height:28px; cursor:pointer; font-size:13px; flex:0 0 auto; }
+  .say:hover { background:#fde68a; }
+  .mean { font-size:13.5px; color:#57534e; }
+  .tags { display:flex; flex-wrap:wrap; gap:4px; }
+  .tag { font-size:10.5px; font-weight:700; padding:2px 6px; border-radius:5px; background:#f5f5f4; color:#57534e; }
+  .t-topic { background:#e0f2fe; color:#075985; }
+  .u-b { background:#ccfbf1; color:#0f766e; } .u-w { background:#e0e7ff; color:#3730a3; } .u-s { background:#ffedd5; color:#c2410c; } .u-r { background:#f5f5f4; color:#78716c; }
+  .l-1 { background:#dcfce7; color:#15803d; } .l-2 { background:#fef3c7; color:#92400e; } .l-3 { background:#ffe4e6; color:#be123c; }
+  .story { margin-top:2px; border-left:3px solid #f59e0b; background:#fffbeb; padding:8px 10px; border-radius:0 10px 10px 0; }
+  .story .ch { font-size:11px; color:var(--mut); margin-bottom:3px; }
+  .story .en { font: 14.5px/1.5 Georgia, serif; }
+  .story .zh { font-size:13px; color:#57534e; margin-top:3px; }
+  mark { background:var(--hl); color:#115e59; font-weight:700; border-bottom:2px solid var(--hlb); border-radius:3px; padding:0 2px; }
+  .open { align-self:flex-start; margin-top:auto; font-size:12.5px; font-weight:700; color:#fff; background:#1c1917; text-decoration:none; padding:7px 12px; border-radius:999px; }
+  .open:hover { background:#44403c; }
+  .more { font-size:12px; color:#92400e; cursor:pointer; background:none; border:0; padding:0; text-align:left; }
+  .others { display:none; flex-direction:column; gap:6px; }
+  .others.on { display:flex; }
+  .others a { color:inherit; text-decoration:none; }
+  .others a:hover .en { text-decoration:underline; }
+  .card.st-k { border-color:#86efac; box-shadow:0 0 0 2px #bbf7d0; }
+  .card.st-u { border-color:#fda4af; box-shadow:0 0 0 2px #fecdd3; }
+  .mk { margin-left:auto; display:flex; gap:5px; }
+  .mk button { font:inherit; font-size:12px; font-weight:700; padding:4px 9px; border-radius:999px; border:1px solid #d6d3d1; background:#fff; color:#57534e; cursor:pointer; }
+  .mk .bk.on { background:#16a34a; border-color:#16a34a; color:#fff; }
+  .mk .bu.on { background:#e11d48; border-color:#e11d48; color:#fff; }
+  .mk .bk:hover:not(.on) { background:#f0fdf4; } .mk .bu:hover:not(.on) { background:#fff1f2; }
+  .stat { display:flex; gap:6px; align-items:center; flex-wrap:wrap; margin-top:8px; font-size:12.5px; }
+  .stat .chip { font:inherit; font-size:12.5px; font-weight:700; padding:5px 11px; border-radius:999px; border:1px solid #d6d3d1; background:#fff; cursor:pointer; color:#44403c; }
+  .stat .chip.on { background:#1c1917; color:#fff; border-color:#1c1917; }
+  .stat .c-k b { color:#16a34a; } .stat .c-u b { color:#e11d48; } .stat .chip.on b { color:inherit; }
+  .bar { flex:0 0 160px; height:8px; border-radius:99px; background:#e7e5e4; overflow:hidden; display:flex; }
+  .bar i { display:block; height:100%; } .bar .k { background:#22c55e; } .bar .u { background:#fb7185; }
+  .stat .sp { flex:1; }
+  .stat .tool { font:inherit; font-size:12px; padding:5px 10px; border-radius:10px; border:1px solid #d6d3d1; background:#fff; color:#44403c; cursor:pointer; }
+  .stat .tool.on { background:#fffbeb; border-color:#d97706; }
+  body.cover .mean, body.cover .story .zh { filter:blur(6px); cursor:pointer; transition:filter .15s; user-select:none; }
+  body.cover .card.reveal .mean, body.cover .card.reveal .story .zh { filter:none; }
+  .hint { font-size:11.5px; color:var(--mut); }
+  .story .en { cursor:pointer; border-radius:6px; transition:background .15s; }
+  .story .en:hover { background:#fef3c7; }
+  .story .en.speaking { background:#fde68a; }
+  .sx { display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; margin-right:6px; vertical-align:2px; border:0; border-radius:999px; background:#fef3c7; font-size:11px; cursor:pointer; }
+  .sx:hover { background:#fcd34d; }
+  .empty { grid-column:1/-1; text-align:center; color:var(--mut); padding:60px 0; }
+  #moreBtn { grid-column:1/-1; justify-self:center; font:inherit; padding:10px 18px; border-radius:999px; border:1px solid #d6d3d1; background:#fff; cursor:pointer; }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1><small>Maple Harbour · City of Tidelight</small>Word Index</h1>
+    <input id="q" type="search" placeholder="Search words, meanings or story sentences…  ( / )" autocomplete="off">
+    <a class="back" href="index.html" target="v3story">← Back to the story</a>
+  </div>
+  <div class="filters" id="filters"></div>
+  <div class="stat" id="stat"></div>
+</header>
+<main id="list"></main>
+
+<script>
+const DATA = __DATA__;
+const NAMES = {
+  topic: { W: 'Work', B: 'Business & money', H: 'Health', E: 'Nature & environment', L: 'Law & crime', G: 'Government & society', S: 'Education & science', P: 'Relationships & feelings', C: 'Character & behaviour', T: 'Technology', D: 'Daily life', A: 'Culture & leisure', M: 'General' },
+  use: { b: 'Writing & speaking', w: 'Writing', s: 'Speaking', r: 'Recognise only' },
+  lvl: { 1: 'Basic', 2: 'Intermediate', 3: 'Advanced' },
+  pos: { n: 'Noun', v: 'Verb', a: 'Adjective', d: 'Adverb', p: 'Phrase / idiom', o: 'Other' },
+  src: { '805': 'CELPIP 805', '159': 'CLB7·159', '540': 'PDF·540' }
+};
+const W = DATA.words, CH = DATA.chapters;
+const F = { topic: '', use: '', lvl: '', pos: '', src: '', ch: '', sort: 'book' };
+let SHOW = 60;
+F.st = F.st || '';
+const MK = 'v3_celpip_reading_mastered_v1', UK = 'v3_celpip_reading_unknown_v1';   // MK is shared with the story page's "Got it"
+let MS = new Set(), US = new Set(), COVER = false;
+function loadMarks() {
+  try { MS = new Set(JSON.parse(localStorage.getItem(MK) || '[]')); } catch (e) { MS = new Set(); }
+  try { US = new Set(JSON.parse(localStorage.getItem(UK) || '[]')); } catch (e) { US = new Set(); }
+  MS.forEach(k => US.delete(k));
+}
+function saveMarks() { try { localStorage.setItem(MK, JSON.stringify([...MS])); localStorage.setItem(UK, JSON.stringify([...US])); } catch (e) {} }
+loadMarks();
+try { COVER = localStorage.getItem('v3_vidx_cover') === '1'; } catch (e) {}
+function wkey(w) { return CH[w.c].id + ':' + w.w; }
+function st(w) { const k = wkey(w); return MS.has(k) ? 'k' : US.has(k) ? 'u' : ''; }
+const ST_NAME = { k: 'Known', u: 'Not yet', '': 'Unmarked' };
+try { Object.assign(F, JSON.parse(localStorage.getItem('v3_vidx_f') || '{}')); } catch (e) {}
+
+function esc(t) { return String(t).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m])); }
+function tg(w) { const t = w.t || ''; return { pos: t[0], topic: t[1], use: t[2], lvl: t[3] }; }
+function rxEsc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+function markEn(s, form) { return esc(s).replace(new RegExp(`\\b(${rxEsc(esc(form))})\\b`, 'i'), '<mark>$1</mark>'); }
+function markZh(s, sp) { if (!sp) return esc(s); const i = s.indexOf(sp); return i < 0 ? esc(s) : esc(s.slice(0, i)) + '<mark>' + esc(sp) + '</mark>' + esc(s.slice(i + sp.length)); }
+function link(w, o) { return `index.html#${encodeURIComponent(CH[w.c].id)}&s=${o[0]}&w=${encodeURIComponent(w.w)}`; }
+
+function sel(k, label, opts) {
+  return `<select data-k="${k}" class="${F[k] ? 'on' : ''}"><option value="">${label}: all</option>${opts.map(([v, n]) => `<option value="${v}"${F[k] === String(v) ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select>`;
+}
+function renderFilters() {
+  document.getElementById('filters').innerHTML =
+    sel('topic', 'Topic', Object.entries(NAMES.topic)) + sel('use', 'Use', Object.entries(NAMES.use)) +
+    sel('lvl', 'Level', Object.entries(NAMES.lvl)) + sel('pos', 'Part of speech', Object.entries(NAMES.pos)) +
+    sel('src', 'List', Object.entries(NAMES.src)) + sel('ch', 'Chapter', CH.map((c, i) => [i, c.t])) +
+    `<select data-k="sort"><option value="book"${F.sort === 'book' ? ' selected' : ''}>Story order</option><option value="az"${F.sort === 'az' ? ' selected' : ''}>A–Z</option><option value="lvl"${F.sort === 'lvl' ? ' selected' : ''}>By level</option></select>` +
+    `<button id="reset">Clear filters</button><button id="csv">⬇ Export CSV</button><span id="count"></span>`;
+  document.querySelectorAll('#filters select').forEach(s => s.onchange = () => { F[s.dataset.k] = s.value; SHOW = 60; save(); renderFilters(); render(); });
+  document.getElementById('reset').onclick = () => { Object.assign(F, { topic: '', use: '', lvl: '', pos: '', src: '', ch: '', st: '' }); document.getElementById('q').value = ''; SHOW = 60; save(); renderFilters(); render(); };
+  document.getElementById('csv').onclick = exportCsv;
+}
+function save() { try { localStorage.setItem('v3_vidx_f', JSON.stringify(F)); } catch (e) {} }
+
+function filtered() {
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  let r = W.filter(w => {
+    const t = tg(w);
+    if (F.topic && t.topic !== F.topic) return false;
+    if (F.use && t.use !== F.use) return false;
+    if (F.lvl && t.lvl !== F.lvl) return false;
+    if (F.pos && t.pos !== F.pos) return false;
+    if (F.src && w.src !== F.src) return false;
+    if (F.ch !== '' && String(w.c) !== F.ch) return false;
+    if (F.st) { const s = st(w); if (F.st === 'nu' ? s === 'k' : F.st === 'n' ? s !== '' : s !== F.st) return false; }
+    if (q && !(w.w.toLowerCase().includes(q) || w.m.toLowerCase().includes(q) || w.o.some(o => o[1].toLowerCase().includes(q) || o[2].includes(q)))) return false;
+    return true;
+  });
+  const score = w => { const lw = w.w.toLowerCase(); return lw === q ? 6 : lw.startsWith(q) ? 5 : lw.includes(q) ? 4 : w.m.toLowerCase().includes(q) ? 3 : w.o.some(o => o[4] && o[4].includes(q)) ? 2 : 1; };
+  if (q) r.sort((a, b) => score(b) - score(a));
+  else if (F.sort === 'az') r = r.slice().sort((a, b) => a.w.localeCompare(b.w));
+  else if (F.sort === 'lvl') r = r.slice().sort((a, b) => (tg(a).lvl || 9) - (tg(b).lvl || 9) || a.w.localeCompare(b.w));
+  return r;
+}
+function card(w) {
+  const t = tg(w), o = w.o[0], c = CH[w.c];
+  const others = w.o.slice(1).map(x => `<a href="${link(w, x)}" target="v3story"><div class="story"><div class="ch">Sentence ${x[0] + 1}</div><div class="en">${sayBtn(x[1])}${markEn(x[1], x[3])}</div><div class="zh">${markZh(x[2], x[4])}</div></div></a>`).join('');
+  const s = st(w), k = esc(wkey(w));
+  return `<article class="card${s ? ' st-' + s : ''}" data-k="${k}">
+    <div class="pic">${w.img ? `<img src="${esc(w.img)}" loading="lazy" alt="" onerror="this.remove()">` : ''}<span class="src">${NAMES.src[w.src]}</span></div>
+    <div class="body">
+      <div class="wrow"><span class="word">${esc(w.w)}</span><button class="say" title="Listen" onclick="say('${esc(w.w).replace(/'/g, "\\'")}')">🔊</button><span class="mk"><button class="bk${s === 'k' ? ' on' : ''}" title="Known (key 1)" onclick="mark(this, 'k')">✓ Known</button><button class="bu${s === 'u' ? ' on' : ''}" title="Not yet (key 2)" onclick="mark(this, 'u')">✗ Not yet</button></span></div>
+      <div class="mean">${esc(w.m)}</div>
+      ${t.pos ? `<div class="tags"><span class="tag">${NAMES.pos[t.pos]}</span><span class="tag t-topic">${NAMES.topic[t.topic]}</span><span class="tag u-${t.use}">${NAMES.use[t.use]}</span><span class="tag l-${t.lvl}">${'●'.repeat(+t.lvl)}${'○'.repeat(3 - t.lvl)} ${NAMES.lvl[t.lvl]}</span></div>` : ''}
+      ${o ? `<div class="story"><div class="ch">${esc(c.t)} · Sentence ${o[0] + 1}</div><div class="en">${sayBtn(o[1])}${markEn(o[1], o[3])}</div><div class="zh">${markZh(o[2], o[4])}</div></div>` : ''}
+      ${others ? `<button class="more" onclick="this.nextElementSibling.classList.toggle('on'); this.textContent = this.nextElementSibling.classList.contains('on') ? 'Hide' : '${w.o.length - 1} more in this chapter ▾'">${w.o.length - 1} more in this chapter ▾</button><div class="others">${others}</div>` : ''}
+      ${o ? `<a class="open" href="${link(w, o)}" target="v3story">Open in the story →</a>` : ''}
+    </div></article>`;
+}
+function render() {
+  const r = filtered();
+  renderStat();
+  document.getElementById('count').textContent = `${r.length} / ${W.length} words`;
+  const list = document.getElementById('list');
+  list.innerHTML = r.length ? r.slice(0, SHOW).map(card).join('') + (r.length > SHOW ? `<button id="moreBtn">Show ${Math.min(60, r.length - SHOW)} more (${r.length} in all)</button>` : '') : '<div class="empty">No words match these filters.</div>';
+  const mb = document.getElementById('moreBtn');
+  if (mb) mb.onclick = () => { SHOW += 60; render(); };
+}
+function renderStat() {
+  const base = W.filter(w => !F.ch || String(w.c) === F.ch);
+  let k = 0, u = 0; base.forEach(w => { const s = st(w); if (s === 'k') k++; else if (s === 'u') u++; });
+  const n = base.length - k - u, pc = x => (100 * x / (base.length || 1)).toFixed(1);
+  const chip = (v, cls, label, num) => `<button class="chip ${cls}${F.st === v ? ' on' : ''}" data-st="${v}">${label} <b>${num}</b></button>`;
+  document.getElementById('stat').innerHTML =
+    `<span class="hint">${F.ch ? 'This chapter' : 'Progress'}:</span><span class="bar" title="Known ${pc(k)}% · Not yet ${pc(u)}%"><i class="k" style="width:${pc(k)}%"></i><i class="u" style="width:${pc(u)}%"></i></span>` +
+    chip('', '', 'All', base.length) + chip('k', 'c-k', '✓ Known', k) + chip('u', 'c-u', '✗ Not yet', u) + chip('n', '', 'Unmarked', n) + chip('nu', '', 'To learn', u + n) +
+    `<span class="sp"></span><button class="tool${COVER ? ' on' : ''}" id="cover" title="Blur the Chinese meanings and translations; click one to reveal it (key H)">🙈 Hide meanings</button>` +
+    `<button class="tool" id="bk" title="Download your Known / Not yet marks as a file, to restore them on another computer or browser">💾 Back up marks</button><button class="tool" id="rs">📂 Restore marks</button>` +
+    `<span class="hint">Hover a card: 1 = known, 2 = not yet · click a sentence to hear it</span>`;
+  document.querySelectorAll('#stat .chip').forEach(b => b.onclick = () => { F.st = b.dataset.st; SHOW = 60; save(); render(); });
+  document.getElementById('cover').onclick = toggleCover;
+  document.getElementById('bk').onclick = backup;
+  document.getElementById('rs').onclick = restore;
+}
+function mark(btn, v) {
+  const card = btn.closest('.card'), k = card.dataset.k;
+  const cur = MS.has(k) ? 'k' : US.has(k) ? 'u' : '';
+  MS.delete(k); US.delete(k);
+  const nv = cur === v ? '' : v;
+  if (nv === 'k') MS.add(k); else if (nv === 'u') US.add(k);
+  saveMarks();
+  card.classList.remove('st-k', 'st-u'); if (nv) card.classList.add('st-' + nv);
+  card.querySelector('.bk').classList.toggle('on', nv === 'k'); card.querySelector('.bu').classList.toggle('on', nv === 'u');
+  renderStat();   // the card stays until the next filter change, so a mis-click can be undone
+}
+function toggleCover() { COVER = !COVER; document.body.classList.toggle('cover', COVER); try { localStorage.setItem('v3_vidx_cover', COVER ? '1' : '0'); } catch (e) {} renderStat(); }
+function backup() {
+  const d = { app: 'maple-harbour-v3', saved: new Date().toISOString(), mastered: [...MS], unknown: [...US] };
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1)], { type: 'application/json' }));
+  a.download = `Maple_Harbour_marks_${d.saved.slice(0, 10)}.json`; a.click();
+}
+function restore() {
+  const inp = document.createElement('input'); inp.type = 'file'; inp.accept = '.json,application/json';
+  inp.onchange = () => { const f = inp.files[0]; if (!f) return; f.text().then(t => {
+    try {
+      const d = JSON.parse(t); if (!Array.isArray(d.mastered) || !Array.isArray(d.unknown)) throw 0;
+      d.unknown.forEach(k => { if (!MS.has(k)) US.add(k); }); d.mastered.forEach(k => { US.delete(k); MS.add(k); });
+      saveMarks(); render(); alert(`Restored: ${d.mastered.length} known, ${d.unknown.length} not yet (merged with your current marks)`);
+    } catch (e) { alert('This file is not a marks backup'); }
+  }); };
+  inp.click();
+}
+function sayBtn(t) { return `<button class="sx" title="Listen to the sentence">🔊</button>`; }
+function say(t, el) {
+  try {
+    speechSynthesis.cancel(); document.querySelectorAll('.speaking').forEach(x => x.classList.remove('speaking'));
+    const u = new SpeechSynthesisUtterance(t); u.lang = 'en-CA'; u.rate = 0.9;
+    if (el) { el.classList.add('speaking'); u.onend = u.onerror = () => el.classList.remove('speaking'); }
+    speechSynthesis.speak(u);
+  } catch (e) {}
+}
+function exportCsv() {
+  const q = x => `"${String(x).replace(/"/g, '""')}"`;
+  const rows = filtered().map(w => { const t = tg(w), o = w.o[0] || []; return [w.w, ST_NAME[st(w)], NAMES.pos[t.pos] || '', w.m, NAMES.topic[t.topic] || '', NAMES.use[t.use] || '', NAMES.lvl[t.lvl] || '', NAMES.src[w.src], CH[w.c].t, o[1] || '', o[2] || '']; });
+  const csv = '\ufeff' + [['Word', 'Status', 'Part of speech', 'Meaning (ZH)', 'Topic', 'Use', 'Level', 'List', 'Chapter', 'Story sentence', 'Translation (ZH)'].map(q).join(',')].concat(rows.map(r => r.map(q).join(','))).join('\r\n');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' })); a.download = 'Maple_Harbour_word_list.csv'; a.click();
+}
+let qt;
+document.getElementById('q').addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { SHOW = 60; render(); }, 150); });
+document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement.tagName !== 'INPUT') { e.preventDefault(); document.getElementById('q').focus(); } });
+window.addEventListener('scroll', () => { const mb = document.getElementById('moreBtn'); if (mb && mb.getBoundingClientRect().top < innerHeight + 300) { SHOW += 60; render(); } }, { passive: true });
+let hoverCard = null;
+document.getElementById('list').addEventListener('mouseover', e => { hoverCard = e.target.closest('.card'); });
+document.getElementById('list').addEventListener('mouseleave', () => { hoverCard = null; });
+document.getElementById('list').addEventListener('click', e => {
+  const en = e.target.closest('.story .en');
+  if (en && !(COVER && e.target.closest('.zh'))) { e.preventDefault(); e.stopPropagation(); say(en.textContent.replace('🔊', '').trim(), en); return; }
+  if (COVER && e.target.closest('.mean, .story .zh')) { e.preventDefault(); e.target.closest('.card').classList.toggle('reveal'); }
+});
+document.addEventListener('keydown', e => {
+  if (document.activeElement.tagName === 'INPUT' || e.ctrlKey || e.metaKey || e.altKey) return;
+  if ((e.key === '1' || e.key === '2') && hoverCard && document.contains(hoverCard)) { mark(hoverCard.querySelector(e.key === '1' ? '.bk' : '.bu'), e.key === '1' ? 'k' : 'u'); }
+  else if (e.code === 'KeyH') toggleCover();
+});
+window.addEventListener('storage', e => { if (e.key === MK || e.key === UK) { loadMarks(); render(); } });   // marked in the story page in another tab
+document.body.classList.toggle('cover', COVER);
+renderFilters(); render();
+</script>
+</body>
+</html>

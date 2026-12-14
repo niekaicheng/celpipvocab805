@@ -1,0 +1,2318 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CELPIP CLB 7 每日词汇 · Day 4：社区、社会关系与社会问题</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .blind-blur {
+      filter: blur(6px);
+      user-select: none;
+      transition: filter 0.25s ease;
+    }
+    .blind-blur:hover {
+      filter: blur(3px);
+    }
+    .zh-blur {
+      filter: blur(6px);
+      user-select: none;
+      transition: filter 0.2s ease;
+      cursor: pointer;
+    }
+    .zh-blur:hover {
+      filter: blur(0px);
+    }
+    .active-card {
+      border-color: #4f46e5 !important;
+      box-shadow: 0 10px 25px -5px rgba(79, 70, 229, 0.18), 0 8px 10px -6px rgba(79, 70, 229, 0.1) !important;
+      background-color: #eef2ff !important;
+    }
+    .step-active {
+      background-color: #4f46e5 !important;
+      color: #ffffff !important;
+      border-color: #4f46e5 !important;
+      transform: scale(1.04);
+    }
+    .passage-word {
+      background-color: #e0e7ff;
+      color: #3730a3;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 6px;
+      cursor: pointer;
+      border-bottom: 2px solid #818cf8;
+      transition: all 0.15s ease;
+      display: inline-block;
+    }
+    .passage-word:hover, .passage-word.selected {
+      background-color: #4f46e5 !important;
+      color: #ffffff !important;
+      border-bottom-color: #312e81 !important;
+    }
+    .passage-sentence {
+      cursor: pointer;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+    }
+    .passage-sentence:hover {
+      background-color: #f1f5f9;
+    }
+    .sentence-reading {
+      background-color: #fef9c3 !important;
+      border-radius: 6px;
+      padding: 2px 4px;
+      box-shadow: 0 0 0 2px #fde047;
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Sticky Header -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-3.5">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <!-- Title & Badges -->
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="px-2.5 py-0.5 text-xs font-bold rounded-full bg-indigo-100 text-indigo-800 tracking-wide">CELPIP CLB 7</span>
+            <span class="px-2.5 py-0.5 text-xs font-bold rounded-full bg-emerald-100 text-emerald-800">B1 · Day 4</span>
+            <span class="text-xs text-slate-500 font-medium">Community, Society &amp; Social Issues</span>
+          </div>
+          <h1 class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1">
+            主题 4：社区、社会关系与社会问题 <span class="text-sm font-normal text-slate-500">（B1 核心 18 词 + 场景短文）</span>
+          </h1>
+        </div>
+
+        <!-- Global Controls -->
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Audio Engine Toggle -->
+          <div class="inline-flex rounded-lg bg-slate-100 p-0.5 border border-slate-200" role="group" aria-label="语音引擎切换">
+            <button type="button" onclick="setVoiceMode('auto')" data-vmode="auto" class="vmode-btn px-2.5 py-1 text-xs font-semibold rounded-md bg-white text-indigo-700 shadow-sm transition">自动 (系统+在线)</button>
+            <button type="button" onclick="setVoiceMode('online')" data-vmode="online" class="vmode-btn px-2.5 py-1 text-xs font-semibold rounded-md text-slate-600 hover:text-slate-900 transition">强制在线美音</button>
+          </div>
+
+          <!-- Speed Selector -->
+          <div class="inline-flex rounded-lg bg-slate-100 p-0.5 border border-slate-200" role="group" aria-label="语速调节">
+            <button type="button" onclick="setSpeed(0.75)" data-speed="0.75" class="speed-btn px-2.5 py-1 text-xs font-semibold rounded-md text-slate-600 hover:text-slate-900 transition">0.75x</button>
+            <button type="button" onclick="setSpeed(1.0)" data-speed="1" class="speed-btn px-2.5 py-1 text-xs font-semibold rounded-md bg-white text-indigo-700 shadow-sm transition">1.0x</button>
+            <button type="button" onclick="setSpeed(1.15)" data-speed="1.15" class="speed-btn px-2.5 py-1 text-xs font-semibold rounded-md text-slate-600 hover:text-slate-900 transition">1.15x</button>
+          </div>
+
+          <!-- Test Sound -->
+          <button type="button" onclick="testAudio()" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 transition flex items-center gap-1">
+            <span>🔊</span><span>声音测试</span>
+          </button>
+
+          <!-- Auto Play All -->
+          <button type="button" id="btn-play-all" onclick="togglePlayAll()" class="px-3.5 py-1.5 text-xs font-bold rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm transition flex items-center gap-1.5">
+            <span id="play-all-icon">🎧</span>
+            <span id="play-all-text">全部连播 (磨耳朵)</span>
+          </button>
+
+          <!-- Export MP3 -->
+          <button type="button" onclick="openExportModal()" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition flex items-center gap-1">
+            <span>📥</span><span>导出 MP3</span>
+          </button>
+
+          <!-- Backup / Restore -->
+          <button type="button" onclick="openBackupModal()" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 transition flex items-center gap-1">
+            <span>💾</span><span>备份</span>
+          </button>
+
+          <!-- Reset Progress -->
+          <button type="button" onclick="openResetModal()" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 transition flex items-center gap-1">
+            <span>🗑️</span><span>清空</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Dual Progress Bar -->
+      <div class="mt-3 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+        <div class="flex-1 flex items-center gap-2.5">
+          <div class="flex-1 h-2 bg-slate-100 rounded-full overflow-hidden border border-slate-200/60">
+            <div id="mastery-bar" class="h-full bg-emerald-500 transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <span id="mastery-label" class="text-xs font-bold text-slate-700 whitespace-nowrap">已掌握 0 / 18</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-slate-300 hidden sm:inline">|</span>
+          <span id="sentence-progress-label" class="text-xs font-semibold text-indigo-700 whitespace-nowrap">✍️ 已造句 0 / 18</span>
+        </div>
+      </div>
+
+      <!-- Now Playing Floating Strip (Visible during Play All / Four-Step) -->
+      <div id="now-playing-bar" class="hidden mt-2.5 px-3.5 py-2 rounded-xl bg-indigo-900 text-white text-xs flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+          <span id="now-playing-text" class="font-semibold truncate">正在播放...</span>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button type="button" onclick="stopAllSpeech()" class="px-2.5 py-1 rounded-lg bg-rose-500 hover:bg-rose-600 text-white font-bold transition">⏹ 停止</button>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="mt-3 flex gap-1.5 overflow-x-auto pb-0.5" aria-label="主导航">
+        <button type="button" onclick="switchTab('learn')" data-tab="learn" class="tab-btn px-3.5 py-2 text-xs sm:text-sm font-bold rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200 whitespace-nowrap transition">
+          📚 词汇卡片 (18)
+        </button>
+        <button type="button" onclick="switchTab('passage')" data-tab="passage" class="tab-btn px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-lg text-slate-600 hover:bg-slate-100 whitespace-nowrap transition">
+          📖 场景短文精读 (含全部18词)
+        </button>
+        <button type="button" onclick="switchTab('quiz')" data-tab="quiz" class="tab-btn px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-lg text-slate-600 hover:bg-slate-100 whitespace-nowrap transition">
+          🎧 听力盲测
+        </button>
+        <button type="button" onclick="switchTab('sentences')" data-tab="sentences" class="tab-btn px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-lg text-slate-600 hover:bg-slate-100 whitespace-nowrap transition">
+          ✍️ 我的造句汇总 <span id="sentence-count-badge" class="ml-1 px-1.5 py-0.5 text-xs rounded-full bg-slate-200 text-slate-700">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6">
+
+    <!-- ==================== TAB 1: VOCABULARY CARDS (18) ==================== -->
+    <section id="tab-learn" class="space-y-4">
+      <!-- Filter, Search & Blind Mode Toolbar -->
+      <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button type="button" onclick="setFilter('all')" data-filter="all" class="filter-btn px-3 py-1.5 text-xs font-bold rounded-lg bg-slate-900 text-white transition">全部 (18)</button>
+          <button type="button" onclick="setFilter('unmastered')" data-filter="unmastered" class="filter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 transition">未掌握 (<span id="count-unmastered">18</span>)</button>
+          <button type="button" onclick="setFilter('mastered')" data-filter="mastered" class="filter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 transition">已掌握 (<span id="count-mastered">0</span>)</button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Search Input -->
+          <div class="relative flex-1 sm:flex-initial">
+            <input
+              type="text"
+              id="vocab-search-input"
+              oninput="onSearchInput(this.value)"
+              placeholder="搜索英文、中文或搭配..."
+              class="w-full sm:w-52 pl-8 pr-3 py-1.5 text-xs rounded-lg border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition"
+            />
+            <span class="absolute left-2.5 top-1.5 text-slate-400 text-xs">🔍</span>
+          </div>
+
+          <!-- Hide Chinese Toggle -->
+          <button type="button" onclick="toggleHideChineseMode()" id="btn-hide-zh" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 transition flex items-center gap-1.5">
+            <span>🧠</span>
+            <span id="hide-zh-text">遮挡中文 (自测)</span>
+          </button>
+
+          <!-- Global Blind Example Toggle -->
+          <button type="button" onclick="toggleGlobalBlindMode()" id="btn-global-blind" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 transition flex items-center gap-1.5">
+            <span>👁️</span>
+            <span id="global-blind-text">隐藏所有例句 (盲听)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Cards Container -->
+      <div id="vocab-cards-container" class="space-y-4"></div>
+    </section>
+
+    <!-- ==================== TAB 2: CONTEXTUAL PASSAGE ==================== -->
+    <section id="tab-passage" class="hidden space-y-6">
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <!-- Passage Header -->
+        <div class="p-5 sm:p-6 bg-gradient-to-r from-indigo-900 via-indigo-800 to-slate-900 text-white">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 text-xs font-bold rounded-full bg-indigo-500/30 border border-indigo-400/40 text-indigo-100">CELPIP Reading &amp; Listening Context</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-1.5">Building Consensus in Riverside County</h2>
+              <p class="text-xs sm:text-sm text-indigo-200 mt-1">围绕加拿大多元化郡县的市政听证与社区振兴项目编写，自然融入 Day 4 全部 18 个核心词（点击蓝色词查释义，点击句子单句跟读）</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" id="btn-read-passage" onclick="toggleReadPassage()" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white text-xs sm:text-sm font-bold shadow transition flex items-center gap-1.5">
+                <span id="passage-audio-icon">🔊</span>
+                <span id="passage-audio-text">全文连续朗读</span>
+              </button>
+              <button type="button" onclick="togglePassageTranslation()" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs sm:text-sm font-semibold border border-white/20 transition">
+                <span id="passage-trans-btn-text">🌐 显示中文译文</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Vocabulary Inspector Card -->
+        <div id="passage-word-inspector" class="px-5 py-4 bg-indigo-50/90 border-b border-indigo-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm">
+          <div class="flex items-start gap-2.5 text-indigo-950">
+            <span class="text-lg mt-0.5">💡</span>
+            <div id="inspector-content" class="space-y-1">
+              <p class="font-medium">点击下方短文中的任意<span class="font-bold text-indigo-700 underline">蓝色高亮词汇</span>，即可在此查看音标、中文释义、英文解释、常见搭配并单点朗读；点击任意普通句子可单句精听。</p>
+            </div>
+          </div>
+          <div id="inspector-actions" class="hidden self-start sm:self-center shrink-0 flex flex-wrap items-center gap-2">
+            <button type="button" onclick="speakInspectorWord()" class="px-3.5 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm transition">
+              🔊 朗读
+            </button>
+            <button type="button" id="inspector-master-btn" onclick="toggleInspectorMastered()" class="px-3 py-1.5 rounded-xl bg-white hover:bg-emerald-50 text-slate-700 text-xs font-bold border border-slate-300 transition">
+              ○ 标为已掌握
+            </button>
+            <button type="button" onclick="jumpToInspectorCard()" class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-100 text-indigo-700 text-xs font-bold border border-indigo-200 transition">
+              ↗ 查看词卡
+            </button>
+          </div>
+        </div>
+
+        <!-- English Passage Body -->
+        <div class="p-5 sm:p-7 space-y-4 text-slate-800 text-base sm:text-lg leading-relaxed" id="passage-english-body"></div>
+
+        <!-- Chinese Translation (Collapsible) -->
+        <div id="passage-chinese-body" class="hidden p-5 sm:p-7 bg-slate-50 border-t border-slate-200 space-y-3 text-slate-700 text-sm sm:text-base leading-relaxed">
+          <div class="font-bold text-slate-900 flex items-center gap-1.5">
+            <span>🇨🇳</span><span>参考中文译文</span>
+          </div>
+          <p>在加拿大这样一个高度重视文化多样性（<strong>diversity</strong>）的国家，地方社区的事务（<strong>affairs</strong>）往往需要不同背景的居民展开耐心对话。上周二，河滨郡（Riverside <strong>County</strong>）居民协会（<strong>Association</strong>）在社区中心举办了一场公开市民大会，讨论一项备受关注但也颇具争议（<strong>controversial</strong>）的提案：将一处闲置的旧仓库改建为一座现代化（<strong>contemporary</strong>）的多功能文化与青年活动中心。</p>
+          <p>会议伊始，来自少数群体（<strong>minority</strong>）社区和当地宗教（<strong>religious</strong>）团体的代表纷纷发言。许多人表示，虽然这个地点地理位置十分有吸引力（<strong>attractive</strong>），但一些持保守（<strong>conservative</strong>）立场的纳税人担心项目的长期维护成本，认为这并非当前最理想的（<strong>ideal</strong>）选择。随后，一位备受尊敬的本地退伍老兵（<strong>veteran</strong>）走上讲台，提醒大家社会公正（<strong>justice</strong>）意味着确保每位居民——无论是老年人还是未成年人（<strong>minor</strong>）——都能平等地享有安全的公共活动空间。他还指出，消除任何形式基于种族（<strong>racial</strong>）背景的误解，是凝聚邻里向心力的关键。</p>
+          <p>在听取了众多（<strong>numerous</strong>）建设性意见后，委员会强调，在制定社区预算时，必须在“迫切的基础设施维修”和“长期文化投入”之间作出明确区分（<strong>distinction</strong>）。最终，大家在相互（<strong>mutual</strong>）尊重和理性沟通的基础上达成了妥协：修订后的方案保留了核心的青年与长者活动室，同时削减了部分非必要的装饰性开支，赢得了全场的热烈掌声。</p>
+        </div>
+      </div>
+
+      <!-- CELPIP Reading Comprehension Mini-Quiz -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-4">
+        <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+          <div>
+            <h3 class="text-base sm:text-lg font-extrabold text-slate-900">📝 短文阅读理解自测（CELPIP 阅读题型）</h3>
+            <p class="text-xs text-slate-500 mt-0.5">检验你对上述社区市民大会短文的细节理解与逻辑推理</p>
+          </div>
+          <button type="button" onclick="resetPassageQuiz()" class="text-xs font-semibold text-indigo-600 hover:text-indigo-800">重置题目</button>
+        </div>
+        <div id="passage-quiz-container" class="space-y-5"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: LISTENING BLIND QUIZ ==================== -->
+    <section id="tab-quiz" class="hidden">
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-7 max-w-2xl mx-auto">
+        <!-- Quiz Mode Header -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100">
+          <div>
+            <h2 class="text-lg font-extrabold text-slate-900">🎧 听力盲测训练</h2>
+            <p class="text-xs text-slate-500 mt-0.5">先听发音再作答，支持三种模式与错题专项重测</p>
+          </div>
+          <div class="inline-flex flex-wrap rounded-lg bg-slate-100 p-0.5 border border-slate-200">
+            <button type="button" onclick="setQuizMode('word2zh')" data-qmode="word2zh" class="qmode-btn px-3 py-1.5 text-xs font-bold rounded-md bg-white text-indigo-700 shadow-sm transition">听词选义</button>
+            <button type="button" onclick="setQuizMode('sent2word')" data-qmode="sent2word" class="qmode-btn px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 hover:text-slate-900 transition">听句选词</button>
+            <button type="button" onclick="setQuizMode('spelling')" data-qmode="spelling" class="qmode-btn px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 hover:text-slate-900 transition">听音拼写</button>
+          </div>
+        </div>
+
+        <!-- Quiz Active Area -->
+        <div id="quiz-active-area" class="mt-5 space-y-5">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-500">
+            <span id="quiz-progress-text">第 1 / 18 题</span>
+            <span id="quiz-score-text" class="text-emerald-600">得分：0</span>
+          </div>
+
+          <!-- Audio Prompt Box -->
+          <div class="p-6 rounded-2xl bg-indigo-50/80 border border-indigo-100 text-center space-y-3">
+            <p id="quiz-prompt-hint" class="text-xs font-semibold text-indigo-700">点击下方按钮播放单词发音，选出正确的中文释义</p>
+            <div class="flex flex-wrap items-center justify-center gap-2">
+              <button type="button" onclick="playCurrentQuizAudio()" class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-md transition flex items-center gap-2">
+                <span class="text-lg">🔊</span>
+                <span>播放 / 重听音频</span>
+              </button>
+              <button type="button" id="btn-spelling-hint" onclick="showSpellingHint()" class="hidden px-4 py-3 rounded-xl bg-white hover:bg-amber-50 text-amber-700 border border-amber-200 font-bold text-xs shadow-sm transition">
+                💡 提示释义与首字母
+              </button>
+            </div>
+            <p id="quiz-spelling-clue" class="hidden text-xs font-semibold text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-1.5 inline-block"></p>
+          </div>
+
+          <!-- Choice Options -->
+          <div id="quiz-options" class="grid grid-cols-1 gap-2.5"></div>
+
+          <!-- Spelling Input Area -->
+          <div id="quiz-spelling-area" class="hidden space-y-2.5">
+            <div class="flex gap-2">
+              <input
+                type="text"
+                id="quiz-spelling-input"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="输入你听到的英文单词，按 Enter 提交..."
+                onkeydown="handleSpellingKeydown(event)"
+                class="flex-1 px-4 py-3 text-base font-semibold rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition"
+              />
+              <button type="button" id="btn-submit-spelling" onclick="submitSpellingAnswer()" class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold shadow-sm transition">
+                提交校验
+              </button>
+            </div>
+          </div>
+
+          <!-- Feedback -->
+          <div id="quiz-feedback" class="hidden p-4 rounded-xl text-sm"></div>
+
+          <!-- Next Button -->
+          <div class="flex justify-end">
+            <button type="button" id="btn-quiz-next" onclick="nextQuizQuestion()" class="hidden px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-bold transition">
+              下一题 →
+            </button>
+          </div>
+        </div>
+
+        <!-- Quiz Summary Area -->
+        <div id="quiz-summary-area" class="hidden mt-6 text-center space-y-4 py-4">
+          <div class="text-4xl">🏆</div>
+          <h3 class="text-xl font-extrabold text-slate-900">本轮听力盲测完成！</h3>
+          <p id="quiz-final-score" class="text-base font-semibold text-slate-700"></p>
+          <div id="quiz-wrong-list" class="text-left max-w-md mx-auto bg-rose-50 border border-rose-200 rounded-xl p-4 hidden">
+            <div class="text-xs font-bold text-rose-800 mb-2">需要加强的错题词汇：</div>
+            <ul id="quiz-wrong-ul" class="space-y-1 text-xs text-rose-900"></ul>
+          </div>
+          <div class="flex flex-wrap justify-center gap-3 pt-2">
+            <button type="button" id="btn-retry-wrong" onclick="startQuiz(true)" class="hidden px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs sm:text-sm font-bold shadow transition">
+              🔁 只重测错题
+            </button>
+            <button type="button" onclick="startQuiz(false)" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold shadow transition">
+              🔄 重新测全部 18 题
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: MY SENTENCES SUMMARY ==================== -->
+    <section id="tab-sentences" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-4 border-b border-slate-100">
+          <div>
+            <h2 class="text-lg font-extrabold text-slate-900">✍️ 我的造句汇总 (Day 4 · 18词)</h2>
+            <p class="text-xs text-slate-500 mt-0.5">已完成 <strong id="summary-sent-count" class="text-indigo-700">0</strong> / 18 词造句，支持本页直接补写、导出笔记或一键附带批改提示词发给 AI</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="copyAllSentences(false)" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm transition flex items-center gap-1.5">
+              <span>📋</span><span>复制全部造句</span>
+            </button>
+            <button type="button" onclick="copyAllSentences(true)" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm transition flex items-center gap-1.5">
+              <span>🤖</span><span>复制+AI批改指令</span>
+            </button>
+            <button type="button" onclick="downloadSentencesTxt()" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 text-xs font-bold transition flex items-center gap-1.5">
+              <span>⬇️</span><span>导出 TXT</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="sentences-summary-list" class="mt-4 divide-y divide-slate-100"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== EXPORT MP3 MODAL ==================== -->
+  <div id="export-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-2xl w-full max-h-[90vh] flex flex-col overflow-hidden">
+      <div class="px-5 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+        <div>
+          <h3 class="text-base sm:text-lg font-extrabold text-slate-900">📥 导出 Day 4 磨耳朵 MP3 音频</h3>
+          <p class="text-xs text-slate-500 mt-0.5">严格按「单词读音 ×2 → 中文意思 → 英文意思 → 场景例句」顺序编排</p>
+        </div>
+        <button type="button" onclick="closeExportModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200/70 transition">✕</button>
+      </div>
+
+      <!-- Optional Passage Append Toggle -->
+      <div class="px-5 py-2.5 bg-indigo-50/60 border-b border-indigo-100 flex items-center justify-between gap-2 text-xs">
+        <label class="inline-flex items-center gap-2 font-semibold text-indigo-900 cursor-pointer">
+          <input type="checkbox" id="export-include-passage" onchange="refreshExportPreviews()" class="rounded border-indigo-300 text-indigo-600 focus:ring-indigo-500" checked />
+          <span>在 MP3 / 朗读稿末尾附带 Day 4 场景短文《Building Consensus in Riverside County》全文朗读</span>
+        </label>
+      </div>
+
+      <!-- Modal Tabs -->
+      <div class="px-5 pt-3 border-b border-slate-200 flex gap-2 bg-white">
+        <button type="button" onclick="switchExportTab('colab')" data-etab="colab" class="etab-btn px-3.5 py-2 text-xs font-bold rounded-t-lg border-b-2 border-indigo-600 text-indigo-700">
+          方法 A：Google Colab / 本地 Python 一键生成加拿大口音 MP3
+        </button>
+        <button type="button" onclick="switchExportTab('plain')" data-etab="plain" class="etab-btn px-3.5 py-2 text-xs font-semibold rounded-t-lg border-b-2 border-transparent text-slate-500 hover:text-slate-800">
+          方法 B：纯文本朗读稿（在线 TTS 网站直接粘贴）
+        </button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-4 text-sm">
+        <!-- Tab A: Colab / Python Script -->
+        <div id="etab-colab" class="space-y-3">
+          <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900 space-y-1">
+            <div class="font-bold">✨ 零本地配置生成高音质加拿大英语 MP3（en-CA-ClaraNeural + zh-CN-XiaoxiaoNeural）：</div>
+            <p>1. <strong>Google Colab</strong>：打开 <strong>colab.research.google.com</strong> 新建笔记本，点击「复制 Colab 代码」粘贴运行，约 15 秒自动下载 <code>CELPIP_Day4_18Words.mp3</code>。</p>
+            <p>2. <strong>本地 Python</strong>：点击「下载 generate_day4_mp3.py」，终端运行 <code>pip install edge-tts &amp;&amp; python generate_day4_mp3.py</code> 即可。</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="copyColabCode()" class="px-3.5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+              📋 一键复制 Colab 代码
+            </button>
+            <button type="button" onclick="downloadPythonScript()" class="px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition">
+              ⬇️ 下载本地 generate_day4_mp3.py
+            </button>
+          </div>
+          <pre id="colab-code-preview" class="p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs overflow-x-auto max-h-60 font-mono leading-relaxed"></pre>
+        </div>
+
+        <!-- Tab B: Plain Text -->
+        <div id="etab-plain" class="hidden space-y-3">
+          <div class="p-3.5 rounded-xl bg-indigo-50 border border-indigo-200 text-xs text-indigo-900">
+            适合复制粘贴到 <strong>TTSMaker（马克配音）</strong> 或 <strong>NaturalReaders</strong> 等免费在线配音网站，选择支持中英混读的声音即可直接导出 MP3。
+          </div>
+          <button type="button" onclick="copyPlainTtsText()" class="px-3.5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+            📋 一键复制全部双语朗读文本
+          </button>
+          <textarea id="plain-tts-preview" readonly rows="10" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-300 text-xs text-slate-800 font-mono focus:outline-none"></textarea>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== BACKUP / RESTORE MODAL ==================== -->
+  <div id="backup-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-xl max-w-md w-full p-5 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-extrabold text-slate-900">💾 备份与恢复 Day 4 学习进度</h3>
+        <button type="button" onclick="closeBackupModal()" class="p-1 rounded-lg text-slate-400 hover:text-slate-700">✕</button>
+      </div>
+      <p class="text-xs text-slate-600 leading-relaxed">可将当前「已掌握」标记与全部 18 词造句导出为 JSON 文件保存到本地，更换浏览器或设备时一键导入恢复。</p>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" onclick="exportProgressJson()" class="flex-1 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+          ⬇️ 导出进度 JSON
+        </button>
+        <label class="flex-1 text-center cursor-pointer px-4 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold transition">
+          ⬆️ 导入进度恢复
+          <input type="file" accept="application/json,.json" onchange="importProgressJson(event)" class="hidden" />
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== RESET CONFIRMATION MODAL ==================== -->
+  <div id="reset-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-xl max-w-sm w-full p-5 space-y-4">
+      <h3 class="text-base font-extrabold text-slate-900">确认清空 Day 4 学习进度？</h3>
+      <p class="text-xs text-slate-600 leading-relaxed">此操作将清除所有「已掌握」标记和已保存的 18 词造句记录，且无法恢复（建议先点击「备份」导出 JSON）。</p>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeResetModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">取消</button>
+        <button type="button" onclick="confirmResetProgress()" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold transition">确认清空</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-lg opacity-0 pointer-events-none transition-opacity duration-200"></div>
+
+  <script>
+    // ==================== 1. VOCABULARY DATA (18 B1 WORDS) ====================
+    const VOCAB_DATA = [
+      {
+        word: "affair",
+        pos: "n.",
+        ipa: "/əˈfer/",
+        zh: "事务、事件",
+        enDef: "A matter, event, or situation of public or personal concern and interest.",
+        collocations: ["public affairs", "current affairs", "community affairs"],
+        related: ["affairs (pl.)", "state of affairs"],
+        tip: "在 CELPIP 社区新闻和听力中，复数形式 affairs 常用来指代“公共事务”或“时事”。",
+        example: "Many residents actively participate in local community affairs by attending monthly town hall meetings.",
+        exampleZh: "许多居民通过参加每月一次的市政厅会议，积极参与当地社区事务。",
+        forms: ["affair", "affairs"]
+      },
+      {
+        word: "religious",
+        pos: "adj.",
+        ipa: "/rɪˈlɪdʒəs/",
+        zh: "宗教的",
+        enDef: "Relating to or believing in a religion or faith.",
+        collocations: ["religious freedom", "religious holiday", "religious community"],
+        related: ["religion (n.)", "religiously (adv.)"],
+        tip: "加拿大职场与社区高度重视多元信仰包容，religious accommodation（宗教信仰便利安排）是常见表达。",
+        example: "Canadian workplaces respect religious diversity and provide reasonable accommodations for cultural holidays.",
+        exampleZh: "加拿大职场尊重宗教多样性，并为文化节日提供合理的便利安排。",
+        forms: ["religious", "religiously", "religion"]
+      },
+      {
+        word: "conservative",
+        pos: "adj. / n.",
+        ipa: "/kənˈsɜːrvətɪv/",
+        zh: "保守的；保守派",
+        enDef: "Holding traditional values and cautious about rapid change; or a person with traditional political or social views.",
+        collocations: ["conservative estimate", "conservative views", "financially conservative"],
+        related: ["conserve (v.)", "conservation (n.)", "conservatively (adv.)"],
+        tip: "除政治立场外，conservative estimate（保守估计）在 CELPIP 职场和财务对话中非常高频。",
+        example: "Some conservative members of the neighbourhood council preferred renovating the old library rather than building a new one.",
+        exampleZh: "社区委员会中一些立场较保守的成员更倾向于翻新旧图书馆，而不是新建一座。",
+        forms: ["conservative", "conservatives", "conservatively"]
+      },
+      {
+        word: "justice",
+        pos: "n.",
+        ipa: "/ˈdʒʌstɪs/",
+        zh: "公正、司法",
+        enDef: "Fair treatment and moral rightness, or the legal system that administers laws.",
+        collocations: ["social justice", "justice system", "bring to justice"],
+        related: ["just (adj.)", "justify (v.)", "injustice (n.)"],
+        tip: "social justice（社会公正）和 justice system（司法制度）是社会议题讨论中的核心词块。",
+        example: "Access to affordable legal aid is an essential part of a fair justice system in Canada.",
+        exampleZh: "获得可负担的法律援助是加拿大公正司法体系的重要组成部分。",
+        forms: ["justice", "injustice"]
+      },
+      {
+        word: "county",
+        pos: "n.",
+        ipa: "/ˈkaʊnti/",
+        zh: "县、郡",
+        enDef: "A territorial division of a province or country used for local administration.",
+        collocations: ["county council", "county fair", "rural county"],
+        related: ["counties (pl.)"],
+        tip: "在安大略省等加拿大地区，county（郡/县）常指城市周边的农村或区域性行政区，如 Prince Edward County。",
+        example: "The county council approved new funding to improve rural bus routes connecting smaller towns.",
+        exampleZh: "郡议会批准了新的资金，用于改善连接各小镇的农村公交线路。",
+        forms: ["county", "counties"]
+      },
+      {
+        word: "minority",
+        pos: "n.",
+        ipa: "/maɪˈnɔːrəti/",
+        zh: "少数群体、少数",
+        enDef: "A smaller part or number within a larger group, or a cultural or ethnic group smaller than the main population.",
+        collocations: ["visible minority", "minority group", "in the minority"],
+        related: ["minor (adj./n.)", "majority (n.)"],
+        tip: "visible minority（少数族裔）是加拿大政府统计与职场招聘表格中的标准官方用语。",
+        example: "Community programs aim to support visible minority newcomers as they settle into the workforce.",
+        exampleZh: "社区项目旨在支持少数族裔新移民顺利融入本地职场。",
+        forms: ["minority", "minorities"]
+      },
+      {
+        word: "minor",
+        pos: "adj. / n.",
+        ipa: "/ˈmaɪnər/",
+        zh: "较小的、次要的；未成年人",
+        enDef: "Lesser in importance, seriousness, or size; or a person under the age of full legal responsibility.",
+        collocations: ["minor issue", "minor injuries", "unaccompanied minor"],
+        related: ["minority (n.)", "major (adj.)"],
+        tip: "注意一词两义：作形容词表“轻微的/次要的”（minor repairs），作名词在法律或社区规则中指“未成年人”。",
+        example: "Under provincial law, a minor must have parental consent before signing a formal volunteer agreement.",
+        exampleZh: "根据省法律，未成年人在签署正式志愿者协议前必须征得父母同意。",
+        forms: ["minor", "minors"]
+      },
+      {
+        word: "diversity",
+        pos: "n.",
+        ipa: "/daɪˈvɜːrsəti/",
+        zh: "多样性",
+        enDef: "The inclusion of people from a range of different social, cultural, and ethnic backgrounds.",
+        collocations: ["cultural diversity", "diversity and inclusion", "embrace diversity"],
+        related: ["diverse (adj.)", "diversify (v.)"],
+        tip: "cultural diversity（文化多样性）几乎是 CELPIP 口语和写作赞美加拿大社区时的必用加分词。",
+        example: "Toronto is widely celebrated for its cultural diversity, with over two hundred languages spoken across its neighbourhoods.",
+        exampleZh: "多伦多以其文化多样性而广受赞誉，各社区使用的语言超过两百种。",
+        forms: ["diversity", "diverse"]
+      },
+      {
+        word: "racial",
+        pos: "adj.",
+        ipa: "/ˈreɪʃl/",
+        zh: "种族的",
+        enDef: "Relating to race or differences between human ethnic groups.",
+        collocations: ["racial equality", "racial discrimination", "racial harmony"],
+        related: ["race (n.)", "racism (n.)", "racially (adv.)"],
+        tip: "作形容词修饰名词，如 racial equality（种族平等）、racial discrimination（种族歧视）。",
+        example: "Local schools launched workshops to promote racial harmony and mutual respect among students.",
+        exampleZh: "当地学校开展了专题研讨会，以促进学生之间的种族和谐与相互尊重。",
+        forms: ["racial", "racially", "race"]
+      },
+      {
+        word: "veteran",
+        pos: "n. / adj.",
+        ipa: "/ˈvetərən/",
+        zh: "老兵、资深人士",
+        enDef: "A person who has served in the armed forces, or someone with long experience in a particular field.",
+        collocations: ["war veteran", "veteran journalist", "veteran educator"],
+        related: ["veterans (pl.)"],
+        tip: "每年 11 月 11 日加拿大的 Remembrance Day（国殇日）都会向退伍军人（veterans）致敬；也可指“资深从业者”。",
+        example: "Every November, Canadians gather at local memorials to honour military veterans for their service.",
+        exampleZh: "每年十一月，加拿大人都会聚集在当地纪念碑前，向退伍军人的奉献致敬。",
+        forms: ["veteran", "veterans"]
+      },
+      {
+        word: "controversial",
+        pos: "adj.",
+        ipa: "/ˌkɑːntrəˈvɜːrʃl/",
+        zh: "有争议的",
+        enDef: "Giving rise or likely to give rise to public disagreement and heated debate.",
+        collocations: ["controversial decision", "highly controversial", "controversial topic"],
+        related: ["controversy (n.)", "controversially (adv.)"],
+        tip: "CELPIP 写作 Task 2（观点论证题）开头引出话题时，a controversial issue 是非常地道的表达。",
+        example: "The proposal to introduce paid parking along the waterfront proved to be a highly controversial issue.",
+        exampleZh: "在滨水区实行收费停车的提议被证明是一个极具争议的话题。",
+        forms: ["controversial", "controversy", "controversially"]
+      },
+      {
+        word: "association",
+        pos: "n.",
+        ipa: "/əˌsoʊsiˈeɪʃn/",
+        zh: "协会、社团、联系",
+        enDef: "An organized group of people with a joint purpose, or a connection between ideas or things.",
+        collocations: ["neighbourhood association", "homeowners' association", "in association with"],
+        related: ["associate (v./n.)", "associated (adj.)"],
+        tip: "neighbourhood association（邻里协会）和 condo/homeowners' association（业主委员会）在社区投诉和通知类阅读中极常见。",
+        example: "Our neighbourhood association organized a weekend park cleanup followed by a free community barbecue.",
+        exampleZh: "我们的邻里协会组织了一次周末公园大扫除，随后还举办了免费的社区烧烤活动。",
+        forms: ["association", "associations", "associate"]
+      },
+      {
+        word: "attractive",
+        pos: "adj.",
+        ipa: "/əˈtræktɪv/",
+        zh: "有吸引力的",
+        enDef: "Pleasing or appealing to the senses or mind; offering desirable benefits.",
+        collocations: ["attractive option", "financially attractive", "attractive neighbourhood"],
+        related: ["attract (v.)", "attraction (n.)", "attractively (adv.)"],
+        tip: "不仅形容外貌或风景，在 CELPIP 选方案题中常说 an attractive option（有吸引力的选择）。",
+        example: "Low crime rates and clean public parks make this suburb an attractive place for young families.",
+        exampleZh: "低犯罪率和整洁的公园使这个郊区成为年轻家庭眼中极具吸引力的居住地。",
+        forms: ["attractive", "attract", "attraction"]
+      },
+      {
+        word: "ideal",
+        pos: "adj. / n.",
+        ipa: "/aɪˈdiːəl/",
+        zh: "理想的；理想",
+        enDef: "Most suitable or satisfying one's highest standards; or a principle or standard of perfection.",
+        collocations: ["ideal location", "ideal solution", "in an ideal world"],
+        related: ["ideally (adv.)", "idealistic (adj.)"],
+        tip: "形容地理位置、方案或时机极其合适时，可用 ideal location / ideal solution 替代普通的 good。",
+        example: "Located right next to the subway station, the building is an ideal location for a community clinic.",
+        exampleZh: "这栋大楼紧邻地铁站，是开设社区诊所的理想地点。",
+        forms: ["ideal", "ideals", "ideally"]
+      },
+      {
+        word: "contemporary",
+        pos: "adj.",
+        ipa: "/kənˈtempəreri/",
+        zh: "当代的、现代的",
+        enDef: "Belonging to or occurring in the present time; modern in style or design.",
+        collocations: ["contemporary society", "contemporary art", "contemporary design"],
+        related: ["contemporaries (pl. n.)"],
+        tip: "在社会话题写作中，in contemporary society（在当代社会中）是比 in modern society 更地道的高分替换。",
+        example: "In contemporary society, digital literacy is essential for accessing government and banking services.",
+        exampleZh: "在当代社会中，数字素养对于使用政府和银行服务至关重要。",
+        forms: ["contemporary", "contemporaries"]
+      },
+      {
+        word: "numerous",
+        pos: "adj.",
+        ipa: "/ˈnuːmərəs/",
+        zh: "许多的、众多的",
+        enDef: "Great in number; many.",
+        collocations: ["numerous benefits", "numerous studies", "on numerous occasions"],
+        related: ["number (n./v.)", "numerously (adv.)"],
+        tip: "写作和正式口语中用来升级 many 或 a lot of，如 numerous benefits（诸多益处）。",
+        example: "Volunteers received numerous donations of winter coats and canned food for the local shelter.",
+        exampleZh: "志愿者们为当地收容所收到了大量捐赠的冬衣和罐头食品。",
+        forms: ["numerous", "numerously"]
+      },
+      {
+        word: "distinction",
+        pos: "n.",
+        ipa: "/dɪˈstɪŋkʃn/",
+        zh: "区别、差异、荣誉",
+        enDef: "A clear difference or contrast between similar things, or excellence that sets someone apart.",
+        collocations: ["make a distinction", "clear distinction", "graduate with distinction"],
+        related: ["distinct (adj.)", "distinguish (v.)", "distinctive (adj.)"],
+        tip: "make a clear distinction between A and B（在 A 和 B 之间作出明确区分）是分析问题时的黄金句型。",
+        example: "It is important to make a clear distinction between constructive criticism and personal attacks.",
+        exampleZh: "在建设性批评和人身攻击之间作出明确区分非常重要。",
+        forms: ["distinction", "distinctions", "distinct", "distinguish"]
+      },
+      {
+        word: "mutual",
+        pos: "adj.",
+        ipa: "/ˈmjuːtʃuəl/",
+        zh: "相互的、共同的",
+        enDef: "Experienced or done by each of two or more parties toward the other; shared in common.",
+        collocations: ["mutual respect", "mutual understanding", "mutual benefit"],
+        related: ["mutually (adv.)", "mutuality (n.)"],
+        tip: "mutual respect（相互尊重）和 mutual understanding（相互理解）是解决社区矛盾、邻里纠纷类题目的高频收尾词。",
+        example: "Strong neighbourhoods are built on mutual respect, open communication, and a willingness to help others.",
+        exampleZh: "稳固的邻里关系建立在相互尊重、坦诚沟通和乐于助人的基础之上。",
+        forms: ["mutual", "mutually"]
+      }
+    ];
+
+    // ==================== 2. CONTEXTUAL PASSAGE (ALL 18 WORDS) & QUIZ ====================
+    const PASSAGE_PARAGRAPHS = [
+      "In a country that values {diversity} as much as Canada, managing local community {affairs} often requires patient dialogue among residents from different walks of life. Last Tuesday, the Riverside {County} Residents' {Association} hosted an open town hall meeting to discuss a widely debated and somewhat {controversial} proposal: converting a vacant warehouse into a {contemporary} multi-purpose cultural and youth centre.",
+      "At the start of the evening, representatives from {minority} groups and local {religious} organizations shared their perspectives. While many agreed that the site was physically {attractive}, several {conservative} taxpayers worried about long-term maintenance costs and questioned whether the plan was truly the most {ideal} option. A respected local {veteran} then stepped up to the microphone, reminding everyone that social {justice} means ensuring every resident—whether a senior citizen or a {minor}—has equal access to safe public spaces. He added that overcoming any form of {racial} misunderstanding is essential for building trust across the neighbourhood.",
+      "After listening to {numerous} constructive suggestions, the committee emphasized the need to draw a clear {distinction} between urgent infrastructure repairs and long-term cultural investments. Ultimately, through {mutual} respect and calm negotiation, the group reached a compromise: the revised plan kept the core youth and senior rooms while trimming decorative expenses, earning warm applause from the entire hall."
+    ];
+
+    const PASSAGE_QUESTIONS = [
+      {
+        q: "1. What was the main purpose of the town hall meeting hosted by the Riverside County Residents' Association?",
+        options: [
+          "To debate turning an empty warehouse into a modern cultural and youth centre",
+          "To raise property taxes for all local religious organizations",
+          "To relocate the county's senior citizens to a neighbouring town",
+          "To cancel all upcoming infrastructure repairs in the area"
+        ],
+        answer: 0,
+        explanation: "第一段明确提到，市民大会旨在讨论一项颇具争议的提案：将一处闲置仓库改建为现代化的多功能文化与青年活动中心。"
+      },
+      {
+        q: "2. Why did some conservative taxpayers hesitate to support the original proposal?",
+        options: [
+          "They felt the warehouse location was too far from public transit",
+          "They were concerned about the long-term costs of maintaining the facility",
+          "They wanted the building to be reserved exclusively for veterans",
+          "They believed there were already too many youth centres nearby"
+        ],
+        answer: 1,
+        explanation: "第二段第二句指出：一些持保守立场的纳税人担心项目的长期维护成本（long-term maintenance costs），质疑这是否是最理想的选择。"
+      },
+      {
+        q: "3. How did the residents finally resolve their disagreements at the end of the meeting?",
+        options: [
+          "By postponing the decision until the following year",
+          "By rejecting the cultural rooms completely in favour of road repairs",
+          "By keeping essential community rooms while cutting unnecessary decorative costs",
+          "By asking private companies to take over the entire building"
+        ],
+        answer: 2,
+        explanation: "第三段提到，大家在相互尊重的基础上达成妥协：修订后的方案保留了核心的青年与长者活动室，同时削减了装饰性开支。"
+      }
+    ];
+
+    // ==================== 3. STATE MANAGEMENT ====================
+    const STORAGE_KEY = "celpip_day4_vocab_v1";
+    let state = {
+      mastered: {},
+      sentences: {},
+      speed: 1.0,
+      voiceMode: "auto",
+      filter: "all",
+      globalBlind: false,
+      hideChinese: false
+    };
+
+    let searchQuery = "";
+    let singleBlindOverride = {};
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      if (saved && typeof saved === "object") {
+        state = { ...state, ...saved };
+      }
+    } catch (e) {
+      console.warn("Storage load failed:", e);
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        console.warn("Storage save failed:", e);
+      }
+    }
+
+    // ==================== 4. DUAL-ENGINE SPEECH & AUDIO ====================
+    let isPlayingAll = false;
+    let playAllAbortController = { aborted: false };
+    let isReadingPassage = false;
+    let currentFallbackAudio = null;
+    let activeInspectorWordIdx = null;
+    let passagePlainSentences = [];
+
+    function setNowPlaying(text) {
+      const bar = document.getElementById("now-playing-bar");
+      const label = document.getElementById("now-playing-text");
+      if (!bar || !label) return;
+      if (text) {
+        label.textContent = text;
+        bar.classList.remove("hidden");
+      } else {
+        bar.classList.add("hidden");
+      }
+    }
+
+    function stopAllSpeech() {
+      playAllAbortController.aborted = true;
+      isPlayingAll = false;
+      isReadingPassage = false;
+      updatePlayAllUI(false);
+      updatePassageAudioUI(false);
+      clearCardHighlights();
+      clearSentenceHighlights();
+      setNowPlaying("");
+
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+      if (currentFallbackAudio) {
+        currentFallbackAudio.pause();
+        currentFallbackAudio = null;
+      }
+    }
+
+    function getBestVoice(langPrefix) {
+      if (!("speechSynthesis" in window)) return null;
+      const voices = window.speechSynthesis.getVoices();
+      if (!voices || !voices.length) return null;
+
+      if (langPrefix === "en") {
+        return (
+          voices.find(v => v.lang === "en-CA") ||
+          voices.find(v => v.lang === "en-US" && (v.name.includes("Natural") || v.name.includes("Google"))) ||
+          voices.find(v => v.lang === "en-US") ||
+          voices.find(v => v.lang.startsWith("en"))
+        );
+      } else {
+        return (
+          voices.find(v => v.lang === "zh-CN" && (v.name.includes("Xiaoxiao") || v.name.includes("Google"))) ||
+          voices.find(v => v.lang === "zh-CN") ||
+          voices.find(v => v.lang.startsWith("zh"))
+        );
+      }
+    }
+
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.onvoiceschanged = () => {
+        window.speechSynthesis.getVoices();
+      };
+    }
+
+    // Online TTS fallback (Youdao primary for speed/reliability + Google Translate backup)
+    function playFallbackTTS(text, isChinese = false) {
+      return new Promise(resolve => {
+        let done = false;
+        const finish = () => {
+          if (!done) {
+            done = true;
+            clearTimeout(safetyTimer);
+            resolve();
+          }
+        };
+
+        const safetyTimer = setTimeout(finish, Math.max(8000, text.length * 140));
+
+        try {
+          if (currentFallbackAudio) {
+            currentFallbackAudio.pause();
+          }
+          const primaryUrl = isChinese
+            ? `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&le=zh&type=1`
+            : `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&type=2`;
+          const backupUrl = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${isChinese ? "zh-CN" : "en"}&q=${encodeURIComponent(text.slice(0, 190))}`;
+
+          const audio = new Audio(primaryUrl);
+          audio.playbackRate = state.speed;
+          currentFallbackAudio = audio;
+          audio.onended = finish;
+          audio.onerror = () => {
+            const backup = new Audio(backupUrl);
+            backup.playbackRate = state.speed;
+            currentFallbackAudio = backup;
+            backup.onended = finish;
+            backup.onerror = finish;
+            backup.play().catch(finish);
+          };
+          audio.play().catch(() => audio.onerror());
+        } catch (e) {
+          finish();
+        }
+      });
+    }
+
+    function speakText(text, isChinese = false) {
+      return new Promise(resolve => {
+        if (!text) return resolve();
+
+        if (state.voiceMode === "online" || !("speechSynthesis" in window)) {
+          return playFallbackTTS(text, isChinese).then(resolve);
+        }
+
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        const voice = getBestVoice(isChinese ? "zh" : "en");
+        if (voice) utter.voice = voice;
+        utter.lang = isChinese ? "zh-CN" : (voice ? voice.lang : "en-CA");
+        utter.rate = state.speed;
+
+        let started = false;
+        let finished = false;
+
+        const finish = () => {
+          if (!finished) {
+            finished = true;
+            clearTimeout(fallbackTimer);
+            clearTimeout(watchdogTimer);
+            resolve();
+          }
+        };
+
+        // Fallback if system speech synthesis fails to start quickly
+        const fallbackTimer = setTimeout(() => {
+          if (!started && !finished) {
+            window.speechSynthesis.cancel();
+            playFallbackTTS(text, isChinese).then(finish);
+          }
+        }, 900);
+
+        // Watchdog in case Chrome SpeechSynthesis hangs without firing onend
+        const watchdogTimer = setTimeout(() => {
+          if (!finished) {
+            window.speechSynthesis.cancel();
+            finish();
+          }
+        }, Math.max(10000, text.length * 150));
+
+        utter.onstart = () => {
+          started = true;
+          clearTimeout(fallbackTimer);
+        };
+
+        utter.onend = finish;
+
+        utter.onerror = () => {
+          clearTimeout(fallbackTimer);
+          if (!finished) {
+            playFallbackTTS(text, isChinese).then(finish);
+          }
+        };
+
+        window.speechSynthesis.speak(utter);
+      });
+    }
+
+    function sleep(ms) {
+      return new Promise(r => setTimeout(r, ms));
+    }
+
+    function setVoiceMode(mode) {
+      state.voiceMode = mode;
+      saveState();
+      document.querySelectorAll(".vmode-btn").forEach(btn => {
+        const active = btn.dataset.vmode === mode;
+        btn.className = active
+          ? "vmode-btn px-2.5 py-1 text-xs font-semibold rounded-md bg-white text-indigo-700 shadow-sm transition"
+          : "vmode-btn px-2.5 py-1 text-xs font-semibold rounded-md text-slate-600 hover:text-slate-900 transition";
+      });
+    }
+
+    function setSpeed(spd) {
+      state.speed = spd;
+      saveState();
+      document.querySelectorAll(".speed-btn").forEach(btn => {
+        const active = parseFloat(btn.dataset.speed) === spd;
+        btn.className = active
+          ? "speed-btn px-2.5 py-1 text-xs font-semibold rounded-md bg-white text-indigo-700 shadow-sm transition"
+          : "speed-btn px-2.5 py-1 text-xs font-semibold rounded-md text-slate-600 hover:text-slate-900 transition";
+      });
+    }
+
+    function testAudio() {
+      stopAllSpeech();
+      showToast("🔊 正在播放测试音频...");
+      speakText("Audio test successful. Welcome to CELPIP Day 4.", false);
+    }
+
+    async function playItem(idx, mode, subIdx = 0) {
+      const item = VOCAB_DATA[idx];
+      if (!item) return;
+
+      stopAllSpeech();
+
+      if (mode === "word") {
+        await speakText(item.word, false);
+      } else if (mode === "enDef") {
+        await speakText(item.enDef, false);
+      } else if (mode === "example") {
+        await speakText(item.example, false);
+      } else if (mode === "collocation") {
+        await speakText(item.collocations[subIdx] || "", false);
+      } else if (mode === "fourstep") {
+        const token = { aborted: false };
+        playAllAbortController = token;
+        await runFourStepForCard(idx, token, 1, 1);
+        if (!token.aborted) setNowPlaying("");
+      }
+    }
+
+    function clearCardHighlights() {
+      document.querySelectorAll(".vocab-card").forEach(el => el.classList.remove("active-card"));
+      document.querySelectorAll(".step-badge").forEach(el => el.classList.remove("step-active"));
+    }
+
+    function highlightStep(idx, stepNum, posLabel, stepLabel) {
+      clearCardHighlights();
+      const card = document.getElementById(`vocab-card-${idx}`);
+      if (card) {
+        card.classList.add("active-card");
+        card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        const badge = card.querySelector(`[data-step="${stepNum}"]`);
+        if (badge) badge.classList.add("step-active");
+      }
+      const item = VOCAB_DATA[idx];
+      setNowPlaying(`${posLabel} ${item.word} — ${stepLabel}`);
+    }
+
+    async function runFourStepForCard(idx, token, currentPos, totalPos) {
+      const item = VOCAB_DATA[idx];
+      if (!item || token.aborted) return;
+      const posLabel = totalPos > 1 ? `[${currentPos}/${totalPos}]` : "[单卡四步]";
+
+      // Step 1: Word x2
+      highlightStep(idx, 1, posLabel, "第 1 步：单词读音 ×2");
+      await speakText(item.word, false);
+      if (token.aborted) return;
+      await sleep(350);
+      await speakText(item.word, false);
+      if (token.aborted) return;
+      await sleep(450);
+
+      // Step 2: Chinese meaning
+      highlightStep(idx, 2, posLabel, "第 2 步：中文释义");
+      await speakText(item.zh, true);
+      if (token.aborted) return;
+      await sleep(450);
+
+      // Step 3: English definition
+      highlightStep(idx, 3, posLabel, "第 3 步：英文释义");
+      await speakText(item.enDef, false);
+      if (token.aborted) return;
+      await sleep(450);
+
+      // Step 4: Example sentence
+      highlightStep(idx, 4, posLabel, "第 4 步：场景例句");
+      await speakText(item.example, false);
+      if (token.aborted) return;
+      await sleep(500);
+
+      clearCardHighlights();
+    }
+
+    function updatePlayAllUI(playing) {
+      const btn = document.getElementById("btn-play-all");
+      const icon = document.getElementById("play-all-icon");
+      const text = document.getElementById("play-all-text");
+      if (playing) {
+        btn.classList.remove("bg-indigo-600", "hover:bg-indigo-700");
+        btn.classList.add("bg-rose-600", "hover:bg-rose-700");
+        icon.textContent = "⏹";
+        text.textContent = "停止连播";
+      } else {
+        btn.classList.remove("bg-rose-600", "hover:bg-rose-700");
+        btn.classList.add("bg-indigo-600", "hover:bg-indigo-700");
+        icon.textContent = "🎧";
+        text.textContent = "全部连播 (磨耳朵)";
+      }
+    }
+
+    async function togglePlayAll() {
+      if (isPlayingAll) {
+        stopAllSpeech();
+        return;
+      }
+
+      switchTab("learn");
+      stopAllSpeech();
+      isPlayingAll = true;
+      updatePlayAllUI(true);
+
+      const token = { aborted: false };
+      playAllAbortController = token;
+
+      const visibleIndices = VOCAB_DATA.map((_, i) => i).filter(i => matchesFilterAndSearch(VOCAB_DATA[i]));
+
+      if (visibleIndices.length === 0) {
+        showToast("当前筛选条件下没有可播放的单词");
+        stopAllSpeech();
+        return;
+      }
+
+      for (let pos = 0; pos < visibleIndices.length; pos++) {
+        if (token.aborted) break;
+        await runFourStepForCard(visibleIndices[pos], token, pos + 1, visibleIndices.length);
+        if (token.aborted) break;
+        await sleep(550);
+      }
+
+      if (!token.aborted) {
+        stopAllSpeech();
+        showToast(`🎉 已完成 ${visibleIndices.length} 个单词的四步磨耳朵连播！`);
+      }
+    }
+
+    // ==================== 5. RENDER VOCABULARY CARDS ====================
+    function matchesFilterAndSearch(item) {
+      const isMastered = !!state.mastered[item.word];
+      if (state.filter === "mastered" && !isMastered) return false;
+      if (state.filter === "unmastered" && isMastered) return false;
+
+      if (searchQuery.trim()) {
+        const q = searchQuery.trim().toLowerCase();
+        const matchWord = item.word.toLowerCase().includes(q);
+        const matchZh = item.zh.toLowerCase().includes(q);
+        const matchEn = item.enDef.toLowerCase().includes(q);
+        const matchCol = item.collocations.some(c => c.toLowerCase().includes(q));
+        if (!matchWord && !matchZh && !matchEn && !matchCol) return false;
+      }
+      return true;
+    }
+
+    function isExampleBlurred(idx) {
+      if (singleBlindOverride[idx] !== undefined) {
+        return singleBlindOverride[idx];
+      }
+      return !!state.globalBlind;
+    }
+
+    function renderCards() {
+      const container = document.getElementById("vocab-cards-container");
+      container.innerHTML = "";
+
+      let visibleCount = 0;
+
+      VOCAB_DATA.forEach((item, idx) => {
+        if (!matchesFilterAndSearch(item)) return;
+        visibleCount++;
+
+        const isMastered = !!state.mastered[item.word];
+        const userSentence = state.sentences[item.word] || "";
+        const hasTarget = checkSentenceContainsWord(userSentence, item);
+        const blurred = isExampleBlurred(idx);
+
+        const card = document.createElement("article");
+        card.id = `vocab-card-${idx}`;
+        card.className = `vocab-card bg-white rounded-2xl border ${isMastered ? "border-emerald-300 bg-emerald-50/15" : "border-slate-200"} shadow-sm p-5 sm:p-6 transition-all duration-200`;
+
+        const collocationsHtml = item.collocations.map((col, cIdx) => `
+          <button type="button" onclick="playItem(${idx}, 'collocation', ${cIdx})" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-indigo-100 text-slate-700 hover:text-indigo-800 text-xs font-medium border border-slate-200/80 transition">
+            <span>🔊</span><span>${escapeHtml(col)}</span>
+          </button>
+        `).join("");
+
+        const relatedHtml = item.related.map(rel => `
+          <span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 text-xs">${escapeHtml(rel)}</span>
+        `).join("");
+
+        card.innerHTML = `
+          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+            <div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="px-2 py-0.5 text-xs font-extrabold rounded-md bg-slate-100 text-slate-600">#${String(idx + 1).padStart(2, "0")}</span>
+                <h2 class="text-2xl font-extrabold text-slate-900 tracking-tight cursor-pointer hover:text-indigo-700 transition" onclick="playItem(${idx}, 'word')" title="点击朗读单词">${escapeHtml(item.word)}</h2>
+                <span class="text-xs sm:text-sm font-mono text-slate-500">${escapeHtml(item.ipa)}</span>
+                <span class="px-2 py-0.5 text-xs font-bold rounded bg-indigo-50 text-indigo-700 border border-indigo-100">${escapeHtml(item.pos)}</span>
+                <span class="px-2 py-0.5 text-[11px] font-bold rounded bg-emerald-50 text-emerald-700 border border-emerald-200">B1</span>
+              </div>
+              <p class="text-base font-bold text-slate-800 mt-1.5 inline-block ${state.hideChinese ? "zh-blur" : ""}" title="${state.hideChinese ? "悬停查看中文释义" : ""}">${escapeHtml(item.zh)}</p>
+            </div>
+
+            <!-- Card Action Buttons -->
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" onclick="playItem(${idx}, 'word')" class="px-3 py-1.5 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold border border-indigo-200 transition flex items-center gap-1">
+                <span>🔊</span><span>单词</span>
+              </button>
+              <button type="button" onclick="playItem(${idx}, 'fourstep')" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-indigo-600 hover:text-white text-slate-700 text-xs font-bold border border-slate-200 transition flex items-center gap-1">
+                <span>▶️</span><span>四步连读</span>
+              </button>
+              <button type="button" onclick="playItem(${idx}, 'example')" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-indigo-100 text-slate-700 hover:text-indigo-800 text-xs font-bold border border-slate-200 transition flex items-center gap-1">
+                <span>🎧</span><span>听例句</span>
+              </button>
+              <button type="button" onclick="toggleMastered(${idx})" class="px-3 py-1.5 rounded-lg text-xs font-bold border transition flex items-center gap-1 ${
+                isMastered
+                  ? "bg-emerald-600 text-white border-emerald-600 hover:bg-emerald-700"
+                  : "bg-white text-slate-600 border-slate-300 hover:bg-slate-50"
+              }">
+                <span>${isMastered ? "✓ 已掌握" : "○ 标为已掌握"}</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 4-Step Highlight Strip -->
+          <div class="mt-3 flex flex-wrap items-center gap-1.5 text-[11px] text-slate-500">
+            <span data-step="1" class="step-badge px-2 py-0.5 rounded border border-slate-200 bg-slate-50 transition">1. 单词×2</span>
+            <span>→</span>
+            <span data-step="2" class="step-badge px-2 py-0.5 rounded border border-slate-200 bg-slate-50 transition">2. 中文释义</span>
+            <span>→</span>
+            <span data-step="3" class="step-badge px-2 py-0.5 rounded border border-slate-200 bg-slate-50 transition">3. 英文释义</span>
+            <span>→</span>
+            <span data-step="4" class="step-badge px-2 py-0.5 rounded border border-slate-200 bg-slate-50 transition">4. 例句</span>
+          </div>
+
+          <!-- English Definition (Clickable to hear) -->
+          <div onclick="playItem(${idx}, 'enDef')" title="点击朗读英文释义" class="mt-3 text-sm text-slate-600 leading-relaxed bg-slate-50/80 hover:bg-indigo-50/50 px-3.5 py-2.5 rounded-xl border border-slate-100 cursor-pointer flex items-start justify-between gap-2 transition">
+            <span><span class="font-bold text-slate-700">EN:</span> ${escapeHtml(item.enDef)}</span>
+            <span class="text-xs text-slate-400 shrink-0">🔊</span>
+          </div>
+
+          <!-- Collocations & Related Words -->
+          <div class="mt-3.5 grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div>
+              <div class="text-xs font-bold text-slate-500 mb-1.5">常见搭配（点击朗读）：</div>
+              <div class="flex flex-wrap gap-1.5">${collocationsHtml}</div>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-slate-500 mb-1.5">相关词形：</div>
+              <div class="flex flex-wrap gap-1.5">${relatedHtml}</div>
+            </div>
+          </div>
+
+          <!-- CELPIP Tip -->
+          <div class="mt-3 px-3.5 py-2 rounded-xl bg-amber-50/80 border border-amber-200/80 text-xs text-amber-900 flex items-start gap-2">
+            <span class="shrink-0 font-bold">💡 CELPIP 提示：</span>
+            <span>${escapeHtml(item.tip)}</span>
+          </div>
+
+          <!-- Blind-Listening Example Sentence -->
+          <div class="mt-3.5 p-3.5 rounded-xl bg-indigo-50/50 border border-indigo-100">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="text-xs font-bold text-indigo-900">🎧 场景例句</span>
+              <div class="flex items-center gap-2">
+                <button type="button" id="blind-btn-${idx}" onclick="toggleSingleBlind(${idx})" class="px-2.5 py-1 rounded-lg bg-white hover:bg-indigo-100 text-indigo-700 text-xs font-semibold border border-indigo-200 transition">
+                  ${blurred ? "👁️ 显示例句" : "🙈 隐藏例句"}
+                </button>
+                <button type="button" onclick="playItem(${idx}, 'example')" class="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm transition flex items-center gap-1">
+                  <span>🔊</span><span>听例句</span>
+                </button>
+              </div>
+            </div>
+            <div id="example-box-${idx}" onclick="toggleSingleBlind(${idx})" class="${blurred ? "blind-blur" : ""} cursor-pointer space-y-1">
+              <p class="text-sm sm:text-base font-medium text-slate-900 leading-snug">${escapeHtml(item.example)}</p>
+              <p class="text-xs text-slate-500">${escapeHtml(item.exampleZh)}</p>
+            </div>
+          </div>
+
+          <!-- Interactive Sentence Writing -->
+          <div class="mt-4 pt-3.5 border-t border-slate-100">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <label for="sent-input-${idx}" class="text-xs font-bold text-slate-700">
+                ✍️ 造句练习 <span class="font-normal text-slate-400">（输入后自动保存，请使用 <strong class="text-indigo-700">${escapeHtml(item.word)}</strong>）</span>
+              </label>
+              <span id="sent-status-${idx}" class="text-xs font-semibold ${
+                !userSentence.trim() ? "text-slate-400" : (hasTarget ? "text-emerald-600" : "text-amber-600")
+              }">
+                ${!userSentence.trim() ? "待造句" : (hasTarget ? "✅ 已使用目标词" : "⚠️ 尚未检测到目标词")}
+              </span>
+            </div>
+            <div class="flex gap-2">
+              <input
+                type="text"
+                id="sent-input-${idx}"
+                value="${escapeHtml(userSentence)}"
+                oninput="onSentenceInput(${idx}, this.value)"
+                placeholder="试着用 ${item.word} 写一个加拿大社区或生活场景句子..."
+                class="flex-1 px-3.5 py-2 text-sm rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition"
+              />
+              <button type="button" onclick="speakUserSentence(${idx})" title="朗读我的造句" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold border border-slate-200 transition">
+                🔊
+              </button>
+            </div>
+          </div>
+        `;
+
+        container.appendChild(card);
+      });
+
+      if (visibleCount === 0) {
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl border border-slate-200 p-10 text-center text-slate-500 space-y-2">
+            <div class="text-3xl">📭</div>
+            <p class="text-sm font-semibold">没有找到匹配的词汇</p>
+            <button type="button" onclick="resetFiltersAndSearch()" class="text-xs font-bold text-indigo-600 hover:underline">重置筛选与搜索条件</button>
+          </div>
+        `;
+      }
+
+      updateProgressStats();
+    }
+
+    // In-place toggle without re-rendering all cards (preserves scroll & input focus)
+    function toggleSingleBlind(idx) {
+      const nextState = !isExampleBlurred(idx);
+      singleBlindOverride[idx] = nextState;
+      const box = document.getElementById(`example-box-${idx}`);
+      const btn = document.getElementById(`blind-btn-${idx}`);
+      if (box) box.classList.toggle("blind-blur", nextState);
+      if (btn) btn.textContent = nextState ? "👁️ 显示例句" : "🙈 隐藏例句";
+    }
+
+    function toggleGlobalBlindMode() {
+      state.globalBlind = !state.globalBlind;
+      singleBlindOverride = {};
+      saveState();
+      updateGlobalBlindUI();
+      renderCards();
+    }
+
+    function updateGlobalBlindUI() {
+      const label = document.getElementById("global-blind-text");
+      if (label) {
+        label.textContent = state.globalBlind ? "显示所有例句" : "隐藏所有例句 (盲听)";
+      }
+    }
+
+    function toggleHideChineseMode() {
+      state.hideChinese = !state.hideChinese;
+      saveState();
+      updateHideChineseUI();
+      renderCards();
+    }
+
+    function updateHideChineseUI() {
+      const label = document.getElementById("hide-zh-text");
+      if (label) {
+        label.textContent = state.hideChinese ? "显示所有中文" : "遮挡中文 (自测)";
+      }
+    }
+
+    function setFilter(filter) {
+      state.filter = filter;
+      saveState();
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        const active = btn.dataset.filter === filter;
+        btn.className = active
+          ? "filter-btn px-3 py-1.5 text-xs font-bold rounded-lg bg-slate-900 text-white transition"
+          : "filter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 transition";
+      });
+      renderCards();
+    }
+
+    function onSearchInput(val) {
+      searchQuery = val;
+      renderCards();
+    }
+
+    function resetFiltersAndSearch() {
+      searchQuery = "";
+      const input = document.getElementById("vocab-search-input");
+      if (input) input.value = "";
+      setFilter("all");
+    }
+
+    function toggleMastered(idx) {
+      const w = VOCAB_DATA[idx].word;
+      state.mastered[w] = !state.mastered[w];
+      saveState();
+      renderCards();
+      updateInspectorMasterButton();
+      showToast(state.mastered[w] ? `✅ 已将 "${w}" 标为已掌握` : `已取消 "${w}" 的掌握标记`);
+    }
+
+    function checkSentenceContainsWord(sentence, item) {
+      if (!sentence || !sentence.trim()) return false;
+      const lower = sentence.toLowerCase();
+      return item.forms.some(form => {
+        const regex = new RegExp(`\\b${form.toLowerCase()}\\b`, "i");
+        return regex.test(lower);
+      });
+    }
+
+    function onSentenceInput(idx, val) {
+      const item = VOCAB_DATA[idx];
+      state.sentences[item.word] = val;
+      saveState();
+
+      const statusEl = document.getElementById(`sent-status-${idx}`);
+      if (statusEl) {
+        if (!val.trim()) {
+          statusEl.className = "text-xs font-semibold text-slate-400";
+          statusEl.textContent = "待造句";
+        } else if (checkSentenceContainsWord(val, item)) {
+          statusEl.className = "text-xs font-semibold text-emerald-600";
+          statusEl.textContent = "✅ 已使用目标词";
+        } else {
+          statusEl.className = "text-xs font-semibold text-amber-600";
+          statusEl.textContent = "⚠️ 尚未检测到目标词";
+        }
+      }
+      updateProgressStats();
+    }
+
+    function speakUserSentence(idx) {
+      const item = VOCAB_DATA[idx];
+      const text = (state.sentences[item.word] || "").trim();
+      if (!text) {
+        showToast("请先输入你的造句再点击朗读");
+        return;
+      }
+      stopAllSpeech();
+      speakText(text, false);
+    }
+
+    function updateProgressStats() {
+      const total = VOCAB_DATA.length;
+      const masteredCount = VOCAB_DATA.filter(v => !!state.mastered[v.word]).length;
+      const unmasteredCount = total - masteredCount;
+      const sentCount = VOCAB_DATA.filter(v => (state.sentences[v.word] || "").trim().length > 0).length;
+
+      document.getElementById("mastery-bar").style.width = `${Math.round((masteredCount / total) * 100)}%`;
+      document.getElementById("mastery-label").textContent = `已掌握 ${masteredCount} / ${total}`;
+      document.getElementById("sentence-progress-label").textContent = `✍️ 已造句 ${sentCount} / ${total}`;
+      document.getElementById("count-mastered").textContent = masteredCount;
+      document.getElementById("count-unmastered").textContent = unmasteredCount;
+      document.getElementById("sentence-count-badge").textContent = sentCount;
+
+      const summaryCountEl = document.getElementById("summary-sent-count");
+      if (summaryCountEl) summaryCountEl.textContent = sentCount;
+    }
+
+    // ==================== 6. CONTEXTUAL PASSAGE RENDER & QUIZ ====================
+    function findVocabIndexByToken(rawWord) {
+      const lower = rawWord.toLowerCase();
+      return VOCAB_DATA.findIndex(v =>
+        v.word.toLowerCase() === lower || v.forms.some(f => f.toLowerCase() === lower)
+      );
+    }
+
+    function renderPassage() {
+      const bodyEl = document.getElementById("passage-english-body");
+      passagePlainSentences = [];
+      let sentenceGlobalIdx = 0;
+
+      bodyEl.innerHTML = PASSAGE_PARAGRAPHS.map(p => {
+        const sentences = p.match(/[^.!?]+[.!?]+/g) || [p];
+        const sentencesHtml = sentences.map(sent => {
+          const sIdx = sentenceGlobalIdx++;
+          const plain = sent.trim().replace(/\{([a-zA-Z]+)\}/g, "$1");
+          passagePlainSentences.push(plain);
+
+          const annotated = sent.trim().replace(/\{([a-zA-Z]+)\}/g, (_, rawWord) => {
+            const idx = findVocabIndexByToken(rawWord);
+            if (idx === -1) return rawWord;
+            return `<span class="passage-word" data-widx="${idx}" onclick="inspectPassageWord(event, ${idx}, this)">${escapeHtml(rawWord)}</span>`;
+          });
+          return `<span id="passage-sent-${sIdx}" class="passage-sentence" onclick="readSinglePassageSentence(${sIdx})" title="点击朗读此句">${annotated}</span>`;
+        }).join(" ");
+
+        return `<p>${sentencesHtml}</p>`;
+      }).join("");
+
+      renderPassageQuiz();
+    }
+
+    async function readSinglePassageSentence(sIdx) {
+      const text = passagePlainSentences[sIdx];
+      if (!text) return;
+      stopAllSpeech();
+      const sentEl = document.getElementById(`passage-sent-${sIdx}`);
+      if (sentEl) sentEl.classList.add("sentence-reading");
+      setNowPlaying(`📖 短文单句跟读 (${sIdx + 1}/${passagePlainSentences.length})`);
+      await speakText(text, false);
+      clearSentenceHighlights();
+      setNowPlaying("");
+    }
+
+    function inspectPassageWord(event, idx, el) {
+      if (event) event.stopPropagation();
+      const item = VOCAB_DATA[idx];
+      if (!item) return;
+
+      document.querySelectorAll(".passage-word").forEach(w => w.classList.remove("selected"));
+      if (el) el.classList.add("selected");
+
+      activeInspectorWordIdx = idx;
+      const inspectorText = document.getElementById("inspector-content");
+      const actionsBox = document.getElementById("inspector-actions");
+
+      inspectorText.innerHTML = `
+        <div class="flex flex-wrap items-center gap-2">
+          <strong class="text-indigo-900 text-base">${escapeHtml(item.word)}</strong>
+          <span class="text-xs font-mono text-slate-500">${escapeHtml(item.ipa)}</span>
+          <span class="px-1.5 py-0.5 text-xs rounded bg-white text-indigo-700 font-bold border border-indigo-200">${escapeHtml(item.pos)}</span>
+          <span class="font-bold text-slate-900">${escapeHtml(item.zh)}</span>
+        </div>
+        <p class="text-xs text-slate-700 mt-1">${escapeHtml(item.enDef)}</p>
+        <p class="text-xs text-indigo-700 mt-0.5">常见搭配：<strong>${escapeHtml(item.collocations.join(" / "))}</strong></p>
+      `;
+      actionsBox.classList.remove("hidden");
+      updateInspectorMasterButton();
+
+      stopAllSpeech();
+      speakText(item.word, false);
+    }
+
+    function updateInspectorMasterButton() {
+      if (activeInspectorWordIdx === null) return;
+      const btn = document.getElementById("inspector-master-btn");
+      if (!btn) return;
+      const isMastered = !!state.mastered[VOCAB_DATA[activeInspectorWordIdx].word];
+      btn.textContent = isMastered ? "✓ 已掌握" : "○ 标为已掌握";
+      btn.className = isMastered
+        ? "px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold border border-emerald-600 transition"
+        : "px-3 py-1.5 rounded-xl bg-white hover:bg-emerald-50 text-slate-700 text-xs font-bold border border-slate-300 transition";
+    }
+
+    function toggleInspectorMastered() {
+      if (activeInspectorWordIdx !== null) {
+        toggleMastered(activeInspectorWordIdx);
+      }
+    }
+
+    function jumpToInspectorCard() {
+      if (activeInspectorWordIdx === null) return;
+      const targetIdx = activeInspectorWordIdx;
+      resetFiltersAndSearch();
+      switchTab("learn");
+      setTimeout(() => {
+        const card = document.getElementById(`vocab-card-${targetIdx}`);
+        if (card) {
+          card.scrollIntoView({ behavior: "smooth", block: "center" });
+          card.classList.add("active-card");
+          setTimeout(() => card.classList.remove("active-card"), 1800);
+        }
+      }, 80);
+    }
+
+    function speakInspectorWord() {
+      if (activeInspectorWordIdx !== null) {
+        stopAllSpeech();
+        speakText(VOCAB_DATA[activeInspectorWordIdx].word, false);
+      }
+    }
+
+    function clearSentenceHighlights() {
+      document.querySelectorAll(".passage-sentence").forEach(el => el.classList.remove("sentence-reading"));
+    }
+
+    function updatePassageAudioUI(reading) {
+      const btn = document.getElementById("btn-read-passage");
+      const icon = document.getElementById("passage-audio-icon");
+      const text = document.getElementById("passage-audio-text");
+      if (reading) {
+        btn.classList.remove("bg-emerald-500", "hover:bg-emerald-600");
+        btn.classList.add("bg-rose-500", "hover:bg-rose-600");
+        icon.textContent = "⏹";
+        text.textContent = "停止朗读";
+      } else {
+        btn.classList.remove("bg-rose-500", "hover:bg-rose-600");
+        btn.classList.add("bg-emerald-500", "hover:bg-emerald-600");
+        icon.textContent = "🔊";
+        text.textContent = "全文连续朗读";
+      }
+    }
+
+    async function toggleReadPassage() {
+      if (isReadingPassage) {
+        stopAllSpeech();
+        return;
+      }
+      stopAllSpeech();
+      isReadingPassage = true;
+      updatePassageAudioUI(true);
+
+      const token = { aborted: false };
+      playAllAbortController = token;
+
+      for (let i = 0; i < passagePlainSentences.length; i++) {
+        if (token.aborted) break;
+        clearSentenceHighlights();
+        const sentEl = document.getElementById(`passage-sent-${i}`);
+        if (sentEl) {
+          sentEl.classList.add("sentence-reading");
+          sentEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+        setNowPlaying(`📖 场景短文全文朗读：第 ${i + 1} / ${passagePlainSentences.length} 句`);
+        await speakText(passagePlainSentences[i], false);
+        if (token.aborted) break;
+        await sleep(350);
+      }
+
+      if (!token.aborted) {
+        stopAllSpeech();
+        showToast("✅ 短文全文朗读完毕！");
+      }
+    }
+
+    function togglePassageTranslation() {
+      const box = document.getElementById("passage-chinese-body");
+      const btnText = document.getElementById("passage-trans-btn-text");
+      const isHidden = box.classList.contains("hidden");
+      box.classList.toggle("hidden");
+      btnText.textContent = isHidden ? "🌐 隐藏中文译文" : "🌐 显示中文译文";
+    }
+
+    function renderPassageQuiz() {
+      const container = document.getElementById("passage-quiz-container");
+      container.innerHTML = PASSAGE_QUESTIONS.map((qItem, qIdx) => `
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2.5" id="pq-block-${qIdx}">
+          <p class="text-sm font-bold text-slate-900">${escapeHtml(qItem.q)}</p>
+          <div class="space-y-1.5">
+            ${qItem.options.map((opt, oIdx) => `
+              <button type="button" onclick="answerPassageQuestion(${qIdx}, ${oIdx})" class="pq-opt-${qIdx} w-full text-left px-3.5 py-2.5 rounded-lg bg-white hover:bg-indigo-50 border border-slate-200 text-xs sm:text-sm text-slate-700 font-medium transition">
+                <span class="font-bold mr-1.5">${String.fromCharCode(65 + oIdx)}.</span>${escapeHtml(opt)}
+              </button>
+            `).join("")}
+          </div>
+          <div id="pq-exp-${qIdx}" class="hidden p-3 rounded-lg text-xs leading-relaxed"></div>
+        </div>
+      `).join("");
+    }
+
+    function answerPassageQuestion(qIdx, chosenIdx) {
+      const qItem = PASSAGE_QUESTIONS[qIdx];
+      const buttons = document.querySelectorAll(`.pq-opt-${qIdx}`);
+      buttons.forEach((btn, idx) => {
+        btn.disabled = true;
+        btn.classList.remove("hover:bg-indigo-50");
+        if (idx === qItem.answer) {
+          btn.classList.add("bg-emerald-50", "border-emerald-500", "text-emerald-900", "font-bold");
+        } else if (idx === chosenIdx) {
+          btn.classList.add("bg-rose-50", "border-rose-400", "text-rose-900");
+        }
+      });
+
+      const expBox = document.getElementById(`pq-exp-${qIdx}`);
+      const isCorrect = chosenIdx === qItem.answer;
+      expBox.className = `p-3 rounded-lg text-xs leading-relaxed ${isCorrect ? "bg-emerald-100/70 text-emerald-950" : "bg-amber-50 border border-amber-200 text-amber-950"}`;
+      expBox.innerHTML = `<strong>${isCorrect ? "✅ 回答正确！" : "❌ 回答有误："}</strong> ${escapeHtml(qItem.explanation)}`;
+      expBox.classList.remove("hidden");
+    }
+
+    function resetPassageQuiz() {
+      renderPassageQuiz();
+      showToast("阅读理解题目已重置");
+    }
+
+    // ==================== 7. LISTENING BLIND QUIZ (3 MODES) ====================
+    let quizMode = "word2zh";
+    let quizQueue = [];
+    let quizCurrentIndex = 0;
+    let quizScore = 0;
+    let quizWrongIndices = [];
+    let quizAnswered = false;
+
+    function setQuizMode(mode) {
+      quizMode = mode;
+      document.querySelectorAll(".qmode-btn").forEach(btn => {
+        const active = btn.dataset.qmode === mode;
+        btn.className = active
+          ? "qmode-btn px-3 py-1.5 text-xs font-bold rounded-md bg-white text-indigo-700 shadow-sm transition"
+          : "qmode-btn px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 hover:text-slate-900 transition";
+      });
+      startQuiz(false);
+    }
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function startQuiz(onlyWrong = false) {
+      stopAllSpeech();
+      if (onlyWrong && quizWrongIndices.length > 0) {
+        quizQueue = shuffleArray([...quizWrongIndices]);
+      } else {
+        quizQueue = shuffleArray(VOCAB_DATA.map((_, i) => i));
+      }
+      quizCurrentIndex = 0;
+      quizScore = 0;
+      quizWrongIndices = [];
+      quizAnswered = false;
+
+      document.getElementById("quiz-active-area").classList.remove("hidden");
+      document.getElementById("quiz-summary-area").classList.add("hidden");
+      renderQuizQuestion();
+    }
+
+    function renderQuizQuestion() {
+      quizAnswered = false;
+      const targetIdx = quizQueue[quizCurrentIndex];
+
+      document.getElementById("quiz-progress-text").textContent = `第 ${quizCurrentIndex + 1} / ${quizQueue.length} 题`;
+      document.getElementById("quiz-score-text").textContent = `得分：${quizScore}`;
+
+      const hintMap = {
+        word2zh: "点击下方按钮播放单词发音，选出对应的中文释义",
+        sent2word: "点击下方按钮播放完整例句，选出句子中使用的目标单词",
+        spelling: "点击下方按钮播放单词发音，在输入框中拼写出完整英文单词"
+      };
+      document.getElementById("quiz-prompt-hint").textContent = hintMap[quizMode];
+
+      document.getElementById("quiz-feedback").classList.add("hidden");
+      document.getElementById("btn-quiz-next").classList.add("hidden");
+      document.getElementById("quiz-spelling-clue").classList.add("hidden");
+
+      const optionsBox = document.getElementById("quiz-options");
+      const spellingArea = document.getElementById("quiz-spelling-area");
+      const hintBtn = document.getElementById("btn-spelling-hint");
+
+      if (quizMode === "spelling") {
+        optionsBox.classList.add("hidden");
+        spellingArea.classList.remove("hidden");
+        hintBtn.classList.remove("hidden");
+        const input = document.getElementById("quiz-spelling-input");
+        const submitBtn = document.getElementById("btn-submit-spelling");
+        input.value = "";
+        input.disabled = false;
+        submitBtn.disabled = false;
+        setTimeout(() => input.focus(), 50);
+      } else {
+        optionsBox.classList.remove("hidden");
+        spellingArea.classList.add("hidden");
+        hintBtn.classList.add("hidden");
+
+        const distractors = shuffleArray(
+          VOCAB_DATA.map((_, i) => i).filter(i => i !== targetIdx)
+        ).slice(0, 3);
+        const optionIndices = shuffleArray([targetIdx, ...distractors]);
+
+        optionsBox.innerHTML = optionIndices.map((optIdx, i) => {
+          const optItem = VOCAB_DATA[optIdx];
+          const label = quizMode === "word2zh"
+            ? `${optItem.zh}（${optItem.pos}）`
+            : `${optItem.word} — ${optItem.zh}`;
+          return `
+            <button type="button" onclick="submitQuizAnswer(${optIdx})" data-optidx="${optIdx}" class="quiz-opt-btn w-full text-left px-4 py-3 rounded-xl bg-white hover:bg-indigo-50 border border-slate-200 text-sm font-semibold text-slate-800 transition flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-slate-100 text-slate-600 text-xs font-bold flex items-center justify-center shrink-0">${String.fromCharCode(65 + i)}</span>
+              <span>${escapeHtml(label)}</span>
+            </button>
+          `;
+        }).join("");
+      }
+    }
+
+    function playCurrentQuizAudio() {
+      const targetIdx = quizQueue[quizCurrentIndex];
+      const item = VOCAB_DATA[targetIdx];
+      if (!item) return;
+      stopAllSpeech();
+      speakText(quizMode === "sent2word" ? item.example : item.word, false);
+    }
+
+    function showSpellingHint() {
+      const targetItem = VOCAB_DATA[quizQueue[quizCurrentIndex]];
+      if (!targetItem) return;
+      const clue = document.getElementById("quiz-spelling-clue");
+      const masked = targetItem.word[0] + "_".repeat(Math.max(1, targetItem.word.length - 2)) + targetItem.word[targetItem.word.length - 1];
+      clue.textContent = `提示：${targetItem.zh}（${targetItem.pos}） · 拼写轮廓：${masked}（共 ${targetItem.word.length} 个字母）`;
+      clue.classList.remove("hidden");
+    }
+
+    function handleSpellingKeydown(e) {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        if (quizAnswered) {
+          nextQuizQuestion();
+        } else {
+          submitSpellingAnswer();
+        }
+      }
+    }
+
+    function submitSpellingAnswer() {
+      if (quizAnswered) return;
+      const input = document.getElementById("quiz-spelling-input");
+      const typed = input.value.trim().toLowerCase();
+      if (!typed) {
+        showToast("请先输入单词拼写再提交");
+        return;
+      }
+
+      quizAnswered = true;
+      input.disabled = true;
+      document.getElementById("btn-submit-spelling").disabled = true;
+
+      const targetIdx = quizQueue[quizCurrentIndex];
+      const targetItem = VOCAB_DATA[targetIdx];
+      const isCorrect = typed === targetItem.word.toLowerCase();
+
+      if (isCorrect) {
+        quizScore++;
+      } else {
+        quizWrongIndices.push(targetIdx);
+      }
+
+      document.getElementById("quiz-score-text").textContent = `得分：${quizScore}`;
+      showQuizFeedback(isCorrect, targetItem, typed);
+    }
+
+    function submitQuizAnswer(chosenIdx) {
+      if (quizAnswered) return;
+      quizAnswered = true;
+
+      const targetIdx = quizQueue[quizCurrentIndex];
+      const targetItem = VOCAB_DATA[targetIdx];
+      const isCorrect = chosenIdx === targetIdx;
+
+      if (isCorrect) {
+        quizScore++;
+      } else {
+        quizWrongIndices.push(targetIdx);
+      }
+
+      document.getElementById("quiz-score-text").textContent = `得分：${quizScore}`;
+
+      document.querySelectorAll(".quiz-opt-btn").forEach(btn => {
+        btn.disabled = true;
+        const idx = parseInt(btn.dataset.optidx, 10);
+        btn.classList.remove("hover:bg-indigo-50");
+        if (idx === targetIdx) {
+          btn.classList.add("bg-emerald-50", "border-emerald-500", "text-emerald-900");
+        } else if (idx === chosenIdx) {
+          btn.classList.add("bg-rose-50", "border-rose-400", "text-rose-900");
+        }
+      });
+
+      showQuizFeedback(isCorrect, targetItem);
+    }
+
+    function showQuizFeedback(isCorrect, targetItem, typedWord = "") {
+      const fb = document.getElementById("quiz-feedback");
+      fb.className = `p-4 rounded-xl text-sm space-y-1 ${isCorrect ? "bg-emerald-50 border border-emerald-200 text-emerald-950" : "bg-rose-50 border border-rose-200 text-rose-950"}`;
+      const typedHtml = (!isCorrect && typedWord) ? `<div class="text-xs">你的拼写：<span class="line-through font-mono">${escapeHtml(typedWord)}</span></div>` : "";
+      fb.innerHTML = `
+        <div class="font-bold">${isCorrect ? "✅ 回答正确！" : "❌ 回答错误！"} 正确答案：${escapeHtml(targetItem.word)} ${escapeHtml(targetItem.ipa)} (${escapeHtml(targetItem.zh)})</div>
+        ${typedHtml}
+        <p class="text-xs opacity-90">例句：${escapeHtml(targetItem.example)}</p>
+      `;
+      fb.classList.remove("hidden");
+
+      const nextBtn = document.getElementById("btn-quiz-next");
+      nextBtn.textContent = quizCurrentIndex + 1 < quizQueue.length ? "下一题 →" : "查看测试成绩 →";
+      nextBtn.classList.remove("hidden");
+    }
+
+    function nextQuizQuestion() {
+      if (quizCurrentIndex + 1 < quizQueue.length) {
+        quizCurrentIndex++;
+        renderQuizQuestion();
+        playCurrentQuizAudio();
+      } else {
+        showQuizSummary();
+      }
+    }
+
+    function showQuizSummary() {
+      document.getElementById("quiz-active-area").classList.add("hidden");
+      document.getElementById("quiz-summary-area").classList.remove("hidden");
+
+      const total = quizQueue.length;
+      const pct = Math.round((quizScore / total) * 100);
+      document.getElementById("quiz-final-score").textContent = `答对 ${quizScore} / ${total} 题（正确率 ${pct}%）`;
+
+      const wrongBox = document.getElementById("quiz-wrong-list");
+      const wrongUl = document.getElementById("quiz-wrong-ul");
+      const retryWrongBtn = document.getElementById("btn-retry-wrong");
+
+      if (quizWrongIndices.length > 0) {
+        wrongUl.innerHTML = quizWrongIndices.map(i => `<li>• <strong>${escapeHtml(VOCAB_DATA[i].word)}</strong> (${escapeHtml(VOCAB_DATA[i].ipa)}) — ${escapeHtml(VOCAB_DATA[i].zh)}</li>`).join("");
+        wrongBox.classList.remove("hidden");
+        retryWrongBtn.classList.remove("hidden");
+      } else {
+        wrongBox.classList.add("hidden");
+        retryWrongBtn.classList.add("hidden");
+      }
+    }
+
+    // ==================== 8. SENTENCES SUMMARY & EXPORT ====================
+    function highlightTargetInSentence(sentence, item) {
+      let safe = escapeHtml(sentence);
+      item.forms.forEach(form => {
+        const regex = new RegExp(`\\b(${form})\\b`, "gi");
+        safe = safe.replace(regex, '<mark class="px-1 py-0.5 rounded bg-indigo-100 text-indigo-800 font-bold">$1</mark>');
+      });
+      return safe;
+    }
+
+    function renderSentencesSummary() {
+      const container = document.getElementById("sentences-summary-list");
+      const sentCount = VOCAB_DATA.filter(v => (state.sentences[v.word] || "").trim().length > 0).length;
+      document.getElementById("summary-sent-count").textContent = sentCount;
+
+      container.innerHTML = VOCAB_DATA.map((item, idx) => {
+        const sent = (state.sentences[item.word] || "").trim();
+        const valid = checkSentenceContainsWord(sent, item);
+        return `
+          <div class="py-3.5 space-y-2">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-xs font-bold text-slate-400">#${String(idx + 1).padStart(2, "0")}</span>
+                <span class="font-extrabold text-slate-900">${escapeHtml(item.word)}</span>
+                <span class="text-xs text-slate-500">(${escapeHtml(item.zh)})</span>
+                ${sent
+                  ? (valid
+                      ? '<span class="px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-700 text-[11px] font-bold">✓ 已含目标词</span>'
+                      : '<span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-700 text-[11px] font-semibold">⚠️ 未含目标词</span>')
+                  : '<span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-400 text-[11px]">待补写</span>'
+                }
+              </div>
+              <div class="flex items-center gap-1.5">
+                ${sent ? `<button type="button" onclick="speakUserSentence(${idx})" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-indigo-100 text-slate-700 hover:text-indigo-700 text-xs font-bold transition">🔊 朗读</button>` : ""}
+                <button type="button" onclick="toggleQuickEditSentence(${idx})" class="px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold transition">✏️ ${sent ? "修改" : "补写"}</button>
+              </div>
+            </div>
+            ${sent ? `<p class="text-sm text-slate-800 pl-6">${highlightTargetInSentence(sent, item)}</p>` : ""}
+            <div id="quick-edit-${idx}" class="hidden pl-6 pt-1 flex gap-2">
+              <input
+                type="text"
+                id="quick-edit-input-${idx}"
+                value="${escapeHtml(sent)}"
+                placeholder="输入包含 ${item.word} 的句子..."
+                onkeydown="if(event.key==='Enter'){saveQuickEditSentence(${idx});}"
+                class="flex-1 px-3 py-1.5 text-sm rounded-lg border border-indigo-300 focus:ring-2 focus:ring-indigo-200 outline-none"
+              />
+              <button type="button" onclick="saveQuickEditSentence(${idx})" class="px-3.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">保存</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function toggleQuickEditSentence(idx) {
+      const box = document.getElementById(`quick-edit-${idx}`);
+      if (!box) return;
+      box.classList.toggle("hidden");
+      if (!box.classList.contains("hidden")) {
+        const input = document.getElementById(`quick-edit-input-${idx}`);
+        if (input) input.focus();
+      }
+    }
+
+    function saveQuickEditSentence(idx) {
+      const input = document.getElementById(`quick-edit-input-${idx}`);
+      if (!input) return;
+      onSentenceInput(idx, input.value);
+      const cardInput = document.getElementById(`sent-input-${idx}`);
+      if (cardInput) cardInput.value = input.value;
+      renderSentencesSummary();
+      showToast(`✅ 已保存 "${VOCAB_DATA[idx].word}" 的造句`);
+    }
+
+    async function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (e) {
+          // fallback below
+        }
+      }
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        return true;
+      } catch (e) {
+        return false;
+      } finally {
+        document.body.removeChild(ta);
+      }
+    }
+
+    function buildSentencesExportText(withAiPrompt = false) {
+      const lines = [];
+      if (withAiPrompt) {
+        lines.push("请以 CELPIP CLB 7+ 考官标准批改以下 Day 4 造句练习：指出语法或搭配问题，并给出更地道的加拿大职场/社区表达升级版本。");
+        lines.push("");
+      }
+      lines.push("【CELPIP CLB 7 · Day 4 社区、社会关系与社会问题 · 造句练习】");
+      lines.push("");
+      let count = 0;
+      VOCAB_DATA.forEach((item, idx) => {
+        const s = (state.sentences[item.word] || "").trim();
+        if (s) count++;
+        lines.push(`${idx + 1}. ${item.word} (${item.zh}): ${s || "[未填写]"}`);
+      });
+      return { text: lines.join("\n"), count };
+    }
+
+    async function copyAllSentences(withAiPrompt = false) {
+      const { text, count } = buildSentencesExportText(withAiPrompt);
+      if (count === 0) {
+        showToast("你还没有填写任何造句哦，先去词汇卡片或本页补写几句吧！");
+        return;
+      }
+      if (await copyText(text)) {
+        showToast(withAiPrompt
+          ? `🤖 已复制全部造句 + CELPIP 批改指令（共完成 ${count}/18 句）！`
+          : `📋 已复制全部造句（共完成 ${count}/18 句）！`);
+      }
+    }
+
+    function downloadSentencesTxt() {
+      const { text, count } = buildSentencesExportText(false);
+      if (count === 0) {
+        showToast("还没有可导出的造句记录哦");
+        return;
+      }
+      triggerFileDownload(text, "CELPIP_Day4_My_Sentences.txt", "text/plain;charset=utf-8");
+      showToast("⬇️ 已导出 CELPIP_Day4_My_Sentences.txt");
+    }
+
+    // ==================== 9. EXPORT MP3 SCRIPTS & MODAL ====================
+    function getIncludePassageFlag() {
+      const cb = document.getElementById("export-include-passage");
+      return cb ? cb.checked : true;
+    }
+
+    function getCleanPassageText() {
+      return PASSAGE_PARAGRAPHS.map(p => p.replace(/\{([a-zA-Z]+)\}/g, "$1")).join("\n");
+    }
+
+    function buildPythonScriptContent(forColab = true) {
+      const includePassage = getIncludePassageFlag();
+      const tuples = VOCAB_DATA.map(v =>
+        `    (${JSON.stringify(v.word)}, ${JSON.stringify(v.zh)}, ${JSON.stringify(v.enDef)}, ${JSON.stringify(v.example)})`
+      ).join(",\n");
+
+      const passageBlock = includePassage
+        ? `\nPASSAGE_PARAGRAPHS = [\n${PASSAGE_PARAGRAPHS.map(p => `    ${JSON.stringify(p.replace(/\{([a-zA-Z]+)\}/g, "$1"))}`).join(",\n")}\n]\n`
+        : `\nPASSAGE_PARAGRAPHS = []\n`;
+
+      const header = forColab
+        ? `!pip install -q edge-tts nest_asyncio\nimport asyncio\nimport nest_asyncio\nimport edge_tts\nnest_asyncio.apply()\n`
+        : `# 运行前请先安装: pip install edge-tts\nimport asyncio\nimport edge_tts\n`;
+
+      const runner = forColab
+        ? `asyncio.run(build_mp3())\nfrom google.colab import files\nfiles.download(OUTPUT_FILE)\n`
+        : `if __name__ == "__main__":\n    asyncio.run(build_mp3())\n`;
+
+      return `${header}
+# CELPIP CLB 7 - Day 4: 社区、社会关系与社会问题 (18词)
+# 朗读顺序：单词读音(2遍) -> 中文意思 -> 英文意思 -> 场景例句${includePassage ? " -> 场景短文全文" : ""}
+WORDS = [
+${tuples}
+]
+${passageBlock}
+OUTPUT_FILE = "CELPIP_Day4_18Words.mp3"
+
+async def synth_segment(out: bytearray, text: str, voice: str, rate: str = "-5%"):
+    comm = edge_tts.Communicate(text, voice, rate=rate)
+    async for chunk in comm.stream():
+        if chunk["type"] == "audio":
+            out.extend(chunk["data"])
+
+async def build_mp3():
+    out = bytearray()
+    for idx, (word, zh, en_def, example) in enumerate(WORDS, 1):
+        print(f"[{idx}/{len(WORDS)}] 正在合成: {word} ...")
+        segments = [
+            (f"{word}. {word}.", "en-CA-ClaraNeural"),
+            (zh, "zh-CN-XiaoxiaoNeural"),
+            (en_def, "en-CA-ClaraNeural"),
+            (example, "en-CA-ClaraNeural"),
+        ]
+        for text, voice in segments:
+            await synth_segment(out, text, voice)
+
+    if PASSAGE_PARAGRAPHS:
+        print("正在合成 Day 4 场景短文全文...")
+        await synth_segment(out, "现在开始朗读第四天场景短文。", "zh-CN-XiaoxiaoNeural")
+        await synth_segment(out, "Building Consensus in Riverside County.", "en-CA-ClaraNeural")
+        for para in PASSAGE_PARAGRAPHS:
+            await synth_segment(out, para, "en-CA-ClaraNeural")
+
+    with open(OUTPUT_FILE, "wb") as f:
+        f.write(out)
+    print(f"完成！已生成 {OUTPUT_FILE}")
+
+${runner}`;
+    }
+
+    function buildPlainTtsText() {
+      const vocabText = VOCAB_DATA.map(v =>
+        `${v.word}. ${v.word}.\n${v.zh}。\n${v.enDef}\n${v.example}`
+      ).join("\n\n");
+
+      if (getIncludePassageFlag()) {
+        return `${vocabText}\n\n---\nBuilding Consensus in Riverside County.\n${getCleanPassageText()}`;
+      }
+      return vocabText;
+    }
+
+    function refreshExportPreviews() {
+      document.getElementById("colab-code-preview").textContent = buildPythonScriptContent(true);
+      document.getElementById("plain-tts-preview").value = buildPlainTtsText();
+    }
+
+    function openExportModal() {
+      refreshExportPreviews();
+      document.getElementById("export-modal").classList.remove("hidden");
+    }
+
+    function closeExportModal() {
+      document.getElementById("export-modal").classList.add("hidden");
+    }
+
+    function switchExportTab(tab) {
+      document.querySelectorAll(".etab-btn").forEach(btn => {
+        const active = btn.dataset.etab === tab;
+        btn.className = active
+          ? "etab-btn px-3.5 py-2 text-xs font-bold rounded-t-lg border-b-2 border-indigo-600 text-indigo-700"
+          : "etab-btn px-3.5 py-2 text-xs font-semibold rounded-t-lg border-b-2 border-transparent text-slate-500 hover:text-slate-800";
+      });
+      document.getElementById("etab-colab").classList.toggle("hidden", tab !== "colab");
+      document.getElementById("etab-plain").classList.toggle("hidden", tab !== "plain");
+    }
+
+    async function copyColabCode() {
+      if (await copyText(buildPythonScriptContent(true))) {
+        showToast("✅ 已复制 Google Colab 一键生成代码！");
+      }
+    }
+
+    async function copyPlainTtsText() {
+      if (await copyText(buildPlainTtsText())) {
+        showToast("✅ 已复制双语朗读纯文本！");
+      }
+    }
+
+    function downloadPythonScript() {
+      const localPy = buildPythonScriptContent(false);
+      triggerFileDownload(localPy, "generate_day4_mp3.py", "text/x-python;charset=utf-8");
+      showToast("⬇️ 已下载本地可运行脚本 generate_day4_mp3.py");
+    }
+
+    // ==================== 10. BACKUP / RESTORE & NAVIGATION ====================
+    function triggerFileDownload(content, filename, mimeType) {
+      const blob = new Blob([content], { type: mimeType });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function openBackupModal() {
+      document.getElementById("backup-modal").classList.remove("hidden");
+    }
+
+    function closeBackupModal() {
+      document.getElementById("backup-modal").classList.add("hidden");
+    }
+
+    function exportProgressJson() {
+      const payload = {
+        day: 4,
+        exportedAt: new Date().toISOString(),
+        mastered: state.mastered,
+        sentences: state.sentences
+      };
+      triggerFileDownload(JSON.stringify(payload, null, 2), "CELPIP_Day4_Progress.json", "application/json;charset=utf-8");
+      showToast("💾 已导出 Day 4 进度备份文件");
+    }
+
+    function importProgressJson(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          if (parsed && typeof parsed === "object") {
+            if (parsed.mastered && typeof parsed.mastered === "object") state.mastered = parsed.mastered;
+            if (parsed.sentences && typeof parsed.sentences === "object") state.sentences = parsed.sentences;
+            saveState();
+            renderCards();
+            renderSentencesSummary();
+            closeBackupModal();
+            showToast("✅ 已成功恢复 Day 4 学习进度！");
+          } else {
+            showToast("❌ 文件格式不正确");
+          }
+        } catch (e) {
+          showToast("❌ 解析 JSON 文件失败");
+        } finally {
+          event.target.value = "";
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function switchTab(tabName) {
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        const active = btn.dataset.tab === tabName;
+        btn.className = active
+          ? "tab-btn px-3.5 py-2 text-xs sm:text-sm font-bold rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200 whitespace-nowrap transition"
+          : "tab-btn px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-lg text-slate-600 hover:bg-slate-100 whitespace-nowrap transition";
+      });
+
+      document.getElementById("tab-learn").classList.toggle("hidden", tabName !== "learn");
+      document.getElementById("tab-passage").classList.toggle("hidden", tabName !== "passage");
+      document.getElementById("tab-quiz").classList.toggle("hidden", tabName !== "quiz");
+      document.getElementById("tab-sentences").classList.toggle("hidden", tabName !== "sentences");
+
+      if (tabName === "sentences") {
+        renderSentencesSummary();
+      } else if (tabName === "quiz" && quizQueue.length === 0) {
+        startQuiz(false);
+      }
+    }
+
+    function openResetModal() {
+      document.getElementById("reset-modal").classList.remove("hidden");
+    }
+
+    function closeResetModal() {
+      document.getElementById("reset-modal").classList.add("hidden");
+    }
+
+    function confirmResetProgress() {
+      state.mastered = {};
+      state.sentences = {};
+      singleBlindOverride = {};
+      saveState();
+      renderCards();
+      renderSentencesSummary();
+      closeResetModal();
+      showToast("🗑️ Day 4 学习进度已清空");
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.remove("opacity-0");
+      toast.classList.add("opacity-100");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove("opacity-100");
+        toast.classList.add("opacity-0");
+      }, 2800);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    // ==================== 11. INIT ====================
+    window.addEventListener("DOMContentLoaded", () => {
+      setVoiceMode(state.voiceMode || "auto");
+      setSpeed(state.speed || 1.0);
+      updateGlobalBlindUI();
+      updateHideChineseUI();
+      setFilter(state.filter || "all");
+      renderPassage();
+    });
+  </script>
+</body>
+</html>

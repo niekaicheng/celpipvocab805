@@ -1,0 +1,59 @@
+##
+[1] On my first morning at Bayline, in an old red-brick shipyard, the receptionist handed me a card of thick scarlet paper. || 在 Bayline 上班的第一天早上，在一座红砖老船厂里，前台接待员递给我一张厚厚的猩红色卡片。
+##
+[5] "Every September," she said: "black tie, on a yacht." || "每年九月，"她说，"正装出席，在游艇上。"
+##
+[8] My manager, Elena Ruiz, was director of projects: accomplished, assertive, with two cold coffees by her elbow. || 我的经理 Elena Ruiz 是项目总监：能力出众，作风果断，手肘边放着两杯凉掉的咖啡。
+##
+[13] I asked whether she was related to the entrepreneur on the company brochures. || 我问她是不是和公司宣传册上那位企业家有亲戚关系。
+##
+[15] "You've hit the nail on the head," she said, "and now you start with the numbers." || "你说到点子上了，"她说，"现在去看数据吧。"
+##
+[19] On her wall turned a hologram of the project, a long curved wall along the shore of Lower Harbour, for a client with real clout: Harbour Crest Capital. || 她墙上旋转着项目的全息图：一道沿下港海岸的弧形长墙，客户是一家很有分量的公司——港冠资本。
+One section by Pier Road was drawn in a paler colour and labelled “Phase Two”, as if the client had already decided to finish it later. || 靠近码头路的一段颜色画得更浅，标着「二期」，好像客户早就决定那一段以后再说。
+##
+[23] "There's no surplus if we lose this one," Elena said, and changed the subject. || "丢了这个项目，就没有任何结余了，"Elena 说完，换了个话题。
+##
+[29] That afternoon she let her engineers voice every complaint, and she was compassionate but promised only what she could do. || 那天下午，她让工程师们把不满都说出来；她很体谅大家，却只承诺自己做得到的事。
+##
+[36] "Whoever pulls their weight gets paid fairly," she said. || "谁出了力，谁就拿到公平的报酬，"她说。
+##
+[39] Someone muttered that family was exempt from the usual conventions. || 有人嘀咕说，家里人可不受这些惯例约束。
+##
+[41] Elena did not answer, and her silence came across as an answer. || Elena 没有回答，而她的沉默本身就像一个回答。
+##
+[42] That night the yacht glowed scarlet, and an ice sculpture of the Bayline logo melted onto the deck, an extravagant touch. || 那天晚上，游艇泛着猩红色的光，一座 Bayline 标志的冰雕在甲板上慢慢融化，排场十足。
+##
+[46] The CEO, Marco Ruiz, was handsome and sunburnt, with a persona built for magazine covers. || 首席执行官 Marco Ruiz 英俊，晒得黝黑，一副为杂志封面打造的人设。
+##
+[50] His speech sounded like a news conference: "When I took over from our father, Bayline was a niche market." || 他的讲话听起来像一场新闻发布会："我从父亲手里接班时，Bayline 只是一个小众市场。"
+"Our predecessor clung to obsolete tools, but I mean to outperform our rivals." || "我们的前任抱着过时的工具不放，而我要超越我们的对手。"
+"We will devise new tactics, leverage our synergy and forge a pioneering, innovative, interdisciplinary brand." || "我们要想出新战术，发挥我们的协同效应，打造一个开创性的、创新的、跨学科的品牌。"
+##
+[60] Raj, a senior engineer, whispered that last year's lucrative contracts had paid for brochures, and this year's for a boat. || 资深工程师 Raj 低声说，去年那些赚钱的合同全花在了宣传册上，今年的花在了一条船上。
+##
+[62] "Unproductive," someone said. || "毫无产出，"有人说。
+##
+[64] "Bad for the bottom line," said Raj. || "对盈亏底线有害，"Raj 说。
+##
+[66] Someone asked why Nora was absent from such a prestigious night. || 有人问，这么风光的晚上，Nora 怎么没来。
+##
+[68] "Elena's oldest friend," Raj told me; "she edits the Ledger and says these parties are news, not dinner." || "Elena 最老的朋友，"Raj 告诉我，"她是《纪事报》的编辑，说这种派对是新闻，不是晚宴。"
+##
+[72] Then Marco raised his glass to "a brilliant catch this week", an error I had found that afternoon, and took the kudos himself. || 接着 Marco 举杯敬"本周一个精彩的发现"——那是我当天下午找出的一个错误，他却自己领了功。
+##
+[77] Later, at the rail, Elena picked a shard of glass off the deck before anyone could step on it: "Old habit." || 后来，在栏杆边，Elena 趁没人踩到之前，从甲板上捡起一块碎玻璃："老习惯了。"
+##
+[82] When she asked him quietly what all this excess had cost, fear crossed his face, then anger. || 当她轻声问他这一切铺张花了多少钱时，他脸上先闪过恐惧，随后是愤怒。
+##
+[85] "Do you know what it's like," he hissed, "to be compared to you every day?" || "你知道那是什么滋味吗，"他压低声音说，"每天都被拿来和你比？"
+##
+[86] A second later he was laughing, his arm around her. || 一秒钟后，他又笑了起来，搂着她的肩。
+##
+[87] The next morning, Elena implemented a stringent regimen: consolidate the design groups, curb every expense, and post every dollar on the company intranet. || 第二天早上，Elena 推行了一套严格的制度：合并设计组，削减每一笔开支，每一块钱都公布在公司内网上。
+##
+[92] She chose a small, competent team to watch that page, I suspect because I had no enemies yet. || 她挑了一个能干的小组来盯着那个页面，我猜她选我，是因为我还没有树敌。
+##
+[96] The rules paid off: morale rebounded within two months, our test models were surpassing every target, and even the contract's viability looked safe. || 这些规则见了成效：两个月内士气回升，测试模型超出了每一项指标，连合同的可行性看起来也稳了。
+##
+[99] Marco announced each result at staff meetings, and each time he said “I”. || 每个成果都由 Marco 在员工大会上宣布，每一次他说的都是"我"。

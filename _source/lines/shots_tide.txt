@@ -1,0 +1,153 @@
+# id|sentence|shot|place|chars|scene
+t0|1|wide|dream_river||a boy riding an old bicycle down a country road toward a wide grey river at dawn, seen from behind
+t0|4|medium|dream_river||a boy standing still on a flat stepping stone in the middle of a wide fast river, holding his bicycle, glowing water all around
+t0|9|close||N|the narrator waking up on a train seat, morning light through the window, a little confused
+t1|1|wide|city_overview||a coastal city halfway through change: half-built glass towers wrapped in white plastic sheeting on the hill, cranes, grey fog along the old docks below
+t1|2|medium|villa|E,N|an old woman with a paper parcel greeting a young man dragging a huge suitcase at a tram stop
+t1|10|mwide|villa_porch|E,N|the old woman showing the young man a balcony with a view of the sea, a fig tree in the yard below
+t1|15|medium|villa_kitchen|M,E|a tall old man with white hair visiting a cosy kitchen in the evening, turning two green stone dice in his hand
+t1|25|keep|villa_attic|N|the young man lying awake in a small attic bed between two windows, building sites in one, fog in the other
+t2|1|mwide|bayline_office|L,N|a woman engineer handing a thick folder of floodwall drawings to the young man in an old brick shipyard office
+t2|10|medium|bayline_meeting|K,L|a charming man in a navy suit with coffee cups and a woman with folded arms looking at a cheap bid on a screen
+t2|17|wide|pier_road||an unfinished concrete floodwall ending suddenly halfway along a wet harbour street, a fence with a blank sign, grey sea behind
+t3|1|medium|faculty_arts|O,N|a thin young engineer and the narrator walking into an old Gothic university building at night
+t3|10|keep|library_hall|C,Y,O|a standing reading in a library basement: a calm small woman in a grey cardigan, a woman in a wheelchair speaking slowly with half-closed eyes, a thin young man standing still like a wall
+t3|17|medium|clinic_corridor|O,N|two young men sitting stunned on a bench in a corridor late at night
+t4|1|medium|hollis_study|H,N|a small old surveyor with round glasses showing hand-drawn maps to the young man
+t4|6|insert||M|extreme close-up of two dark green stone dice glowing softly from within in an old weathered hand
+t4|13|medium|villa_porch|M,N|an old navy officer and the young man walking home at night along a hill street, the old man telling a story
+t4|21|mwide|bayline_office||engineers arguing around a table covered with budgets and floodwall plans
+t5|1|wide|pier_road||people in blue jackets giving out free coffee on a grey harbour street under a banner, no readable text
+t5|8|medium|ledger_newsroom|W|a sharp-eyed woman editor typing at night in a small cluttered newsroom
+t5|12|keep|library_hall|C,L,Y|a standing reading: a woman engineer in a blazer standing for the engines, a woman in a wheelchair speaking for the sky creatures
+t5|21|medium|villa|E|an old woman sitting by a fig tree in the cold reading a newspaper
+t6|1|keep|cottage_kitchen|T,Y,C|a standing reading in a small stone cottage kitchen with a glowing waterline on the wall: a bearded cook standing for the houses, a woman in a wheelchair speaking
+t6|9|medium|ledger_newsroom|W,N|the editor and the young man looking at land records on a desk lamp
+t6|17|mwide|bayline_office|N|the young man studying a long map of the shore with small houses marked in red
+t6|25|insert||M|green stone dice tumbling across a kitchen table, glowing brightly as the tide comes in at the window
+t7|1|wide|||a public hearing inside an old stone cathedral by the harbour, crowds on wooden pews, candles and tall windows
+t7|14|medium||M|an old man in a navy coat speaking at the front of a cathedral to a quiet crowd
+t7|20|medium||Y,N|a woman in a wheelchair waiting under old stone cathedral doors at dusk, talking to the young man
+t8|6|keep|library_hall|C,Y,N|a standing reading at high tide, a green stone die glowing on the floor, a cold blast of light filling the room
+t8|15|mwide|city_hall_chamber|X|councillors at curved desks voting, an older Black councillor keeping his hand on the table
+t8|19|medium|city_hall_lobby|J|a tall politician with silver temples smiling to reporters in a marble lobby
+t9|1|medium|ledger_newsroom|W,N|the editor and the young man at midnight looking at a foreign news report on an old computer
+t9|10|wide|oakridge||provincial inspectors carrying boxes out of a small campaign office at night, flashing lights
+t9|18|mwide|||engineers presenting a model of a low green wall of mud and grass in an old cathedral
+t10|1|medium|arena|J,Y|a smiling politician offering something to a woman in a wheelchair in an old sports hall
+t10|11|keep|library_hall|Y,C|a woman in a wheelchair alone in the middle of a dim library basement, eyes closed, a blank space in the light around her
+t10|19|close||Y|a woman in a wheelchair thinking alone by a window, serious face
+t11|1|medium|villa_porch|M|an old man on house steps holding a letter, autumn evening
+t11|11|keep||M,Y,C|a reading inside a candle-lit cathedral at high tide, an old man throwing a glowing green die
+t11|18|mwide|committee_room|M|an old man in a navy coat putting a pile of old notebooks on a long committee table
+t12|1|wide|salt_marsh||a huge storm hitting a low green wall of mud and grass along the shore at night, waves breaking, the wall holding
+t12|6|medium|pier_road|O,N|two engineers in rain gear holding lamps watching the sea flow through reeds instead of breaking a wall
+t12|22|mwide|villa_kitchen|E,M,Y|a small warm Christmas dinner in a kitchen, an old man telling stories, two dark green stones on the table
+t12|28|keep|villa_attic|N|the young man at a small attic window looking at a wet dark city still standing after a storm
+t13|1|wide|pier_road||a muddy harbour street after a flood, brown waterline on the houses, ruined furniture piled outside
+t13|6|mwide|pier_road|T|a line of lorries hauling away wet sofas and doors, a bearded cook with a notebook at the end of the line
+t13|11|medium||M|an old navy officer steering a small coastal boat loaded with sandbags and bread through a flooded harbour at dawn
+t13|15|medium|villa_kitchen|E|an old woman carrying a tray of hot bread and a big pot of tomato sauce, flour everywhere
+t13|20|mwide|city_hall_chamber|J|a politician with silver temples announcing his resignation to a council chamber
+t13|27|medium|bayline_office|O,N|two young engineers drawing raised houses with open ground floors for the water
+t13|31|close|pier_road|Y|a woman in a wheelchair at the end of a wet street, looking at an old well, a faint sweet cold mist rising
+t14|1|medium|cottage_kitchen|T|a bearded cook dropping a pot of soup, holding his head in pain
+t14|5|medium|clinic|R|a small fast woman doctor in a white coat and running shoes in a crowded harbour clinic
+t14|9|insert|||blood sample tubes and medicine bottles on a clinic tray, a tide table pinned behind
+t14|13|close||F|a tired fisherman lying awake at night, listening to something singing under the floor
+t14|18|medium|clinic|R,N|the doctor and the young man building a big table of houses and patients on paper
+t14|25|wide|pier_road||people whispering in groups on a grey harbour street, a radio playing in a shop window
+t14|34|medium|clinic_corridor|R,N|the doctor and the young man in a small office at night, cold coffee, a table between them
+t15|1|wide|courthouse||a granite provincial building on a hill, people arriving for an inquiry in the rain
+t15|8|medium|cottage_kitchen|A,T|a young Black lawyer explaining the law in a stone kitchen over a tray of bread
+t15|13|mwide|ledger_archive|W,N|the editor and the young man going through boxes of old papers in a cold archive room
+t15|20|insert|||an old invoice with a short memo clipped to it lying on a pile of papers under a lamp, no readable text
+t15|26|wide|courtroom|J|a wooden hearing room with a very large clock, a tall smiling woman lawyer standing
+t15|31|medium|courtroom|N|the young man standing nervously in a hearing room, giving papers to a judge
+t15|46|medium|villa_kitchen|E|an old woman making sauce, flour on the table, a cat with white paws
+t16|1|medium|clinic|R|the doctor looking at a wall chart of patients in a harbour clinic
+t16|6|keep|cottage_kitchen|C,F|a small calm woman with a recorder in a cloth bag sitting with a pale fisherman at night in a kitchen
+t16|11|medium|dean_office|C|a calm professor in a grey cardigan playing old recordings, sound waves drawn on paper
+t16|30|insert|||a hand-drawn map of a harbour street with circles of sound centred on an old well under a pier
+t16|34|keep|library_hall|C,Y,F|a standing reading in a basement: a woman in a wheelchair with closed eyes, a fisherman standing for a well
+t16|38|wide|||a vision of a small bay under a very clear sky, the water glowing softly, no fog, no towers, a child drinking from an old open well by the shore
+t16|45|medium|pier_road|N|the young man walking home in very clear cold night air
+t17|1|insert|||nine cardboard boxes of papers stacked in a hearing room
+t17|8|medium|patel_lab|P|an Indian-Canadian scientist with a long braid looking at a bottle of grey glowing water in her lab
+t17|14|insert|||tiny grey points of light passing through a living cell membrane, scientific illustration in painterly style
+t17|21|medium|patel_lab|M|an old man in a navy coat holding his hat beside a lab table, a dead seal under a cloth
+t17|25|medium|bayline_office|N|the young man at a computer drawing a regression chart, lines and dots, no readable text
+t17|31|close|patel_lab|P|the scientist speaking slowly with fear, two kinds of light joining in a glass bottle
+t17|37|mwide|courtroom|A|a young lawyer making a submission to a judge in a wooden hearing room
+t18|1|wide|city_hall||posters going up for a by-election in front of a city hall, no readable text
+t18|4|medium||V|a radio host with a warm smile talking into a studio microphone
+t18|9|medium||T,E,Y|a bearded cook and an old woman giving a paper with signatures to a woman in a wheelchair at her house
+t18|15|medium|dean_office|C|a professor marking up a speech with a red pen, cup of tea
+t18|25|wide|pier_road||a parade of families on a harbour street, children chanting, a small boat carried at the end
+t18|29|mwide|arena|Y,V|a debate in an old hockey arena: a woman in a wheelchair speaking and a radio host at a podium
+t18|38|keep|pier_six|Y|a woman in a wheelchair alone on a pier at high tide, listening
+t19|1|insert|patel_lab||a bottle of water denser with grey glowing points, summer light
+t19|5|medium||V|the radio host speaking into a microphone with a sly warm smile
+t19|10|medium|villa_parlour|L|a tired woman sitting on the floor in front of an open old wooden wardrobe with a white dress and a grey vest inside
+t19|20|insert|||a small leather case with a broken strap full of old letters
+t19|29|close||L|a woman clutching an old leather case, a sink behind her, deciding
+t19|34|medium|elena_office|L|a woman putting down the phone with quiet restraint in her office
+t19|47|medium|pier_road|L,N|a woman in an old home-sewn coat walking home with the young man in summer
+t20|1|wide|||an old man burying a seal on the rocks below an old harbour light, a grey feather on the stones
+t20|5|wide|castle||lights in an old stone chapel on a hill at night
+t20|10|mwide|||inside a dim chapel, people with grey feathers in their hair swaying together, a preacher in a long coat, a bucket of water at the front
+t20|20|medium|pier_road||young men painting angry words on harbour walls at night, faces in shadow, no readable text
+t20|34|medium||F|a fisherman cleaning paint off a front door with a bucket in the morning
+t20|43|mwide|arena|Y,V|a second debate in the old arena, tension, a crowd divided
+t21|1|wide|courtroom||a tribunal room with wooden walls, papers on the table
+t21|5|medium||N|the young man being lowered into an old stone well shaft on a rope seat from a three-legged rig
+t21|9|wide|||an old stone canal tunnel under a street, a new grey steel valve standing in the middle of a junction, grey water running through
+t21|13|medium||O|a thin young engineer with a lamp and a pressure gauge in a dark tunnel, following a pipe
+t21|18|medium|villa_kitchen|O,E|a young engineer with his head in his hands at a kitchen table, an old woman knitting beside him
+t21|29|medium|ledger_newsroom|W|the editor reading a financial paper with a frown
+t21|39|medium|villa_parlour|O,Z|a young engineer visiting his tired father in an old wool vest in a house full of his late mother's things
+t22|1|wide|engines||a small concrete valve house on a reservoir wall at night
+t22|5|medium||I,O|a nervous young man sitting on a steel hatch with a heavy bag, an engineer tied to a rail, inside a concrete room
+t22|9|wide|||police and a fire crew on a reservoir wall at night, a dark surveillance van at the bottom of the hill
+t22|14|medium||S,M|a lean preacher in a long coat and an old navy officer walking up a hill at night toward a small building
+t22|23|close||I|a young man opening his bag, crying, a photograph of his sister in his hand
+t22|28|medium||M|an old man standing in a doorway at night, police lights behind him, calm
+t22|46|mwide|courtroom|S|a preacher speaking to a tribunal, saying he was wrong
+t23|1|mwide|courtroom||a judge reading a ruling in a wooden hearing room
+t23|8|medium||O,N|two engineers in a tunnel watching an official turn a big valve wheel closed
+t23|20|mwide|committee_room|C,R|a professor and a doctor speaking to a provincial committee with maps on the table
+t23|26|medium|city_hall_chamber|B|a quiet older Black woman librarian bringing a motion in a council chamber
+t23|31|wide|arena||an election count late at night in an old arena, people waiting
+t23|37|medium|arena|V|a radio host giving a gracious concession speech at three in the morning
+t23|40|medium|clinic_corridor|Y,N|a councillor in a wheelchair asking the young man to be her aide
+t24|1|medium|ledger_newsroom|W|the editor following bank records on a screen
+t24|6|wide|northern_woods||a grand old lodge at the top of a hill road where the city ends and the forest begins, snow
+t24|11|medium||G|a thin elegant old man in a beautiful suit by a fire at a long dark oak table in a hotel lounge
+t24|26|medium||W,N|the editor holding an envelope on her knees on a hotel shuttle bus going down a hill
+t24|29|medium||M|an old navy man drinking a pint in an old harbour pub, singing with eyes closed
+t24|40|wide|pier_road||rain on the windows of a bus, the fog over a harbour street thinner than ever
+t25|1|medium|city_hall_chamber|Y|a councillor in a wheelchair reading a list at her first council desk
+t25|9|medium|cottage_kitchen|T|a bearded cook propping up a table leg with a business card
+t25|15|mwide|pier_road|R,F|water testers in a harbour street watched by a doctor and a fisherman
+t25|26|wide|pier_road|O|young trainees carrying timber, houses being raised on a harbour street, winter
+t25|30|medium||E|women plowing a garden behind houses and planting salt grass, an old woman leading
+t25|32|medium|elena_office|L|a woman signing a letter alone at the top of her company
+t25|40|mwide|city_hall_chamber|Y|a councillor in a wheelchair speaking at a full council meeting, a grey feather pinned to her coat
+t26|1|medium|dean_office|C|a professor comparing two sound recordings, one labelled with a woman's photo
+t26|9|keep|library_hall|Y,C|a woman in a wheelchair in a basement reading, eyes closed, standing for two things at once
+t26|13|wide|||a vision of a small hall in a clear-sky seaside town at night, a tall old man with white hair standing up to speak to a crowd
+t26|19|medium||J,Y|a politician with silver temples making a charming offer to a councillor in a wheelchair in her office
+t26|31|medium|villa|Q|a thin grey man with a small suitcase knocking on a door late at night in the rain
+t26|36|mwide|villa_kitchen|E,Q,N|three people at a kitchen table at two in the morning, tea, a small suitcase
+t27|1|medium|courtroom|Q|a thin grey man reading his testimony to a tribunal, a glass of water
+t27|10|wide|courthouse||people waiting on courthouse steps for two weeks, anonymous letters on the ground
+t27|16|medium|cottage_kitchen|A,T|a young lawyer standing on a chair reading a ruling to families in a stone kitchen
+t27|27|wide|pier_road||raised houses with open ground floors, athletic trainees carrying timber up ladders
+t27|38|wide|pier_road||an orchestra playing in coats on a harbour street, people strolling
+t27|43|medium|||an old man and a young man counting seals on the rocks below an old harbour light
+t28|1|wide|pier_road||a newly paved harbour street with new stones, sunny spring morning, people eating soup
+t28|10|close||F|a fisherman at peace, looking up at the sky in the evening
+t28|11|wide|city_overview||huge silver creatures singing in the sky over a harbour at night, a woman on a roof with a recorder
+t28|30|medium|||a strong young man climbing rocks to pick rubbish from the water, an old man watching with admiration, seals on the rocks
+t28|40|medium|pier_road|E,N|an old woman and the young man strolling slowly home along new stones at sunset
+t28|46|wide|dream_river||a young man on the far bank of a river lifting his hand to a boy on the near bank, stepping stones between them in grey water

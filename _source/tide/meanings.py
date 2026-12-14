@@ -1,0 +1,18 @@
+M = {
+'grip': 'n. 紧握；握力', 'modest': 'adj. 不高的，适度的；谦虚的；简朴的', 'mold': 'n. 霉（加拿大拼作 mould）；模具', 'tick': 'v. （钟表）滴答走', 'fig': 'n. 无花果（树）',
+'lad': 'n. 小伙子', 'inhabitant': 'n. 居民', 'superb': 'adj. 极好的，一流的', 'tender': 'adj. 温柔的；n. 投标',
+'proposal': 'n. 提案，方案', 'committee': 'n. 委员会', 'completion': 'n. 完成，竣工', 'partially': 'adv. 部分地', 'portfolio': 'n. 资产组合；作品集',
+'turnover': 'n. 人员流动率；营业额', 'fiscal': 'adj. 财政的', 'gross': 'adj. 总的，毛的；恶心的', 'suite': 'n. 套间', 'instruct': 'v. 指示，吩咐；教',
+'conduct': 'v. 主持，实施；n. 行为', 'consent': 'n./v. 同意，许可', 'practitioner': 'n. 从业者，实践者', 'essence': 'n. 本质，精髓', 'intent': 'n. 意图',
+'stun': 'v. 使震惊，使目瞪口呆', 'sympathy': 'n. 同情；支持', 'particle': 'n. 微粒，颗粒', 'spectrum': 'n. 光谱；范围', 'ion': 'n. 离子',
+'finite': 'adj. 有限的', 'quadrillion': 'n. 千万亿（10¹⁵）', 'commodity': 'n. 商品，大宗货物', 'toss': 'v. 抛，扔', 'inventory': 'n. 清单；库存', 'embryo': 'n. 胚胎；（事物的）雏形',
+'coalition': 'n. 联盟，联合', 'activist': 'n. 活动人士，积极分子', 'nomination': 'n. 提名', 'editorial': 'n. 社论', 'allegation': 'n. 指控，（未证实的）说法',
+'stance': 'n. 立场，态度', 'ideology': 'n. 意识形态', 'prominent': 'adj. 知名的，重要的；显眼的', 'endorse': 'v. 支持，赞同；背书', 'boast': 'v. 吹嘘，自夸',
+'speculation': 'n. 投机；猜测', 'dividend': 'n. 股息，分红；回报', 'hedge': 'n. 对冲，防范损失的手段；树篱', 'blast': 'n. 一阵（强风）；爆炸', 'render': 'v. 使变得；提供', 'seize': 'v. 没收，接管；抓住', 'solely': 'adv. 仅仅，只',
+'cathedral': 'n. 大教堂', 'venue': 'n. 场地，地点', 'priest': 'n. 神父，牧师', 'worship': 'n./v. 礼拜，崇拜', 'verse': 'n. （经文、诗的）节；诗句', 'deputy': 'n./adj. 副职（的），代理人', 'respondent': 'n. 受访者，答卷人', 'legislative': 'adj. 立法的',
+'compliance': 'n. 遵守，符合（规定）', 'constitutional': 'adj. 宪法的，符合宪法的', 'constitution': 'n. 宪法；体质', 'plaintiff': 'n. 原告', 'regime': 'n. 体制，制度；政权', 'behalf': 'n. on behalf of 代表', 'induce': 'v. 诱使，劝说；引起', 'discrimination': 'n. 歧视',
+'congressional': 'adj. （美国）国会的', 'democrat': 'n. （美国）民主党人', 'counterpart': 'n. 对应的人或物', 'donor': 'n. 捐助人，捐赠者', 'clip': 'n. （视频）片段；夹子', 'circuit': 'n. 电路；巡回', 'raid': 'n./v. 突击搜查；突袭', 'par': 'n. on a par with 与…同等；below par 低于标准', 'distribution': 'n. 分布；分配',
+'repertoire': 'n. 全部本领；全部剧目', 'ma': 'n. 妈（口语）', 'intimate': 'adj. 亲密的，私密的', 'nasty': 'adj. 恶劣的，刻薄的；令人不快的', 'thoroughly': 'adv. 彻底地，仔细地', 'bundle': 'n. 一捆，一堆', 'monument': 'n. 纪念碑；遗迹',
+'consensus': 'n. 共识', 'recession': 'n. 经济衰退', 'continent': 'n. 大陆，洲',
+'fog': 'n. 雾（世界用词）', 'tide': 'n. 潮，潮汐（世界用词）', 'dice': 'n. 骰子（世界用词）', 'attic': 'n. 阁楼（世界用词）', 'marsh': 'n. 沼泽，盐沼（世界用词）',
+}

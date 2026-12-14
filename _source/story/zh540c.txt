@@ -1,0 +1,239 @@
+translator || 她是一名自由译者。
+viral || 那个舞蹈挑战迅速走红，风靡网络。
+visual || 图表是演示中很好的视觉辅助工具。
+weird || 我听到引擎里传来一个奇怪的声音。
+accompany || 明天我陪你去诊所。
+ascender || 登山者用上升器沿着固定绳索向上攀爬。
+backpack || 她把笔记本电脑和书装进了背包。
+bait || 他把一条虫子挂在鱼钩上当诱饵。
+blade || 小心那把锋利的刀刃。
+blow || 一阵强风开始从北方刮来。
+briskly || 她快步走去赶早班公交。
+bulge in || 他的口袋里塞满了钥匙和硬币，鼓鼓囊囊的。
+corral || 马被关在一个木头畜栏里。
+descent || 飞机开始下降，准备降落多伦多。
+everest || 攀登珠穆朗玛峰需要几个月的准备。
+excursionist || 星期六早上，渡轮上挤满了出游的人。
+expanse || 他们驶过一片辽阔的蓝色海洋。
+explore || 我们花了一下午探索老城区。
+fly off || 抓紧你的帽子，别让它被吹飞了。
+gear || 上山前检查一下你的登山装备。
+glare || 太阳镜能保护眼睛不受阳光刺眼的强光伤害。
+halt || 火车在车站突然停了下来。
+harbor || 暴风雨来临前，船只纷纷返回港口。
+huddle up || 球员们聚拢在一起商量下一个战术。
+influx || 七月，镇上涌入了大批游客。
+navigate || 她懂得如何应对复杂的办公室政治。
+pedal || 我不得不使劲蹬车上那个陡坡。
+reentry || 宇宙飞船经受住了重返大气层的考验。
+roundabout || 在环岛处走第二个出口。
+rowing || 划船是一项极好的全身运动。
+rubberneck || 因为司机们都开始伸长脖子看热闹，交通变慢了。
+scamper || 松鼠蹦蹦跳跳地窜上橡树。
+seclusion || 他们周末租了一间与世隔绝的小木屋。
+skiff || 他划着一只木头小艇穿过平静的湖面。
+stumble || 注意脚下，别在楼梯上绊倒。
+traverse || 他们在黄昏前穿过了山口。
+turn down || 请把音乐调小一点，太吵了。
+unfurl || 水手们看着船帆在风中展开。
+voyage || 船开始了一次漫长的远洋航行。
+assumption || 我们不能根据错误的假设做决定。
+asymmetric || 这件夹克有一条时尚的不对称拉链。
+basis || 信任是任何良好关系的基础。
+categorise || 图书管理员会按主题给新书分类。
+causal || 吸烟和肺病之间有明确的因果关系。
+consistency || 坚持是养成良好学习习惯的关键。
+crux || 问题的关键在于缺乏资金。
+cumulative || 小额储蓄积累起来的效果是巨大的。
+delve into || 做决定之前，我们先深入研究一下数据吧。
+empirical || 这个理论有实证证据支持。
+exploratory || 团队先进行了一项探索性研究。
+fraction || 只有一小部分申请人被选中。
+precisely || 火车恰好在早上八点整到达。
+probe || 记者们深入调查了延误的原因。
+proportionally || 订单越大，成本也按比例上升。
+quadruple || 这家公司的销售额三年翻了两番。
+quantify || 很难量化良好团队合作的价值。
+questionnaire || 请填写这份简短的顾客调查问卷。
+replicate || 其他实验室无法重复这项研究的结果。
+scrupulous || 她在保存准确记录这件事上一丝不苟。
+synthesize || 一篇好文章会综合几个来源的观点。
+affirm || 报告证实这里的水可以安全饮用。
+affirmative || 她对这项提议点头表示赞成。
+comprehend || 我花了一会儿才理解那些复杂的说明。
+contrast || 这里的夏天和冬天形成鲜明对比。
+convincing || 她为新政策提出了一个令人信服的论点。
+encompass || 这门课程将涵盖理论和实践两方面。
+explanation || 她把新规则解释得很清楚。
+explicitly || 合同明确规定了退货政策。
+indication || 乌云是快要下雨的迹象。
+indicator || 失业率是衡量经济健康的关键指标。
+inference || 你可以从这些线索中做出合理的推断。
+intertwined || 我们当地的经济和环境紧密交织在一起。
+intuitive || 这款新应用的界面简洁直观。
+nuanced || 这篇文章对这个问题提出了细致入微的看法。
+perceive || 我们如何看待风险会影响我们的决定。
+perceptual || 视错觉会欺骗我们的感知系统。
+perplexing || 销量突然下滑令人困惑。
+ponder || 她坐在窗边思考下一步该怎么走。
+precursor || 早期的电报是现代电子邮件的前身。
+reassess || 我们需要重新评估下个季度的预算。
+recognise || 他留了新胡子，我都没认出他来。
+relevant || 简历上只写相关的经历。
+resemblance || 这两姐妹长得非常像。
+signify || 绿灯表示可以安全通行。
+underestimate || 永远不要低估持续努力的力量。
+underlie || 基础数学能力是大多数理科课程的基础。
+undervalue || 公司不应该低估有经验员工的价值。
+accommodate || 这家酒店最多能容纳 200 位客人。
+attenuate || 厚墙有助于减弱街道噪音。
+augment || 他找了一份兼职来增加收入。
+autopilot || 上完长班后，我浑浑噩噩地开车回了家。
+daunting || 搬到一个新国家可能是一项令人生畏的任务。
+dedicate to || 她决定把自己的职业生涯献给公共卫生事业。
+dwell || 尽量别老想着过去的错误。
+in bulk || 大批量买米能省钱。
+intentional || 有意识地努力更仔细地倾听。
+inundate || 我们的收件箱被顾客的问题淹没了。
+kick in || 止痛药过了二十分钟才起效。
+manifest || 压力常常表现为头痛或疲劳。
+manner || 她礼貌地和每个人打招呼。
+maze || 我们在迷宫般的窄巷里迷了路。
+opt for || 我选沙拉，不要薯条。
+pile up || 休假期间，没回复的邮件往往会越积越多。
+reframe || 试着把挫折重新看作一次学习的机会。
+reinvent || 她把自己重新塑造成了一名网络安全分析师。
+remnant || 老城墙的残垣至今还矗立在公园里。
+seek to || 我们力求每天都改进客户服务。
+so long as || 只要你尽了最大努力，我就为你骄傲。
+succeed in || 他终于通过了驾照考试。
+taken-for-granted || 我们不应该把干净的水当作理所当然的馈赠。
+temporal || 这个故事按照清晰的时间顺序展开。
+though || 这个房间很小，不过非常舒适。
+transcend || 伟大的音乐能够超越语言的障碍。
+transition || 从学校到职场的过渡需要时间。
+volatile || 在不确定的时期，股价可能会剧烈波动。
+vow || 他们发誓要互相扶持。
+wane || 一个月后，人们对这股潮流的兴趣开始减退。
+whimsical || 这本书的插图异想天开、妙趣横生。
+wield || 她懂得如何在会议上施加影响力。
+acquired || 流利地说第二语言是一项后天习得的技能。
+associate || 人们常常把冬天和雪联系在一起。
+awash || 市场上充斥着廉价电子产品。
+burden || 高房租对学生来说是沉重的经济负担。
+byproduct || 锯末是木材加工中一种有用的副产品。
+coexist || 不同的文化可以在一座城市里和平共存。
+cohesive || 一个有凝聚力的团队在压力下也能良好沟通。
+complementary || 他们的技能互补：他负责设计，她负责写代码。
+composite || 现代飞机使用轻质复合材料。
+deflect || 他试图用一个笑话转移批评。
+deflection || 守门员迅速把球挡出，化解了这次射门。
+degradation || 土壤退化会使作物产量随时间下降。
+depletion || 过度捕捞导致鳕鱼资源枯竭。
+despite || 尽管下着大雨，活动还是照常进行。
+detach || 请撕下底部的回执，寄回来。
+devaluate || 不要贬低你自己的辛勤付出。
+disentangle || 解开那团鱼线花了一个小时。
+drive || 好奇心推动科学发现。
+excessively || 房间热得过分，所以我们开了窗。
+flipside || 另一方面，居家办公可能会让人感到孤单。
+foreseen || 谁也没能预见到那场突如其来的暴风雨。
+gamble || 创业总是一场赌博。
+hinge || 我们的周末计划取决于天气。
+in retrospect || 回过头看，上那门课是个明智之举。
+incorporate || 试着在饮食中加入更多蔬菜。
+inferior || 便宜的鞋子往往用料低劣。
+ingenious || 她想出了一个节省空间的巧妙办法。
+interact || 学生们在小组项目中互相交流。
+interference || 无线电干扰扰乱了飞行员的信号。
+invest || 花时间学习新技能是值得的。
+modicum || 只要付出一点点努力，你就能通过考试。
+nonetheless || 徒步很累；尽管如此，风景还是很值得。
+potent || 生姜是缓解恶心的强效天然疗法。
+reaffirm || 经理重申了团队对质量的承诺。
+recede || 雨停后，洪水开始退去。
+recurring || 她反复梦见自己误了航班。
+repel || 这种喷雾有助于驱赶蚊子。
+revive || 小睡一会儿让我恢复了精力。
+simultaneously || 两场音乐会同时直播。
+sought || 她向导师寻求建议。
+staggering || 这个项目花费了惊人的一大笔钱。
+striking || 两份草稿之间有显著的差别。
+substantial || 她今年英语进步很大。
+therefore || 外面在下雪，所以我们待在了室内。
+trajectory || 她的职业发展轨迹令人印象深刻。
+unveiled || 博物馆今天揭幕了最新的展览。
+all through || 整个周末都在下雨。
+as long as || 只要你小心开车，就可以借我的车。
+back of || 房子后面有一个小花园。
+come along || 你的新项目进展得怎么样？
+come close to || 什么都比不上家常菜。
+cordially || 诚挚地邀请您参加开幕式。
+decoy || 警方用一辆没有标志的车作诱饵。
+definitely || 我到了一定给你打电话。
+devoid || 沙漠里一棵树都没有。
+divine || 这块巧克力蛋糕的味道简直好极了。
+dwarf || 新建的摩天大楼让附近所有建筑都相形见绌。
+farthing || 那枚旧硬币一文不值。
+fed || 他在楼后喂了那只流浪猫。
+fork out || 我不得不掏 500 块钱修车。
+fumbling || 他笨拙地试图解释这个错误。
+go through || 我们再把清单仔细过一遍吧。
+grudgingly || 他不情愿地承认她是对的。
+importance || 老师强调了每天阅读的重要性。
+inauthentic || 这个道歉听起来像照稿念的，很不真诚。
+intensity || 训练强度每周都在增加。
+intensive || 他上完了一个为期六周的英语强化课程。
+intensively || 她为期末考试集中精力复习。
+interaction || 面对面的交流能建立更牢固的信任。
+intervention || 及早干预可以防止小问题恶化。
+lathe || 他用车床车出了木头桌腿。
+levitate || 魔术师看上去悬浮在舞台上方。
+likewise || 她祝他好运，他回答说："你也一样。"
+miniature || 他收藏微型火车模型。
+mischievous || 那只调皮的小狗把我的鞋藏了起来。
+oblique || 他拐弯抹角地提到了他的前老板。
+ostensibly || 他表面上是来帮忙的，其实没做什么。
+pavilion || 我们在公园一座阴凉的凉亭下吃了午饭。
+prevailing || 普遍的看法是利率会保持不变。
+prone to || 不睡觉的人容易出错。
+quartered || 把切成四块的土豆加进炖菜里。
+rate || 快走时心率会上升。
+reenact || 演员们将在星期六重现这一历史事件。
+repetition || 间隔重复非常适合记单词。
+sake || 为了表达清楚，我们用简单的词吧。
+saturate || 大雨把地面浸透了。
+scattered || 天气预报说今天有零星阵雨。
+stimulus || 减税对小企业起到了刺激作用。
+subtly || 灯光微妙地改变了房间的氛围。
+symmetry || 蝴蝶的翅膀呈现出完美的对称。
+tendency || 他一紧张就容易说话很快。
+trick || 这里有一个记拼写的好窍门。
+ubiquitous || 二维码在餐厅里已经随处可见。
+ubiquity || 无线网络无处不在，让远程办公变得很容易。
+unleash || 新政策可能会激发新的创造力。
+vertically || 把箱子竖着叠放，能节省地面空间。
+adherence || 严格遵守安全规定能防止事故。
+as though || 他表现得好像什么事都没发生过。
+assembled || 这件家具是组装好出售的。
+copious || 他在讲座上做了大量笔记。
+diverge from || 她的职业道路偏离了她所学的专业。
+drew || 那位街头艺人吸引了一大群人。
+engage with || 老师鼓励学生积极投入学习材料。
+escort || 保安会护送访客到出口。
+exception || 每个人都必须出席，没有例外。
+expectation || 这部电影超出了所有人的预期。
+exploit || 我们应该利用每一个练习英语的机会。
+extrusion || 塑料管通常是用挤压成型的方法制造的。
+fall into || 别陷入拖延的陷阱。
+grant || 大学授予了他全额奖学金。
+impervious || 他似乎对尖锐的批评无动于衷。
+intended || 这个笑话没有达到预期的效果。
+outset || 一开始，这项任务看起来很简单。
+pervasive || 智能手机对日常生活有着无处不在的影响。
+preregister || 热门工作坊需要学生预先登记。
+pursuit || 她为了追求更好的事业搬到了多伦多。
+quirk || 每个人都有自己的小怪癖。
+regard as || 很多人把运动视为极好的减压方式。
+significantly || 电动汽车的续航里程已经大幅提升。
+subtype || 研究人员发现了这种病毒的一个新亚型。

@@ -1,0 +1,63 @@
+c0|1|wide|dream_river||a boy riding an old bicycle toward a wide grey river at dawn
+c0|5|medium|dream_river||a boy turning his bicycle around and riding home along a quiet road
+c0|10|close||N|the narrator waking up on a bus, morning light
+c1|1|wide|||a small quiet seaside town under a very clear blue sky: one main street, a few shops, an old stone castle on the hill, fishing boats
+c1|2|medium||D,N|an old farmer with a farm truck and a big dog meeting the young man at a bus stop
+c1|12|mwide||E,D,M|dinner in a small farmhouse kitchen by the sea: an old woman, an old farmer and a tall old sailor laughing
+c1|23|keep|villa_attic|N|the young man at an attic window at night, the whole bay suddenly lighting up with a soft glow
+c2|1|wide|salt_marsh||an old wooden sea wall with a wide salt marsh behind it, clear sky
+c2|8|medium|salt_marsh|O|a thin young nature teacher showing children the reeds of a salt marsh
+c2|16|medium|villa_attic|N|the young man writing numbers in a notebook and drawing a map of a marsh by lamp light
+c3|1|medium||D,M|two old men sitting outside a kitchen door at night with a bottle of wine under a clear starry sky, an old castle above
+c3|9|medium||M|a young sailor in the rain among fishing gear on a boat in 1998, a man in a good coat making an offer, faces in shadow
+c3|23|insert|||a pile of small worn notebooks full of handwriting, no readable text
+c4|1|medium|bayline_office|L,N|a small harbour office, a woman manager reading a report on a desk
+c4|8|keep||C,Y|a standing reading in a cosy kitchen: a retired teacher placing people, a woman in an everyday wheelchair with eyes closed
+c4|18|wide|||a vision of two foggy cities full of glowing towers, seen like a dream from a clear-sky town
+c5|1|wide|||a black car driving down the small main street of a seaside town, people at windows
+c5|20|medium||J,D|a polished man in a grey suit talking to an old farmer at a farm gate
+c5|28|wide|||two old men rowing a small boat on a cold clear bay
+c6|1|medium||D|an old farmer looking at bank letters at a kitchen table, worried
+c6|15|medium||Y,N|the young man visiting a woman in an everyday wheelchair at her home
+c6|27|mwide||E,D|an old woman and an old farmer arguing in a kitchen
+c7|1|wide|||a whole town meeting in a small school hall
+c7|24|medium||M|a tall old sailor speaking in a school hall, the room silent
+c7|37|medium||E|an old woman walking home quietly at night along a shore road
+c8|1|medium|||an old farmer at the bank counter, relieved
+c8|9|keep||C,M,D|a standing reading with six people in a kitchen, two old men standing very still
+c8|26|medium||M,N|an old sailor walking beside the young man in silence by the sea
+c9|1|wide|||a long quiet summer in a small seaside town, no towers, children on a beach
+c9|13|mwide||E|a summer fair, an old woman receiving a prize for her cake from a jury of children
+c9|18|wide|||two old men sailing a small boat out to sea for a three-day trip
+c10|1|wide|salt_marsh||a big storm at night hitting an old wooden sea wall, the salt marsh drinking the waves
+c10|14|keep|villa_attic|N|the young man at an attic window at dawn after a storm, the bay glowing, no towers, no fog
+c10|16|insert|||two bright green stone dice in an old hand, still glowing
+c10|30|medium||E|an old woman painting a storm night: a marsh, a wall and two old men at a window
+c11|1|mwide|||a small town council meeting in a plain hall, worried faces looking at numbers
+c11|6|medium||D|an old farmer standing up at the back of a hall with an old notebook
+c11|11|medium||M|a tall old sailor handing an envelope of money to a friend, smiling
+c11|16|insert|||handwritten instructions with children's drawings pinned to the wall of an old boat house, no readable text
+c11|25|medium||O|a young teacher building a small smoke house from old stones, marsh grass burning
+c11|30|mwide||O|children collecting marsh grass and carrying wood for a smoke house
+c11|34|medium||Y|a woman in an everyday wheelchair doing numbers at a kitchen table at night
+c11|43|medium||D,M|the first box of smoked fish loaded into an old car, an old farmer writing in his notebook
+c12|5|wide|||a busy county fair: animals, music, food tents, crowds, sunny
+c12|9|medium||O|a blue painted smoke house mounted on the back of an old truck, an old sailor pointing
+c12|13|mwide||U,E|a Filipino-Canadian family selling vegetables next to the fish stand, chatting with an old woman
+c12|19|medium|||ice melting fast in boxes of fish on a very hot day, people sweating
+c12|24|medium|||three judges tasting smoked fish at a contest table, a cook stopping silent
+c12|28|insert|||a small blue paper card hanging in an old boat house above handwritten instructions
+c12|32|wide||M|an old sailor's boat on a bay at night, visitors amazed as the water lights up around the boat
+c12|43|mwide||O|a young teacher with many children at a nature school, a busy happy classroom by the marsh
+c13|1|wide|||large printed campaign signs with a man's face against a glowing bay, no readable text
+c13|5|medium||E,D|an old woman telling her husband she will run for council, he throws up his hands
+c13|10|medium||E|an old woman going door to door with a hand-drawn map of a marsh
+c13|24|mwide||E,J|a debate in a school hall with beds pushed against the walls, an old woman and a polished man in a grey suit
+c13|34|medium||O|a county inspector tasting fish at a smoke house, a teacher watching
+c13|44|keep||Y,C|a standing reading in a kitchen, a woman in a wheelchair with closed eyes, a soft vision of a big foggy city in the air
+c13|50|medium||E,D|an old couple sitting on the front steps at night, the old man writing in a notebook
+c14|1|wide|||a quiet winter in a small seaside town, snow on fishing boats
+c14|11|mwide||E|an old woman with her hands busy in the front row of a county meeting
+c14|16|medium||M|an old sailor laughing at a cake shaped like a boat, children around him
+c14|24|medium||Y|a woman in a wheelchair getting on a bus to the city with a bag of law books
+c14|34|medium||D,N|an old farmer and the young man on the front steps at sunset, the bay starting to glow
