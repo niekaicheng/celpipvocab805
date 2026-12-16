@@ -35,7 +35,41 @@ const VOCAB_DATA = [
       "fusionly"
     ],
     "celpipNote": "fusion food（融合菜）在多元文化城市很常见。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "merger",
+        "合并",
+        "merger 偏公司"
+      ],
+      [
+        "blend",
+        "混合",
+        "blend 偏味道、风格"
+      ]
+    ],
+    "conf": [
+      [
+        "fuse",
+        "保险丝",
+        "名词"
+      ],
+      [
+        "fussion 错误拼写",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "fusion cuisine",
+        "融合菜"
+      ],
+      [
+        "nuclear fusion",
+        "核聚变"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -62,7 +96,41 @@ const VOCAB_DATA = [
       "streakly"
     ],
     "celpipNote": "on a winning streak（连胜中）；a streak of light（一道光）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "stripe",
+        "条纹",
+        "stripe 更规则"
+      ],
+      [
+        "run",
+        "一连串",
+        "a run of luck"
+      ]
+    ],
+    "conf": [
+      [
+        "streaky",
+        "有条纹的",
+        "形容词"
+      ],
+      [
+        "stroke",
+        "笔画",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "winning streak",
+        "连胜"
+      ],
+      [
+        "mean streak",
+        "刻薄的一面"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -97,7 +165,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "pole",
+        "杆子",
+        "pole 更长"
+      ],
+      [
+        "stick",
+        "棍子",
+        "stick 更口语"
+      ]
+    ],
+    "conf": [
+      [
+        "rot",
+        "腐烂",
+        "元音不同"
+      ],
+      [
+        "road",
+        "路，读音相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "lightning rod",
+        "避雷针；众矢之的"
+      ],
+      [
+        "rule with a rod of iron",
+        "铁腕统治"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -124,7 +226,41 @@ const VOCAB_DATA = [
       "shaftly"
     ],
     "celpipNote": "a shaft of sunlight（一束阳光）描写场景很美。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "tunnel",
+        "隧道",
+        "tunnel 横向；shaft 竖向"
+      ],
+      [
+        "beam",
+        "光束",
+        "a shaft of light"
+      ]
+    ],
+    "conf": [
+      [
+        "shift",
+        "轮班",
+        "元音不同"
+      ],
+      [
+        "shift",
+        "常看错",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "get the shaft",
+        "被不公平对待"
+      ],
+      [
+        "elevator shaft",
+        "电梯井"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -152,7 +288,41 @@ const VOCAB_DATA = [
       "slating"
     ],
     "celpipNote": "start with a clean slate（重新开始）；The opening is slated for May（定于五月开幕）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "tile",
+        "瓦片",
+        "tile 更通用"
+      ],
+      [
+        "list",
+        "名单",
+        "slate of candidates"
+      ]
+    ],
+    "conf": [
+      [
+        "slat",
+        "板条",
+        "少一个 e"
+      ],
+      [
+        "state",
+        "州",
+        "一个字母之差"
+      ]
+    ],
+    "phr": [
+      [
+        "clean slate",
+        "从头开始"
+      ],
+      [
+        "wipe the slate clean",
+        "一笔勾销"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -178,7 +348,41 @@ const VOCAB_DATA = [
       "shardly"
     ],
     "celpipNote": "海滩上被海水磨圆的玻璃碎片叫 sea glass。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "fragment",
+        "碎片",
+        "fragment 更通用"
+      ],
+      [
+        "splinter",
+        "刺；碎片",
+        "splinter 偏木头"
+      ]
+    ],
+    "conf": [
+      [
+        "shared",
+        "共享的",
+        "字母相近，常看错"
+      ],
+      [
+        "sharp",
+        "锋利的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "shards of glass",
+        "玻璃碎片"
+      ],
+      [
+        "pottery shard",
+        "陶片"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -208,7 +412,41 @@ const VOCAB_DATA = [
       "wreckaging"
     ],
     "celpipNote": "不可数名词；事故新闻常见。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "debris",
+        "残骸",
+        "debris 偏零碎的碎片"
+      ],
+      [
+        "remains",
+        "遗留物",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "wreck",
+        "残骸；毁掉",
+        "名/动"
+      ],
+      [
+        "reckon",
+        "认为，读音相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "pulled from the wreckage",
+        "从残骸中救出"
+      ],
+      [
+        "car wreck",
+        "车祸"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -235,7 +473,41 @@ const VOCAB_DATA = [
       "reefly"
     ],
     "celpipNote": "coral reef（珊瑚礁）是环保话题常见词。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "shoal",
+        "浅滩",
+        "shoal 偏浅水区"
+      ],
+      [
+        "rocks",
+        "礁石",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "reek",
+        "臭味",
+        "一个字母之差"
+      ],
+      [
+        "reed",
+        "芦苇",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "Great Barrier Reef",
+        "大堡礁"
+      ],
+      [
+        "coral bleaching",
+        "珊瑚白化"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -263,7 +535,41 @@ const VOCAB_DATA = [
       "heronning"
     ],
     "celpipNote": "加拿大常见 great blue heron（大蓝鹭）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "egret",
+        "白鹭",
+        "egret 是白色的鹭"
+      ],
+      [
+        "crane",
+        "鹤",
+        "crane 也指起重机"
+      ]
+    ],
+    "conf": [
+      [
+        "hero",
+        "英雄",
+        "少一个 n"
+      ],
+      [
+        "heroin",
+        "海洛因",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "great blue heron",
+        "大蓝鹭"
+      ],
+      [
+        "heronry",
+        "鹭群栖息地"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -289,7 +595,41 @@ const VOCAB_DATA = [
       "camelly"
     ],
     "celpipNote": "a camel coat（驼色大衣）是常见服装描述。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "dromedary",
+        "单峰驼",
+        "dromedary 一个驼峰"
+      ],
+      [
+        "llama",
+        "美洲驼",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "caramel",
+        "焦糖",
+        "开头相近"
+      ],
+      [
+        "cameo",
+        "客串",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "the straw that broke the camel's back",
+        "压垮骆驼的最后一根稻草"
+      ],
+      [
+        "camel-coloured",
+        "驼色的"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -318,7 +658,41 @@ const VOCAB_DATA = [
       "figging"
     ],
     "celpipNote": "加拿大冬天太冷，很多意大利裔家庭会把 fig tree 包起来过冬。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "date",
+        "椰枣",
+        "date 也是干果"
+      ],
+      [
+        "prune",
+        "西梅干",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "fig. (figure)",
+        "图",
+        "缩写 fig. 是“图”"
+      ],
+      [
+        "fit",
+        "合适",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "not give a fig",
+        "毫不在乎"
+      ],
+      [
+        "fig leaf",
+        "遮羞布"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -345,7 +719,41 @@ const VOCAB_DATA = [
       "flourly"
     ],
     "celpipNote": "发音同 flower。all-purpose flour（中筋/通用面粉）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "meal",
+        "粗粉",
+        "meal 颗粒更粗"
+      ],
+      [
+        "dough",
+        "面团",
+        "dough 是加水后的面"
+      ]
+    ],
+    "conf": [
+      [
+        "flower",
+        "花",
+        "读音相同，常考"
+      ],
+      [
+        "floor",
+        "地板",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "all-purpose flour",
+        "中筋面粉"
+      ],
+      [
+        "self-raising flour",
+        "自发面粉"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -372,7 +780,41 @@ const VOCAB_DATA = [
       "pintly"
     ],
     "celpipNote": "加拿大酒吧点啤酒常说 a pint；超市牛奶也有 pint 装。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "half-litre",
+        "半升",
+        "近似"
+      ],
+      [
+        "quart",
+        "夸脱",
+        "一夸脱等于两品脱"
+      ]
+    ],
+    "conf": [
+      [
+        "paint",
+        "油漆",
+        "读音相近"
+      ],
+      [
+        "point",
+        "点",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "pint-sized",
+        "小个子的"
+      ],
+      [
+        "grab a pint",
+        "去喝一杯"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Weekend on the Bay of Fundy";

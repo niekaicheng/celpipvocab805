@@ -34,7 +34,41 @@ const VOCAB_DATA = [
       "hostaging"
     ],
     "celpipNote": "比喻义常见：Customers are being held hostage by high prices（顾客被高价“绑架”）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "captive",
+        "俘虏",
+        "captive 偏被囚禁"
+      ],
+      [
+        "prisoner",
+        "囚犯",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "host",
+        "主人",
+        "开头相同"
+      ],
+      [
+        "hostile",
+        "敌对的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "hostage situation",
+        "人质事件"
+      ],
+      [
+        "held hostage by",
+        "受……挟持"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -63,7 +97,41 @@ const VOCAB_DATA = [
       "raidly"
     ],
     "celpipNote": "口语幽默用法：raid the fridge（翻冰箱找吃的）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "attack",
+        "袭击",
+        "attack 最宽"
+      ],
+      [
+        "search",
+        "搜查",
+        "raid 是突然的搜查"
+      ]
+    ],
+    "conf": [
+      [
+        "raider",
+        "突袭者",
+        "名词人"
+      ],
+      [
+        "rain",
+        "下雨",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "raid the fridge",
+        "翻冰箱找吃的"
+      ],
+      [
+        "dawn raid",
+        "黎明突击"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -94,7 +162,41 @@ const VOCAB_DATA = [
       "prosecuting"
     ],
     "celpipNote": "Trespassers will be prosecuted（擅闯者将被起诉）是常见告示牌。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "charge",
+        "起诉",
+        "charge 偏提出罪名"
+      ],
+      [
+        "sue",
+        "起诉（民事）",
+        "sue 是个人告人"
+      ]
+    ],
+    "conf": [
+      [
+        "persecute",
+        "迫害",
+        "只差前缀，常考"
+      ],
+      [
+        "prosecutor",
+        "检察官",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "prosecution",
+        "控方"
+      ],
+      [
+        "be prosecuted for fraud",
+        "因欺诈被起诉"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -124,7 +226,41 @@ const VOCAB_DATA = [
       "liabling"
     ],
     "celpipNote": "Prices are liable to change（价格可能变动）；You are liable for any damage（损坏由你负责）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "responsible",
+        "负责的",
+        "responsible 更通用"
+      ],
+      [
+        "likely",
+        "可能的",
+        "liable to 也是“容易……”"
+      ]
+    ],
+    "conf": [
+      [
+        "libel",
+        "诽谤",
+        "读音相近"
+      ],
+      [
+        "reliable",
+        "可靠的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "liability",
+        "责任；负担"
+      ],
+      [
+        "be liable to",
+        "易于"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -164,7 +300,41 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "reportedly",
+        "据报道",
+        "reportedly 偏媒体"
+      ],
+      [
+        "supposedly",
+        "据说",
+        "supposedly 带怀疑"
+      ]
+    ],
+    "conf": [
+      [
+        "alleged",
+        "被指控的",
+        "形容词"
+      ],
+      [
+        "allegiance",
+        "忠诚",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "allegedly involved",
+        "据称参与"
+      ],
+      [
+        "the alleged suspect",
+        "被指控的嫌疑人"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -194,7 +364,36 @@ const VOCAB_DATA = [
       "allegationly"
     ],
     "celpipNote": "deny the allegations（否认指控）是新闻固定搭配。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "accusation",
+        "指控",
+        "accusation 更直接"
+      ],
+      [
+        "claim",
+        "声称",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "allegory",
+        "寓言",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "make an allegation",
+        "提出指控"
+      ],
+      [
+        "unfounded allegations",
+        "毫无根据的指控"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -226,7 +425,36 @@ const VOCAB_DATA = [
       "conspiracily"
     ],
     "celpipNote": "conspiracy theory（阴谋论）在讨论网络信息时非常常用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "plot",
+        "阴谋",
+        "plot 更口语"
+      ],
+      [
+        "scheme",
+        "诡计",
+        "scheme 偏计划"
+      ]
+    ],
+    "conf": [
+      [
+        "conspicuous",
+        "显眼的",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "conspiracy theorist",
+        "阴谋论者"
+      ],
+      [
+        "conspire",
+        "密谋"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -255,7 +483,41 @@ const VOCAB_DATA = [
       "factionly"
     ],
     "celpipNote": "社团、工会、政党内部的“派系”都可用 faction。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "group",
+        "团体",
+        "最宽"
+      ],
+      [
+        "wing",
+        "派别",
+        "left wing 左翼"
+      ]
+    ],
+    "conf": [
+      [
+        "fraction",
+        "分数，小部分",
+        "多一个 r，常考"
+      ],
+      [
+        "fiction",
+        "小说",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "factional fighting",
+        "派系斗争"
+      ],
+      [
+        "splinter faction",
+        "分裂派系"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -284,7 +546,41 @@ const VOCAB_DATA = [
       "couply"
     ],
     "celpipNote": "发音是 /kuː/，p 不发音。比喻义：Hiring her was a real coup（请到她真是一大成功）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "takeover",
+        "接管",
+        "takeover 偏公司"
+      ],
+      [
+        "overthrow",
+        "推翻",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "coupe",
+        "双门轿跑车",
+        "多一个 e"
+      ],
+      [
+        "coupon",
+        "优惠券",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "coup d'état",
+        "政变"
+      ],
+      [
+        "a major coup",
+        "一大成功"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -314,7 +610,41 @@ const VOCAB_DATA = [
       "surveillancing"
     ],
     "celpipNote": "surveillance camera = security camera（监控摄像头），隐私话题常考。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "monitoring",
+        "监控",
+        "monitoring 中性"
+      ],
+      [
+        "observation",
+        "观察",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "survey",
+        "调查",
+        "开头相同"
+      ],
+      [
+        "surveillant",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "surveillance footage",
+        "监控录像"
+      ],
+      [
+        "security camera",
+        "安保摄像头"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -352,7 +682,41 @@ const VOCAB_DATA = [
         "6",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "appeal",
+        "呼吁",
+        "appeal 更宽"
+      ],
+      [
+        "request",
+        "请求",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "partition",
+        "隔断",
+        "读音相近"
+      ],
+      [
+        "competition",
+        "比赛",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "online petition",
+        "网上请愿"
+      ],
+      [
+        "petition the court",
+        "向法院申请"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -382,7 +746,41 @@ const VOCAB_DATA = [
       "disclosuring"
     ],
     "celpipNote": "full disclosure 常在口语里说：先声明一下，我和这家公司有关系。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "revelation",
+        "揭露",
+        "revelation 偏惊人的"
+      ],
+      [
+        "release",
+        "公布",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "enclosure",
+        "围栏；附件",
+        "词尾相同"
+      ],
+      [
+        "closure",
+        "关闭",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "non-disclosure agreement (NDA)",
+        "保密协议"
+      ],
+      [
+        "full disclosure",
+        "全面披露"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -412,7 +810,36 @@ const VOCAB_DATA = [
       "anonymously"
     ],
     "celpipNote": "The survey is anonymous（问卷是匿名的）：职场调查常见。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "unnamed",
+        "未署名的",
+        "unnamed 更口语"
+      ],
+      [
+        "nameless",
+        "无名的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "unanimous",
+        "一致同意的",
+        "拼写相近，常考"
+      ]
+    ],
+    "phr": [
+      [
+        "anonymity",
+        "匿名"
+      ],
+      [
+        "anonymous tip",
+        "匿名举报"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -450,7 +877,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "only",
+        "只",
+        "only 最口语"
+      ],
+      [
+        "exclusively",
+        "专门地",
+        "更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "soully 无此词",
+        "",
+        ""
+      ],
+      [
+        "slowly",
+        "慢慢地，读音相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "solely responsible for",
+        "全权负责"
+      ],
+      [
+        "sole",
+        "唯一的"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Case of the Fake Parking Company";

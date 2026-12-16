@@ -41,7 +41,36 @@ const VOCAB_DATA = [
         "1",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "location",
+        "地点",
+        "location 最通用；venue 专指办活动的场所"
+      ],
+      [
+        "site",
+        "场地",
+        "site 偏工地或网站"
+      ]
+    ],
+    "conf": [
+      [
+        "avenue",
+        "大街",
+        "词尾相同"
+      ]
+    ],
+    "phr": [
+      [
+        "venue for",
+        "……的举办地"
+      ],
+      [
+        "change of venue",
+        "更换地点"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -70,7 +99,41 @@ const VOCAB_DATA = [
       "junctionly"
     ],
     "celpipNote": "北美日常多说 intersection；junction 多见于铁路、高速和英式英语。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "intersection",
+        "十字路口",
+        "北美更常说 intersection"
+      ],
+      [
+        "crossroads",
+        "十字路口；关键时刻",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "function",
+        "功能",
+        "押韵"
+      ],
+      [
+        "conjunction",
+        "连词",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "T-junction",
+        "丁字路口"
+      ],
+      [
+        "at this junction",
+        "在这个关头"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -104,7 +167,41 @@ const VOCAB_DATA = [
         "5",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "channel",
+        "水道；频道",
+        "channel 多为天然的"
+      ],
+      [
+        "waterway",
+        "水路",
+        "更泛"
+      ]
+    ],
+    "conf": [
+      [
+        "cannal",
+        "错误拼写",
+        "只有一个 n"
+      ],
+      [
+        "channel",
+        "通道",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "canal boat",
+        "运河船"
+      ],
+      [
+        "the Panama Canal",
+        "巴拿马运河"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -140,7 +237,41 @@ const VOCAB_DATA = [
         "2",
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "seaside",
+        "海边的",
+        "seaside 偏度假"
+      ],
+      [
+        "shoreline",
+        "海岸线",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "costal",
+        "肋骨的",
+        "少一个 a"
+      ],
+      [
+        "coast",
+        "海岸（名词）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "coastal erosion",
+        "海岸侵蚀"
+      ],
+      [
+        "coastal waters",
+        "近海"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -177,7 +308,41 @@ const VOCAB_DATA = [
         "6",
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "city",
+        "城市的",
+        "作定语更口语"
+      ],
+      [
+        "local",
+        "地方的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "municipality",
+        "市（名词）",
+        ""
+      ],
+      [
+        "metropolitan",
+        "大都市的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "municipal by-law",
+        "市政条例"
+      ],
+      [
+        "municipal tax",
+        "市政税"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -205,7 +370,36 @@ const VOCAB_DATA = [
       "shuttling"
     ],
     "celpipNote": "酒店和大型活动常有 free shuttle（免费接驳车）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "bus",
+        "巴士",
+        "shuttle 是固定两点间往返"
+      ],
+      [
+        "transfer",
+        "接送",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "shuffle",
+        "洗牌；拖着脚走",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "space shuttle",
+        "航天飞机"
+      ],
+      [
+        "shuttle between",
+        "往返于"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -232,7 +426,41 @@ const VOCAB_DATA = [
       "frontierly"
     ],
     "celpipNote": "比喻义常见：Space is the final frontier；the frontiers of medicine（医学前沿）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "border",
+        "边境",
+        "border 是线；frontier 偏未开发的边缘地带"
+      ],
+      [
+        "cutting edge",
+        "前沿",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "front",
+        "前面",
+        "同词根"
+      ],
+      [
+        "frontal",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "push back the frontiers of",
+        "拓展……的边界"
+      ],
+      [
+        "the final frontier",
+        "最后的边疆"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -261,7 +489,41 @@ const VOCAB_DATA = [
       "reservoirly"
     ],
     "celpipNote": "干旱新闻：Reservoir levels are low（水库水位很低）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "tank",
+        "水箱",
+        "tank 小；reservoir 是大水库"
+      ],
+      [
+        "supply",
+        "储备",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "reservation",
+        "预订",
+        "开头相同"
+      ],
+      [
+        "reserve",
+        "储备",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "a reservoir of talent",
+        "人才储备"
+      ],
+      [
+        "reservoir dam",
+        "水库大坝"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -294,7 +556,41 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "freight",
+        "货运",
+        "freight 偏运输服务"
+      ],
+      [
+        "goods",
+        "货物",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "car go",
+        "无此词",
+        ""
+      ],
+      [
+        "cargo pants",
+        "工装裤",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "cargo hold",
+        "货舱"
+      ],
+      [
+        "cargo bike",
+        "载货自行车"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -326,7 +622,36 @@ const VOCAB_DATA = [
       "lorrily"
     ],
     "celpipNote": "英式用词，加拿大日常说 truck；考试里听到英国口音时要能听懂。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "truck",
+        "卡车",
+        "加拿大说 truck"
+      ],
+      [
+        "van",
+        "厢式货车",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "lolly",
+        "棒棒糖（英式）",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "lorry park",
+        "货车停车场"
+      ],
+      [
+        "articulated lorry",
+        "铰接式卡车"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -363,7 +688,36 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "taxi",
+        "出租车",
+        "两者同义；cab 更口语"
+      ],
+      [
+        "Uber",
+        "网约车",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "cabin",
+        "小屋；船舱",
+        "cab 也指驾驶室"
+      ]
+    ],
+    "phr": [
+      [
+        "hail a cab",
+        "拦出租车"
+      ],
+      [
+        "cab driver",
+        "出租车司机"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -399,7 +753,36 @@ const VOCAB_DATA = [
         "5",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "on board",
+        "在船/机上",
+        "on board 更通用"
+      ],
+      [
+        "onboard",
+        "机载的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "abroad",
+        "在国外",
+        "字母顺序不同，常考"
+      ]
+    ],
+    "phr": [
+      [
+        "come aboard",
+        "上船/加入"
+      ],
+      [
+        "welcome aboard",
+        "欢迎加入"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Planning the Harbour Festival";

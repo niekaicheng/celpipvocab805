@@ -190,3 +190,11 @@
   - 重新生成两条线页面：`~/work/rebuild.sh`（VM 里；含镜头过滤和考频表合并）。
 - **每日词汇 Day 56–60（2026-12-15）：** 用户筛出的 189 个高/中频不会词里，有 88 个只在故事里、不在每日词汇；去重合并后 86 个，按主题分成 Day 56–60（态度评价 / 工作项目 / 法律政府 / 自然健康 / 城市房产）。源文件 `_tools/src/day56–60.js`，curriculum 和 freq.json 已加；词形改为原形的：designate、restore、erect、implement；fed 按考题改为 feds（联邦政府）。备份在 `_to_delete/before_day56/`。复习页面的出处已包含 Day 56–60。
 - **Day 5–60 重新编号（2026-12-15，用户要求按学习优先顺序）：** Day 1–4 不动。排序：先按这一天里有几个“用户筛出的不会的高/中频词”（unknown189），再按考频。新旧对照（旧→新）：5→13 | 6→29 | 7→58 | 8→51 | 9→34 | 10→24 | 11→17 | 12→45 | 13→37 | 14→32 | 15→55 | 16→54 | 17→16 | 18→31 | 19→26 | 20→47 | 21→46 | 22→36 | 23→53 | 24→52 | 25→48 | 26→49 | 27→56 | 28→25 | 29→35 | 30→57 | 31→27 | 32→38 | 33→59 | 34→20 | 35→33 | 36→39 | 37→50 | 38→40 | 39→60 | 40→41 | 41→11 | 42→18 | 43→28 | 44→12 | 45→10 | 46→15 | 47→14 | 48→22 | 49→21 | 50→19 | 51→43 | 52→23 | 53→44 | 54→30 | 55→42 | 56→6 | 57→9 | 58→5 | 59→7 | 60→8。对照表在 `vocabularyB1-B2/_tools/reorder_map.json`，curriculum 里每天有 `uid`（原来的天数），`engine/day.js` 的学习进度键用 uid，所以旧进度不会丢。目录页分组改为：基础 Day 1–4 / 优先 1（Day 5–9）/ 优先 2（Day 10–41）/ 优先 3（Day 42–60）。旧文件备份在 `_to_delete/before_reorder/`。**注意：** 本文件和两份大纲里更早写的 “Day 41–55” 等都是旧编号。
+
+## 2026-12-16 · 每日单词：近义词辨析 / 易混淆词 / 固定词组
+- Day 1–60 全部 725 词的词卡在「相关词」下面多了三栏（每个英文词旁 🔊 可朗读）。
+- 内容源文件：`vocabularyB1-B2/_tools/enrich/enrich_NN_NN.txt`（一行一词：`word|近义 w=中文=区别;…|易混 w=中文=区别;…|词组 phrase=中文;…`）。
+- 合并：`python3 _tools/enrich/parse_enrich.py _tools/enrich.json _tools/enrich/enrich_*.txt` → `_tools/enrich.json`。
+- 生成：Day 5–60 用 `node _tools/build.js`（自动带上）；Day 4 再跑 `node _tools/enrich_day4.js`；Day 1–3 旧页面跑 `python3 _tools/enrich_day1_3.py`（可重复运行）。
+- 显示代码在 `engine/day.js`（extraHtml、window.sayText）；Day 1–3 页面里也插了同样的代码和 `WORD_EXTRA`。
+- 新增 Day 时：先在 enrich txt 里写好这些词，再按上面顺序跑。改之前的备份在 `_to_delete/before_enrich/`。

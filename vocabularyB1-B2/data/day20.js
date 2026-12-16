@@ -40,7 +40,36 @@ const VOCAB_DATA = [
         "3",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "on the part of",
+        "代表",
+        "更正式"
+      ],
+      [
+        "representing",
+        "代表",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "in behalf of",
+        "为了……的利益（美式）",
+        "常混"
+      ]
+    ],
+    "phr": [
+      [
+        "on behalf of the team",
+        "代表团队"
+      ],
+      [
+        "speak on someone's behalf",
+        "替某人说话"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -77,7 +106,41 @@ const VOCAB_DATA = [
         "2",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "famous",
+        "有名的",
+        "famous 口语"
+      ],
+      [
+        "notable",
+        "知名的",
+        "notable 较正式"
+      ]
+    ],
+    "conf": [
+      [
+        "predominant",
+        "占主导的",
+        "开头相近"
+      ],
+      [
+        "eminent",
+        "杰出的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "play a prominent role",
+        "发挥重要作用"
+      ],
+      [
+        "prominently displayed",
+        "显眼地展示"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -108,7 +171,41 @@ const VOCAB_DATA = [
       "nominating"
     ],
     "celpipNote": "I would like to nominate… 是推荐信、提名表的开头句。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "propose",
+        "提议",
+        "propose 偏方案"
+      ],
+      [
+        "recommend",
+        "推荐",
+        "recommend 更宽"
+      ]
+    ],
+    "conf": [
+      [
+        "dominate",
+        "支配",
+        "押韵"
+      ],
+      [
+        "denominate",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "nominee",
+        "被提名人"
+      ],
+      [
+        "nomination",
+        "提名"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -138,7 +235,41 @@ const VOCAB_DATA = [
       "electorally"
     ],
     "celpipNote": "加拿大联邦选区正式叫 electoral district（俗称 riding）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "election-related",
+        "选举的",
+        "口语"
+      ],
+      [
+        "voting",
+        "投票的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "electrical",
+        "电的",
+        "开头相同，意思完全不同"
+      ],
+      [
+        "elector",
+        "选民",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "electoral reform",
+        "选举改革"
+      ],
+      [
+        "electoral roll",
+        "选民名册"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -171,7 +302,41 @@ const VOCAB_DATA = [
       "bureaucracily"
     ],
     "celpipNote": "抱怨手续繁琐：There is too much bureaucracy（手续太多）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "red tape",
+        "繁文缛节",
+        "red tape 指手续"
+      ],
+      [
+        "administration",
+        "行政机构",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "bureau",
+        "局",
+        "同词根"
+      ],
+      [
+        "democracy",
+        "民主",
+        "词尾相同"
+      ]
+    ],
+    "phr": [
+      [
+        "bureaucratic",
+        "官僚的"
+      ],
+      [
+        "cut red tape",
+        "简化手续"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -210,7 +375,41 @@ const VOCAB_DATA = [
         "1",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "compulsory",
+        "强制的",
+        "compulsory 偏教育、法律"
+      ],
+      [
+        "required",
+        "必须的",
+        "最口语"
+      ]
+    ],
+    "conf": [
+      [
+        "mandate",
+        "授权；命令",
+        "名词/动词"
+      ],
+      [
+        "monetary",
+        "货币的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "mandatory retirement",
+        "强制退休"
+      ],
+      [
+        "make it mandatory",
+        "把它定为强制"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -243,7 +442,41 @@ const VOCAB_DATA = [
       "advisorily"
     ],
     "celpipNote": "加拿大天气通告：a special weather statement / weather advisory。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "consultative",
+        "咨询的",
+        "更正式"
+      ],
+      [
+        "warning",
+        "警告",
+        "weather advisory 是天气警告"
+      ]
+    ],
+    "conf": [
+      [
+        "adviser / advisor",
+        "顾问",
+        "人"
+      ],
+      [
+        "advisable",
+        "可取的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "boil-water advisory",
+        "煮沸饮用水通知"
+      ],
+      [
+        "in an advisory capacity",
+        "以顾问身份"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -272,7 +505,41 @@ const VOCAB_DATA = [
       "submissionly"
     ],
     "celpipNote": "申请材料：The deadline for submissions is Friday（截止日周五）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "entry",
+        "参赛作品",
+        "entry 偏比赛"
+      ],
+      [
+        "application",
+        "申请",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "submit",
+        "提交",
+        "动词"
+      ],
+      [
+        "submissive",
+        "顺从的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "submission deadline",
+        "截稿日期"
+      ],
+      [
+        "in submission",
+        "屈服"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -304,7 +571,41 @@ const VOCAB_DATA = [
       "commentatorring"
     ],
     "celpipNote": "冰球赛解说员 hockey commentator 语速极快，是练听力的好材料。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "analyst",
+        "分析员",
+        "analyst 偏数据"
+      ],
+      [
+        "pundit",
+        "专家评论员",
+        "pundit 偏政治节目"
+      ]
+    ],
+    "conf": [
+      [
+        "commentary",
+        "评论（内容）",
+        "名词"
+      ],
+      [
+        "comment",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sports commentator",
+        "体育解说"
+      ],
+      [
+        "a political commentator",
+        "政治评论员"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -334,7 +635,41 @@ const VOCAB_DATA = [
       "vocally"
     ],
     "celpipNote": "She is very vocal about…（她对……直言不讳）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "outspoken",
+        "直言的",
+        "outspoken 偏个性"
+      ],
+      [
+        "loud",
+        "大声的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "verbal",
+        "口头的",
+        "vocal 是“声音/直言”"
+      ],
+      [
+        "local",
+        "当地的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "vocal cords",
+        "声带"
+      ],
+      [
+        "vocal about",
+        "对……直言"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -362,7 +697,41 @@ const VOCAB_DATA = [
       "tributing"
     ],
     "celpipNote": "pay tribute to someone（向某人致敬）是写人物、纪念活动的常用说法。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "homage",
+        "敬意",
+        "homage 更正式"
+      ],
+      [
+        "honour",
+        "荣誉",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "tributary",
+        "支流",
+        "同词根"
+      ],
+      [
+        "attribute",
+        "属性",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "pay tribute to",
+        "向……致敬"
+      ],
+      [
+        "tribute act",
+        "模仿乐队"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -391,7 +760,41 @@ const VOCAB_DATA = [
       "momentumming"
     ],
     "celpipNote": "The campaign is gaining momentum（活动势头越来越强）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "impetus",
+        "推动力",
+        "impetus 偏起因"
+      ],
+      [
+        "drive",
+        "动力",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "moment",
+        "片刻",
+        "同词根"
+      ],
+      [
+        "memento",
+        "纪念品",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "build momentum",
+        "积聚势头"
+      ],
+      [
+        "keep up the momentum",
+        "保持势头"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -421,7 +824,36 @@ const VOCAB_DATA = [
       "optimismly"
     ],
     "celpipNote": "cautious optimism（谨慎乐观）是新闻和讨论题里很地道的表达。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "hope",
+        "希望",
+        "hope 更具体"
+      ],
+      [
+        "positivity",
+        "积极",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "optimum",
+        "最佳",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "cautious optimism",
+        "谨慎乐观"
+      ],
+      [
+        "grounds for optimism",
+        "乐观的理由"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -453,7 +885,41 @@ const VOCAB_DATA = [
       "creatorring"
     ],
     "celpipNote": "content creator（内容创作者）是当下常见职业。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "maker",
+        "制造者",
+        "maker 偏实物"
+      ],
+      [
+        "founder",
+        "创始人",
+        "founder 偏机构"
+      ]
+    ],
+    "conf": [
+      [
+        "creature",
+        "生物",
+        "词形相近"
+      ],
+      [
+        "creation",
+        "创作",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "content creator",
+        "内容创作者"
+      ],
+      [
+        "creative",
+        "有创意的"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -493,7 +959,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "speciality",
+        "专长",
+        "英式拼写"
+      ],
+      [
+        "forte",
+        "强项",
+        "forte 偏个人擅长"
+      ]
+    ],
+    "conf": [
+      [
+        "special",
+        "特别的",
+        "形容词"
+      ],
+      [
+        "specialist",
+        "专家",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "specialty store",
+        "专卖店"
+      ],
+      [
+        "local delicacy",
+        "当地美食"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -528,7 +1028,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "key",
+        "关键的",
+        "key 口语"
+      ],
+      [
+        "vital",
+        "至关重要的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "instrument",
+        "乐器；工具",
+        "名词"
+      ],
+      [
+        "incremental",
+        "逐步的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "instrumental in doing",
+        "在……中起重要作用"
+      ],
+      [
+        "instrumental track",
+        "纯音乐"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -564,7 +1098,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "overstate",
+        "夸大",
+        "overstate 更正式"
+      ],
+      [
+        "blow out of proportion",
+        "小题大做",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "exasperate",
+        "激怒",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "exaggeration",
+        "夸张"
+      ],
+      [
+        "without exaggeration",
+        "毫不夸张"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Letter to the Town Council";

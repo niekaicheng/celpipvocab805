@@ -626,6 +626,7 @@
 
   <script>
     // ==================== 1. 完整 16 词数据 ====================
+    const WORD_EXTRA = {"proposal": {"syn": [["suggestion", "建议", "suggestion 更随意；proposal 正式、多为书面"], ["plan", "计划", "plan 已决定"]], "conf": [["proposition", "主张；提议", "更抽象"], ["purpose", "目的", ""]], "phr": [["marriage proposal", "求婚"], ["request for proposals (RFP)", "招标书"]]}, "committee": {"syn": [["board", "董事会，委员会", "board 偏常设管理"], ["panel", "小组", "panel 偏评审、讨论"]], "conf": [["commitment", "承诺", "开头相同，常混"], ["comity", "礼让", ""]], "phr": [["sit on a committee", "担任委员"], ["steering committee", "指导委员会"]]}, "procedure": {"syn": [["process", "过程", "process 偏一系列变化；procedure 偏规定步骤"], ["protocol", "规程", "protocol 更正式"]], "conf": [["proceed", "继续", "同词根"], ["precedure 错误拼写", "", ""]], "phr": [["standard procedure", "标准程序"], ["medical procedure", "医疗程序"]]}, "provision": {"syn": [["clause", "条款", "clause 是合同中的一条"], ["supply", "供应", "provision 也指提供"]], "conf": [["province", "省", "开头相同"], ["prevision", "预见", ""]], "phr": [["make provision for", "为……做准备"], ["provisions", "粮食，补给"]]}, "legislation": {"syn": [["law", "法律", "law 可数，legislation 不可数，指一批法规"], ["act", "法案", ""]], "conf": [["legislature", "立法机关", "常混"], ["legislator", "立法者", ""]], "phr": [["pass legislation", "通过立法"], ["under current legislation", "根据现行法律"]]}, "initiative": {"syn": [["scheme", "计划", "scheme 英式中性，北美带贬义"], ["drive", "倡议，运动", ""]], "conf": [["initiation", "入会仪式", "开头相同"], ["initial", "最初的", ""]], "phr": [["take the initiative", "主动"], ["on your own initiative", "主动地"]]}, "presidential": {"syn": [["executive", "行政的", "更宽"], ["prime ministerial", "总理的", "加拿大用 prime minister"]], "conf": [["president", "总统；校长", "名词"], ["precedential", "判例的", ""]], "phr": [["presidential election", "总统选举"], ["presidential debate", "总统辩论"]]}, "premise": {"syn": [["assumption", "假设", "assumption 更口语"], ["basis", "基础", ""]], "conf": [["premises", "经营场所（复数）", "复数意思不同"], ["promise", "承诺", ""]], "phr": [["on the premises", "在店内"], ["off-premises", "场外"]]}, "obligation": {"syn": [["duty", "责任", "duty 偏道德；obligation 偏法律、合同"], ["commitment", "承诺", ""]], "conf": [["oblige", "迫使；帮忙", "动词"], ["obligatory", "强制的", ""]], "phr": [["under no obligation", "没有义务"], ["fulfil an obligation", "履行义务"]]}, "restriction": {"syn": [["limit", "限制", "limit 最通用"], ["constraint", "约束", "constraint 偏条件"]], "conf": [["restraint", "克制", "只差几个字母，常混"], ["restrict", "限制（动词）", ""]], "phr": [["lift restrictions", "解除限制"], ["age restriction", "年龄限制"]]}, "institutional": {"syn": [["organizational", "组织的", "更宽"], ["systemic", "系统性的", "systemic 偏整体制度"]], "conf": [["institution", "机构", "名词"], ["instructional", "教学的", ""]], "phr": [["institutional investor", "机构投资者"], ["institutional racism", "制度性种族主义"]]}, "sanction": {"syn": [["penalty", "处罚", "penalty 偏个人"], ["approval", "批准", "sanction 也有“批准”义，意思相反"]], "conf": [["sanctuary", "庇护所", "开头相同"], ["sanitation", "卫生", ""]], "phr": [["impose sanctions", "实施制裁"], ["economic sanctions", "经济制裁"]]}, "civilian": {"syn": [["non-combatant", "非战斗人员", "正式"], ["citizen", "公民", "citizen 强调身份"]], "conf": [["civil", "公民的；有礼貌的", "形容词"], ["civilization", "文明", ""]], "phr": [["civilian casualties", "平民伤亡"], ["civilian life", "平民生活"]]}, "consult": {"syn": [["ask", "问", "ask 最口语"], ["confer", "商议", "confer 偏讨论"]], "conf": [["consultant", "顾问", "人"], ["insult", "侮辱，押韵", ""]], "phr": [["consult with", "与……商量"], ["consult a dictionary", "查字典"]]}, "constitute": {"syn": [["make up", "组成", "make up 最口语"], ["represent", "代表；构成", "constitute a threat 即构成威胁"]], "conf": [["constitution", "宪法", "名词"], ["substitute", "替代，押韵", ""]], "phr": [["constitute a violation", "构成违规"], ["what constitutes", "什么算是"]]}, "whilst": {"syn": [["while", "当……时；虽然", "北美用 while，whilst 偏英式"], ["although", "尽管", ""]], "conf": [["whist", "惠斯特牌", "少一个 l"]], "phr": [["meanwhile", "与此同时"], ["while you're at it", "顺便"]]}};   // 近义词 / 易混淆词 / 固定词组（_tools/enrich_day1_3.py 生成）
     const VOCAB_DATA = [
       {
         id: 1,
@@ -1457,6 +1458,8 @@
     }
 
     // ==================== 6. 词汇卡片与四步连读 ====================
+    window.sayText = function (btnEl) { speakReliable(btnEl.getAttribute("data-say"), "en", btnEl); };
+
     window.playItem = async function(index, field, btnEl) {
       const item = VOCAB_DATA[index];
       if (!item) return;
@@ -1644,6 +1647,21 @@
           '<span class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-600 text-xs font-medium">' + escapeHtml(r) + '</span>'
         )).join("");
 
+        // 近义词辨析、易混淆词、固定词组（_tools/enrich.json，2026-12-16）
+        const sayBtn = (t) => '<button type="button" data-say="' + escapeHtml(t) + '" onclick="sayText(this)" class="text-blue-600 hover:text-blue-800 text-xs ml-1" title="朗读">🔊</button>';
+        const pairRows = (arr, cls) => (arr || []).map(x => (
+          '<li class="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 py-1">' +
+            '<span class="font-bold ' + cls + '">' + escapeHtml(x[0]) + '</span>' + sayBtn(x[0]) +
+            '<span class="text-slate-600 text-xs sm:text-sm">' + escapeHtml(x[1]) + '</span>' +
+            (x[2] ? '<span class="text-slate-500 text-xs">— ' + escapeHtml(x[2]) + '</span>' : '') +
+          '</li>')).join("");
+        const EX = WORD_EXTRA[item.word] || {};
+        const extraParts = [];
+        if (EX.syn && EX.syn.length) extraParts.push('<div><div class="text-xs font-semibold text-emerald-700 mb-1">近义词辨析</div><ul class="divide-y divide-slate-100">' + pairRows(EX.syn, "text-emerald-800") + '</ul></div>');
+        if (EX.conf && EX.conf.length) extraParts.push('<div><div class="text-xs font-semibold text-rose-700 mb-1">易混淆词</div><ul class="divide-y divide-slate-100">' + pairRows(EX.conf, "text-rose-800") + '</ul></div>');
+        if (EX.phr && EX.phr.length) extraParts.push('<div><div class="text-xs font-semibold text-indigo-700 mb-1">固定词组</div><ul class="divide-y divide-slate-100">' + pairRows(EX.phr, "text-indigo-800") + '</ul></div>');
+        const extraHtml = extraParts.length ? '<div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-3 bg-slate-50/60 border border-slate-200 rounded-xl p-3.5">' + extraParts.join("") + '</div>' : '';
+
         const noteHtml = item.celpipNote
           ? '<div class="mt-2.5 px-3 py-2 rounded-lg bg-amber-50 border border-amber-200 text-xs text-amber-800 font-medium">💡 ' + escapeHtml(item.celpipNote) + '</div>'
           : '';
@@ -1691,6 +1709,7 @@
             '<div class="mt-4 flex flex-wrap items-center gap-1.5">' +
               '<span class="text-xs font-semibold text-slate-400 mr-1">相关词：</span>' + relatedHtml +
             '</div>' +
+            extraHtml +
             '<div class="mt-5 bg-slate-50 rounded-xl border border-slate-200 p-4">' +
               '<div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">' +
                 '<span class="text-xs font-bold text-slate-600 flex items-center gap-1.5"><span>🎧</span> 听力训练 · 盲听例句</span>' +

@@ -515,6 +515,9 @@
     }
 
     // ==================== 6. 词汇卡片与四步连读 ====================
+    // 近义词 / 易混淆词 / 固定词组：点击朗读
+    window.sayText = function (btnEl) { speakReliable(btnEl.getAttribute("data-say"), "en", btnEl); };
+
     window.playItem = async function(index, field, btnEl) {
       const item = VOCAB_DATA[index];
       if (!item) return;
@@ -702,6 +705,20 @@
           '<span class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-600 text-xs font-medium">' + escapeHtml(r) + '</span>'
         )).join("");
 
+        // 近义词辨析、易混淆词、固定词组（_tools/enrich.json，2026-12-16）
+        const sayBtn = (t) => '<button type="button" data-say="' + escapeHtml(t) + '" onclick="sayText(this)" class="text-blue-600 hover:text-blue-800 text-xs ml-1" title="朗读">🔊</button>';
+        const pairRows = (arr, cls) => (arr || []).map(x => (
+          '<li class="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 py-1">' +
+            '<span class="font-bold ' + cls + '">' + escapeHtml(x[0]) + '</span>' + sayBtn(x[0]) +
+            '<span class="text-slate-600 text-xs sm:text-sm">' + escapeHtml(x[1]) + '</span>' +
+            (x[2] ? '<span class="text-slate-500 text-xs">— ' + escapeHtml(x[2]) + '</span>' : '') +
+          '</li>')).join("");
+        const extraParts = [];
+        if (item.syn && item.syn.length) extraParts.push('<div><div class="text-xs font-semibold text-emerald-700 mb-1">近义词辨析</div><ul class="divide-y divide-slate-100">' + pairRows(item.syn, "text-emerald-800") + '</ul></div>');
+        if (item.conf && item.conf.length) extraParts.push('<div><div class="text-xs font-semibold text-rose-700 mb-1">易混淆词</div><ul class="divide-y divide-slate-100">' + pairRows(item.conf, "text-rose-800") + '</ul></div>');
+        if (item.phr && item.phr.length) extraParts.push('<div><div class="text-xs font-semibold text-indigo-700 mb-1">固定词组</div><ul class="divide-y divide-slate-100">' + pairRows(item.phr, "text-indigo-800") + '</ul></div>');
+        const extraHtml = extraParts.length ? '<div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-3 bg-slate-50/60 border border-slate-200 rounded-xl p-3.5">' + extraParts.join("") + '</div>' : '';
+
         const noteHtml = item.celpipNote
           ? '<div class="mt-2.5 px-3 py-2 rounded-lg bg-amber-50 border border-amber-200 text-xs text-amber-800 font-medium">💡 ' + escapeHtml(item.celpipNote) + '</div>'
           : '';
@@ -756,6 +773,7 @@
             '<div class="mt-4 flex flex-wrap items-center gap-1.5">' +
               '<span class="text-xs font-semibold text-slate-400 mr-1">相关词：</span>' + relatedHtml +
             '</div>' +
+            extraHtml +
             '<div class="mt-5 bg-slate-50 rounded-xl border border-slate-200 p-4">' +
               '<div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">' +
                 '<span class="text-xs font-bold text-slate-600 flex items-center gap-1.5"><span>🎧</span> 听力训练 · 盲听例句</span>' +

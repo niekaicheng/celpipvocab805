@@ -37,7 +37,41 @@ const VOCAB_DATA = [
       "clipping"
     ],
     "celpipNote": "clip coupons（剪优惠券）；a short clip（一小段视频）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "fasten",
+        "扣紧",
+        "fasten 更泛"
+      ],
+      [
+        "excerpt",
+        "摘录",
+        "clip 也是视频片段"
+      ]
+    ],
+    "conf": [
+      [
+        "clap",
+        "拍手",
+        "元音不同"
+      ],
+      [
+        "clipper",
+        "剪刀",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "clip-on",
+        "夹式的"
+      ],
+      [
+        "at a fast clip",
+        "快速地"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -72,7 +106,41 @@ const VOCAB_DATA = [
         "4",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "apartment",
+        "公寓",
+        "basement suite 是加拿大说法"
+      ],
+      [
+        "set",
+        "一套",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "suit",
+        "西装；适合",
+        "少一个 e，读音也不同，常考"
+      ],
+      [
+        "sweet",
+        "甜的，读音相同",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "software suite",
+        "软件套装"
+      ],
+      [
+        "en suite",
+        "带独立卫浴的"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -99,7 +167,41 @@ const VOCAB_DATA = [
       "rackly"
     ],
     "celpipNote": "rack my brain（绞尽脑汁）；bike rack（自行车架）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "shelf",
+        "架子",
+        "shelf 是平板"
+      ],
+      [
+        "stand",
+        "支架",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "wreck",
+        "残骸",
+        "读音相近"
+      ],
+      [
+        "rock",
+        "岩石",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "rack your brain",
+        "绞尽脑汁"
+      ],
+      [
+        "off the rack",
+        "现成的（衣服）"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -128,7 +230,36 @@ const VOCAB_DATA = [
       "propping"
     ],
     "celpipNote": "prop the door open（把门撑开）是日常常用说法。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "support",
+        "支撑",
+        "support 最通用"
+      ],
+      [
+        "brace",
+        "支架",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "proper",
+        "适当的",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "prop up",
+        "支撑；扶持"
+      ],
+      [
+        "props to you",
+        "向你致敬（俚语）"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -164,7 +295,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "platter",
+        "大浅盘",
+        "platter 是盛菜的"
+      ],
+      [
+        "plate",
+        "盘子",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "trail",
+        "小路",
+        "开头相同"
+      ],
+      [
+        "stray",
+        "走失",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in-tray",
+        "待处理文件盘"
+      ],
+      [
+        "tray table",
+        "小桌板"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -194,7 +359,41 @@ const VOCAB_DATA = [
       "tiling"
     ],
     "celpipNote": "装修话题：replace the bathroom tiles（换浴室瓷砖）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "slate",
+        "石板",
+        "slate 偏屋顶材料"
+      ],
+      [
+        "panel",
+        "面板",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "title",
+        "标题",
+        "多一个 t"
+      ],
+      [
+        "till",
+        "收银机",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "tile floor",
+        "瓷砖地"
+      ],
+      [
+        "grout",
+        "瓷砖缝"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -223,7 +422,41 @@ const VOCAB_DATA = [
       "strapping"
     ],
     "celpipNote": "strapped for cash（手头拮据）是有趣的口语。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "band",
+        "带子",
+        "band 偏环状"
+      ],
+      [
+        "belt",
+        "腰带",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "strip",
+        "条",
+        "元音不同"
+      ],
+      [
+        "trap",
+        "陷阱",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "strapped for cash",
+        "手头紧"
+      ],
+      [
+        "strap in",
+        "系好安全带"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -257,7 +490,41 @@ const VOCAB_DATA = [
         "8",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "cable",
+        "电缆",
+        "cable 更粗"
+      ],
+      [
+        "string",
+        "细绳",
+        "string 更细"
+      ]
+    ],
+    "conf": [
+      [
+        "chord",
+        "和弦",
+        "读音相同，常考"
+      ],
+      [
+        "code",
+        "代码",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "cut the cord",
+        "剪掉有线电视"
+      ],
+      [
+        "vocal cords",
+        "声带"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -292,7 +559,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "cover",
+        "盖子",
+        "cover 最宽"
+      ],
+      [
+        "cap",
+        "瓶盖",
+        "cap 小、拧的"
+      ]
+    ],
+    "conf": [
+      [
+        "lit",
+        "点亮的",
+        "读音相近"
+      ],
+      [
+        "lip",
+        "嘴唇",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "keep a lid on",
+        "控制住"
+      ],
+      [
+        "flip your lid",
+        "大发脾气"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -320,7 +621,36 @@ const VOCAB_DATA = [
       "wardrobing"
     ],
     "celpipNote": "Canadians need a winter wardrobe（一整套冬装）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "closet",
+        "衣柜",
+        "北美更常说 closet"
+      ],
+      [
+        "dresser",
+        "五斗柜",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "warden",
+        "看守",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "wardrobe malfunction",
+        "走光"
+      ],
+      [
+        "capsule wardrobe",
+        "精简衣橱"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -347,7 +677,36 @@ const VOCAB_DATA = [
       "garmently"
     ],
     "celpipNote": "比 clothes 正式，常见于洗涤标签和服装业。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "clothing",
+        "衣服",
+        "clothing 不可数"
+      ],
+      [
+        "outfit",
+        "一套衣服",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "garnish",
+        "装饰菜",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "garment bag",
+        "西装袋"
+      ],
+      [
+        "garment district",
+        "服装区"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -378,7 +737,36 @@ const VOCAB_DATA = [
       "rigging"
     ],
     "celpipNote": "The game was rigged（比赛被操纵了）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "equipment",
+        "设备",
+        "equipment 最宽"
+      ],
+      [
+        "fix",
+        "操纵",
+        "rig 作动词带作弊"
+      ]
+    ],
+    "conf": [
+      [
+        "rug",
+        "小地毯",
+        "元音不同"
+      ]
+    ],
+    "phr": [
+      [
+        "rigged game",
+        "被操纵的比赛"
+      ],
+      [
+        "oil rig worker",
+        "石油钻井工"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -406,7 +794,41 @@ const VOCAB_DATA = [
       "gauging"
     ],
     "celpipNote": "发音 /ɡeɪdʒ/；gauge public opinion（判断民意）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "meter",
+        "仪表",
+        "meter 偏计量"
+      ],
+      [
+        "measure",
+        "测量",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "gouge",
+        "挖",
+        "读音相近"
+      ],
+      [
+        "gage",
+        "旧拼写",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "gauge interest",
+        "估计兴趣"
+      ],
+      [
+        "pressure gauge",
+        "压力表"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -433,7 +855,41 @@ const VOCAB_DATA = [
       "vestly"
     ],
     "celpipNote": "建筑工地必穿 safety vest（反光背心）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "waistcoat",
+        "马甲",
+        "英式说法"
+      ],
+      [
+        "tank top",
+        "背心",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "vast",
+        "巨大的",
+        "元音不同"
+      ],
+      [
+        "invest",
+        "投资",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "vested interest",
+        "既得利益"
+      ],
+      [
+        "life vest",
+        "救生衣"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -461,7 +917,36 @@ const VOCAB_DATA = [
       "valving"
     ],
     "celpipNote": "家里漏水先关 main water shut-off valve（总水阀）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "tap",
+        "水龙头",
+        "tap 是出水口；valve 是控制开关"
+      ],
+      [
+        "switch",
+        "开关",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "value",
+        "价值",
+        "只差一个字母"
+      ]
+    ],
+    "phr": [
+      [
+        "safety valve",
+        "安全阀"
+      ],
+      [
+        "heart valve",
+        "心脏瓣膜"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Moving Into Our First Basement Suite";

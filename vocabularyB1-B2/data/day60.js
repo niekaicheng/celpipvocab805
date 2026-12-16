@@ -35,7 +35,41 @@ const VOCAB_DATA = [
       "burlily"
     ],
     "celpipNote": "小说描写人物常用，多形容男人。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "hefty",
+        "魁梧的",
+        "hefty 偏重"
+      ],
+      [
+        "muscular",
+        "肌肉发达的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "burley",
+        "白肋烟",
+        "多一个 e"
+      ],
+      [
+        "bury",
+        "埋",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "big and burly",
+        "又高又壮"
+      ],
+      [
+        "burly bouncer",
+        "魁梧的保安"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -63,7 +97,41 @@ const VOCAB_DATA = [
       "frailly"
     ],
     "celpipNote": "描写老人：a frail old woman。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "weak",
+        "虚弱的",
+        "weak 最通用"
+      ],
+      [
+        "fragile",
+        "易碎的",
+        "fragile 偏东西"
+      ]
+    ],
+    "conf": [
+      [
+        "frill",
+        "褶边",
+        "一个字母之差"
+      ],
+      [
+        "trail",
+        "小径",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "frail health",
+        "身体虚弱"
+      ],
+      [
+        "frailty",
+        "虚弱（名词）"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -92,7 +160,41 @@ const VOCAB_DATA = [
       "stubbornly"
     ],
     "celpipNote": "口语题谈性格：I can be a bit stubborn。也可形容污渍 stubborn stains。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "obstinate",
+        "固执的",
+        "更书面"
+      ],
+      [
+        "headstrong",
+        "任性的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "stubbled",
+        "有胡茬的",
+        "开头相同"
+      ],
+      [
+        "stub",
+        "存根",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "stubborn stain",
+        "顽固污渍"
+      ],
+      [
+        "as stubborn as a mule",
+        "犟得像头驴"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -121,7 +223,41 @@ const VOCAB_DATA = [
       "boyhoodly"
     ],
     "celpipNote": "his boyhood home（他少年时代的家）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "childhood",
+        "童年",
+        "childhood 不分男女"
+      ],
+      [
+        "youth",
+        "青年时期",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "boyfriend",
+        "男朋友",
+        "前缀相同"
+      ],
+      [
+        "neighbourhood",
+        "社区，后缀相同",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "boyhood dream",
+        "儿时梦想"
+      ],
+      [
+        "boyhood hero",
+        "儿时偶像"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -154,7 +290,41 @@ const VOCAB_DATA = [
       "kneeled"
     ],
     "celpipNote": "kneel – knelt – knelt（也可用 kneeled）。k 不发音。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "kneeled",
+        "跪下",
+        "美式也用 kneeled"
+      ],
+      [
+        "bowed",
+        "鞠躬",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "knit",
+        "编织",
+        "开头 kn- 都不发 k"
+      ],
+      [
+        "felt",
+        "感觉到，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "knelt in prayer",
+        "跪着祈祷"
+      ],
+      [
+        "get down on one knee",
+        "单膝跪地（求婚）"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -184,7 +354,41 @@ const VOCAB_DATA = [
       "clinging"
     ],
     "celpipNote": "cling – clung – clung。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "held on",
+        "紧抓住",
+        "口语"
+      ],
+      [
+        "stuck",
+        "粘住",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "clang",
+        "当啷声",
+        "元音不同"
+      ],
+      [
+        "cling",
+        "现在式",
+        "cling 是原形"
+      ]
+    ],
+    "phr": [
+      [
+        "clung to the hope",
+        "紧抱希望"
+      ],
+      [
+        "clung to her mother",
+        "紧紧依偎着妈妈"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -216,7 +420,41 @@ const VOCAB_DATA = [
       "spitting"
     ],
     "celpipNote": "spit – spat – spat；名词 a spat = 小口角。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "spit",
+        "吐（原形）",
+        "spat 是过去式"
+      ],
+      [
+        "quarrel",
+        "争吵",
+        "a spat 是小吵架"
+      ]
+    ],
+    "conf": [
+      [
+        "spot",
+        "斑点",
+        "元音不同"
+      ],
+      [
+        "spat",
+        "现在/过去",
+        "常混"
+      ]
+    ],
+    "phr": [
+      [
+        "spat out",
+        "吐出来"
+      ],
+      [
+        "spit and polish",
+        "打扮得整整齐齐"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -242,7 +480,41 @@ const VOCAB_DATA = [
       "forearmly"
     ],
     "celpipNote": "身体部位：upper arm（上臂）、forearm（前臂）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "arm",
+        "手臂",
+        "arm 最宽"
+      ],
+      [
+        "wrist",
+        "手腕",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "forewarn",
+        "预先警告",
+        "开头相同"
+      ],
+      [
+        "forearmed",
+        "有准备的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "forewarned is forearmed",
+        "有备无患"
+      ],
+      [
+        "forearm tattoo",
+        "前臂纹身"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -269,7 +541,41 @@ const VOCAB_DATA = [
       "crestly"
     ],
     "celpipNote": "on the crest of a wave（处于巅峰）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "peak",
+        "顶峰",
+        "peak 最通用"
+      ],
+      [
+        "summit",
+        "山顶",
+        "summit 偏山"
+      ]
+    ],
+    "conf": [
+      [
+        "crust",
+        "面包皮",
+        "元音不同"
+      ],
+      [
+        "chest",
+        "胸",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "ride the crest of a wave",
+        "正走红"
+      ],
+      [
+        "family crest",
+        "家族徽章"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -300,7 +606,41 @@ const VOCAB_DATA = [
       "quartetting"
     ],
     "celpipNote": "duet 2 人、trio 3 人、quartet 4 人。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "foursome",
+        "四人组",
+        "口语"
+      ],
+      [
+        "quartette",
+        "旧拼写",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "quarter",
+        "四分之一",
+        "开头相同"
+      ],
+      [
+        "quart",
+        "夸脱",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "string quartet",
+        "弦乐四重奏"
+      ],
+      [
+        "barbershop quartet",
+        "理发店四重唱"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -330,7 +670,41 @@ const VOCAB_DATA = [
       "cellarring"
     ],
     "celpipNote": "root cellar（储存土豆等的地窖）在老农舍很常见。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "basement",
+        "地下室",
+        "basement 可以住人"
+      ],
+      [
+        "crawl space",
+        "地下爬行空间",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "seller",
+        "卖家",
+        "读音相同，常考"
+      ],
+      [
+        "cellular",
+        "细胞的；手机的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "wine cellar",
+        "酒窖"
+      ],
+      [
+        "root cellar",
+        "储藏菜窖"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -359,7 +733,41 @@ const VOCAB_DATA = [
       "sludging"
     ],
     "celpipNote": "冬天路边脏雪叫 slush，比 sludge 更常用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "mud",
+        "泥",
+        "mud 最通用"
+      ],
+      [
+        "slime",
+        "黏液",
+        "slime 更滑"
+      ]
+    ],
+    "conf": [
+      [
+        "slush",
+        "半融的雪泥",
+        "加拿大冬天常见"
+      ],
+      [
+        "sledge",
+        "雪橇",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sewage sludge",
+        "污泥"
+      ],
+      [
+        "oily sludge",
+        "油泥"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -388,7 +796,41 @@ const VOCAB_DATA = [
       "murky"
     ],
     "celpipNote": "形容词 murky 更常用：murky water（浑水）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "gloom",
+        "昏暗",
+        "gloom 也指沮丧"
+      ],
+      [
+        "haze",
+        "薄雾",
+        "haze 偏空气"
+      ]
+    ],
+    "conf": [
+      [
+        "murky",
+        "浑浊的；不清楚的",
+        "形容词"
+      ],
+      [
+        "muck",
+        "污物",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "murky water",
+        "浑水"
+      ],
+      [
+        "murky past",
+        "不清白的过去"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -422,7 +864,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "twilight",
+        "暮光",
+        "twilight 也指黎明前"
+      ],
+      [
+        "sunset",
+        "日落",
+        "sunset 偏太阳落下那一刻"
+      ]
+    ],
+    "conf": [
+      [
+        "dust",
+        "灰尘",
+        "一个字母之差"
+      ],
+      [
+        "husk",
+        "外壳",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "from dawn till dusk",
+        "从早到晚"
+      ],
+      [
+        "dusk to dawn",
+        "通宵"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Old Fisherman";

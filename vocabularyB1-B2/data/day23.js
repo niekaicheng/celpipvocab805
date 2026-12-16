@@ -41,7 +41,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "gut flora",
+        "肠道菌群",
+        "旧说法"
+      ],
+      [
+        "microorganisms",
+        "微生物",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "microbe",
+        "微生物",
+        "单个"
+      ],
+      [
+        "biome",
+        "生物群落",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "gut health",
+        "肠道健康"
+      ],
+      [
+        "microbiome research",
+        "微生物组研究"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -75,7 +109,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "good bacteria",
+        "有益菌",
+        "口语"
+      ],
+      [
+        "prebiotic",
+        "益生元",
+        "prebiotic 是益生菌的食物"
+      ]
+    ],
+    "conf": [
+      [
+        "antibiotic",
+        "抗生素",
+        "作用相反"
+      ]
+    ],
+    "phr": [
+      [
+        "probiotic supplements",
+        "益生菌补充剂"
+      ],
+      [
+        "fermented foods",
+        "发酵食品"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -109,7 +172,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "phosphate",
+        "磷酸盐",
+        "化合物"
+      ],
+      [
+        "mineral",
+        "矿物质",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "phosphorous",
+        "含磷的（形容词）",
+        "拼写只差一个字母"
+      ]
+    ],
+    "phr": [
+      [
+        "phosphorus fertilizer",
+        "磷肥"
+      ],
+      [
+        "white phosphorus",
+        "白磷"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -150,7 +242,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "sulfur",
+        "硫",
+        "美式拼写"
+      ],
+      [
+        "brimstone",
+        "硫磺",
+        "古旧说法"
+      ]
+    ],
+    "conf": [
+      [
+        "sulphate",
+        "硫酸盐",
+        "化合物"
+      ],
+      [
+        "sulphite",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sulphur smell",
+        "硫磺味"
+      ],
+      [
+        "rotten-egg smell",
+        "臭鸡蛋味"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -189,7 +315,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "pollute",
+        "污染",
+        "pollute 偏环境"
+      ],
+      [
+        "infect",
+        "感染",
+        "infect 偏病菌"
+      ]
+    ],
+    "conf": [
+      [
+        "contemplate",
+        "沉思",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "cross-contamination",
+        "交叉污染"
+      ],
+      [
+        "contaminated site",
+        "污染场地"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -227,7 +382,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "vulnerability",
+        "脆弱性",
+        "vulnerability 更宽"
+      ],
+      [
+        "sensitivity",
+        "敏感",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "susceptible",
+        "易受影响的",
+        "形容词"
+      ],
+      [
+        "suspicious",
+        "怀疑的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "susceptible to",
+        "易受……影响"
+      ],
+      [
+        "susceptibility to flu",
+        "易患流感"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -263,7 +452,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "decline",
+        "下降",
+        "decline 偏数量"
+      ],
+      [
+        "decay",
+        "腐烂",
+        "decay 偏物质"
+      ]
+    ],
+    "conf": [
+      [
+        "determination",
+        "决心",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "deteriorate",
+        "恶化（动词）"
+      ],
+      [
+        "in a state of deterioration",
+        "处于恶化状态"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -301,7 +519,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "negatively",
+        "负面地",
+        "negatively 口语"
+      ],
+      [
+        "badly",
+        "严重地",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "averse",
+        "反感的",
+        "averse to 是不喜欢，常考"
+      ],
+      [
+        "adversary",
+        "对手",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "adverse effects",
+        "副作用"
+      ],
+      [
+        "adverse weather",
+        "恶劣天气"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -337,7 +589,36 @@ const VOCAB_DATA = [
         "Set 12-1",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "useless",
+        "没用的",
+        "useless 口语"
+      ],
+      [
+        "inefficient",
+        "效率低的",
+        "inefficient 是“费时费力”"
+      ]
+    ],
+    "conf": [
+      [
+        "inefficient",
+        "效率低的",
+        "ineffective 是“没效果”，常混"
+      ]
+    ],
+    "phr": [
+      [
+        "prove ineffective",
+        "证明无效"
+      ],
+      [
+        "ineffective leader",
+        "无能的领导"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -373,7 +654,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "imitation",
+        "模仿",
+        "imitation 偏模仿外形"
+      ],
+      [
+        "model",
+        "模型",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "stimulation",
+        "刺激",
+        "多一个 t，常考"
+      ],
+      [
+        "simulator",
+        "模拟器",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "computer simulation",
+        "计算机模拟"
+      ],
+      [
+        "simulation exercise",
+        "模拟演练"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -410,7 +725,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "jargon",
+        "行话",
+        "jargon 带贬义，外行听不懂"
+      ],
+      [
+        "vocabulary",
+        "词汇",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "terminal",
+        "终端",
+        "同词根"
+      ],
+      [
+        "technology",
+        "技术",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "legal terminology",
+        "法律术语"
+      ],
+      [
+        "in layman's terms",
+        "用通俗的话说"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -444,7 +793,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "deep",
+        "深的",
+        "deep 最通用"
+      ],
+      [
+        "far-reaching",
+        "深远的",
+        "far-reaching 偏影响"
+      ]
+    ],
+    "conf": [
+      [
+        "profuse",
+        "大量的",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "profoundly",
+        "深刻地"
+      ],
+      [
+        "profound impact",
+        "深远影响"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -478,7 +856,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "succulent",
+        "多肉植物",
+        "范围更大"
+      ],
+      [
+        "desert plant",
+        "沙漠植物",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "cacti",
+        "复数",
+        "不规则复数"
+      ]
+    ],
+    "phr": [
+      [
+        "prickly as a cactus",
+        "扎手"
+      ],
+      [
+        "cactus garden",
+        "仙人掌园"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -514,7 +921,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "poplar",
+        "杨树",
+        "aspen 是杨属的一种"
+      ],
+      [
+        "birch",
+        "白桦",
+        "都是白树皮"
+      ]
+    ],
+    "conf": [
+      [
+        "aspire",
+        "渴望",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "quaking aspen",
+        "颤杨"
+      ],
+      [
+        "aspen grove",
+        "白杨林"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -550,7 +986,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "light",
+        "点燃",
+        "light 最口语"
+      ],
+      [
+        "spark",
+        "激发",
+        "spark 偏引起"
+      ]
+    ],
+    "conf": [
+      [
+        "ignore",
+        "忽视",
+        "开头相同"
+      ],
+      [
+        "ignition",
+        "点火",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "ignition key",
+        "点火钥匙"
+      ],
+      [
+        "ignite passion",
+        "点燃热情"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -584,7 +1054,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "sliver",
+        "碎片",
+        "sliver 更细长"
+      ],
+      [
+        "fragment",
+        "碎片",
+        "fragment 偏一块"
+      ]
+    ],
+    "conf": [
+      [
+        "splint",
+        "夹板",
+        "少了 -er"
+      ]
+    ],
+    "phr": [
+      [
+        "splinter group",
+        "分裂出去的小派别"
+      ],
+      [
+        "get a splinter out",
+        "拔刺"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -617,7 +1116,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "survive",
+        "幸存",
+        "survive 偏经历危险后活下来"
+      ],
+      [
+        "outlast",
+        "比……持久",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "outlook",
+        "前景",
+        "前缀相同"
+      ]
+    ],
+    "phr": [
+      [
+        "outlive one's usefulness",
+        "不再有用"
+      ],
+      [
+        "outlive a spouse",
+        "比配偶活得久"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -652,7 +1180,36 @@ const VOCAB_DATA = [
         "Set 12-1",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "grow out of",
+        "长大后不再",
+        "口语"
+      ],
+      [
+        "outstrip",
+        "超过",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "outgrowth",
+        "结果；产物",
+        "名词"
+      ]
+    ],
+    "phr": [
+      [
+        "outgrow a phase",
+        "度过某个阶段"
+      ],
+      [
+        "outgrow the space",
+        "空间不够用了"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Science Fair";

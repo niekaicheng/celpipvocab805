@@ -35,7 +35,41 @@ const VOCAB_DATA = [
       "embryoly"
     ],
     "celpipNote": "比喻：The plan is still in embryo（计划还在萌芽阶段）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "fetus",
+        "胎儿",
+        "fetus 发育更晚"
+      ],
+      [
+        "seed",
+        "种子",
+        "比喻“雏形”"
+      ]
+    ],
+    "conf": [
+      [
+        "embroider",
+        "刺绣",
+        "开头相同"
+      ],
+      [
+        "embargo",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in embryo",
+        "处于萌芽状态"
+      ],
+      [
+        "embryonic",
+        "初期的"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -67,7 +101,41 @@ const VOCAB_DATA = [
       "tumour"
     ],
     "celpipNote": "加拿大和英国拼作 tumour；benign（良性）vs malignant（恶性）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "growth",
+        "肿块",
+        "growth 委婉"
+      ],
+      [
+        "cyst",
+        "囊肿",
+        "cyst 多为良性"
+      ]
+    ],
+    "conf": [
+      [
+        "tumour",
+        "英式拼写",
+        "加拿大两种都有"
+      ],
+      [
+        "humour",
+        "幽默，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "benign",
+        "良性的"
+      ],
+      [
+        "malignant",
+        "恶性的"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -97,7 +165,41 @@ const VOCAB_DATA = [
       "acuting"
     ],
     "celpipNote": "an acute shortage of nurses（护士严重短缺）是新闻高频搭配。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "severe",
+        "严重的",
+        "severe 更通用"
+      ],
+      [
+        "sharp",
+        "尖锐的",
+        "acute pain 即剧痛"
+      ]
+    ],
+    "conf": [
+      [
+        "chronic",
+        "慢性的",
+        "反义，常一起考"
+      ],
+      [
+        "cute",
+        "可爱的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "acute angle",
+        "锐角"
+      ],
+      [
+        "acutely aware",
+        "深刻意识到"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -127,7 +229,41 @@ const VOCAB_DATA = [
       "casualtily"
     ],
     "celpipNote": "比喻：Small shops were a casualty of the recession（小店成了衰退的牺牲品）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "victim",
+        "受害者",
+        "victim 更通用"
+      ],
+      [
+        "fatality",
+        "死亡者",
+        "fatality 只指死亡"
+      ]
+    ],
+    "conf": [
+      [
+        "casual",
+        "随意的",
+        "开头相同，常混"
+      ],
+      [
+        "causality",
+        "因果关系",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "casualty department",
+        "急诊科（英）"
+      ],
+      [
+        "first casualty",
+        "第一个牺牲品"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -155,7 +291,41 @@ const VOCAB_DATA = [
       "syndroming"
     ],
     "celpipNote": "impostor syndrome（冒名顶替综合征：总觉得自己不够格）在职场话题里常见。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "disorder",
+        "失调",
+        "disorder 更通用"
+      ],
+      [
+        "condition",
+        "病症",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "syndicate",
+        "辛迪加",
+        "开头相同"
+      ],
+      [
+        "symptom",
+        "症状",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sick building syndrome",
+        "病态建筑综合征"
+      ],
+      [
+        "impostor syndrome",
+        "冒名顶替综合征"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -190,7 +360,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "sample",
+        "样本",
+        "sample 最通用"
+      ],
+      [
+        "example",
+        "例子",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "species",
+        "物种",
+        "开头相同"
+      ],
+      [
+        "spectrum",
+        "光谱",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "urine specimen",
+        "尿样"
+      ],
+      [
+        "a fine specimen",
+        "一个好样本（也可开玩笑）"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -220,7 +424,41 @@ const VOCAB_DATA = [
       "nuclei"
     ],
     "celpipNote": "比喻：These five players form the nucleus of the team（这五人是球队核心）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "core",
+        "核心",
+        "core 最通用"
+      ],
+      [
+        "centre",
+        "中心",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "nuclear",
+        "核的",
+        "形容词"
+      ],
+      [
+        "nuclei",
+        "复数",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "nucleus of a team",
+        "团队核心"
+      ],
+      [
+        "atomic nucleus",
+        "原子核"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -248,7 +486,41 @@ const VOCAB_DATA = [
       "membraning"
     ],
     "celpipNote": "生物课常见词，理解即可。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "film",
+        "薄膜",
+        "film 偏非生物"
+      ],
+      [
+        "layer",
+        "层",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "member",
+        "成员",
+        "开头相同"
+      ],
+      [
+        "memorandum",
+        "备忘录",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "cell membrane",
+        "细胞膜"
+      ],
+      [
+        "mucous membrane",
+        "黏膜"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -275,7 +547,41 @@ const VOCAB_DATA = [
       "limbly"
     ],
     "celpipNote": "b 不发音。go out on a limb（冒险说出/支持少数意见）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "arm or leg",
+        "四肢",
+        "描述"
+      ],
+      [
+        "branch",
+        "树枝",
+        "limb 也指大树枝"
+      ]
+    ],
+    "conf": [
+      [
+        "limp",
+        "跛行",
+        "一个字母之差"
+      ],
+      [
+        "lime",
+        "青柠",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "out on a limb",
+        "孤立无援，冒险"
+      ],
+      [
+        "life and limb",
+        "生命安全"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -302,7 +608,41 @@ const VOCAB_DATA = [
       "plasmaly"
     ],
     "celpipNote": "加拿大血液服务中心（Canadian Blood Services）鼓励 donate plasma（捐血浆）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "blood plasma",
+        "血浆",
+        "全称"
+      ],
+      [
+        "serum",
+        "血清",
+        "serum 是去掉凝血因子的血浆"
+      ]
+    ],
+    "conf": [
+      [
+        "plaza",
+        "广场",
+        "开头相近"
+      ],
+      [
+        "plastic",
+        "塑料",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "plasma TV",
+        "等离子电视"
+      ],
+      [
+        "donate plasma",
+        "捐献血浆"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -332,7 +672,41 @@ const VOCAB_DATA = [
       "antibodily"
     ],
     "celpipNote": "疫苗话题：vaccines help the body produce antibodies。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "immune protein",
+        "免疫蛋白",
+        "描述"
+      ],
+      [
+        "antigen",
+        "抗原",
+        "antibody 对抗 antigen"
+      ]
+    ],
+    "conf": [
+      [
+        "antibiotic",
+        "抗生素",
+        "开头相同，常混"
+      ],
+      [
+        "anybody",
+        "任何人",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "antibody test",
+        "抗体检测"
+      ],
+      [
+        "develop antibodies",
+        "产生抗体"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -359,7 +733,36 @@ const VOCAB_DATA = [
       "enzyming"
     ],
     "celpipNote": "洗衣液、保健品广告里常出现，理解即可。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "catalyst",
+        "催化剂",
+        "enzyme 是生物催化剂"
+      ],
+      [
+        "protein",
+        "蛋白质",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "enigma",
+        "谜",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "digestive enzymes",
+        "消化酶"
+      ],
+      [
+        "enzyme deficiency",
+        "酶缺乏"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -389,7 +792,41 @@ const VOCAB_DATA = [
       "chromosoming"
     ],
     "celpipNote": "生物课词汇，理解即可；人有 23 对染色体。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "gene",
+        "基因",
+        "gene 在 chromosome 上"
+      ],
+      [
+        "DNA",
+        "脱氧核糖核酸",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "chrome",
+        "铬",
+        "开头相同"
+      ],
+      [
+        "chronic",
+        "慢性的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sex chromosome",
+        "性染色体"
+      ],
+      [
+        "chromosomal abnormality",
+        "染色体异常"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Visit to the Science Centre";

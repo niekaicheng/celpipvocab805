@@ -13,7 +13,7 @@ t1|8|keep|villa_attic|N|the young man in a small attic room with an open window,
 t1|10|mwide|villa_porch|E,N|the old woman showing the young man a balcony with a superb view of the grey sea
 t1|11|wide|villa||a small back yard with a big old fig tree with wide dark leaves below the balcony
 t1|15|mwide|villa_kitchen|M,E,N|a tall white-haired retired navy officer in a navy coat arriving in a narrow old kitchen in the evening, shaking the young man's hand
-t1|20|insert|||two green stone dice in an old man's fingers, faintly shining as the tide comes in
+t1|20|medium|villa_porch|M|the tall white-bearded old man on a balcony over the grey sea at dusk, two small green stones in his palm, faintly shining, his eyes on the incoming tide
 t1|21|medium|villa_kitchen|E,M|the old woman touching the tall old man's arm tenderly, asking him to stay for supper
 t1|22|wide|pier_road|M|the tall old man walking away alone into the harbour fog under street lamps
 t1|25|keep|villa_attic|N|the young man lying awake in the attic between two windows: building sites in one, fog in the other
@@ -23,7 +23,7 @@ t2|1|mwide|bayline_office|L,N|an old red-brick shipyard office: a sharp tired wo
 t2|3|wide|pier_road||a half-finished concrete floodwall stopping in the middle of a poor harbour street, a fence with a sign about waiting for funding, fog
 t2|5|medium|elena_office|L|the woman in the charcoal blazer in a small top-floor office with a shore map covered in red and blue pins
 t2|6|medium|elena_office|K,L|her handsome younger brother in a navy suit arriving late with coffee and a confident promise, the woman unimpressed
-t2|11|insert|bayline_meeting||a glossy cheap proposal document with a tower company logo on a meeting table, no readable text
+t2|11|mwide|bayline_meeting|L|a meeting room: the tired Latina woman manager in a charcoal blazer frowning at a thin glossy proposal on the table, colleagues around her
 t2|12|medium|bayline_meeting|K,L|the handsome man reading numbers twice in surprise, the woman frowning at the papers
 t2|14|insert|bayline_office||a computer screen showing a company portfolio: towers, car parks and many small flats near the water, no readable text
 t2|17|wide|pier_road|N|the young man walking down a poor foggy harbour street at evening toward a gap in the wall
@@ -39,7 +39,7 @@ t3|9|mwide|t_basement|C,O,N|the calm woman placing a thin young man and a young 
 t3|11|wide|t_basement||old pipes in a basement ceiling glowing blue, then green, then all the colours like sunlight through glass
 t3|12|wide|t_basement||tiny particles of light floating slowly in the air between still people in a dim basement
 t3|13|close|t_basement|Y|the woman in the wheelchair gripping her wheels tightly, speaking slowly with closed eyes
-t3|14|insert|t_basement||a young man's unsteady hand writing one sentence in a small log book by glowing light, no readable text
+t3|14|medium|t_basement|N|the young man with glasses alone at a small table in a dark basement, writing in a small log book by glowing light, shaken, pale face
 t3|15|medium|t_basement|O|the thin young man turning his head to the right in surprise, as if someone stands beside him
 t3|17|mwide|t_basement|O,Y,N|three stunned people sitting silently in a library corridor after the reading
 t3|21|medium|t_basement|C,N|the calm woman handing the young man a cup of tea with cold gentle hands
@@ -48,8 +48,8 @@ t3|23|wide|villa||at night under a superb starry sky the fig tree in a small yar
 t4|2|wide|hollis_study||an old house full of paper: maps on every wall and on the floor, drawers of pipes and springs, lamplight
 t4|3|medium|hollis_study|H|a frail bald old man with round wire glasses studying two sets of plans at a cluttered desk
 t4|5|medium|hollis_study|H,M|the frail old mapmaker staring at two green dice in the tall old man's hand
-t4|7|insert|hollis_study||an old hand-drawn map of water under a city with glowing veins under an old castle
-t4|9|insert|hollis_study||two green stone dice rolling bright across a wooden table among maps and stopping on two sixes
+t4|7|medium|hollis_study|H,N|the small frail bald old man with round glasses explaining something with an old map of the city on a table, the young man with glasses listening
+t4|9|medium|hollis_study|M,H,N|the tall white-bearded old man throwing two green dice onto a table covered in maps, the frail old man and the young man with glasses watching them roll, amazed
 t4|10|close||M|the tall old man explaining quietly, holding up one glowing die
 t4|13|mwide|pier_road|M,N|the tall old man and the young man walking home along the foggy harbour at night, talking
 t4|14|wide|||1998: tall new tide engines on a hill pulling glowing light out of the water of a harbour, crowds watching
@@ -69,7 +69,7 @@ t5|12|mwide|t_basement|C,L|in a library basement the calm woman asking the woman
 t5|14|wide|t_basement||glowing particles of light gathering around a standing woman in a dark basement like small insects around a lamp
 t5|15|close|t_basement|Y|the woman in the wheelchair turning toward the standing woman, speaking slowly
 t5|16|close|t_basement|L|the woman in the charcoal blazer holding the back of a chair tightly, shaken, silent
-t5|18|insert|t_basement||a sketchbook drawing of a low wall of mud and grass with a salt marsh behind it
+t5|18|medium|t_basement|O|the thin young man with messy light brown hair sitting with a sketchbook, drawing quickly, excited eyes
 t5|19|medium|t_basement|O|the thin young man holding up his sketch with shining eyes
 t5|21|medium|villa|E|the old woman sitting by the fig tree in the cold evening reading a newspaper
 t5|23|close|villa|E|the old woman looking up with sympathy and a warning in her eyes
@@ -220,7 +220,7 @@ t15|47|medium|villa_kitchen|E,N|the old woman looking for a long time at an old 
 t16|4|medium|||the weathered fisherman being sent home from a hospital ward a second time, tired and confused
 t16|6|mwide||C,F|the calm woman with a recorder in a cloth bag sitting in a fisherman's small kitchen at night
 t16|7|close||F|the fisherman's face white with pain, singing long strange vowels at the turn of the tide
-t16|8|insert|||an old cassette recorder and a notebook of times and tide heights on a kitchen table
+t16|8|medium|villa_kitchen|C|the small woman with a silver-streaked black bob at a kitchen table at night, an old cassette recorder in front of her, writing tide times in a notebook, listening carefully
 t16|11|medium|t_basement|C|the calm woman in her basement playing two recordings side by side, astonished
 t16|13|insert|t_basement||sheets of paper covered with curved sound diagrams and grammar notes pinned to a basement wall
 t16|19|close|t_basement|C|the calm woman explaining a frightening idea quietly
@@ -274,10 +274,10 @@ t19|5|medium|t_radio|V|the radio man opening his show with a sly story, warm voi
 t19|9|medium|ledger_newsroom|W,N|the editor and the young man listening to a radio in the newspaper office, the young man shocked
 t19|11|medium||L|the woman in the charcoal blazer sitting on the floor of a small flat in front of an old open wooden wardrobe
 t19|12|medium|||a quiet old woman knitting in an armchair, a cup of tea beside her, a young man standing in the doorway
-t19|13|insert|||inside an old wardrobe: a white wedding dress, a man's grey vest and a hand-sewn coat hanging together
+t19|13|medium|villa_attic|E,N|the old woman with short silver hair opening an old wooden wardrobe, a white dress and an old hand-sewn coat hanging inside, a sad fond smile, the young man with glasses beside her
 t19|14|insert|||a small leather case with a broken strap tucked behind old garments in a wardrobe
 t19|15|close||L|the woman in the charcoal blazer remembering her marriage, calm and sad
-t19|21|insert|||an old handwritten letter in neat handwriting describing a pump well, no readable text
+t19|21|medium|villa_kitchen|N,Y|the young man with glasses and the woman in the sports wheelchair at a table, reading an old letter together, worried faces, a lamp between them
 t19|25|wide|||a memory: a frightened sixteen-year-old boy at a police station at night, a tall smooth man in a grey suit making a phone call
 t19|30|medium||L|the woman clutching the leather case to her chest like a child holding a toy in a storm
 t19|34|medium|elena_office|L|the woman in the charcoal blazer making a short phone call with great restraint, then putting the phone down
@@ -435,7 +435,7 @@ t27|45|mwide|t_seal_rocks|M,I|the tall old man and the boy with a shaved head co
 t27|50|insert|t_maya_flat||a badly painted seal on a front door
 # t28 Spring Tide
 t28|1|wide|pier_road||a harbour street freshly paved with new stones in April sunshine
-t28|2|insert|pier_road||young hands writing names on the bottom side of a paving stone
+t28|2|mwide|pier_road|O|young trainees in work clothes kneeling around a turned-over paving stone on an old street, laughing, writing their names on it with a marker, a thin young man with messy hair watching proudly
 t28|3|mwide|pier_road|T,E,Y|a small ceremony on the new street: the cook with soup, the old woman with bread, the woman in the wheelchair saying a few sentences
 t28|7|insert|patel_lab||a thick printed medical study on a lab bench, forty pages, no readable text
 t28|10|medium||F|the weathered fisherman sitting quietly at his window, peaceful at last
@@ -489,7 +489,7 @@ t30|39|close|courtroom|J|the tall man with silver temples looking coldly and cri
 t30|40|medium|courtroom|I|the thin young man with a shaved head in work boots sitting in a courtroom, staring straight back at someone
 t30|42|wide|courtroom||a jury standing to give its verdict in a quiet courtroom, families in the public seats holding hands
 t30|48|insert|ledger_newsroom||an old radio on a newsroom desk at night, a cup of tea beside it
-t30|52|insert|||a newspaper lying on a desk, its front page showing a large photo of a young man standing on scaffolding, no readable text
+t30|52|medium|villa_kitchen|E,N|the old woman and the young man with glasses at the kitchen table in the morning, holding up a newspaper with a big photo on the front page, delighted
 t30|58|mwide|pier_road|L,N|the Latina woman and the young man with glasses standing high on wooden scaffolding looking at the grey sea, talking quietly
 # t31 North by Sea
 t31|1|insert|patel_lab||an invitation letter and a map of the Arctic on a lab bench, no readable text
@@ -498,7 +498,7 @@ t31|6|insert|ship_cabin||a large old sea atlas open on a cabin table, pencil not
 t31|7|medium|ship_cabin|M,P|the tall old man with a white beard showing a map in a small boat cabin to the Indian-Canadian woman with a long black braid
 t31|10|wide|t_fort||an old stone fort on a grassy point above the sea, sheep grazing, a small sailing boat passing below
 t31|11|medium|t_fort|I|the thin young man with a shaved head climbing an old stone fort wall, an old woman watching from a cottage door
-t31|13|insert|t_sea||an old boat engine smoking and dead, oily hands on it
+t31|13|medium|t_sea|M,I|on a small boat at sea the tall white-bearded old man and a young man with a shaved head leaning over a dead smoking engine, worried, grey sea around them
 t31|15|wide|t_sea||a small old sailing boat with its sail up in rising wind on a grey sea
 t31|18|mwide|t_sea|I|a huge grey wave hitting a small sailing boat from the side, the thin young man falling overboard
 t31|20|medium|t_sea|M|the tall old man leaning over the side of a small boat, pulling a young man in his late teens with a shaved head out of the waves by his jacket, both soaked
@@ -512,7 +512,7 @@ t31|53|medium|t_sea|I|the thin young man sitting at the front of a small boat ho
 # t32 The Free Clinic
 t32|1|wide|t_chapel||an old stone chapel turned into a free clinic, benches pushed against the walls, people waiting, a doctor's table
 t32|4|medium|t_chapel|R|the small quick doctor examining an old man's back in a chapel clinic
-t32|7|insert|||a bundle of long handwritten letters with foreign stamps on a table, no readable text
+t32|7|medium|villa_kitchen|N|the young man with glasses at the kitchen table smiling as he opens a thick bundle of long letters with foreign stamps
 t32|8|wide|t_arctic||gigantic glowing translucent silver whale-like creatures flying above Arctic ice under a pale sky, a small white research ship below
 t32|12|insert|t_chapel||small bottles of a probiotic drink lined up on a clinic table beside a notebook of records
 t32|14|wide|t_arctic||a white bear on Arctic ice looking at a small figure in a red coat far away
@@ -522,16 +522,16 @@ t32|26|mwide|pier_road|F|the weathered fisherman at a fish market stall, people 
 t32|28|close||F|the weathered fisherman blushing and looking down, mortified
 t32|30|mwide|pier_road|Y,F|the woman in the sports wheelchair sitting beside the fisherman's stall at a fish market, talking to him loudly and cheerfully
 t32|33|medium|t_chapel|F,R|the weathered fisherman asking the small doctor a question in a chapel clinic, hopeful
-t32|39|insert|||an old open sea atlas pinned to a stone wall above a wooden bench, small children's fingers pointing at the coastline on the map, no readable text
+t32|39|mwide|clinic|R|a small clinic waiting room, an old sea atlas open on the wall above a bench, waiting patients and two children looking up at the map, the small doctor walking past
 t32|49|medium||R,n|the small doctor gently piercing a young girl's earlobe with a small medical tool, the girl holding her breath, a bright simple clinic corner
 t32|52|wide|t_chapel||a full chapel clinic at the end of summer, a long queue of patients of all ages
 t32|58|wide|pier_road||a line of people of all ages walking by the sea on a bright morning, a tall old man standing still watching boats
 # t33 The Match Factory
 t33|1|wide|pier_road||diggers at a building site on a harbour shore uncovering old brick walls under a layer of sand
-t33|3|insert|pier_road||a hand holding a small pale splinter of white aspen wood over dug earth
+t33|3|medium|pier_road|O,N|the thin young man with messy hair crouching by a dug trench in an old street, holding up a small pale wood splinter to show the young man with glasses
 t33|4|insert|pier_road||an old rusty metal box full of antique matchbooks with a picture of a ship on the covers, no readable text
 t33|6|mwide|library_hall|B,N|the quiet older woman in a green cardigan and the young man with glasses opening a dusty box of old papers in a library at night
-t33|7|insert|||antique matches with white heads striking on a rough stone wall, a small bright flame
+t33|7|medium||B|the quiet older woman in a green cardigan in a library, carefully holding an antique match near a rough stone, a tiny bright flame, fascinated
 t33|10|wide|||sepia-toned historical scene from 1911: young women and girls in old work dresses on strike outside a brick match factory, arms folded
 t33|14|medium|library_hall|T|the broad-shouldered cook reading a name on an old list in a library, moved
 t33|15|medium|library_hall|R,B|the small doctor and the quiet older woman reading old medical notes together, angry and sad
@@ -568,12 +568,12 @@ t34|40|mwide|pier_road||people at a night street masquerade wearing masks made o
 t34|42|insert|pier_road||coats hanging on coat hangers along a rope between two lamp posts at night
 t34|44|medium|pier_road|L|the Latina woman dancing salsa alone in the middle of a street at night, a mask in her hand, people starting to dance behind her
 t34|47|mwide|pier_road|B,N|the quiet older woman and the young man with glasses sitting on library steps at night, a cactus in a pot between them
-t34|55|insert|pier_road||an old hand striking an antique match at midnight, a small blue flame
+t34|55|medium|pier_road|T,N|at midnight on an old street the broad-shouldered man with a reddish-brown beard and flat cap striking an old match, a small blue flame lighting his face, the young man with glasses watching
 # t35 First Snow
 t35|2|wide|city_overview||empty snowy slopes above a reservoir on a hill, survey flags, a big billboard showing a happy new suburb, no readable text
 t35|3|insert|||a bus side advertisement with a picture of children on bicycles in front of new houses, no readable text
 t35|6|medium|t_cathedral|s|the polished man in a slim dark suit presenting a plan with a confident smile
-t35|10|insert|||a hand with a red pen drawing a new road line across a paper street map on a desk, no readable text
+t35|10|medium|villa_kitchen|E,N|the old woman with short silver hair at the kitchen table with a calculator and a street map, pointing at the numbers, surprised, the young man with glasses looking over her shoulder
 t35|13|wide|pier_road||first snow on a harbour street, cars stuck in a long line coming down from the hill, snow on their windshields
 t35|15|medium|pier_road|I|the thin young man with a shaved head brushing snow off a car hood and helping a driver
 t35|16|insert|pier_road||a compost heap covered with old sacks under fresh snow

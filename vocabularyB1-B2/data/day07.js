@@ -43,7 +43,41 @@ const VOCAB_DATA = [
         "10",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "preservation",
+        "保存",
+        "preservation 强调维持原状"
+      ],
+      [
+        "protection",
+        "保护",
+        "最通用"
+      ]
+    ],
+    "conf": [
+      [
+        "conversation",
+        "对话",
+        "字母顺序相近"
+      ],
+      [
+        "conservative",
+        "保守的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "conservation area",
+        "保护区"
+      ],
+      [
+        "water conservation",
+        "节水"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -78,7 +112,36 @@ const VOCAB_DATA = [
         "Set 13-1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "native",
+        "本地的",
+        "native 日常；Indigenous 大写指加拿大原住民"
+      ],
+      [
+        "local",
+        "当地的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "indigent",
+        "贫困的",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "Indigenous communities",
+        "原住民社区"
+      ],
+      [
+        "indigenous to",
+        "原产于"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -115,7 +178,41 @@ const VOCAB_DATA = [
         "3",
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "hunter",
+        "猎手",
+        "hunter 多指人"
+      ],
+      [
+        "attacker",
+        "袭击者",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "prey",
+        "猎物",
+        "反义：predator 吃 prey"
+      ],
+      [
+        "predecessor",
+        "前任",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "predatory lending",
+        "掠夺性贷款"
+      ],
+      [
+        "top predator",
+        "顶级掠食者"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -150,7 +247,36 @@ const VOCAB_DATA = [
         "1",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "sap",
+        "树液",
+        "sap 是树里流的液体，resin 是黏的树脂"
+      ],
+      [
+        "gum",
+        "树胶",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "raisin",
+        "葡萄干",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "epoxy resin",
+        "环氧树脂"
+      ],
+      [
+        "resin-based",
+        "树脂基的"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -186,7 +312,41 @@ const VOCAB_DATA = [
         "10",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "nourishment",
+        "营养",
+        "nourishment 更文学"
+      ],
+      [
+        "diet",
+        "饮食",
+        "diet 指吃什么"
+      ]
+    ],
+    "conf": [
+      [
+        "nutrient",
+        "营养素",
+        "可数名词"
+      ],
+      [
+        "nutritious",
+        "有营养的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "nutrition facts",
+        "营养成分表"
+      ],
+      [
+        "poor nutrition",
+        "营养不良"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -222,7 +382,36 @@ const VOCAB_DATA = [
         "4",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "healing",
+        "治愈的",
+        "healing 更口语"
+      ],
+      [
+        "relaxing",
+        "放松的",
+        "therapeutic 指对身心有疗效"
+      ]
+    ],
+    "conf": [
+      [
+        "theoretical",
+        "理论的",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "therapeutic value",
+        "疗愈价值"
+      ],
+      [
+        "therapy",
+        "治疗，心理咨询"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -257,7 +446,36 @@ const VOCAB_DATA = [
         "9",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "illness",
+        "疾病",
+        "illness 更严重"
+      ],
+      [
+        "condition",
+        "病症",
+        "condition 中性、医学用"
+      ]
+    ],
+    "conf": [
+      [
+        "element",
+        "元素",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "treat ailments",
+        "治疗小病"
+      ],
+      [
+        "common ailment",
+        "常见病"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -291,7 +509,36 @@ const VOCAB_DATA = [
         "5",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "tiredness",
+        "疲倦",
+        "tiredness 日常；fatigue 更严重、正式"
+      ],
+      [
+        "exhaustion",
+        "筋疲力尽",
+        "程度最深"
+      ]
+    ],
+    "conf": [
+      [
+        "fatty",
+        "油腻的",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "compassion fatigue",
+        "同情疲劳"
+      ],
+      [
+        "battle fatigue",
+        "战斗疲劳"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -327,7 +574,36 @@ const VOCAB_DATA = [
         "4",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "calm",
+        "使平静",
+        "calm 更通用"
+      ],
+      [
+        "ease",
+        "缓解",
+        "ease 偏减轻疼痛或压力"
+      ]
+    ],
+    "conf": [
+      [
+        "smooth",
+        "光滑的",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "soothing music",
+        "舒缓的音乐"
+      ],
+      [
+        "soothe someone's nerves",
+        "使人放松"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -363,7 +639,41 @@ const VOCAB_DATA = [
         "1",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "material",
+        "材料",
+        "material 多指制作用的"
+      ],
+      [
+        "matter",
+        "物质",
+        "matter 偏抽象、科学"
+      ]
+    ],
+    "conf": [
+      [
+        "substantial",
+        "大量的",
+        "形容词"
+      ],
+      [
+        "substitute",
+        "替代",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "substance abuse",
+        "药物滥用"
+      ],
+      [
+        "lack substance",
+        "缺乏实质内容"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -398,7 +708,41 @@ const VOCAB_DATA = [
         "6",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "common",
+        "常见的",
+        "prevalent 正式，常说疾病、现象"
+      ],
+      [
+        "widespread",
+        "广泛的",
+        "widespread 强调范围"
+      ]
+    ],
+    "conf": [
+      [
+        "prevail",
+        "盛行；获胜",
+        "动词"
+      ],
+      [
+        "relevant",
+        "相关的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "prevalent in",
+        "在……中普遍"
+      ],
+      [
+        "prevalence",
+        "流行率"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -434,7 +778,36 @@ const VOCAB_DATA = [
         "9",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "develop",
+        "发展",
+        "develop 最通用；evolve 强调慢慢变化"
+      ],
+      [
+        "change",
+        "改变",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "involve",
+        "涉及",
+        "只差一个字母"
+      ]
+    ],
+    "phr": [
+      [
+        "evolve over time",
+        "随时间演变"
+      ],
+      [
+        "evolution",
+        "进化"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -470,7 +843,41 @@ const VOCAB_DATA = [
         "Set 12-2",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "adjust",
+        "调整",
+        "adjust 偏小幅度调"
+      ],
+      [
+        "modify",
+        "修改",
+        "modify 指改东西"
+      ]
+    ],
+    "conf": [
+      [
+        "adopt",
+        "采纳；领养",
+        "只差一个字母，常考"
+      ],
+      [
+        "adept",
+        "熟练的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "adapt to change",
+        "适应变化"
+      ],
+      [
+        "adaptable",
+        "适应力强的"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -505,7 +912,36 @@ const VOCAB_DATA = [
         "1",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "maintain",
+        "维持",
+        "maintain 日常；sustain 强调长期支撑"
+      ],
+      [
+        "suffer",
+        "遭受",
+        "sustain an injury 即受伤"
+      ]
+    ],
+    "conf": [
+      [
+        "suspend",
+        "暂停",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "sustainable",
+        "可持续的"
+      ],
+      [
+        "sustained effort",
+        "持续的努力"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -541,7 +977,41 @@ const VOCAB_DATA = [
         "3",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "degree",
+        "程度",
+        "degree 更具体，可量化"
+      ],
+      [
+        "scope",
+        "范围",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "extend",
+        "延长",
+        "动词"
+      ],
+      [
+        "extant",
+        "现存的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "to a large extent",
+        "在很大程度上"
+      ],
+      [
+        "to what extent",
+        "到什么程度"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -578,7 +1048,41 @@ const VOCAB_DATA = [
         "3",
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "wide-ranging",
+        "范围广的",
+        "更口语"
+      ],
+      [
+        "comprehensive",
+        "全面的",
+        "comprehensive 强调没有遗漏"
+      ]
+    ],
+    "conf": [
+      [
+        "expensive",
+        "贵的",
+        "一个字母之差"
+      ],
+      [
+        "intensive",
+        "密集的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "extensively",
+        "广泛地"
+      ],
+      [
+        "extensive experience",
+        "丰富的经验"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -614,7 +1118,36 @@ const VOCAB_DATA = [
         "1",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "taste",
+        "味道",
+        "taste 指味觉；flavour 指食物特有的风味"
+      ],
+      [
+        "seasoning",
+        "调味料",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "favour",
+        "恩惠",
+        "少一个 l"
+      ]
+    ],
+    "phr": [
+      [
+        "flavour of the month",
+        "一时的热门"
+      ],
+      [
+        "flavoured",
+        "加了味道的"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Forest Walk";

@@ -42,7 +42,41 @@ const VOCAB_DATA = [
         "3",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "landmass",
+        "大陆块",
+        "地理用语"
+      ],
+      [
+        "mainland",
+        "大陆",
+        "mainland 与岛对比"
+      ]
+    ],
+    "conf": [
+      [
+        "content",
+        "内容",
+        "开头相同"
+      ],
+      [
+        "incontinent",
+        "失禁的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "on the Continent",
+        "在欧洲大陆（英式）"
+      ],
+      [
+        "continental",
+        "大陆的"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -71,7 +105,36 @@ const VOCAB_DATA = [
       "oakly"
     ],
     "celpipNote": "solid oak furniture（实木橡木家具）常见于家具广告。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "maple",
+        "枫树",
+        "加拿大象征"
+      ],
+      [
+        "pine",
+        "松树",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "oat",
+        "燕麦",
+        "一个字母之差"
+      ]
+    ],
+    "phr": [
+      [
+        "oak barrel",
+        "橡木桶"
+      ],
+      [
+        "mighty oaks from little acorns grow",
+        "万丈高楼平地起"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -102,7 +165,36 @@ const VOCAB_DATA = [
       "timberring"
     ],
     "celpipNote": "北美日常更多说 lumber；timber 多用于行业和英式英语。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "lumber",
+        "木材",
+        "加拿大常说 lumber"
+      ],
+      [
+        "wood",
+        "木头",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "timbre",
+        "音色",
+        "读音相同，拼写不同"
+      ]
+    ],
+    "phr": [
+      [
+        "timber frame",
+        "木结构"
+      ],
+      [
+        "Timber!",
+        "树要倒了！"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -139,7 +231,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "plume",
+        "羽毛",
+        "plume 偏大而华丽"
+      ],
+      [
+        "down",
+        "绒毛",
+        "down 是细软的绒"
+      ]
+    ],
+    "conf": [
+      [
+        "father",
+        "父亲",
+        "少一个 e"
+      ],
+      [
+        "leather",
+        "皮革，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "a feather in your cap",
+        "值得骄傲的成就"
+      ],
+      [
+        "birds of a feather",
+        "物以类聚"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -168,7 +294,41 @@ const VOCAB_DATA = [
       "herdly"
     ],
     "celpipNote": "herd immunity（群体免疫）；herd the kids onto the bus（把孩子们赶上车）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "flock",
+        "（羊、鸟）群",
+        "flock 用于羊和鸟；herd 用于牛、鹿"
+      ],
+      [
+        "pack",
+        "（狼）群",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "heard",
+        "听到",
+        "读音相同，常考"
+      ],
+      [
+        "hoard",
+        "囤积",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "herd immunity",
+        "群体免疫"
+      ],
+      [
+        "herd mentality",
+        "从众心理"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -203,7 +363,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "smell",
+        "气味",
+        "smell 最通用、可好可坏"
+      ],
+      [
+        "fragrance",
+        "香味",
+        "fragrance 偏好闻"
+      ]
+    ],
+    "conf": [
+      [
+        "cent",
+        "分（钱）",
+        "读音相同"
+      ],
+      [
+        "sent",
+        "发送，读音相同",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "on the scent",
+        "追查线索"
+      ],
+      [
+        "throw off the scent",
+        "转移注意"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -238,7 +432,41 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "indigenous",
+        "原住民的",
+        "加拿大常用 Indigenous"
+      ],
+      [
+        "native",
+        "本土的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "tribe",
+        "部落",
+        "名词"
+      ],
+      [
+        "trivial",
+        "琐碎的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "tribal council",
+        "部落议会"
+      ],
+      [
+        "tribal land claim",
+        "原住民土地主张"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -267,7 +495,41 @@ const VOCAB_DATA = [
       "burially"
     ],
     "celpipNote": "注意发音 /ˈberiəl/，和 bury 一样读 /ber/。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "funeral",
+        "葬礼",
+        "funeral 是仪式；burial 是下葬"
+      ],
+      [
+        "interment",
+        "安葬",
+        "更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "bury",
+        "埋",
+        "动词，读音 /ˈberi/"
+      ],
+      [
+        "berry",
+        "浆果，读音相同",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "burial ground",
+        "墓地"
+      ],
+      [
+        "cremation",
+        "火葬"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -300,7 +562,41 @@ const VOCAB_DATA = [
       "scenerily"
     ],
     "celpipNote": "不可数名词，不说 sceneries。a change of scenery（换个环境）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "landscape",
+        "景观",
+        "landscape 偏地貌"
+      ],
+      [
+        "view",
+        "景色",
+        "view 偏从某处看到的"
+      ]
+    ],
+    "conf": [
+      [
+        "scene",
+        "场景",
+        "可数"
+      ],
+      [
+        "scenario",
+        "情景",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "change of scenery",
+        "换个环境"
+      ],
+      [
+        "blend into the scenery",
+        "不显眼"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -330,7 +626,41 @@ const VOCAB_DATA = [
       "plough"
     ],
     "celpipNote": "加拿大冬天必备：snow plow（铲雪车）。英式拼写 plough。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "plough",
+        "犁",
+        "英式拼写"
+      ],
+      [
+        "snowplow",
+        "铲雪车",
+        "加拿大冬天常见"
+      ]
+    ],
+    "conf": [
+      [
+        "blow",
+        "吹",
+        "押韵"
+      ],
+      [
+        "plot",
+        "情节",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "plow through",
+        "艰难地完成"
+      ],
+      [
+        "plow into",
+        "猛撞"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -359,7 +689,41 @@ const VOCAB_DATA = [
       "navally"
     ],
     "celpipNote": "哈利法克斯有加拿大最大的 naval base（海军基地）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "maritime",
+        "海上的",
+        "maritime 偏航运"
+      ],
+      [
+        "nautical",
+        "航海的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "navel",
+        "肚脐",
+        "读音相同，常考"
+      ],
+      [
+        "novel",
+        "小说",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "naval base",
+        "海军基地"
+      ],
+      [
+        "naval officer",
+        "海军军官"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -388,7 +752,41 @@ const VOCAB_DATA = [
       "axisly"
     ],
     "celpipNote": "读图表题：The vertical axis shows the price（纵轴表示价格）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "axle",
+        "车轴",
+        "axle 是机械部件"
+      ],
+      [
+        "pivot",
+        "枢轴",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "axes",
+        "复数",
+        "axis 的复数与 axe 的复数同形"
+      ],
+      [
+        "access",
+        "进入",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "axis of rotation",
+        "旋转轴"
+      ],
+      [
+        "on its axis",
+        "绕轴"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -418,7 +816,36 @@ const VOCAB_DATA = [
       "velocitily"
     ],
     "celpipNote": "比 speed 更科学正式；天气预报里 wind velocity（风速）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "speed",
+        "速度",
+        "speed 最通用；velocity 带方向，偏科学"
+      ],
+      [
+        "pace",
+        "步速",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "ferocity",
+        "凶猛",
+        "押韵"
+      ]
+    ],
+    "phr": [
+      [
+        "high-velocity",
+        "高速的"
+      ],
+      [
+        "velocity of money",
+        "货币流通速度"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -445,7 +872,41 @@ const VOCAB_DATA = [
       "equilibriumly"
     ],
     "celpipNote": "可比喻心理平衡：regain my equilibrium（恢复平静）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "balance",
+        "平衡",
+        "balance 最通用"
+      ],
+      [
+        "stability",
+        "稳定",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "equality",
+        "平等",
+        "开头相同"
+      ],
+      [
+        "equivalent",
+        "等同的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "regain equilibrium",
+        "恢复平衡"
+      ],
+      [
+        "market equilibrium",
+        "市场均衡"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Road Trip Across the Prairies";

@@ -46,7 +46,41 @@ const VOCAB_DATA = [
         "7",
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "CV",
+        "简历",
+        "加拿大/美国多说 resume"
+      ],
+      [
+        "restart",
+        "重新开始",
+        "resume 动词“恢复”"
+      ]
+    ],
+    "conf": [
+      [
+        "résumé",
+        "简历（带重音写法）",
+        "读音不同：/ˈrezəmeɪ/ 与 /rɪˈzuːm/"
+      ],
+      [
+        "assume",
+        "假设",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "resume from",
+        "从……继续"
+      ],
+      [
+        "cover letter",
+        "求职信"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -86,7 +120,41 @@ const VOCAB_DATA = [
         "Set 13-1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "credential",
+        "资历证明",
+        "credential 偏证书"
+      ],
+      [
+        "skill",
+        "技能",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "qualify",
+        "有资格",
+        "动词"
+      ],
+      [
+        "quality",
+        "质量",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "qualified for",
+        "有资格做……"
+      ],
+      [
+        "overqualified",
+        "资历过高"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -123,7 +191,41 @@ const VOCAB_DATA = [
         "4",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "potential",
+        "潜在的",
+        "potential 更通用"
+      ],
+      [
+        "future",
+        "未来的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "prospect",
+        "前景",
+        "名词"
+      ],
+      [
+        "perspective",
+        "视角，常混",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "prospective tenant",
+        "潜在租客"
+      ],
+      [
+        "prospects for",
+        "……的前景"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -159,7 +261,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "department",
+        "系",
+        "department 更小"
+      ],
+      [
+        "staff",
+        "员工",
+        "staff 指全体职员"
+      ]
+    ],
+    "conf": [
+      [
+        "facility",
+        "设施",
+        "开头相同"
+      ],
+      [
+        "faculties",
+        "能力（复数）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "faculty member",
+        "教员"
+      ],
+      [
+        "mental faculties",
+        "心智能力"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -198,7 +334,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "organizer",
+        "组织者",
+        "organizer 偏办活动"
+      ],
+      [
+        "manager",
+        "经理",
+        "manager 级别更高"
+      ]
+    ],
+    "conf": [
+      [
+        "coordinate",
+        "协调",
+        "动词"
+      ],
+      [
+        "cooperation",
+        "合作",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "program coordinator",
+        "项目协调员"
+      ],
+      [
+        "coordinate with",
+        "与……协调"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -237,7 +407,41 @@ const VOCAB_DATA = [
         "6",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "business",
+        "商业的",
+        "日常"
+      ],
+      [
+        "company",
+        "公司的",
+        "作定语更口语"
+      ]
+    ],
+    "conf": [
+      [
+        "cooperate",
+        "合作",
+        "只差字母，常混"
+      ],
+      [
+        "corporation",
+        "公司",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "corporate ladder",
+        "职场晋升阶梯"
+      ],
+      [
+        "corporate responsibility",
+        "企业社会责任"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -275,7 +479,41 @@ const VOCAB_DATA = [
         "Set 12-2",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "industry",
+        "行业",
+        "industry 更具体"
+      ],
+      [
+        "field",
+        "领域",
+        "field 偏专业"
+      ]
+    ],
+    "conf": [
+      [
+        "section",
+        "部分",
+        "开头相同"
+      ],
+      [
+        "vector",
+        "向量",
+        "押韵"
+      ]
+    ],
+    "phr": [
+      [
+        "non-profit sector",
+        "非营利领域"
+      ],
+      [
+        "across all sectors",
+        "各行各业"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -314,7 +552,41 @@ const VOCAB_DATA = [
         "1",
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "supporter",
+        "支持者",
+        "supporter 更宽"
+      ],
+      [
+        "backer",
+        "资助者",
+        "backer 偏投资"
+      ]
+    ],
+    "conf": [
+      [
+        "sponsorship",
+        "赞助（名词）",
+        ""
+      ],
+      [
+        "spouse",
+        "配偶",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sponsored by",
+        "由……赞助"
+      ],
+      [
+        "family sponsorship",
+        "家庭担保移民"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -347,7 +619,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "proposal",
+        "提案",
+        "proposal 正式书面"
+      ],
+      [
+        "presentation",
+        "演示",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "patch",
+        "补丁",
+        "元音不同"
+      ],
+      [
+        "peach",
+        "桃子",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "elevator pitch",
+        "电梯演讲（30 秒介绍）"
+      ],
+      [
+        "pitch in",
+        "出力帮忙"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -380,7 +686,41 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "extra charge",
+        "额外费用",
+        "口语"
+      ],
+      [
+        "high-quality",
+        "优质的",
+        "premium 作形容词"
+      ]
+    ],
+    "conf": [
+      [
+        "premier",
+        "首要的",
+        "拼写相近"
+      ],
+      [
+        "promise",
+        "承诺",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "at a premium",
+        "稀缺而昂贵"
+      ],
+      [
+        "premium gas",
+        "高标号汽油"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -416,7 +756,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "goods",
+        "商品",
+        "goods 最通用"
+      ],
+      [
+        "products",
+        "产品",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "merchant",
+        "商人",
+        "同词根"
+      ],
+      [
+        "merchandising",
+        "促销",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "merchandise return policy",
+        "退货政策"
+      ],
+      [
+        "branded merchandise",
+        "周边商品"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -457,7 +831,41 @@ const VOCAB_DATA = [
         "8",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "produce",
+        "生产",
+        "produce 最宽"
+      ],
+      [
+        "make",
+        "制造",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "manufacturer",
+        "制造商",
+        "人/公司"
+      ],
+      [
+        "manuscript",
+        "手稿",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "made in",
+        "产于"
+      ],
+      [
+        "mass-manufactured",
+        "大批量生产的"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -495,7 +903,41 @@ const VOCAB_DATA = [
         "3",
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "builder",
+        "建筑商",
+        "builder 偏建房"
+      ],
+      [
+        "subcontractor",
+        "分包商",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "contract",
+        "合同",
+        "名词"
+      ],
+      [
+        "contractual",
+        "合同的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "independent contractor",
+        "独立合同工"
+      ],
+      [
+        "hire a reliable contractor",
+        "请靠谱的包工头"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -532,7 +974,36 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "woodworker",
+        "木工",
+        "woodworker 偏做家具"
+      ],
+      [
+        "joiner",
+        "细木工",
+        "英式"
+      ]
+    ],
+    "conf": [
+      [
+        "carpet",
+        "地毯",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "carpentry",
+        "木工活"
+      ],
+      [
+        "carpenter ant",
+        "木蚁"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -570,7 +1041,36 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "timber",
+        "木材",
+        "timber 英式；加拿大多说 lumber"
+      ],
+      [
+        "wood",
+        "木头",
+        "最宽"
+      ]
+    ],
+    "conf": [
+      [
+        "lumbar",
+        "腰部的",
+        "读音相同，常混"
+      ]
+    ],
+    "phr": [
+      [
+        "lumber mill",
+        "锯木厂"
+      ],
+      [
+        "lumberjack",
+        "伐木工"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -604,7 +1104,36 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "series",
+        "系列",
+        "名词"
+      ],
+      [
+        "sequential",
+        "顺序的",
+        "更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "cereal",
+        "谷物",
+        "读音相同，常考"
+      ]
+    ],
+    "phr": [
+      [
+        "serial killer",
+        "连环杀手"
+      ],
+      [
+        "serial entrepreneur",
+        "连续创业者"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -645,7 +1174,36 @@ const VOCAB_DATA = [
         "Set 12-2",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "pamphlet",
+        "小册子",
+        "pamphlet 更薄"
+      ],
+      [
+        "leaflet",
+        "传单",
+        "leaflet 是单页"
+      ]
+    ],
+    "conf": [
+      [
+        "broach",
+        "提出（话题）",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "glossy brochure",
+        "精美宣传册"
+      ],
+      [
+        "hand out brochures",
+        "发宣传册"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -683,7 +1241,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "subtraction",
+        "减法",
+        "subtraction 偏数学"
+      ],
+      [
+        "discount",
+        "折扣",
+        "discount 是降价"
+      ]
+    ],
+    "conf": [
+      [
+        "deduct",
+        "扣除",
+        "动词"
+      ],
+      [
+        "induction",
+        "入职培训",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "by deduction",
+        "通过推理"
+      ],
+      [
+        "tax-deductible",
+        "可抵税的"
+      ]
+    ]
   },
   {
     "id": 19,
@@ -720,7 +1312,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "optional",
+        "可选的",
+        "optional 更口语"
+      ],
+      [
+        "non-essential",
+        "非必需的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "discrete",
+        "分离的",
+        "拼写相近"
+      ],
+      [
+        "discreet",
+        "谨慎的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "at one's discretion",
+        "由某人决定"
+      ],
+      [
+        "use your discretion",
+        "自行判断"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Ana's Second Career";

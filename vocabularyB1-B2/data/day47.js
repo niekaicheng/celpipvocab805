@@ -42,7 +42,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "unpleasant",
+        "令人不快的",
+        "更礼貌"
+      ],
+      [
+        "horrible",
+        "可怕的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "hasty",
+        "仓促的",
+        "押韵"
+      ],
+      [
+        "natty",
+        "整洁的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "nasty surprise",
+        "令人不快的意外"
+      ],
+      [
+        "turn nasty",
+        "变得凶起来"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -71,7 +105,41 @@ const VOCAB_DATA = [
       "peculiarly"
     ],
     "celpipNote": "peculiar to（……特有的）：This custom is peculiar to the Maritimes。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "odd",
+        "奇怪的",
+        "odd 口语"
+      ],
+      [
+        "unique",
+        "独有的",
+        "peculiar to 即“……特有的”"
+      ]
+    ],
+    "conf": [
+      [
+        "particular",
+        "特定的",
+        "开头相近，常混"
+      ],
+      [
+        "pecuniary",
+        "金钱的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "feel peculiar",
+        "感觉不舒服"
+      ],
+      [
+        "peculiarity",
+        "怪癖"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -107,7 +175,41 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "awful",
+        "糟糕的",
+        "awful 口语"
+      ],
+      [
+        "terrible",
+        "可怕的",
+        "最通用"
+      ]
+    ],
+    "conf": [
+      [
+        "dreaded",
+        "令人害怕的",
+        "形容词"
+      ],
+      [
+        "dreadlocks",
+        "脏辫",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "feel dreadful",
+        "感觉很糟"
+      ],
+      [
+        "dreadfully sorry",
+        "非常抱歉"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -136,7 +238,41 @@ const VOCAB_DATA = [
       "superbly"
     ],
     "celpipNote": "写评价、推荐信时可以替换 very good：The service was superb。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "excellent",
+        "优秀的",
+        "excellent 最通用"
+      ],
+      [
+        "outstanding",
+        "杰出的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "superior",
+        "更好的",
+        "比较意义"
+      ],
+      [
+        "suburb",
+        "郊区，字母相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "superb quality",
+        "一流的质量"
+      ],
+      [
+        "superbly",
+        "极好地"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -167,7 +303,41 @@ const VOCAB_DATA = [
       "splendidding"
     ],
     "celpipNote": "略正式、偏英式；也可用来表示赞同：Splendid!（太好了！）",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "magnificent",
+        "壮丽的",
+        "更正式"
+      ],
+      [
+        "excellent",
+        "极好的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "splendour",
+        "壮丽（名词）",
+        ""
+      ],
+      [
+        "spendthrift",
+        "挥霍者",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "splendid isolation",
+        "光荣孤立"
+      ],
+      [
+        "splendid!",
+        "太好了！（英式）"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -196,7 +366,41 @@ const VOCAB_DATA = [
       "fabulously"
     ],
     "celpipNote": "口语热情夸赞：You look fabulous! We had a fabulous time!",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "fantastic",
+        "很棒的",
+        "fantastic 更口语"
+      ],
+      [
+        "marvellous",
+        "令人惊叹的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "fable",
+        "寓言",
+        "同词根"
+      ],
+      [
+        "fabricated",
+        "捏造的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "fabulously wealthy",
+        "极其富有"
+      ],
+      [
+        "look fabulous",
+        "看起来棒极了"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -226,7 +430,41 @@ const VOCAB_DATA = [
       "absurdly"
     ],
     "celpipNote": "投诉、议论时语气很强：It is absurd that tenants have to wait six months.",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "ridiculous",
+        "荒谬的",
+        "ridiculous 更口语"
+      ],
+      [
+        "nonsensical",
+        "无意义的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "absorb",
+        "吸收",
+        "开头相同"
+      ],
+      [
+        "absurdity",
+        "荒谬（名词）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "theatre of the absurd",
+        "荒诞剧"
+      ],
+      [
+        "absurdly expensive",
+        "贵得离谱"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -255,7 +493,41 @@ const VOCAB_DATA = [
       "brutally"
     ],
     "celpipNote": "加拿大人常说 The winter was brutal（冬天冷得要命）；brutally honest（直白到残酷）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "harsh",
+        "严酷的",
+        "harsh 程度轻"
+      ],
+      [
+        "cruel",
+        "残忍的",
+        "cruel 偏有意伤害"
+      ]
+    ],
+    "conf": [
+      [
+        "brutish",
+        "粗野的",
+        "形容人"
+      ],
+      [
+        "brute",
+        "畜生",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "brutal honesty",
+        "直言不讳"
+      ],
+      [
+        "brutal winter",
+        "严冬"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -292,7 +564,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "bleak",
+        "暗淡的",
+        "bleak 偏前景"
+      ],
+      [
+        "gloomy",
+        "阴沉的",
+        "gloomy 偏氛围"
+      ]
+    ],
+    "conf": [
+      [
+        "grime",
+        "污垢",
+        "多一个 e"
+      ],
+      [
+        "grin",
+        "咧嘴笑",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "grim reality",
+        "残酷现实"
+      ],
+      [
+        "hang on like grim death",
+        "死死抓住"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -322,7 +628,41 @@ const VOCAB_DATA = [
       "freakly"
     ],
     "celpipNote": "常用：a freak accident（离奇事故）、a control freak（控制狂）、freak out（吓坏、抓狂）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "fanatic",
+        "狂热者",
+        "fanatic 带贬义"
+      ],
+      [
+        "weirdo",
+        "怪人",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "freaky",
+        "怪异的",
+        "形容词"
+      ],
+      [
+        "freak out",
+        "吓坏；抓狂",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "freak accident",
+        "离奇事故"
+      ],
+      [
+        "control freak",
+        "控制狂"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -353,7 +693,41 @@ const VOCAB_DATA = [
       "witting"
     ],
     "celpipNote": "at my wits' end（我已经无计可施了）是口语抱怨的好表达。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "humour",
+        "幽默",
+        "humour 更宽"
+      ],
+      [
+        "cleverness",
+        "聪明",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "wits",
+        "理智（复数）",
+        "keep your wits 即保持冷静"
+      ],
+      [
+        "with",
+        "和",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "at your wits' end",
+        "无计可施"
+      ],
+      [
+        "quick-witted",
+        "机敏的"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -382,7 +756,41 @@ const VOCAB_DATA = [
       "ladding"
     ],
     "celpipNote": "偏英式、口语，年长的人常这样称呼年轻男子。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "boy",
+        "男孩",
+        "最通用"
+      ],
+      [
+        "guy",
+        "小伙",
+        "北美口语"
+      ]
+    ],
+    "conf": [
+      [
+        "lid",
+        "盖子",
+        "元音不同"
+      ],
+      [
+        "lead",
+        "领导",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "one of the lads",
+        "哥们之一"
+      ],
+      [
+        "laddie",
+        "小伙子（苏格兰）"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -411,7 +819,41 @@ const VOCAB_DATA = [
       "chapping"
     ],
     "celpipNote": "英式口语，相当于 guy；听力里英国口音人物会用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "fellow",
+        "家伙",
+        "fellow 稍正式"
+      ],
+      [
+        "guy",
+        "伙计",
+        "北美口语"
+      ]
+    ],
+    "conf": [
+      [
+        "chapped",
+        "皲裂的",
+        "chapped lips"
+      ],
+      [
+        "chop",
+        "砍",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "old chap",
+        "老兄（英式）"
+      ],
+      [
+        "decent chap",
+        "好人"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -449,7 +891,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "complete",
+        "完全的",
+        "utter 只用于负面"
+      ],
+      [
+        "absolute",
+        "绝对的",
+        "absolute 中性"
+      ]
+    ],
+    "conf": [
+      [
+        "udder",
+        "乳房（动物）",
+        "读音相近"
+      ],
+      [
+        "outer",
+        "外面的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "utter nonsense",
+        "一派胡言"
+      ],
+      [
+        "utter a sound",
+        "发出声音"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Trip Review: Two Days in Old Quebec";

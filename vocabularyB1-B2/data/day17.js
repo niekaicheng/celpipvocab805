@@ -35,7 +35,36 @@ const VOCAB_DATA = [
       "endorsemently"
     ],
     "celpipNote": "选举新闻：The candidate received the endorsement of the union（获得工会支持）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "approval",
+        "批准",
+        "approval 偏同意"
+      ],
+      [
+        "backing",
+        "支持",
+        "backing 偏资金、政治"
+      ]
+    ],
+    "conf": [
+      [
+        "endowment",
+        "捐赠基金",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "endorsement deal",
+        "代言合同"
+      ],
+      [
+        "win the endorsement of",
+        "获得……的支持"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -65,7 +94,41 @@ const VOCAB_DATA = [
       "endorsing"
     ],
     "celpipNote": "银行存支票时，柜员会让你 endorse the cheque（在背面签名）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "support",
+        "支持",
+        "support 最通用；endorse 是公开表态支持"
+      ],
+      [
+        "approve",
+        "批准",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "indorse",
+        "旧拼写",
+        ""
+      ],
+      [
+        "endure",
+        "忍受",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "endorse a cheque",
+        "在支票背面签名"
+      ],
+      [
+        "publicly endorse",
+        "公开支持"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -97,7 +160,41 @@ const VOCAB_DATA = [
       "donorring"
     ],
     "celpipNote": "加拿大驾照/健康卡续期时会问你是否愿意 register as an organ donor。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "contributor",
+        "捐款人",
+        "contributor 也可指撰稿人"
+      ],
+      [
+        "sponsor",
+        "赞助人",
+        "sponsor 有回报"
+      ]
+    ],
+    "conf": [
+      [
+        "donar",
+        "错误拼写",
+        ""
+      ],
+      [
+        "donate",
+        "捐赠（动词）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "anonymous donor",
+        "匿名捐赠者"
+      ],
+      [
+        "donor card",
+        "器官捐献卡"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -127,7 +224,41 @@ const VOCAB_DATA = [
       "trusteing"
     ],
     "celpipNote": "加拿大市政选举会同时选 school trustee（教育局委员）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "guardian",
+        "监护人",
+        "guardian 偏照顾人"
+      ],
+      [
+        "board member",
+        "董事",
+        "更口语"
+      ]
+    ],
+    "conf": [
+      [
+        "trusty",
+        "可靠的",
+        "形容词"
+      ],
+      [
+        "trustworthy",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "act as trustee",
+        "担任受托人"
+      ],
+      [
+        "trustee of the estate",
+        "遗产受托人"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -158,7 +289,41 @@ const VOCAB_DATA = [
       "purchaserring"
     ],
     "celpipNote": "合同和购物条款里用 purchaser，日常说 buyer。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "buyer",
+        "买家",
+        "buyer 日常；purchaser 正式"
+      ],
+      [
+        "customer",
+        "顾客",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "purchase",
+        "购买",
+        "动词/名词"
+      ],
+      [
+        "pursuer",
+        "追求者",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "purchase order",
+        "采购订单"
+      ],
+      [
+        "proof of purchase",
+        "购物凭证"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -188,7 +353,36 @@ const VOCAB_DATA = [
       "aggregating"
     ],
     "celpipNote": "报告常写 aggregate results（汇总结果），只看总体，不看个人数据。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "total",
+        "总数",
+        "total 最通用"
+      ],
+      [
+        "combined",
+        "合计的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "aggravate",
+        "加重；激怒",
+        "开头相近，常混"
+      ]
+    ],
+    "phr": [
+      [
+        "aggregate score",
+        "总分"
+      ],
+      [
+        "in the aggregate",
+        "总的来说"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -224,7 +418,36 @@ const VOCAB_DATA = [
         "6",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "note",
+        "便条",
+        "note 更短更随意"
+      ],
+      [
+        "notice",
+        "通知",
+        "notice 张贴公开"
+      ]
+    ],
+    "conf": [
+      [
+        "memory",
+        "记忆",
+        "memo 是 memorandum 的缩写"
+      ]
+    ],
+    "phr": [
+      [
+        "memo line",
+        "支票备注栏"
+      ],
+      [
+        "didn't get the memo",
+        "没收到通知（口语）"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -254,7 +477,41 @@ const VOCAB_DATA = [
       "compiling"
     ],
     "celpipNote": "程序员的“编译”也是 compile。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "gather",
+        "收集",
+        "gather 只是收"
+      ],
+      [
+        "assemble",
+        "汇集",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "comply",
+        "遵守",
+        "开头相同"
+      ],
+      [
+        "compel",
+        "迫使",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "compilation",
+        "汇编"
+      ],
+      [
+        "compile data",
+        "整理数据"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -292,7 +549,36 @@ const VOCAB_DATA = [
         "6",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "oversee",
+        "监督",
+        "oversee 偏整体负责"
+      ],
+      [
+        "manage",
+        "管理",
+        "manage 范围更广"
+      ]
+    ],
+    "conf": [
+      [
+        "supersede",
+        "取代",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "supervisor",
+        "主管"
+      ],
+      [
+        "closely supervised",
+        "严格监督"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -329,7 +615,41 @@ const VOCAB_DATA = [
         "Set 12-2",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "oversight",
+        "监管",
+        "oversight 也指疏忽"
+      ],
+      [
+        "monitoring",
+        "监控",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "supervisor",
+        "主管",
+        "人"
+      ],
+      [
+        "vision",
+        "视力",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "under the supervision of",
+        "在……的监督下"
+      ],
+      [
+        "adult supervision",
+        "成年人看护"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -366,7 +686,41 @@ const VOCAB_DATA = [
         "10",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "direct",
+        "指示",
+        "direct 更直接"
+      ],
+      [
+        "teach",
+        "教",
+        "instruct 偏正式授课"
+      ]
+    ],
+    "conf": [
+      [
+        "construct",
+        "建造",
+        "押韵"
+      ],
+      [
+        "instinct",
+        "本能",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "instructions",
+        "说明书"
+      ],
+      [
+        "as instructed",
+        "按指示"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -397,7 +751,41 @@ const VOCAB_DATA = [
       "terminating"
     ],
     "celpipNote": "地铁广播：This train terminates at Union Station（本车终点站 Union）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "end",
+        "结束",
+        "end 最通用"
+      ],
+      [
+        "cancel",
+        "取消",
+        "cancel 是不再进行"
+      ]
+    ],
+    "conf": [
+      [
+        "terminal",
+        "航站楼；终端",
+        "同词根"
+      ],
+      [
+        "determinate",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "termination",
+        "终止"
+      ],
+      [
+        "terminate early",
+        "提前终止"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -427,7 +815,41 @@ const VOCAB_DATA = [
       "commencing"
     ],
     "celpipNote": "commence = begin 的正式版；北美毕业典礼叫 commencement。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "begin",
+        "开始",
+        "begin 最通用；commence 正式，多见于通知"
+      ],
+      [
+        "start",
+        "开始",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "commerce",
+        "商业",
+        "只差几个字母"
+      ],
+      [
+        "comment",
+        "评论",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "commencement",
+        "毕业典礼（北美）"
+      ],
+      [
+        "commence immediately",
+        "立即开始"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -458,7 +880,41 @@ const VOCAB_DATA = [
       "deferring"
     ],
     "celpipNote": "学业：defer admission（推迟入学）；付款：defer payment（延期付款）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "postpone",
+        "推迟",
+        "postpone 是推迟日期；defer 也可推迟付款或决定"
+      ],
+      [
+        "delay",
+        "延误",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "differ",
+        "不同",
+        "只差一个字母"
+      ],
+      [
+        "refer",
+        "提到",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "defer to",
+        "听从"
+      ],
+      [
+        "deferred payment",
+        "延期付款"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -488,7 +944,36 @@ const VOCAB_DATA = [
       "subordinating"
     ],
     "celpipNote": "正式书面用词，口语一般说 the people on my team。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "junior",
+        "下级",
+        "junior 偏资历浅"
+      ],
+      [
+        "assistant",
+        "助理",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "coordinate",
+        "协调",
+        "词尾相同"
+      ]
+    ],
+    "phr": [
+      [
+        "be subordinate to",
+        "从属于"
+      ],
+      [
+        "subordinate clause",
+        "从句"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -517,7 +1002,41 @@ const VOCAB_DATA = [
       "contingently"
     ],
     "celpipNote": "The offer is contingent on a background check（录用取决于背景调查）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "dependent",
+        "依赖的",
+        "contingent on 正式"
+      ],
+      [
+        "conditional",
+        "有条件的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "contingency",
+        "应急",
+        "名词"
+      ],
+      [
+        "continent",
+        "大陆",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "contingency plan",
+        "应急计划"
+      ],
+      [
+        "contingent upon approval",
+        "视批准而定"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Memo from the Food Bank";

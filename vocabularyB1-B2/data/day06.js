@@ -44,7 +44,36 @@ const VOCAB_DATA = [
         "Set 12-2",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "hopeful",
+        "抱有希望的",
+        "hopeful 更具体"
+      ],
+      [
+        "positive",
+        "积极的",
+        "positive 更口语"
+      ]
+    ],
+    "conf": [
+      [
+        "optimal",
+        "最佳的",
+        "词形相近"
+      ]
+    ],
+    "phr": [
+      [
+        "remain optimistic",
+        "保持乐观"
+      ],
+      [
+        "overly optimistic",
+        "过于乐观"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -81,7 +110,36 @@ const VOCAB_DATA = [
         "5",
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "negative",
+        "消极的",
+        "negative 更泛"
+      ],
+      [
+        "gloomy",
+        "忧郁的",
+        "gloomy 指情绪或天气"
+      ]
+    ],
+    "conf": [
+      [
+        "pessimist",
+        "悲观者",
+        "名词"
+      ]
+    ],
+    "phr": [
+      [
+        "take a pessimistic view",
+        "持悲观看法"
+      ],
+      [
+        "pessimistic outlook",
+        "悲观的前景"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -116,7 +174,41 @@ const VOCAB_DATA = [
         "8",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "uninterested",
+        "不感兴趣的",
+        "uninterested 只是没兴趣"
+      ],
+      [
+        "apathetic",
+        "冷漠的",
+        "apathetic 程度更深"
+      ]
+    ],
+    "conf": [
+      [
+        "different",
+        "不同的",
+        "去掉 in-，完全不同"
+      ],
+      [
+        "disinterested",
+        "公正无私的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "indifferent to",
+        "对……漠不关心"
+      ],
+      [
+        "with indifference",
+        "冷淡地"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -152,7 +244,36 @@ const VOCAB_DATA = [
         "1",
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "inactive",
+        "不活跃的",
+        "inactive 指不行动"
+      ],
+      [
+        "submissive",
+        "顺从的",
+        "submissive 带服从"
+      ]
+    ],
+    "conf": [
+      [
+        "passionate",
+        "热情的",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "passive voice",
+        "被动语态"
+      ],
+      [
+        "passive income",
+        "被动收入"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -188,7 +309,36 @@ const VOCAB_DATA = [
         "5",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "unfriendly",
+        "不友好的",
+        "hostile 程度更重，带敌意"
+      ],
+      [
+        "aggressive",
+        "攻击性的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "hospitable",
+        "好客的",
+        "开头相近，意思相反"
+      ]
+    ],
+    "phr": [
+      [
+        "hostile takeover",
+        "恶意收购"
+      ],
+      [
+        "hostility",
+        "敌意"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -224,7 +374,36 @@ const VOCAB_DATA = [
         "9",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "capable",
+        "有能力的",
+        "capable 偏潜能；competent 强调“够格”"
+      ],
+      [
+        "qualified",
+        "合格的",
+        "qualified 有证书"
+      ]
+    ],
+    "conf": [
+      [
+        "competitive",
+        "有竞争力的",
+        "同词根"
+      ]
+    ],
+    "phr": [
+      [
+        "competent authority",
+        "主管部门"
+      ],
+      [
+        "competence",
+        "能力（名词）"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -261,7 +440,41 @@ const VOCAB_DATA = [
         "3",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "clear",
+        "清楚的",
+        "clear 日常"
+      ],
+      [
+        "separate",
+        "分开的",
+        "distinct from 表示“截然不同”"
+      ]
+    ],
+    "conf": [
+      [
+        "distinctive",
+        "独特的",
+        "distinctive 强调“有特色”"
+      ],
+      [
+        "extinct",
+        "灭绝的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "a distinct possibility",
+        "很可能"
+      ],
+      [
+        "distinctly",
+        "明显地"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -296,7 +509,36 @@ const VOCAB_DATA = [
         "3",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "remarkable",
+        "显著的",
+        "remarkable 偏“值得注意”"
+      ],
+      [
+        "noticeable",
+        "明显的",
+        "语气较轻"
+      ]
+    ],
+    "conf": [
+      [
+        "strike",
+        "罢工；打",
+        "动词"
+      ]
+    ],
+    "phr": [
+      [
+        "bear a striking resemblance to",
+        "与……惊人地相似"
+      ],
+      [
+        "within striking distance",
+        "近在咫尺"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -334,7 +576,36 @@ const VOCAB_DATA = [
         "6",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "impressive",
+        "令人印象深刻的",
+        "语气较轻"
+      ],
+      [
+        "stunning",
+        "惊艳的",
+        "stunning 常形容美"
+      ]
+    ],
+    "conf": [
+      [
+        "spectator",
+        "观众",
+        "同词根"
+      ]
+    ],
+    "phr": [
+      [
+        "spectacularly",
+        "壮观地"
+      ],
+      [
+        "a spectacular failure",
+        "惨败"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -369,7 +640,41 @@ const VOCAB_DATA = [
         "5",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "disorganized",
+        "无组织的",
+        "disorganized 指没安排好"
+      ],
+      [
+        "messy",
+        "凌乱的",
+        "messy 指东西乱"
+      ]
+    ],
+    "conf": [
+      [
+        "chaos",
+        "混乱（名词）",
+        ""
+      ],
+      [
+        "catastrophic",
+        "灾难性的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in chaos",
+        "一片混乱"
+      ],
+      [
+        "total chaos",
+        "彻底混乱"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -404,7 +709,36 @@ const VOCAB_DATA = [
         "5",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "crowded",
+        "拥挤的",
+        "crowded 指人多；cramped 指空间小"
+      ],
+      [
+        "tight",
+        "紧的",
+        "tight space"
+      ]
+    ],
+    "conf": [
+      [
+        "cramp",
+        "抽筋",
+        "名词"
+      ]
+    ],
+    "phr": [
+      [
+        "cramped for space",
+        "空间不够"
+      ],
+      [
+        "feel cramped",
+        "觉得局促"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -444,7 +778,36 @@ const VOCAB_DATA = [
         "1",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "unfocused",
+        "不专注的",
+        "更中性"
+      ],
+      [
+        "preoccupied",
+        "心事重重的",
+        "preoccupied 被某事占据"
+      ]
+    ],
+    "conf": [
+      [
+        "distraught",
+        "心烦意乱的",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "distracted by",
+        "被……分散注意力"
+      ],
+      [
+        "easily distracted",
+        "容易分心"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -480,7 +843,36 @@ const VOCAB_DATA = [
         "6",
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "steady",
+        "稳定的",
+        "steady 偏平稳"
+      ],
+      [
+        "reliable",
+        "可靠的",
+        "reliable 强调可信"
+      ]
+    ],
+    "conf": [
+      [
+        "constant",
+        "不断的",
+        "constant 指不停；consistent 指始终一致"
+      ]
+    ],
+    "phr": [
+      [
+        "be consistent with",
+        "与……一致"
+      ],
+      [
+        "consistency",
+        "一致性"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -518,7 +910,36 @@ const VOCAB_DATA = [
         "2",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "advantage",
+        "优势",
+        "advantage 更日常"
+      ],
+      [
+        "dominance",
+        "支配地位",
+        "语气更强"
+      ]
+    ],
+    "conf": [
+      [
+        "superior",
+        "上级；更好的",
+        "形容词/名词"
+      ]
+    ],
+    "phr": [
+      [
+        "superiority complex",
+        "优越情结"
+      ],
+      [
+        "air of superiority",
+        "高人一等的样子"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -558,7 +979,36 @@ const VOCAB_DATA = [
         "Set 12-2",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "choice",
+        "选择",
+        "choice 是选了什么；preference 是更喜欢什么"
+      ],
+      [
+        "priority",
+        "优先",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "prefer",
+        "更喜欢",
+        "动词，prefer A to B"
+      ]
+    ],
+    "phr": [
+      [
+        "in preference to",
+        "而不是"
+      ],
+      [
+        "have no preference",
+        "都可以"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -594,7 +1044,41 @@ const VOCAB_DATA = [
         "Set 12-1",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "gratitude",
+        "感激",
+        "gratitude 只有“感激”"
+      ],
+      [
+        "recognition",
+        "认可",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "appreciate",
+        "感激；增值",
+        "动词"
+      ],
+      [
+        "apprehension",
+        "担忧",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "a token of appreciation",
+        "表达谢意的小礼物"
+      ],
+      [
+        "show appreciation for",
+        "对……表示感谢"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -631,7 +1115,36 @@ const VOCAB_DATA = [
         "3",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "way",
+        "方式",
+        "way 日常；manner 正式"
+      ],
+      [
+        "behaviour",
+        "举止",
+        "manners 是“礼貌”"
+      ]
+    ],
+    "conf": [
+      [
+        "manor",
+        "庄园",
+        "读音相同"
+      ]
+    ],
+    "phr": [
+      [
+        "in a manner of speaking",
+        "在某种意义上"
+      ],
+      [
+        "table manners",
+        "餐桌礼仪"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Two Neighbours, One Renovation";

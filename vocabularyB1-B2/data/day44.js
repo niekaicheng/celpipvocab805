@@ -40,7 +40,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "super",
+        "公寓管理员",
+        "北美口语"
+      ],
+      [
+        "caretaker",
+        "看管人",
+        "英式"
+      ]
+    ],
+    "conf": [
+      [
+        "supervisor",
+        "主管",
+        "开头相同"
+      ],
+      [
+        "intendant",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "school superintendent",
+        "学区总监"
+      ],
+      [
+        "call the super",
+        "叫管理员"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -73,7 +107,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "allocation",
+        "分配额",
+        "allocation 偏分下去"
+      ],
+      [
+        "target",
+        "目标",
+        "target 不一定是硬性配额"
+      ]
+    ],
+    "conf": [
+      [
+        "quote",
+        "报价；引用",
+        "只差一个字母，常混"
+      ],
+      [
+        "quotation",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sales quota",
+        "销售指标"
+      ],
+      [
+        "fill a quota",
+        "完成定额"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -106,7 +174,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "violation",
+        "违反",
+        "violation 更通用"
+      ],
+      [
+        "gap",
+        "缺口",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "breech",
+        "臀位（分娩）",
+        "读音相同"
+      ],
+      [
+        "broach",
+        "提出",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "breach of trust",
+        "背信"
+      ],
+      [
+        "step into the breach",
+        "临危受命"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -142,7 +244,46 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "suppression",
+        "压制",
+        "更宽"
+      ],
+      [
+        "restriction",
+        "限制",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "censor",
+        "审查员",
+        "人"
+      ],
+      [
+        "censure",
+        "谴责，读音相近，常混",
+        ""
+      ],
+      [
+        "sensor",
+        "传感器",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "self-censorship",
+        "自我审查"
+      ],
+      [
+        "censored version",
+        "删减版"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -180,7 +321,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "support",
+        "支持",
+        "最宽"
+      ],
+      [
+        "campaigning",
+        "游说活动",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "advocate",
+        "倡导者；律师",
+        "人/动词"
+      ],
+      [
+        "adequacy",
+        "充分",
+        "押韵"
+      ]
+    ],
+    "phr": [
+      [
+        "advocacy group",
+        "维权团体"
+      ],
+      [
+        "self-advocacy",
+        "自我维权"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -217,7 +392,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "punitive",
+        "惩罚性的",
+        "punitive 更重"
+      ],
+      [
+        "corrective",
+        "纠正的",
+        "偏改正"
+      ]
+    ],
+    "conf": [
+      [
+        "discipline",
+        "纪律；学科",
+        "名词"
+      ],
+      [
+        "disciple",
+        "门徒",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "disciplinary hearing",
+        "纪律听证会"
+      ],
+      [
+        "interdisciplinary",
+        "跨学科的"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -252,7 +461,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "difference",
+        "差异",
+        "最通用"
+      ],
+      [
+        "inconsistency",
+        "不一致",
+        "inconsistency 偏前后矛盾"
+      ]
+    ],
+    "conf": [
+      [
+        "discretion",
+        "谨慎",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "reconcile a discrepancy",
+        "核对差异"
+      ],
+      [
+        "discrepancy in the figures",
+        "数据不符"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -287,7 +525,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "department",
+        "部门",
+        "department 更常用"
+      ],
+      [
+        "split",
+        "分开",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "devision",
+        "错误拼写",
+        ""
+      ],
+      [
+        "divisive",
+        "分裂的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "division of labour",
+        "分工"
+      ],
+      [
+        "long division",
+        "长除法"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -321,7 +593,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "liberation",
+        "解放",
+        "liberation 更通用"
+      ],
+      [
+        "freedom",
+        "自由",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "emancipate",
+        "解放（动词）",
+        ""
+      ],
+      [
+        "emaciated",
+        "消瘦的，开头相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "emancipation of women",
+        "妇女解放"
+      ],
+      [
+        "Emancipation Day (Aug 1)",
+        "解放日（加拿大）"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -358,7 +664,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "timeliness",
+        "及时",
+        "更宽"
+      ],
+      [
+        "promptness",
+        "迅速",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "punctuation",
+        "标点",
+        "开头相同，常混"
+      ],
+      [
+        "punctual",
+        "守时的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "be punctual",
+        "守时"
+      ],
+      [
+        "punctuality is key",
+        "准时很重要"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -390,7 +730,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "revamp",
+        "改造",
+        "revamp 偏改外观"
+      ],
+      [
+        "reform",
+        "改革",
+        "reform 偏制度"
+      ]
+    ],
+    "conf": [
+      [
+        "overall",
+        "总体的",
+        "读音相近，常混"
+      ],
+      [
+        "haul",
+        "拖运",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "major overhaul",
+        "大修"
+      ],
+      [
+        "overhaul the tax system",
+        "全面改革税制"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -424,7 +798,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "inferior",
+        "差的",
+        "inferior 偏比较"
+      ],
+      [
+        "poor-quality",
+        "劣质的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "sub-par",
+        "低于标准",
+        "同义"
+      ]
+    ],
+    "phr": [
+      [
+        "substandard housing",
+        "不合格住房"
+      ],
+      [
+        "below standard",
+        "不达标"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -459,7 +862,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "cupboard",
+        "橱柜",
+        "cupboard 英式常用"
+      ],
+      [
+        "closet",
+        "壁橱",
+        "北美放衣服"
+      ]
+    ],
+    "conf": [
+      [
+        "cabin",
+        "小屋",
+        "开头相同"
+      ],
+      [
+        "cabinet minister",
+        "内阁部长",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "kitchen cabinets",
+        "厨房橱柜"
+      ],
+      [
+        "shadow cabinet",
+        "影子内阁"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -497,7 +934,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "ten cents",
+        "十分",
+        "描述"
+      ],
+      [
+        "nickel",
+        "五分硬币",
+        "加拿大硬币名"
+      ]
+    ],
+    "conf": [
+      [
+        "dim",
+        "昏暗的",
+        "少一个 e"
+      ],
+      [
+        "time",
+        "时间",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "a dime a dozen",
+        "多得是"
+      ],
+      [
+        "turn on a dime",
+        "急转弯"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -530,7 +1001,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "scaffolding",
+        "脚手架",
+        "scaffolding 不可数，更常用"
+      ],
+      [
+        "framework",
+        "框架",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "gallows",
+        "绞刑架",
+        "scaffold 旧义也是“绞刑台”"
+      ]
+    ],
+    "phr": [
+      [
+        "put up scaffolding",
+        "搭脚手架"
+      ],
+      [
+        "scaffolding in learning",
+        "学习支架"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -566,7 +1066,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "break into",
+        "入侵",
+        "口语"
+      ],
+      [
+        "chop",
+        "砍",
+        "chop 偏刀切"
+      ]
+    ],
+    "conf": [
+      [
+        "hacker",
+        "黑客",
+        "人"
+      ],
+      [
+        "heck",
+        "见鬼",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "life hack",
+        "生活小妙招"
+      ],
+      [
+        "can't hack it",
+        "应付不了"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -599,7 +1133,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "obey",
+        "遵守",
+        "abide by 更正式"
+      ],
+      [
+        "tolerate",
+        "容忍",
+        "can't abide 即受不了"
+      ]
+    ],
+    "conf": [
+      [
+        "abode",
+        "住所",
+        "abide 的旧过去式"
+      ],
+      [
+        "abided",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "law-abiding",
+        "守法的"
+      ],
+      [
+        "abide by the decision",
+        "服从决定"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -633,7 +1201,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "consequence",
+        "后果",
+        "consequence 最通用"
+      ],
+      [
+        "implication",
+        "影响",
+        "implication 偏潜在含义"
+      ]
+    ],
+    "conf": [
+      [
+        "ramp",
+        "坡道",
+        "开头相同"
+      ],
+      [
+        "ram",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "far-reaching ramifications",
+        "深远影响"
+      ],
+      [
+        "legal ramifications",
+        "法律后果"
+      ]
+    ]
   },
   {
     "id": 19,
@@ -668,7 +1270,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "disprove",
+        "证明……是错的",
+        "disprove 偏用证据"
+      ],
+      [
+        "deny",
+        "否认",
+        "deny 只是说不是"
+      ]
+    ],
+    "conf": [
+      [
+        "refuse",
+        "拒绝",
+        "一个字母之差，常考"
+      ],
+      [
+        "refuel",
+        "加油",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "irrefutable",
+        "无可辩驳的"
+      ],
+      [
+        "refute an allegation",
+        "驳斥指控"
+      ]
+    ]
   },
   {
     "id": 20,
@@ -704,7 +1340,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "probably",
+        "可能",
+        "probably 偏可能性"
+      ],
+      [
+        "debatably",
+        "有争议地",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "arguable",
+        "可争辩的",
+        "形容词"
+      ],
+      [
+        "argumentative",
+        "好争论的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "arguably the best",
+        "可以说是最好的"
+      ],
+      [
+        "it could be argued that",
+        "有人会说"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Hard Year in Building C";

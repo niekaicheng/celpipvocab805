@@ -35,7 +35,41 @@ const VOCAB_DATA = [
       "amendly"
     ],
     "celpipNote": "市政规定叫 bylaw，amend a bylaw（修改市政规定）是社区新闻常见表达。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "revise",
+        "修订",
+        "revise 偏重新写"
+      ],
+      [
+        "modify",
+        "修改",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "emend",
+        "校订",
+        "开头一个字母之差"
+      ],
+      [
+        "amends",
+        "赔偿",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "make amends",
+        "弥补"
+      ],
+      [
+        "amendment",
+        "修正案"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -70,7 +104,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "eliminate",
+        "消除",
+        "更通用"
+      ],
+      [
+        "scrap",
+        "取消",
+        "scrap 更口语"
+      ]
+    ],
+    "conf": [
+      [
+        "abolition",
+        "废除（名词）",
+        ""
+      ],
+      [
+        "demolish",
+        "拆除，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "abolish slavery",
+        "废除奴隶制"
+      ],
+      [
+        "abolish the death penalty",
+        "废除死刑"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -105,7 +173,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "pass",
+        "通过",
+        "pass a law 更口语"
+      ],
+      [
+        "implement",
+        "实施",
+        "implement 是之后执行"
+      ]
+    ],
+    "conf": [
+      [
+        "act out",
+        "表演",
+        "enact 也指上演"
+      ],
+      [
+        "exact",
+        "精确的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "enactment",
+        "颁布"
+      ],
+      [
+        "re-enact",
+        "重演"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -134,7 +236,41 @@ const VOCAB_DATA = [
       "vetoly"
     ],
     "celpipNote": "名词复数是 vetoes。日常也可以说 My wife vetoed the idea（我妻子否决了这个主意）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "reject",
+        "拒绝",
+        "最宽"
+      ],
+      [
+        "block",
+        "阻止",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "vote",
+        "投票",
+        "字母相同顺序不同，常看错"
+      ],
+      [
+        "vet",
+        "审查",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "veto power",
+        "否决权"
+      ],
+      [
+        "override a veto",
+        "推翻否决"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -163,7 +299,41 @@ const VOCAB_DATA = [
       "concessionly"
     ],
     "celpipNote": "三个常用义：make concessions（让步）；concession fare（学生/老人优惠票）；concession stand（球场、电影院小卖部）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "compromise",
+        "妥协",
+        "compromise 是双方都让"
+      ],
+      [
+        "allowance",
+        "优惠",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "concussion",
+        "脑震荡",
+        "只差一个元音，常考"
+      ],
+      [
+        "confession",
+        "忏悔",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "concession stand",
+        "小卖部"
+      ],
+      [
+        "make concessions",
+        "作出让步"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -194,7 +364,41 @@ const VOCAB_DATA = [
       "nomineing"
     ],
     "celpipNote": "后缀 -ee 表示“被……的人”：employee、trainee、nominee。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "candidate",
+        "候选人",
+        "candidate 更通用"
+      ],
+      [
+        "finalist",
+        "决赛入围者",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "nominator",
+        "提名人",
+        "-or 与 -ee 方向相反"
+      ],
+      [
+        "nominal",
+        "名义上的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "Oscar nominee",
+        "奥斯卡提名者"
+      ],
+      [
+        "nominee director",
+        "名义董事"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -224,7 +428,41 @@ const VOCAB_DATA = [
       "nominationly"
     ],
     "celpipNote": "社区志愿者奖、员工奖常需要填写 nomination form（提名表）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "appointment",
+        "任命",
+        "appointment 是已决定"
+      ],
+      [
+        "selection",
+        "选择",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "nominal",
+        "名义上的",
+        "开头相同"
+      ],
+      [
+        "domination",
+        "支配",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "accept the nomination",
+        "接受提名"
+      ],
+      [
+        "nomination papers",
+        "提名文件"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -256,7 +494,41 @@ const VOCAB_DATA = [
       "deputily"
     ],
     "celpipNote": "加拿大政府里 deputy minister（副部长）是最高级的公务员，不是政治任命的部长。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "assistant",
+        "助理",
+        "assistant 级别低"
+      ],
+      [
+        "second-in-command",
+        "副手",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "depute",
+        "委派",
+        "动词"
+      ],
+      [
+        "duty",
+        "职责",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "deputy chief",
+        "副局长"
+      ],
+      [
+        "deputy head",
+        "副校长"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -286,7 +558,41 @@ const VOCAB_DATA = [
       "aiding"
     ],
     "celpipNote": "注意拼写：aide 是“助手（人）”，aid 是“帮助、援助”。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "assistant",
+        "助理",
+        "assistant 最通用"
+      ],
+      [
+        "adviser",
+        "顾问",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "aid",
+        "援助",
+        "少一个 e，读音相同，常考"
+      ],
+      [
+        "aide-de-camp",
+        "副官",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "top aide",
+        "高级助手"
+      ],
+      [
+        "personal aide",
+        "私人助理"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -316,7 +622,41 @@ const VOCAB_DATA = [
       "bureauly"
     ],
     "celpipNote": "加拿大生活常见：credit bureau（信用局，如 Equifax）、Better Business Bureau（商业改进局，可投诉商家）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "office",
+        "办公室",
+        "最通用"
+      ],
+      [
+        "agency",
+        "机构",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "bureaucracy",
+        "官僚",
+        "同词根"
+      ],
+      [
+        "buro",
+        "错误拼写",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "credit bureau",
+        "征信机构"
+      ],
+      [
+        "travel bureau",
+        "旅行社"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -343,7 +683,41 @@ const VOCAB_DATA = [
       "tribunally"
     ],
     "celpipNote": "安大略的 Landlord and Tenant Board 就是一种 tribunal；比法院便宜、快。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "court",
+        "法庭",
+        "court 正式司法"
+      ],
+      [
+        "board",
+        "委员会",
+        "Landlord and Tenant Board 是加拿大常用"
+      ]
+    ],
+    "conf": [
+      [
+        "tribune",
+        "护民官",
+        "开头相同"
+      ],
+      [
+        "tribute",
+        "致敬",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "employment tribunal",
+        "劳资仲裁庭"
+      ],
+      [
+        "bring before a tribunal",
+        "提交审裁处"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -371,7 +745,41 @@ const VOCAB_DATA = [
       "regiming"
     ],
     "celpipNote": "除政治义外，regime 还指“制度、规则体系”：a new tax regime；健身里 a training regime（训练计划）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "government",
+        "政府",
+        "中性；regime 常带贬义"
+      ],
+      [
+        "system",
+        "制度",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "regimen",
+        "养生法",
+        "多一个 n"
+      ],
+      [
+        "regiment",
+        "团（军队）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "regime change",
+        "政权更迭"
+      ],
+      [
+        "exercise regime",
+        "锻炼计划"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -407,7 +815,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "principle",
+        "原则",
+        "principle 最通用"
+      ],
+      [
+        "dogma",
+        "教条",
+        "dogma 带贬义"
+      ]
+    ],
+    "conf": [
+      [
+        "doctor",
+        "医生",
+        "开头相同"
+      ],
+      [
+        "document",
+        "文件",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "military doctrine",
+        "军事准则"
+      ],
+      [
+        "doctrinal",
+        "教义的"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -440,7 +882,41 @@ const VOCAB_DATA = [
       "embassily"
     ],
     "celpipNote": "护照、签证问题常要联系 embassy（大使馆，在首都）或 consulate（领事馆，在其他城市）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "consulate",
+        "领事馆",
+        "consulate 在其他城市，级别低"
+      ],
+      [
+        "mission",
+        "使团",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "ambassador",
+        "大使",
+        "人"
+      ],
+      [
+        "embargo",
+        "禁运",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "contact your embassy",
+        "联系使馆"
+      ],
+      [
+        "embassy in Ottawa",
+        "驻渥太华使馆"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Long Year at City Hall";

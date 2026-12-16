@@ -44,7 +44,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "live in",
+        "居住",
+        "口语；inhabit 不加 in"
+      ],
+      [
+        "occupy",
+        "占用",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "inhibit",
+        "抑制",
+        "只差一个字母，常考"
+      ],
+      [
+        "habit",
+        "习惯",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "inhabitant",
+        "居民"
+      ],
+      [
+        "uninhabited",
+        "无人居住的"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -78,7 +112,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "banishment",
+        "放逐",
+        "更书面"
+      ],
+      [
+        "deportation",
+        "驱逐出境",
+        "deportation 偏移民执法"
+      ]
+    ],
+    "conf": [
+      [
+        "exit",
+        "出口",
+        "开头相同"
+      ],
+      [
+        "exhale",
+        "呼气",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "self-imposed exile",
+        "自我放逐"
+      ],
+      [
+        "government in exile",
+        "流亡政府"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -110,7 +178,41 @@ const VOCAB_DATA = [
       "autonomily"
     ],
     "celpipNote": "职场话题：Employees want more autonomy（员工想要更多自主权）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "independence",
+        "独立",
+        "independence 偏国家"
+      ],
+      [
+        "self-government",
+        "自治",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "autonomous",
+        "自主的",
+        "形容词"
+      ],
+      [
+        "automation",
+        "自动化",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "autonomous vehicle",
+        "自动驾驶汽车"
+      ],
+      [
+        "regional autonomy",
+        "地区自治"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -146,7 +248,41 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "integration",
+        "融合",
+        "integration 偏融入"
+      ],
+      [
+        "acceptance",
+        "接纳",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "inclusive",
+        "包容的",
+        "形容词"
+      ],
+      [
+        "exclusion",
+        "排斥（反义）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "inclusive language",
+        "包容性语言"
+      ],
+      [
+        "social inclusion",
+        "社会融入"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -178,7 +314,36 @@ const VOCAB_DATA = [
       "hostilitily"
     ],
     "celpipNote": "hostile 的名词形式；a hostile work environment（敌对的工作环境）也常用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "animosity",
+        "敌意",
+        "更书面"
+      ],
+      [
+        "resentment",
+        "怨恨",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "hospitality",
+        "好客",
+        "只差几个字母，意思相反"
+      ]
+    ],
+    "phr": [
+      [
+        "hostilities",
+        "战事（复数）"
+      ],
+      [
+        "open hostility",
+        "公开的敌意"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -208,7 +373,41 @@ const VOCAB_DATA = [
       "aggressionly"
     ],
     "celpipNote": "注意形容词 aggressive 在商业里可以是褒义：an aggressive sales plan（积极进取的销售计划）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "violence",
+        "暴力",
+        "violence 偏行为结果"
+      ],
+      [
+        "hostility",
+        "敌意",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "aggressive",
+        "有攻击性的；积极进取的",
+        "形容词"
+      ],
+      [
+        "regression",
+        "倒退",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "passive-aggressive",
+        "消极抵抗的"
+      ],
+      [
+        "road rage",
+        "路怒"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -238,7 +437,41 @@ const VOCAB_DATA = [
       "confrontationly"
     ],
     "celpipNote": "I try to avoid confrontation（我尽量避免正面冲突）——口语题谈性格时可用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "conflict",
+        "冲突",
+        "conflict 更宽"
+      ],
+      [
+        "clash",
+        "冲突",
+        "clash 偏短暂激烈"
+      ]
+    ],
+    "conf": [
+      [
+        "confront",
+        "面对",
+        "动词"
+      ],
+      [
+        "conformation",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "confrontational",
+        "对抗性的"
+      ],
+      [
+        "face-to-face",
+        "当面"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -273,7 +506,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "self-control",
+        "自制",
+        "更口语"
+      ],
+      [
+        "moderation",
+        "适度",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "restrain",
+        "克制（动词）",
+        ""
+      ],
+      [
+        "restraining order",
+        "禁止令",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "show restraint",
+        "保持克制"
+      ],
+      [
+        "physical restraint",
+        "身体约束"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -311,7 +578,41 @@ const VOCAB_DATA = [
         "8",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "parenting",
+        "育儿的",
+        "parenting 指教养方式"
+      ],
+      [
+        "paternal",
+        "父亲的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "parent",
+        "父母",
+        "名词"
+      ],
+      [
+        "patental 无此词",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "parental controls",
+        "家长控制"
+      ],
+      [
+        "parental guidance",
+        "家长指导"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -341,7 +642,41 @@ const VOCAB_DATA = [
       "maternally"
     ],
     "celpipNote": "maternal grandmother = 外婆；paternal grandmother = 奶奶。maternity leave = 产假。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "motherly",
+        "母亲般的",
+        "motherly 偏慈爱"
+      ],
+      [
+        "maternity",
+        "孕产的",
+        "maternity leave 是产假"
+      ]
+    ],
+    "conf": [
+      [
+        "paternal",
+        "父亲的",
+        "对应词"
+      ],
+      [
+        "material",
+        "材料，开头相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "maternal instinct",
+        "母性本能"
+      ],
+      [
+        "maternity leave",
+        "产假"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -370,7 +705,41 @@ const VOCAB_DATA = [
       "sacredding"
     ],
     "celpipNote": "原住民语境：sacred land / sacred sites（圣地）；也可比喻：Sunday dinner is sacred in our family。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "holy",
+        "神圣的",
+        "holy 偏宗教"
+      ],
+      [
+        "revered",
+        "受尊崇的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "scared",
+        "害怕的",
+        "字母顺序不同，常看错"
+      ],
+      [
+        "secret",
+        "秘密",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sacred cow",
+        "不可批评的事物"
+      ],
+      [
+        "nothing is sacred",
+        "没有什么是不能碰的"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -397,7 +766,41 @@ const VOCAB_DATA = [
       "cultly"
     ],
     "celpipNote": "cult following（一批狂热粉丝）、cult classic（小众经典）是中性甚至褒义的用法。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "sect",
+        "教派",
+        "sect 不一定贬义"
+      ],
+      [
+        "following",
+        "粉丝群",
+        "cult following 是死忠粉"
+      ]
+    ],
+    "conf": [
+      [
+        "culture",
+        "文化",
+        "同词根"
+      ],
+      [
+        "cultivate",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "cult classic",
+        "经典小众作品"
+      ],
+      [
+        "personality cult",
+        "个人崇拜"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -428,7 +831,41 @@ const VOCAB_DATA = [
       "worshipping"
     ],
     "celpipNote": "place of worship（礼拜场所）是对教堂、清真寺、寺庙等的统称。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "adore",
+        "崇拜",
+        "adore 偏喜爱"
+      ],
+      [
+        "idolize",
+        "偶像化",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "warship",
+        "军舰",
+        "元音不同"
+      ],
+      [
+        "worthship 无此词",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "place of worship",
+        "宗教场所"
+      ],
+      [
+        "hero worship",
+        "英雄崇拜"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Neighbourhood Learns to Share Space";

@@ -42,7 +42,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "outing",
+        "出游",
+        "outing 更口语"
+      ],
+      [
+        "day trip",
+        "一日游",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "incursion",
+        "入侵",
+        "词尾相同"
+      ],
+      [
+        "excursus",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "go on an excursion",
+        "去远足"
+      ],
+      [
+        "shore excursion",
+        "上岸观光（邮轮）"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -76,7 +110,36 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "map book",
+        "地图册",
+        "口语"
+      ],
+      [
+        "gazetteer",
+        "地名词典",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "Atlas",
+        "阿特拉斯（神话人物）",
+        "大写专有名词"
+      ]
+    ],
+    "phr": [
+      [
+        "road atlas",
+        "公路地图"
+      ],
+      [
+        "anatomy atlas",
+        "解剖图谱"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -111,7 +174,36 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "polar",
+        "极地的",
+        "polar 包括南北极"
+      ],
+      [
+        "freezing",
+        "严寒的",
+        "arctic 口语指“极冷”"
+      ]
+    ],
+    "conf": [
+      [
+        "Antarctic",
+        "南极的",
+        "多了 Ant-"
+      ]
+    ],
+    "phr": [
+      [
+        "Arctic Circle",
+        "北极圈"
+      ],
+      [
+        "arctic temperatures",
+        "严寒气温"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -145,7 +237,41 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "mainland",
+        "大陆的",
+        "mainland 偏与岛对比"
+      ],
+      [
+        "intercontinental",
+        "洲际的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "continent",
+        "大陆",
+        "名词"
+      ],
+      [
+        "contingent",
+        "取决于……的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "continental shelf",
+        "大陆架"
+      ],
+      [
+        "the continental US",
+        "美国本土"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -182,7 +308,41 @@ const VOCAB_DATA = [
         "8",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "marine",
+        "海洋的",
+        "marine 偏海洋生物"
+      ],
+      [
+        "nautical",
+        "航海的",
+        "nautical 偏航行技术"
+      ]
+    ],
+    "conf": [
+      [
+        "Maritimes",
+        "加拿大沿海三省",
+        "大写专有名词"
+      ],
+      [
+        "martial",
+        "军事的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "maritime law",
+        "海事法"
+      ],
+      [
+        "Maritime provinces",
+        "沿海省份"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -217,7 +377,41 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "altitude",
+        "海拔",
+        "altitude 偏飞行高度"
+      ],
+      [
+        "height",
+        "高度",
+        "最通用"
+      ]
+    ],
+    "conf": [
+      [
+        "elevator",
+        "电梯",
+        "同词根"
+      ],
+      [
+        "evaluation",
+        "评估",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "above sea level",
+        "海拔"
+      ],
+      [
+        "elevate",
+        "提升"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -256,7 +450,36 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "stony",
+        "多石的",
+        "stony 也指冷漠"
+      ],
+      [
+        "unstable",
+        "不稳的",
+        "rocky 口语指“不顺”"
+      ]
+    ],
+    "conf": [
+      [
+        "rocket",
+        "火箭",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "rocky road",
+        "坎坷的路"
+      ],
+      [
+        "Rocky Mountains",
+        "落基山脉"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -291,7 +514,41 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "moor",
+        "系泊",
+        "moor 用绳子拴在岸边"
+      ],
+      [
+        "host",
+        "主持人",
+        "news anchor 即新闻主播"
+      ]
+    ],
+    "conf": [
+      [
+        "anker",
+        "错误拼写",
+        ""
+      ],
+      [
+        "angle",
+        "角度",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "anchor store",
+        "主力店"
+      ],
+      [
+        "weigh anchor",
+        "起锚"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -323,7 +580,36 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "over the side",
+        "落水",
+        "口语"
+      ],
+      [
+        "into the water",
+        "掉进水里",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "aboard",
+        "在船上",
+        "反义"
+      ]
+    ],
+    "phr": [
+      [
+        "go overboard",
+        "做得过头"
+      ],
+      [
+        "throw overboard",
+        "抛弃"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -360,7 +646,36 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "fort",
+        "要塞",
+        "fort 指建筑；garrison 指驻军"
+      ],
+      [
+        "base",
+        "基地",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "guardian",
+        "守护者",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "garrison town",
+        "驻军城镇"
+      ],
+      [
+        "garrison duty",
+        "驻守任务"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -395,7 +710,41 @@ const VOCAB_DATA = [
         "9",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "burning",
+        "燃烧",
+        "burning 最口语"
+      ],
+      [
+        "ignition",
+        "点火",
+        "ignition 是开始燃烧"
+      ]
+    ],
+    "conf": [
+      [
+        "combust",
+        "燃烧",
+        "动词"
+      ],
+      [
+        "compulsion",
+        "强迫",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "spontaneous combustion",
+        "自燃"
+      ],
+      [
+        "combustion chamber",
+        "燃烧室"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -429,7 +778,41 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "thrust",
+        "推力",
+        "thrust 偏力的大小"
+      ],
+      [
+        "drive",
+        "驱动",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "propeller",
+        "螺旋桨",
+        "同词根"
+      ],
+      [
+        "repulsion",
+        "排斥",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "jet propulsion",
+        "喷气推进"
+      ],
+      [
+        "electric propulsion",
+        "电力推进"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -464,7 +847,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "dangerous",
+        "危险的",
+        "dangerous 最通用；hazardous 多见于标识、规定"
+      ],
+      [
+        "toxic",
+        "有毒的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "hazard",
+        "危险（名词）",
+        ""
+      ],
+      [
+        "haphazard",
+        "随意的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "hazard lights",
+        "危险警示灯"
+      ],
+      [
+        "hazardous to health",
+        "危害健康"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -499,7 +916,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "the suburbs",
+        "郊区",
+        "口语"
+      ],
+      [
+        "outskirts",
+        "市郊",
+        "outskirts 偏边缘"
+      ]
+    ],
+    "conf": [
+      [
+        "suburban",
+        "郊区的",
+        "形容词"
+      ],
+      [
+        "urban",
+        "城市的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "suburban sprawl",
+        "郊区蔓延"
+      ],
+      [
+        "commuter belt",
+        "通勤带"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -532,7 +983,36 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "urban sprawl",
+        "城市蔓延",
+        "常带批评"
+      ],
+      [
+        "decentralization",
+        "分散化",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "urbanization",
+        "城市化",
+        "相反方向"
+      ]
+    ],
+    "phr": [
+      [
+        "suburbanization of",
+        "……的郊区化"
+      ],
+      [
+        "post-war suburbanization",
+        "战后郊区化"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -566,7 +1046,41 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "accent",
+        "口音",
+        "accent 只是发音不同；dialect 连词汇语法也不同"
+      ],
+      [
+        "vernacular",
+        "方言",
+        "更学术"
+      ]
+    ],
+    "conf": [
+      [
+        "dialogue",
+        "对话",
+        "开头相同"
+      ],
+      [
+        "dialectic",
+        "辩证法",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "regional dialect",
+        "地方方言"
+      ],
+      [
+        "speak with an accent",
+        "带口音说话"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -604,7 +1118,41 @@ const VOCAB_DATA = [
         "Set 12-2",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "topic",
+        "话题",
+        "topic 是讨论的内容；theme 是贯穿的主旨"
+      ],
+      [
+        "motif",
+        "母题",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "thyme",
+        "百里香",
+        "读音相同"
+      ],
+      [
+        "team",
+        "团队",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "theme song",
+        "主题曲"
+      ],
+      [
+        "themed party",
+        "主题派对"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -642,7 +1190,36 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "award",
+        "奖项",
+        "award 更泛"
+      ],
+      [
+        "cup",
+        "奖杯",
+        "cup 偏体育"
+      ]
+    ],
+    "conf": [
+      [
+        "atrophy",
+        "萎缩",
+        "多了 a-"
+      ]
+    ],
+    "phr": [
+      [
+        "trophy case",
+        "奖杯陈列柜"
+      ],
+      [
+        "trophy wife",
+        "花瓶妻子（贬义）"
+      ]
+    ]
   },
   {
     "id": 19,
@@ -680,7 +1257,41 @@ const VOCAB_DATA = [
         "3",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "beginner",
+        "初学者",
+        "beginner 最口语"
+      ],
+      [
+        "rookie",
+        "新手",
+        "rookie 偏工作、体育"
+      ]
+    ],
+    "conf": [
+      [
+        "novel",
+        "小说；新颖的",
+        "同词根"
+      ],
+      [
+        "notice",
+        "注意",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "complete novice",
+        "完全的新手"
+      ],
+      [
+        "novice level",
+        "初级水平"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Week in the Maritimes";

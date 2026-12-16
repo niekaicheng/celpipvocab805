@@ -42,7 +42,41 @@ const VOCAB_DATA = [
         "5",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "nutrient",
+        "营养素",
+        "nutrient 更宽，包括维生素"
+      ],
+      [
+        "ore",
+        "矿石",
+        "ore 是含金属的矿石"
+      ]
+    ],
+    "conf": [
+      [
+        "miner",
+        "矿工",
+        "开头相同"
+      ],
+      [
+        "minimal",
+        "最少的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "mineral deposits",
+        "矿藏"
+      ],
+      [
+        "mineral rights",
+        "采矿权"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -78,7 +112,36 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "honey",
+        "蜂蜜",
+        "蜂蜜由花蜜酿成"
+      ],
+      [
+        "sap",
+        "树液",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "nectarine",
+        "油桃",
+        "多了 -ine"
+      ]
+    ],
+    "phr": [
+      [
+        "nectar of the gods",
+        "琼浆玉液"
+      ],
+      [
+        "nectar-rich flowers",
+        "富含花蜜的花"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -113,7 +176,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "haddock",
+        "黑线鳕",
+        "也是常见白鱼"
+      ],
+      [
+        "whitefish",
+        "白鱼",
+        "统称"
+      ]
+    ],
+    "conf": [
+      [
+        "code",
+        "代码",
+        "多一个 e"
+      ],
+      [
+        "COD",
+        "货到付款",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "fish and chips",
+        "炸鱼薯条"
+      ],
+      [
+        "cod moratorium",
+        "鳕鱼禁捕令（纽芬兰）"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -154,7 +251,41 @@ const VOCAB_DATA = [
         "Set 13-1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "settlement",
+        "定居点",
+        "settlement 中性"
+      ],
+      [
+        "community",
+        "群落",
+        "动物群也可用 community"
+      ]
+    ],
+    "conf": [
+      [
+        "colon",
+        "冒号；结肠",
+        "开头相同"
+      ],
+      [
+        "colonel",
+        "上校",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "colonial",
+        "殖民的"
+      ],
+      [
+        "colonize",
+        "殖民"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -190,7 +321,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "plenty",
+        "充足",
+        "plenty 口语"
+      ],
+      [
+        "wealth",
+        "丰富",
+        "a wealth of 更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "abundant",
+        "丰富的",
+        "形容词"
+      ],
+      [
+        "abandon",
+        "放弃，开头相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in abundance",
+        "大量地"
+      ],
+      [
+        "an abundance of caution",
+        "出于极度谨慎"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -226,7 +391,41 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "picturesque",
+        "如画的",
+        "更书面"
+      ],
+      [
+        "beautiful",
+        "美丽的",
+        "最通用"
+      ]
+    ],
+    "conf": [
+      [
+        "scene",
+        "场景",
+        "名词"
+      ],
+      [
+        "scenery",
+        "风景（名词）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "scenic lookout",
+        "观景台"
+      ],
+      [
+        "take the scenic route",
+        "走风景好的路（绕远）"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -262,7 +461,36 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "transatlantic",
+        "跨大西洋的",
+        "指具体大洋"
+      ],
+      [
+        "overseas",
+        "海外的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "trans-ocean",
+        "写法不同",
+        "常见写法无连字符"
+      ]
+    ],
+    "phr": [
+      [
+        "transpacific",
+        "跨太平洋的"
+      ],
+      [
+        "transatlantic flight",
+        "跨大西洋航班"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -297,7 +525,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "reunion",
+        "团聚",
+        "reunion 是一次聚会；reunification 偏长期、政策"
+      ],
+      [
+        "reconciliation",
+        "和解",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "reunion",
+        "团聚",
+        "常混"
+      ],
+      [
+        "unification",
+        "统一",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "family reunification program",
+        "家庭团聚移民项目"
+      ],
+      [
+        "class reunion",
+        "同学聚会"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -335,7 +597,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "appear",
+        "出现",
+        "appear 最通用"
+      ],
+      [
+        "surface",
+        "浮出",
+        "surface 偏从下面出来"
+      ]
+    ],
+    "conf": [
+      [
+        "immerge / immerse",
+        "浸入",
+        "方向相反"
+      ],
+      [
+        "merge",
+        "合并",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "emerging markets",
+        "新兴市场"
+      ],
+      [
+        "emerge victorious",
+        "最终获胜"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -372,7 +668,41 @@ const VOCAB_DATA = [
         "7",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "go through",
+        "经历",
+        "口语"
+      ],
+      [
+        "experience",
+        "经历",
+        "experience 更宽"
+      ]
+    ],
+    "conf": [
+      [
+        "undergone",
+        "过去分词",
+        "不规则变化"
+      ],
+      [
+        "undertake",
+        "承担",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "undergo treatment",
+        "接受治疗"
+      ],
+      [
+        "undergo renovation",
+        "进行翻修"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -408,7 +738,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "breed",
+        "繁殖",
+        "breed 偏动物、养殖"
+      ],
+      [
+        "copy",
+        "复制",
+        "copy 最口语"
+      ]
+    ],
+    "conf": [
+      [
+        "reproduction",
+        "复制品；繁殖",
+        "名词"
+      ],
+      [
+        "produce",
+        "生产",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "reproductive health",
+        "生殖健康"
+      ],
+      [
+        "cannot be reproduced",
+        "不得复制"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -448,7 +812,41 @@ const VOCAB_DATA = [
         "3",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "remove",
+        "去除",
+        "remove 最通用"
+      ],
+      [
+        "get rid of",
+        "摆脱",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "illuminate",
+        "照亮",
+        "押韵，常混"
+      ],
+      [
+        "limit",
+        "限制",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "elimination round",
+        "淘汰赛"
+      ],
+      [
+        "process of elimination",
+        "排除法"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -484,7 +882,41 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "use",
+        "使用",
+        "use 最口语"
+      ],
+      [
+        "usage",
+        "用量",
+        "usage 偏使用量"
+      ]
+    ],
+    "conf": [
+      [
+        "utility",
+        "公用事业",
+        "同词根"
+      ],
+      [
+        "utilize",
+        "利用（动词）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "capacity utilization",
+        "产能利用率"
+      ],
+      [
+        "utility bill",
+        "水电费账单"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -516,7 +948,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "convey",
+        "传达",
+        "convey 偏信息"
+      ],
+      [
+        "give",
+        "给予",
+        "最通用"
+      ]
+    ],
+    "conf": [
+      [
+        "impact",
+        "影响",
+        "只差一个字母"
+      ],
+      [
+        "part",
+        "部分",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "impart wisdom",
+        "传授智慧"
+      ],
+      [
+        "impart a sense of",
+        "给人……的感觉"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -550,7 +1016,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "allowance",
+        "限额",
+        "allowance 偏可得的量"
+      ],
+      [
+        "portion",
+        "份",
+        "portion 偏一份食物"
+      ]
+    ],
+    "conf": [
+      [
+        "ratio",
+        "比例",
+        "少一个 n"
+      ],
+      [
+        "rational",
+        "理性的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "ration book",
+        "配给簿"
+      ],
+      [
+        "on rations",
+        "按配额供应"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -585,7 +1085,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "tip",
+        "垃圾场",
+        "英式"
+      ],
+      [
+        "landfill",
+        "填埋场",
+        "landfill 是正式说法"
+      ]
+    ],
+    "conf": [
+      [
+        "damp",
+        "潮湿的",
+        "元音不同"
+      ],
+      [
+        "dumb",
+        "哑的，读音相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "down in the dumps",
+        "情绪低落"
+      ],
+      [
+        "dump someone",
+        "甩了某人"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -621,7 +1155,41 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "dampener",
+        "抑制物",
+        "同义"
+      ],
+      [
+        "wet blanket",
+        "扫兴的人",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "dampen",
+        "使潮湿；抑制",
+        "动词"
+      ],
+      [
+        "dumper",
+        "倾倒者",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "put a damper on",
+        "给……泼冷水"
+      ],
+      [
+        "open the flue",
+        "打开烟道"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -656,7 +1224,41 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "glide",
+        "滑行",
+        "glide 更轻、更平稳"
+      ],
+      [
+        "slip",
+        "滑倒",
+        "slip 是意外"
+      ]
+    ],
+    "conf": [
+      [
+        "slid",
+        "过去式",
+        "不规则"
+      ],
+      [
+        "slight",
+        "轻微的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "slide show",
+        "幻灯片放映"
+      ],
+      [
+        "let it slide",
+        "算了不计较"
+      ]
+    ]
   },
   {
     "id": 19,
@@ -693,7 +1295,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "equally",
+        "平等地",
+        "equally 偏份额相同"
+      ],
+      [
+        "uniformly",
+        "均匀地",
+        "更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "even",
+        "甚至；平的",
+        "副词/形容词"
+      ],
+      [
+        "evening",
+        "晚上",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "evenly matched",
+        "势均力敌"
+      ],
+      [
+        "spread evenly",
+        "均匀涂抹"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Summer on the Island";

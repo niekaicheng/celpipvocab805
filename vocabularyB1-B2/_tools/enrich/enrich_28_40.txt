@@ -1,0 +1,187 @@
+# Day 28
+mineral|nutrient=营养素=nutrient 更宽，包括维生素;ore=矿石=ore 是含金属的矿石|miner=矿工=开头相同;minimal=最少的|mineral deposits=矿藏;mineral rights=采矿权
+nectar|honey=蜂蜜=蜂蜜由花蜜酿成;sap=树液|nectarine=油桃=多了 -ine|nectar of the gods=琼浆玉液;nectar-rich flowers=富含花蜜的花
+cod|haddock=黑线鳕=也是常见白鱼;whitefish=白鱼=统称|cod vs. code=代码=多一个 e;COD=货到付款|fish and chips=炸鱼薯条;cod moratorium=鳕鱼禁捕令（纽芬兰）
+colony|settlement=定居点=settlement 中性;community=群落=动物群也可用 community|colon=冒号；结肠=开头相同;colonel=上校|colonial=殖民的;colonize=殖民
+abundance|plenty=充足=plenty 口语;wealth=丰富=a wealth of 更正式|abundant=丰富的=形容词;abandon=放弃，开头相近|in abundance=大量地;an abundance of caution=出于极度谨慎
+scenic|picturesque=如画的=更书面;beautiful=美丽的=最通用|scene=场景=名词;scenery=风景（名词）|scenic lookout=观景台;take the scenic route=走风景好的路（绕远）
+transoceanic|transatlantic=跨大西洋的=指具体大洋;overseas=海外的|transoceanic vs. trans-ocean=写法不同=常见写法无连字符|transpacific=跨太平洋的;transatlantic flight=跨大西洋航班
+reunification|reunion=团聚=reunion 是一次聚会；reunification 偏长期、政策;reconciliation=和解|reunion=团聚=常混;unification=统一|family reunification program=家庭团聚移民项目;class reunion=同学聚会
+emerge|appear=出现=appear 最通用;surface=浮出=surface 偏从下面出来|immerge / immerse=浸入=方向相反;merge=合并|emerging markets=新兴市场;emerge victorious=最终获胜
+undergo|go through=经历=口语;experience=经历=experience 更宽|undergone=过去分词=不规则变化;undertake=承担|undergo treatment=接受治疗;undergo renovation=进行翻修
+reproduce|breed=繁殖=breed 偏动物、养殖;copy=复制=copy 最口语|reproduction=复制品；繁殖=名词;produce=生产|reproductive health=生殖健康;cannot be reproduced=不得复制
+eliminate|remove=去除=remove 最通用;get rid of=摆脱=口语|illuminate=照亮=押韵，常混;eliminate vs. limit=限制|elimination round=淘汰赛;process of elimination=排除法
+utilization|use=使用=use 最口语;usage=用量=usage 偏使用量|utility=公用事业=同词根;utilize=利用（动词）|capacity utilization=产能利用率;utility bill=水电费账单
+impart|convey=传达=convey 偏信息;give=给予=最通用|impart vs. impact=影响=只差一个字母;part=部分|impart wisdom=传授智慧;impart a sense of=给人……的感觉
+ration|allowance=限额=allowance 偏可得的量;portion=份=portion 偏一份食物|ratio=比例=少一个 n;rational=理性的|ration book=配给簿;on rations=按配额供应
+dump|tip=垃圾场=英式;landfill=填埋场=landfill 是正式说法|damp=潮湿的=元音不同;dumb=哑的，读音相近|down in the dumps=情绪低落;dump someone=甩了某人
+damper|dampener=抑制物=同义;wet blanket=扫兴的人=口语|dampen=使潮湿；抑制=动词;dumper=倾倒者|put a damper on=给……泼冷水;open the flue=打开烟道
+slide|glide=滑行=glide 更轻、更平稳;slip=滑倒=slip 是意外|slid=过去式=不规则;slight=轻微的|slide show=幻灯片放映;let it slide=算了不计较
+evenly|equally=平等地=equally 偏份额相同;uniformly=均匀地=更正式|even=甚至；平的=副词/形容词;evening=晚上|evenly matched=势均力敌;spread evenly=均匀涂抹
+# Day 29
+assessment|evaluation=评估=evaluation 偏打分评价;appraisal=鉴定|assessor=评估员=人;asset=资产|needs assessment=需求评估;self-assessment=自我评估
+mature|grown-up=成熟的=口语;adult=成年的|immature=不成熟=反义;nature=自然，押韵|mature student=大龄学生;come to maturity=成熟，到期
+parallel|similar=相似的=similar 最通用;analogous=类似的=analogous 偏书面|paralyze=瘫痪=开头相同;parallel 中间两个 l 常拼错|in parallel=同时进行;parallel parking=侧方停车
+vary|differ=不同=differ 是彼此不同；vary 是会变化;fluctuate=波动=fluctuate 偏数字|very=非常=元音不同;various=各种各样的|vary in size=大小不一;results may vary=结果可能有差异
+crop|harvest=收成=harvest 偏收割这件事;yield=产量=yield 偏数量|crop vs. crap=废话（粗）=元音不同;cropped=剪裁的|crop up=突然出现;the cream of the crop=精英
+shot|attempt=尝试=give it a shot 即 try;injection=打针=flu shot|shot vs. shoot=射击（动词）=shot 是过去式/名词|a long shot=希望渺茫的事;big shot=大人物
+contest|competition=竞赛=competition 更泛;challenge=质疑=contest a decision 是质疑|context=上下文=只差一个字母;contestant=参赛者|contest a will=对遗嘱提出异议;no contest=毫无悬念
+abortion|termination of pregnancy=终止妊娠=医学说法;miscarriage=流产=miscarriage 是自然流产|abortive=失败的=形容词，与堕胎无关|pro-choice=支持选择权;pro-life=反堕胎
+segment|section=部分=section 偏文件、建筑;portion=一部分|segment vs. sediment=沉淀物=开头相近;fragment=碎片|market segment=细分市场;segmentation=划分
+compete|contend=竞争=更正式;rival=与……匹敌|complete=完成=只差一个字母;competent=有能力的|compete against=与……竞争;competitive edge=竞争优势
+# Day 30
+entice|lure=引诱=lure 带陷阱;tempt=诱惑=tempt 偏想要|enhance=增强=开头相近;entire=整个的|enticing offer=诱人的优惠;entice away=挖走（员工）
+adore|love=爱=adore 程度更强;cherish=珍惜=cherish 偏珍视|adorn=装饰=只差一个字母;ardour=热情|adorable=可爱的;absolutely adore=非常喜欢
+agonize|struggle=挣扎=struggle 更泛;fret=烦恼=fret 偏担心小事|antagonize=激怒=多了 ant-;agony=痛苦（名词）|agonize over every detail=纠结每个细节;agonizing wait=煎熬的等待
+indulge|pamper=宠爱=pamper 偏照顾舒服;spoil=宠坏=spoil 带贬义|indulgent=放纵的=形容词;divulge=泄露，押韵|indulge a child=溺爱孩子;guilty indulgence=罪恶的享受
+instill|teach=教=最通用;cultivate=培养=cultivate 偏长期|install=安装=只差一个字母，常考;distill=蒸馏|instill fear=灌输恐惧;instill discipline=培养纪律
+opinionated|stubborn=固执的=stubborn 偏不肯改变;dogmatic=教条的=更书面|opinion=意见=名词;opinionative|strong opinions=强烈的观点;keep an open mind=保持开放
+weary|tired=累的=tired 最通用;exhausted=精疲力竭=程度最深|wary=小心的=少一个 e，常考;worry=担心|grow weary of=逐渐厌倦;bone-weary=累到骨子里
+yearn|long=渴望=long for 同义;crave=渴求=crave 偏身体上想要|yarn=纱线=少一个 e;learn=学习|yearning=渴望（名词）;yearn for home=思乡
+exaggeration|overstatement=言过其实=更正式;hyperbole=夸张修辞=文学术语|exaggerate=夸大（动词）;exasperation=恼怒|no exaggeration=一点不夸张;gross exaggeration=严重夸大
+unwittingly|unknowingly=不知不觉地=同义，更口语;accidentally=意外地|witty=机智的=同词根 wit;wittingly=有意地（反义）|unwitting victim=不知情的受害者;without realizing=没意识到
+aptly|appropriately=恰当地=更通用;fittingly=恰如其分地|apt=恰当的；易于……的=形容词;adeptly=熟练地|aptly named=名副其实;apt to=容易……
+vigorous|energetic=精力充沛的=energetic 偏人;intense=强烈的|rigorous=严格的=开头一个字母之差，常考;vigour=活力|vigorous debate=激烈辩论;vigorous growth=旺盛生长
+converse|talk=谈话=talk 最口语;chat=聊天=chat 更随意|converse (n.)=相反的事物=同形，重音在前;conversant=熟悉的|conversely=相反地;the converse is true=反之亦然
+# Day 31
+aground|stranded=搁浅的=stranded 也指人被困;beached=搁浅在岸上的=偏鲸鱼|around=周围=少一个 g，常看错;ground=地面|run aground=搁浅;go aground on=在……搁浅
+boardwalk|promenade=海滨步道=promenade 不一定是木板;pier=码头=pier 伸入水中|board walk=错误分写;sidewalk=人行道|boardwalk shops=木板路上的小店;along the waterfront=沿着海滨
+plaza|square=广场=square 更通用;mall=商场=shopping plaza 在加拿大常指露天商场|plaza vs. piazza=意大利广场=拼写相近|strip plaza=沿街商场;town square=城镇广场
+laundromat|laundry=洗衣房=laundry 也指要洗的衣服;dry cleaner=干洗店=dry cleaner 不是自助|laundry=洗衣物=常混|do the laundry=洗衣服;coin-operated=投币的
+stairwell|staircase=楼梯=staircase 指楼梯本身;stairway=楼梯=同义|stairwell vs. stair rail=扶手=不同部位|fire exit=消防出口;take the stairs=走楼梯
+vault|safe=保险箱=safe 小，可移动;strongroom=保险库|vault vs. fault=过错=押韵;volt=伏特，读音相近|pole vault=撑竿跳;vaulted ceiling=拱形天花板
+arena|stadium=体育场=stadium 多为露天;rink=冰场=rink 指冰面|arena vs. area=区域=多一个 n;aroma=香味|political arena=政治舞台;enter the arena=进入竞争
+lodge|cabin=小木屋=cabin 偏私人;inn=小旅馆|lodge vs. dodge=躲避=押韵;lounge=休息室|lodge a complaint=正式投诉;hunting lodge=狩猎小屋
+lounge|waiting room=候诊室=更通用;lobby=大堂=lobby 是入口大厅|lunge=猛冲=少一个 o;lodge=小屋|lounge around=闲逛，懒散;lounge chair=躺椅
+layout|arrangement=安排=arrangement 更泛;design=设计|lay out=摆出；解释（动词，分开）=layout 是名词|open-concept layout=开放式格局;page layout=版面设计
+pave|surface=铺面=surface 偏路面材料;lay=铺设|pave vs. pace=步伐=只差一个字母;pavement=人行道（英）/路面（北美）|pave the way for=为……铺平道路;paved road=柏油路
+# Day 32
+inhabit|live in=居住=口语；inhabit 不加 in;occupy=占用|inhibit=抑制=只差一个字母，常考;habit=习惯|inhabitant=居民;uninhabited=无人居住的
+exile|banishment=放逐=更书面;deportation=驱逐出境=deportation 偏移民执法|exit=出口=开头相同;exhale=呼气|self-imposed exile=自我放逐;government in exile=流亡政府
+autonomy|independence=独立=independence 偏国家;self-government=自治|autonomous=自主的=形容词;automation=自动化|autonomous vehicle=自动驾驶汽车;regional autonomy=地区自治
+inclusion|integration=融合=integration 偏融入;acceptance=接纳|inclusive=包容的=形容词;exclusion=排斥（反义）|inclusive language=包容性语言;social inclusion=社会融入
+hostility|animosity=敌意=更书面;resentment=怨恨|hospitality=好客=只差几个字母，意思相反|hostilities=战事（复数）;open hostility=公开的敌意
+aggression|violence=暴力=violence 偏行为结果;hostility=敌意|aggressive=有攻击性的；积极进取的=形容词;regression=倒退|passive-aggressive=消极抵抗的;road rage=路怒
+confrontation|conflict=冲突=conflict 更宽;clash=冲突=clash 偏短暂激烈|confront=面对=动词;conformation|confrontational=对抗性的;face-to-face=当面
+restraint|self-control=自制=更口语;moderation=适度|restrain=克制（动词）;restraining order=禁止令|show restraint=保持克制;physical restraint=身体约束
+parental|parenting=育儿的=parenting 指教养方式;paternal=父亲的|parent=父母=名词;patental 无此词|parental controls=家长控制;parental guidance=家长指导
+maternal|motherly=母亲般的=motherly 偏慈爱;maternity=孕产的=maternity leave 是产假|paternal=父亲的=对应词;material=材料，开头相近|maternal instinct=母性本能;maternity leave=产假
+sacred|holy=神圣的=holy 偏宗教;revered=受尊崇的|scared=害怕的=字母顺序不同，常看错;secret=秘密|sacred cow=不可批评的事物;nothing is sacred=没有什么是不能碰的
+cult|sect=教派=sect 不一定贬义;following=粉丝群=cult following 是死忠粉|culture=文化=同词根;cultivate|cult classic=经典小众作品;personality cult=个人崇拜
+worship|adore=崇拜=adore 偏喜爱;idolize=偶像化|warship=军舰=元音不同;worthship 无此词|place of worship=宗教场所;hero worship=英雄崇拜
+# Day 33
+grip|grasp=抓住=grasp 也指理解;hold=握=最通用|grip vs. gripe=抱怨=多一个 e;grab=抓取|get a grip=冷静下来;come to grips with=着手解决
+blast|explosion=爆炸=explosion 更正式;gust=一阵风=gust 偏风|blast vs. blessed=有福的=读音不同;last=最后|have a blast=玩得很开心;full blast=开到最大
+headache|migraine=偏头痛=migraine 更严重;hassle=麻烦事=口语|heartache=心痛=一个字母之差|splitting headache=剧烈头痛;give someone a headache=让人头疼
+handicap|disadvantage=不利条件=更通用;disability=残疾=现在常用 disability，handicap 偏旧|handicraft=手工艺=开头相同|accessible parking=无障碍停车位;handicap in golf=高尔夫差点
+thou|you=你=现代说法;thee=你（宾格）=thou 是主格|though=虽然=多了 -gh，读音不同;thousand 缩写 K|holier-than-thou=自以为圣洁的;thou shalt not=你不可
+dense|thick=浓的=thick 最口语;crowded=拥挤的|dance=跳舞=读音相近;density=密度（名词）|densely populated=人口稠密;dense forest=茂密的森林
+adverse|unfavourable=不利的=更口语;harmful=有害的|averse=反感的=少一个 d，常考;adverse vs. adversary=对手|adverse reaction=不良反应;adverse conditions=恶劣条件
+thorough|complete=完整的=complete 偏不缺;meticulous=一丝不苟的=meticulous 更细|through=通过=少一个 o，常混;though=虽然|thoroughly=彻底地;a thorough cleaning=彻底清洁
+primitive|basic=简陋的=basic 中性;crude=粗糙的=crude 偏工艺差|primary=首要的=开头相同;primate=灵长类|primitive camping=原始露营（无设施）;primitive instinct=原始本能
+bust|break=弄坏=口语；bust 更俚语;statue=雕像=bust 只有头胸部|burst=爆裂=多一个 r;boost=提升|go bust=破产;drug bust=缉毒行动
+fringe|edge=边缘=edge 最通用;margin=边缘|fringe vs. fridge=冰箱=只差一个字母;bangs=刘海（北美）|fringe benefits=附加福利;lunatic fringe=极端派
+quest|search=寻找=search 最通用;pursuit=追求=pursuit 偏目标|question=问题=同词根;request=请求|in quest of=寻求;quest for knowledge=求知
+vowel|vocal sound=元音=描述;consonant=辅音=相对的概念|bowel=肠=押韵;vow=誓言|vowel sound=元音;short vowel=短元音
+luggage|baggage=行李=baggage 更正式，北美机场常用;suitcase=行李箱=单个箱子|luggage 不可数=不能说 a luggage，要说 a piece of luggage|luggage allowance=行李限额;excess baggage=超重行李
+sting|prick=刺=prick 更轻;burn=灼痛|stink=发臭=一个字母之差;string=绳子|sting operation=诱捕行动;take the sting out of=减轻打击
+dim|faint=微弱的=faint 偏声音、光线、记忆;gloomy=昏暗的=gloomy 带阴沉|dime=一角硬币=多一个 e;dumb=笨的|dim-witted=笨的;take a dim view of=不赞成
+scout|explorer=探险者=explorer 更宽;recruiter=招聘者=talent scout 是星探|scout vs. scoot=快走=元音不同;shout=喊|Girl Guides=女童子军（加拿大）;scout out=搜寻
+# Day 34
+hostage|captive=俘虏=captive 偏被囚禁;prisoner=囚犯|hostage vs. host=主人=开头相同;hostile=敌对的|hostage situation=人质事件;held hostage by=受……挟持
+raid|attack=袭击=attack 最宽;search=搜查=raid 是突然的搜查|raid vs. raider=突袭者=名词人;rain=下雨|raid the fridge=翻冰箱找吃的;dawn raid=黎明突击
+prosecute|charge=起诉=charge 偏提出罪名;sue=起诉（民事）=sue 是个人告人|persecute=迫害=只差前缀，常考;prosecutor=检察官|prosecution=控方;be prosecuted for fraud=因欺诈被起诉
+liable|responsible=负责的=responsible 更通用;likely=可能的=liable to 也是“容易……”|libel=诽谤=读音相近;reliable=可靠的|liability=责任；负担;be liable to=易于
+allegedly|reportedly=据报道=reportedly 偏媒体;supposedly=据说=supposedly 带怀疑|alleged=被指控的=形容词;allegiance=忠诚|allegedly involved=据称参与;the alleged suspect=被指控的嫌疑人
+allegation|accusation=指控=accusation 更直接;claim=声称|allegory=寓言=开头相同|make an allegation=提出指控;unfounded allegations=毫无根据的指控
+conspiracy|plot=阴谋=plot 更口语;scheme=诡计=scheme 偏计划|conspicuous=显眼的=开头相同|conspiracy theorist=阴谋论者;conspire=密谋
+faction|group=团体=最宽;wing=派别=left wing 左翼|fraction=分数，小部分=多一个 r，常考;fiction=小说|factional fighting=派系斗争;splinter faction=分裂派系
+coup|takeover=接管=takeover 偏公司;overthrow=推翻|coupe=双门轿跑车=多一个 e;coupon=优惠券|coup d'état=政变;a major coup=一大成功
+surveillance|monitoring=监控=monitoring 中性;observation=观察|survey=调查=开头相同;surveillant|surveillance footage=监控录像;security camera=安保摄像头
+petition|appeal=呼吁=appeal 更宽;request=请求|partition=隔断=读音相近;competition=比赛|online petition=网上请愿;petition the court=向法院申请
+disclosure|revelation=揭露=revelation 偏惊人的;release=公布|enclosure=围栏；附件=词尾相同;closure=关闭|non-disclosure agreement (NDA)=保密协议;full disclosure=全面披露
+anonymous|unnamed=未署名的=unnamed 更口语;nameless=无名的|unanimous=一致同意的=拼写相近，常考|anonymity=匿名;anonymous tip=匿名举报
+solely|only=只=only 最口语;exclusively=专门地=更正式|soully 无此词;slowly=慢慢地，读音相近|solely responsible for=全权负责;sole=唯一的
+# Day 35
+continent|landmass=大陆块=地理用语;mainland=大陆=mainland 与岛对比|continent vs. content=内容=开头相同;incontinent=失禁的|on the Continent=在欧洲大陆（英式）;continental=大陆的
+oak|maple=枫树=加拿大象征;pine=松树|oak vs. oat=燕麦=一个字母之差|oak barrel=橡木桶;mighty oaks from little acorns grow=万丈高楼平地起
+timber|lumber=木材=加拿大常说 lumber;wood=木头|timbre=音色=读音相同，拼写不同|timber frame=木结构;Timber!=树要倒了！
+feather|plume=羽毛=plume 偏大而华丽;down=绒毛=down 是细软的绒|father=父亲=少一个 e;leather=皮革，押韵|a feather in your cap=值得骄傲的成就;birds of a feather=物以类聚
+herd|flock=（羊、鸟）群=flock 用于羊和鸟；herd 用于牛、鹿;pack=（狼）群|heard=听到=读音相同，常考;hoard=囤积|herd immunity=群体免疫;herd mentality=从众心理
+scent|smell=气味=smell 最通用、可好可坏;fragrance=香味=fragrance 偏好闻|cent=分（钱）=读音相同;sent=发送，读音相同|on the scent=追查线索;throw off the scent=转移注意
+tribal|indigenous=原住民的=加拿大常用 Indigenous;native=本土的|tribe=部落=名词;trivial=琐碎的|tribal council=部落议会;tribal land claim=原住民土地主张
+burial|funeral=葬礼=funeral 是仪式；burial 是下葬;interment=安葬=更正式|bury=埋=动词，读音 /ˈberi/;berry=浆果，读音相同|burial ground=墓地;cremation=火葬
+scenery|landscape=景观=landscape 偏地貌;view=景色=view 偏从某处看到的|scene=场景=可数;scenario=情景|change of scenery=换个环境;blend into the scenery=不显眼
+plow|plough=犁=英式拼写;snowplow=铲雪车=加拿大冬天常见|plow vs. blow=吹=押韵;plot=情节|plow through=艰难地完成;plow into=猛撞
+naval|maritime=海上的=maritime 偏航运;nautical=航海的|navel=肚脐=读音相同，常考;novel=小说|naval base=海军基地;naval officer=海军军官
+axis|axle=车轴=axle 是机械部件;pivot=枢轴|axes=复数=axis 的复数与 axe 的复数同形;access=进入|axis of rotation=旋转轴;on its axis=绕轴
+velocity|speed=速度=speed 最通用；velocity 带方向，偏科学;pace=步速|velocity vs. ferocity=凶猛=押韵|high-velocity=高速的;velocity of money=货币流通速度
+equilibrium|balance=平衡=balance 最通用;stability=稳定|equality=平等=开头相同;equivalent=等同的|regain equilibrium=恢复平衡;market equilibrium=市场均衡
+# Day 36
+consensus|agreement=同意=agreement 更泛;unanimity=全体一致=unanimity 是没人反对|census=人口普查=押韵;consent=同意|build consensus=凝聚共识;consensus view=普遍看法
+intent|intention=意图=intention 更口语;purpose=目的|intense=强烈的=一个字母之差;content=内容|for all intents and purposes=实际上;intent on=一心要
+stance|position=立场=position 最通用;attitude=态度=attitude 偏情绪|stand=站立=同词根;distance=距离|take a firm stance=态度坚决;neutral stance=中立立场
+essence|core=核心=core 口语;heart=要点=the heart of the matter|essential=必要的=形容词;essence vs. presence=存在|of the essence=至关重要;in essence=本质上
+presume|assume=假设=assume 中性；presume 有一定根据;suppose=猜想|presumptuous=冒昧的=形容词;resume=继续|presumed dead=推定死亡;Dr Livingstone, I presume?=您就是……吧？
+conceive|imagine=想象=imagine 最通用;devise=设计=devise 偏方案|perceive=察觉=押韵，常混;receive=收到|conceivable=可想象的;inconceivable=难以想象的
+justification|reason=理由=reason 最通用;grounds=依据=grounds 偏正式|justice=公正=同词根;justify=证明合理（动词）|with justification=有理由地;no justification whatsoever=完全没道理
+hierarchy|ranking=排名=ranking 偏顺序;chain of command=指挥链=军队、公司|hierarchy vs. heresy=异端=开头相近|pecking order=等级次序（口语）;hierarchical=等级的
+paradigm|model=模式=model 最通用;framework=框架|paradox=悖论=开头相同;parallel=平行|paradigm shift=范式转变;old paradigm=旧模式
+implicit|implied=暗示的=implied 更口语;unspoken=不言明的|explicit=明确的=反义，常考;implicate=牵连|implicit bias=隐性偏见;implicitly=含蓄地
+indirect|roundabout=迂回的=口语;secondary=间接的|indirectly vs. directly=直接地=反义;in direct=错误分写|indirect speech=间接引语;indirect tax=间接税
+symbolic|representative=代表性的=更泛;token=象征性的=a token gesture 带“敷衍”|symbol=符号=名词;cymbal=铙钹，读音相同|symbolic meaning=象征意义;symbolize=象征
+denote|indicate=表示=indicate 更通用;mean=意思是|connote=暗含=方向不同，常考;donate=捐赠|denotation=字面意义;denoted by=用……表示
+# Day 37
+discrimination|prejudice=偏见=prejudice 是想法；discrimination 是行为;bias=偏见|discriminate=区别对待（动词）;criminal=罪犯|racial discrimination=种族歧视;discriminate between=区分
+activist|campaigner=活动家=英式常用;advocate=倡导者=advocate 偏支持某一方|activity=活动=开头相同;actress=女演员|climate activist=气候活动人士;activism=行动主义
+coalition|alliance=联盟=alliance 偏长期;partnership=合作关系|collision=碰撞=读音相近;collection=收集|coalition partners=联合执政伙伴;broad coalition=广泛联盟
+ideology|belief system=信仰体系=口语;doctrine=教义，学说|idealogy=错误拼写;idea=想法|ideologue=空想家;political ideology=政治意识形态
+ideological|political=政治的=更宽;doctrinal=教义的|idealistic=理想主义的=常混;ideal=理想的|ideological divide=意识形态分歧;ideologically=在意识形态上
+democrat|democracy supporter=民主支持者=描述;republican=共和主义者|Democratic=民主党的=大写指美国政党;democratic=民主的|social democrat=社会民主主义者;New Democratic Party (NDP)=新民主党（加拿大）
+feminist|women's rights activist=女权活动人士=描述;egalitarian=平等主义者|feminine=女性化的=开头相同，意思不同;female=女性|feminism=女权主义;intersectional=交叉性的
+racism|racial prejudice=种族偏见=描述;bigotry=偏执=bigotry 更宽|racist=种族主义者；种族主义的=人/形容词;rascal=无赖|systemic racism=系统性种族主义;anti-racism=反种族主义
+nationalist|patriot=爱国者=patriot 偏正面;separatist=分离主义者=魁省语境常见|national=国家的=中性;nationalistic=民族主义的|Bloc Québécois=魁人政团;sovereigntist=主权派
+militant|radical=激进的=radical 偏思想;aggressive=好斗的|military=军事的=开头相同;militia=民兵|militant group=武装团体;militant tone=强硬语气
+partisan|biased=有偏见的=biased 更宽;one-sided=片面的|partisan vs. artisan=工匠=押韵;participant=参与者|bipartisan=两党共同的;non-partisan=无党派的
+constituency|electoral district=选区=加拿大正式说法;riding=选区=加拿大口语|constituent=选民=人;constitution=宪法|in my riding=在我的选区;core constituency=核心支持群体
+constituent|voter=选民=voter 更通用;component=组成部分=constituent 也指成分|constituency=选区=常混;consistent=一致的|constituent parts=组成部分;serve constituents=为选民服务
+inhabitant|resident=居民=resident 更常用，偏官方;dweller=居住者=city dweller|inhibitor=抑制剂=开头相近;habitat=栖息地|inhabitants of the island=岛上居民;local population=当地人口
+# Day 38
+invoice|bill=账单=bill 更口语;receipt=收据=receipt 是付款后的凭证|invoke=援引=开头相同;voice=声音|invoice number=发票号;outstanding invoice=未付发票
+archive|record=记录=record 更泛;repository=存储库|archive vs. achieve=达成=字母相近，常混;archaic=古老的|archived email=归档邮件;in the archives=在档案中
+derivative|by-product=副产品=口语;spin-off=衍生品=spin-off 偏作品、公司|derive=源于=动词;decorative=装饰的|derivative work=衍生作品;derived from=源自
+generic|general=一般的=general 最通用;unbranded=无品牌的|genetic=基因的=一个字母之差，常考;genre=类型|generic brand=无品牌产品;generic name=通用名
+sauce|dressing=调味汁=dressing 用于沙拉;gravy=肉汁=gravy 用于肉、土豆|source=来源=读音相近，常考;saucer=茶托|hot sauce=辣酱;on the sauce=酗酒（俚语）
+mold|mould=霉；模具=英式拼写;fungus=真菌=fungus 更宽|mole=痣；鼹鼠=少一个 d;mild=温和的|break the mold=打破常规;moldy=发霉的
+tick|check=打勾=北美常说 check;mark=标记|tic=抽搐=读音相同;thick=厚的|tick off=惹恼；划掉;what makes him tick=是什么驱使他
+verse|stanza=诗节=stanza 是诗的一段;lyric=歌词|versus=对抗=开头相同;version=版本|chapter and verse=详细出处;in verse=用诗体
+crap|rubbish=废话；垃圾=英式、较文明;nonsense=胡说=最礼貌|crab=螃蟹=一个字母之差;crop=庄稼|cut the crap=别废话（粗）;crappy=很差的（粗）
+bastard|jerk=混蛋=jerk 较温和;scoundrel=恶棍=书面|bastard vs. mustard=芥末=押韵（玩笑）|illegitimate child=非婚生子女（正式）;lucky dog=幸运儿（礼貌说法）
+ram|crash into=撞上=口语;memory=内存=RAM 大写是内存|rum=朗姆酒=元音不同;ran=跑（过去式）|ram-raid=开车撞店抢劫;ram it home=反复强调
+corps|unit=部队，单位=最宽;force=部队|corpse=尸体=多一个 e，读音也不同，常考;core=核心，读音相同|Peace Corps=和平队;the diplomatic corps=外交使团
+ma|mom=妈=北美最常用;mother=母亲=正式|MA=文学硕士=大写缩写;ma'am=女士=读音相近|ma and pa store=夫妻小店;mama=妈妈（儿语）
+prince|royal=王室成员=royal 泛称;heir=继承人|prince vs. prints=印刷品=读音相近;principal=校长|Prince Charming=白马王子;PEI=爱德华王子岛缩写
+chapel|church=教堂=church 更大;cathedral=大教堂=最大|chapter=章节=开头相同;chaplain=牧师（医院、军队）|wedding chapel=婚礼小教堂;chapel of rest=停灵室
+# Day 39
+priest|minister=牧师=minister 偏新教;pastor=牧师=pastor 偏教区|priest vs. pries=撬开=少一个 t;priestess=女祭司|high priest=大祭司;priesthood=神职
+secular|non-religious=非宗教的=口语;worldly=世俗的=worldly 偏物质|secular vs. circular=圆形的=押韵;sector=部门|secular state=世俗国家;secularism=世俗主义
+missionary|evangelist=福音传道者=更宽;preacher=传道者|mission=任务=名词;missionary zeal=传教般的热情|on a mission=带着使命;mission statement=使命宣言
+propaganda|misinformation=错误信息=misinformation 偏错误;spin=宣传手法=spin 偏美化|propagate=传播=同词根;propeller=螺旋桨|propaganda machine=宣传机器;state propaganda=官方宣传
+orchestra|symphony=交响乐团=symphony 也指交响曲;band=乐队=band 偏小型、流行|orchestrate=精心策划=动词;orchid=兰花|orchestra pit=乐池;chamber orchestra=室内乐团
+legendary|famous=著名的=famous 最通用;iconic=标志性的|legend=传说；图例=名词;legible=易读的|legendary figure=传奇人物;the stuff of legend=传奇般的事
+explosive|volatile=易变的=volatile 偏情绪、局势;tense=紧张的|explosion=爆炸=名词;explosive vs. exclusive=独家的|explosive growth=爆炸式增长;explosive temper=暴躁脾气
+interim|temporary=临时的=temporary 最通用;acting=代理的=acting manager|interior=内部的=开头相同;internal=内部的|interim report=中期报告;in the meantime=与此同时
+conjunction|combination=结合=combination 最通用;connection=联系|conjecture=推测=开头相同;junction=交叉口|in conjunction with=与……一起;coordinating conjunction=并列连词
+consecutive|successive=连续的=successive 同义，偏书面;in a row=连续=口语|consequent=随之而来的=开头相近;concessive|back-to-back=接连的;three days in a row=连续三天
+# Day 40
+locus|centre=中心=centre 最通用;focal point=焦点|locust=蝗虫=多一个 t;local=当地的|locus of control=控制点（心理学）;loci=复数
+induction|orientation=入职介绍=加拿大常用 orientation;onboarding=入职流程|deduction=推断；扣除=前缀不同;introduction=介绍|induction cooktop=电磁炉;Hall of Fame induction=入选名人堂
+amplitude|magnitude=量级=magnitude 偏大小;range=幅度|amplify=放大=动词;aptitude=天资，押韵|wave amplitude=波幅;amplifier=放大器
+synthesis|combination=结合=最通用;integration=整合|synthetic=合成的=形容词;thesis=论文|synthesize=综合;synthesis of ideas=观点的综合
+substitution|replacement=替换=replacement 最通用;swap=调换=口语|substitute=替代品=名词/动词;subscription=订阅|no substitutions=不可替换;substitute teacher=代课老师
+computation|calculation=计算=calculation 更口语;arithmetic=算术|compulsion=强迫=开头相近;computer=电脑|computational=计算的;by my calculation=按我的计算
+finite|limited=有限的=limited 最通用;restricted=受限的|infinite=无限的=反义，读音也变;fine=好的|finite resources=有限资源;finite verb=限定动词
+syntactic|grammatical=语法的=grammatical 更通用;structural=结构的|synthetic=合成的=开头相同，常混;syntax=句法（名词）|syntax error=语法错误;sentence structure=句子结构
+prevalence|frequency=频率=frequency 偏次数;spread=扩散|prevalent=普遍的=形容词;prevail=获胜，盛行|prevalence rate=患病率;the prevalence of smartphones=智能手机的普及
+ion|charged particle=带电粒子=描述;atom=原子=ion 是带电的原子|iron=铁=多一个 r;eon=永世，读音相同|lithium-ion=锂离子;ionic=离子的
+quadrillion|thousand trillion=一千万亿=描述;billion=十亿|quadrillion vs. quadrille=方块舞=开头相同|a quadrillion times=无数次（夸张）;trillion=万亿

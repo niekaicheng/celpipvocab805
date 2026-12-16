@@ -42,7 +42,41 @@ const VOCAB_DATA = [
         "Set 13-1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "lure",
+        "引诱",
+        "lure 带陷阱"
+      ],
+      [
+        "tempt",
+        "诱惑",
+        "tempt 偏想要"
+      ]
+    ],
+    "conf": [
+      [
+        "enhance",
+        "增强",
+        "开头相近"
+      ],
+      [
+        "entire",
+        "整个的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "enticing offer",
+        "诱人的优惠"
+      ],
+      [
+        "entice away",
+        "挖走（员工）"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -78,7 +112,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "love",
+        "爱",
+        "adore 程度更强"
+      ],
+      [
+        "cherish",
+        "珍惜",
+        "cherish 偏珍视"
+      ]
+    ],
+    "conf": [
+      [
+        "adorn",
+        "装饰",
+        "只差一个字母"
+      ],
+      [
+        "ardour",
+        "热情",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "adorable",
+        "可爱的"
+      ],
+      [
+        "absolutely adore",
+        "非常喜欢"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -114,7 +182,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "struggle",
+        "挣扎",
+        "struggle 更泛"
+      ],
+      [
+        "fret",
+        "烦恼",
+        "fret 偏担心小事"
+      ]
+    ],
+    "conf": [
+      [
+        "antagonize",
+        "激怒",
+        "多了 ant-"
+      ],
+      [
+        "agony",
+        "痛苦（名词）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "agonize over every detail",
+        "纠结每个细节"
+      ],
+      [
+        "agonizing wait",
+        "煎熬的等待"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -150,7 +252,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "pamper",
+        "宠爱",
+        "pamper 偏照顾舒服"
+      ],
+      [
+        "spoil",
+        "宠坏",
+        "spoil 带贬义"
+      ]
+    ],
+    "conf": [
+      [
+        "indulgent",
+        "放纵的",
+        "形容词"
+      ],
+      [
+        "divulge",
+        "泄露，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "indulge a child",
+        "溺爱孩子"
+      ],
+      [
+        "guilty indulgence",
+        "罪恶的享受"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -183,7 +319,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "teach",
+        "教",
+        "最通用"
+      ],
+      [
+        "cultivate",
+        "培养",
+        "cultivate 偏长期"
+      ]
+    ],
+    "conf": [
+      [
+        "install",
+        "安装",
+        "只差一个字母，常考"
+      ],
+      [
+        "distill",
+        "蒸馏",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "instill fear",
+        "灌输恐惧"
+      ],
+      [
+        "instill discipline",
+        "培养纪律"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -218,7 +388,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "stubborn",
+        "固执的",
+        "stubborn 偏不肯改变"
+      ],
+      [
+        "dogmatic",
+        "教条的",
+        "更书面"
+      ]
+    ],
+    "conf": [
+      [
+        "opinion",
+        "意见",
+        "名词"
+      ],
+      [
+        "opinionative",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "strong opinions",
+        "强烈的观点"
+      ],
+      [
+        "keep an open mind",
+        "保持开放"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -255,7 +459,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "tired",
+        "累的",
+        "tired 最通用"
+      ],
+      [
+        "exhausted",
+        "精疲力竭",
+        "程度最深"
+      ]
+    ],
+    "conf": [
+      [
+        "wary",
+        "小心的",
+        "少一个 e，常考"
+      ],
+      [
+        "worry",
+        "担心",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "grow weary of",
+        "逐渐厌倦"
+      ],
+      [
+        "bone-weary",
+        "累到骨子里"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -289,7 +527,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "long",
+        "渴望",
+        "long for 同义"
+      ],
+      [
+        "crave",
+        "渴求",
+        "crave 偏身体上想要"
+      ]
+    ],
+    "conf": [
+      [
+        "yarn",
+        "纱线",
+        "少一个 e"
+      ],
+      [
+        "learn",
+        "学习",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "yearning",
+        "渴望（名词）"
+      ],
+      [
+        "yearn for home",
+        "思乡"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -325,7 +597,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "overstatement",
+        "言过其实",
+        "更正式"
+      ],
+      [
+        "hyperbole",
+        "夸张修辞",
+        "文学术语"
+      ]
+    ],
+    "conf": [
+      [
+        "exaggerate",
+        "夸大（动词）",
+        ""
+      ],
+      [
+        "exasperation",
+        "恼怒",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "no exaggeration",
+        "一点不夸张"
+      ],
+      [
+        "gross exaggeration",
+        "严重夸大"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -362,7 +668,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "unknowingly",
+        "不知不觉地",
+        "同义，更口语"
+      ],
+      [
+        "accidentally",
+        "意外地",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "witty",
+        "机智的",
+        "同词根 wit"
+      ],
+      [
+        "wittingly",
+        "有意地（反义）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "unwitting victim",
+        "不知情的受害者"
+      ],
+      [
+        "without realizing",
+        "没意识到"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -399,7 +739,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "appropriately",
+        "恰当地",
+        "更通用"
+      ],
+      [
+        "fittingly",
+        "恰如其分地",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "apt",
+        "恰当的；易于……的",
+        "形容词"
+      ],
+      [
+        "adeptly",
+        "熟练地",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "aptly named",
+        "名副其实"
+      ],
+      [
+        "apt to",
+        "容易……"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -434,7 +808,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "energetic",
+        "精力充沛的",
+        "energetic 偏人"
+      ],
+      [
+        "intense",
+        "强烈的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "rigorous",
+        "严格的",
+        "开头一个字母之差，常考"
+      ],
+      [
+        "vigour",
+        "活力",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "vigorous debate",
+        "激烈辩论"
+      ],
+      [
+        "vigorous growth",
+        "旺盛生长"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -469,7 +877,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "talk",
+        "谈话",
+        "talk 最口语"
+      ],
+      [
+        "chat",
+        "聊天",
+        "chat 更随意"
+      ]
+    ],
+    "conf": [
+      [
+        "converse (n.)",
+        "相反的事物",
+        "同形，重音在前"
+      ],
+      [
+        "conversant",
+        "熟悉的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "conversely",
+        "相反地"
+      ],
+      [
+        "the converse is true",
+        "反之亦然"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Grandpa's Spring Visit";

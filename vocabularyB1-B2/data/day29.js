@@ -43,7 +43,41 @@ const VOCAB_DATA = [
         "2",
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "evaluation",
+        "评估",
+        "evaluation 偏打分评价"
+      ],
+      [
+        "appraisal",
+        "鉴定",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "assessor",
+        "评估员",
+        "人"
+      ],
+      [
+        "asset",
+        "资产",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "needs assessment",
+        "需求评估"
+      ],
+      [
+        "self-assessment",
+        "自我评估"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -74,7 +108,41 @@ const VOCAB_DATA = [
       "maturing"
     ],
     "celpipNote": "mature student 指年纪较大才回校读书的学生，加拿大大学和学院很常见。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "grown-up",
+        "成熟的",
+        "口语"
+      ],
+      [
+        "adult",
+        "成年的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "immature",
+        "不成熟",
+        "反义"
+      ],
+      [
+        "nature",
+        "自然，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "mature student",
+        "大龄学生"
+      ],
+      [
+        "come to maturity",
+        "成熟，到期"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -109,7 +177,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "similar",
+        "相似的",
+        "similar 最通用"
+      ],
+      [
+        "analogous",
+        "类似的",
+        "analogous 偏书面"
+      ]
+    ],
+    "conf": [
+      [
+        "paralyze",
+        "瘫痪",
+        "开头相同"
+      ],
+      [
+        "parallel 中间两个 l 常拼错",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in parallel",
+        "同时进行"
+      ],
+      [
+        "parallel parking",
+        "侧方停车"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -149,7 +251,41 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "differ",
+        "不同",
+        "differ 是彼此不同；vary 是会变化"
+      ],
+      [
+        "fluctuate",
+        "波动",
+        "fluctuate 偏数字"
+      ]
+    ],
+    "conf": [
+      [
+        "very",
+        "非常",
+        "元音不同"
+      ],
+      [
+        "various",
+        "各种各样的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "vary in size",
+        "大小不一"
+      ],
+      [
+        "results may vary",
+        "结果可能有差异"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -187,7 +323,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "harvest",
+        "收成",
+        "harvest 偏收割这件事"
+      ],
+      [
+        "yield",
+        "产量",
+        "yield 偏数量"
+      ]
+    ],
+    "conf": [
+      [
+        "crap",
+        "废话（粗）",
+        "元音不同"
+      ],
+      [
+        "cropped",
+        "剪裁的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "crop up",
+        "突然出现"
+      ],
+      [
+        "the cream of the crop",
+        "精英"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -224,7 +394,36 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "attempt",
+        "尝试",
+        "give it a shot 即 try"
+      ],
+      [
+        "injection",
+        "打针",
+        "flu shot"
+      ]
+    ],
+    "conf": [
+      [
+        "shoot",
+        "射击（动词）",
+        "shot 是过去式/名词"
+      ]
+    ],
+    "phr": [
+      [
+        "a long shot",
+        "希望渺茫的事"
+      ],
+      [
+        "big shot",
+        "大人物"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -261,7 +460,41 @@ const VOCAB_DATA = [
         "1",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "competition",
+        "竞赛",
+        "competition 更泛"
+      ],
+      [
+        "challenge",
+        "质疑",
+        "contest a decision 是质疑"
+      ]
+    ],
+    "conf": [
+      [
+        "context",
+        "上下文",
+        "只差一个字母"
+      ],
+      [
+        "contestant",
+        "参赛者",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "contest a will",
+        "对遗嘱提出异议"
+      ],
+      [
+        "no contest",
+        "毫无悬念"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -290,7 +523,36 @@ const VOCAB_DATA = [
       "abortionly"
     ],
     "celpipNote": "属于敏感话题，阅读和新闻里会见到；做口语、写作题时一般避开这类话题。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "termination of pregnancy",
+        "终止妊娠",
+        "医学说法"
+      ],
+      [
+        "miscarriage",
+        "流产",
+        "miscarriage 是自然流产"
+      ]
+    ],
+    "conf": [
+      [
+        "abortive",
+        "失败的",
+        "形容词，与堕胎无关"
+      ]
+    ],
+    "phr": [
+      [
+        "pro-choice",
+        "支持选择权"
+      ],
+      [
+        "pro-life",
+        "反堕胎"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -319,7 +581,41 @@ const VOCAB_DATA = [
       "segmently"
     ],
     "celpipNote": "新闻广播里 a short segment（一个小板块）；图表题 a large segment of the population（很大一部分人口）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "section",
+        "部分",
+        "section 偏文件、建筑"
+      ],
+      [
+        "portion",
+        "一部分",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "sediment",
+        "沉淀物",
+        "开头相近"
+      ],
+      [
+        "fragment",
+        "碎片",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "market segment",
+        "细分市场"
+      ],
+      [
+        "segmentation",
+        "划分"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -360,7 +656,41 @@ const VOCAB_DATA = [
         "Set 12-1",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "contend",
+        "竞争",
+        "更正式"
+      ],
+      [
+        "rival",
+        "与……匹敌",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "complete",
+        "完成",
+        "只差一个字母"
+      ],
+      [
+        "competent",
+        "有能力的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "compete against",
+        "与……竞争"
+      ],
+      [
+        "competitive edge",
+        "竞争优势"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Radio Story About a Late Starter";

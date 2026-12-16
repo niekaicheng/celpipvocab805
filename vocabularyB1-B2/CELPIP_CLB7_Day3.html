@@ -626,6 +626,7 @@
 
   <script>
     // ==================== 1. 完整 13 词数据 ====================
+    const WORD_EXTRA = {"bond": {"syn": [["connection", "联系", "connection 最通用"], ["tie", "纽带", "ties 偏关系"]], "conf": [["bound", "有义务的；绑住", "bind 的过去式"], ["band", "乐队", ""]], "phr": [["savings bond", "储蓄债券"], ["bond with", "与……建立感情"]]}, "proportion": {"syn": [["ratio", "比率", "ratio 偏数字比"], ["share", "份额", ""]], "conf": [["portion", "一部分", "少了 pro-"], ["proposition", "主张", ""]], "phr": [["out of proportion", "不成比例"], ["a sense of proportion", "分寸感"]]}, "reduction": {"syn": [["decrease", "减少", "decrease 最通用"], ["cut", "削减", "cut 更口语"]], "conf": [["deduction", "扣除", "前缀不同，常混"], ["production", "生产", ""]], "phr": [["price reduction", "降价"], ["reduction in", "……的减少"]]}, "pension": {"syn": [["retirement income", "退休收入", "描述"], ["annuity", "年金", "annuity 是保险产品"]], "conf": [["tension", "紧张", "押韵"], ["pensive", "沉思的", ""]], "phr": [["Canada Pension Plan (CPP)", "加拿大养老金计划"], ["pension fund", "养老基金"]]}, "expenditure": {"syn": [["spending", "支出", "spending 更口语"], ["expense", "花费", "expense 偏单项"]], "conf": [["expedition", "远征", "开头相同"], ["expend", "花费（动词）", ""]], "phr": [["public expenditure", "公共开支"], ["capital expenditure", "资本支出"]]}, "deficit": {"syn": [["shortfall", "缺口", "shortfall 更口语"], ["debt", "债务", "debt 是累计欠款，deficit 是一年入不敷出"]], "conf": [["deficient", "缺乏的", "形容词"], ["surplus", "盈余（反义）", ""]], "phr": [["budget deficit", "预算赤字"], ["trade deficit", "贸易逆差"]]}, "exceed": {"syn": [["surpass", "超越", "surpass 偏表现"], ["go over", "超过", "口语"]], "conf": [["excel", "擅长", "开头相同"], ["accede", "同意", "读音相近"]], "phr": [["exceed expectations", "超出预期"], ["exceed the speed limit", "超速"]]}, "compound": {"syn": [["combine", "结合", "combine 最通用"], ["worsen", "加重", "compound a problem 即使问题更糟"]], "conf": [["component", "组成部分", "开头相同"]], "phr": [["compound interest", "复利"], ["compound fracture", "开放性骨折"]]}, "mount": {"syn": [["increase", "增加", "increase 最通用"], ["climb", "爬升", ""]], "conf": [["amount", "数量", "多了 a-，常混"], ["mound", "土堆", ""]], "phr": [["mount up", "积累"], ["Mount Royal", "皇家山（蒙特利尔）"]]}, "mutual": {"syn": [["shared", "共同的", "shared 指共同拥有"], ["reciprocal", "互惠的", "reciprocal 更正式"]], "conf": [["common", "共同的；普通的", "mutual friend 习惯说 mutual，不说 common"]], "phr": [["mutual friend", "共同的朋友"], ["the feeling is mutual", "我也有同感"]]}, "rid": {"syn": [["eliminate", "消除", "eliminate 正式"], ["remove", "去除", ""]], "conf": [["ride", "骑", "多一个 e"], ["red", "红色", ""]], "phr": [["get rid of", "扔掉，摆脱"], ["good riddance", "走了正好"]]}, "restriction": {"syn": [["limit", "限制", "limit 最通用"], ["constraint", "约束", "constraint 偏条件"]], "conf": [["restraint", "克制", "只差几个字母，常混"], ["restrict", "限制（动词）", ""]], "phr": [["lift restrictions", "解除限制"], ["age restriction", "年龄限制"]]}, "provision": {"syn": [["clause", "条款", "clause 是合同中的一条"], ["supply", "供应", "provision 也指提供"]], "conf": [["province", "省", "开头相同"], ["prevision", "预见", ""]], "phr": [["make provision for", "为……做准备"], ["provisions", "粮食，补给"]]}};   // 近义词 / 易混淆词 / 固定词组（_tools/enrich_day1_3.py 生成）
     const VOCAB_DATA = [
       {
         id: 1,
@@ -1410,6 +1411,8 @@
     }
 
     // ==================== 6. 词汇卡片与四步连读 ====================
+    window.sayText = function (btnEl) { speakReliable(btnEl.getAttribute("data-say"), "en", btnEl); };
+
     window.playItem = async function(index, field, btnEl) {
       const item = VOCAB_DATA[index];
       if (!item) return;
@@ -1597,6 +1600,21 @@
           '<span class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-600 text-xs font-medium">' + escapeHtml(r) + '</span>'
         )).join("");
 
+        // 近义词辨析、易混淆词、固定词组（_tools/enrich.json，2026-12-16）
+        const sayBtn = (t) => '<button type="button" data-say="' + escapeHtml(t) + '" onclick="sayText(this)" class="text-blue-600 hover:text-blue-800 text-xs ml-1" title="朗读">🔊</button>';
+        const pairRows = (arr, cls) => (arr || []).map(x => (
+          '<li class="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 py-1">' +
+            '<span class="font-bold ' + cls + '">' + escapeHtml(x[0]) + '</span>' + sayBtn(x[0]) +
+            '<span class="text-slate-600 text-xs sm:text-sm">' + escapeHtml(x[1]) + '</span>' +
+            (x[2] ? '<span class="text-slate-500 text-xs">— ' + escapeHtml(x[2]) + '</span>' : '') +
+          '</li>')).join("");
+        const EX = WORD_EXTRA[item.word] || {};
+        const extraParts = [];
+        if (EX.syn && EX.syn.length) extraParts.push('<div><div class="text-xs font-semibold text-emerald-700 mb-1">近义词辨析</div><ul class="divide-y divide-slate-100">' + pairRows(EX.syn, "text-emerald-800") + '</ul></div>');
+        if (EX.conf && EX.conf.length) extraParts.push('<div><div class="text-xs font-semibold text-rose-700 mb-1">易混淆词</div><ul class="divide-y divide-slate-100">' + pairRows(EX.conf, "text-rose-800") + '</ul></div>');
+        if (EX.phr && EX.phr.length) extraParts.push('<div><div class="text-xs font-semibold text-indigo-700 mb-1">固定词组</div><ul class="divide-y divide-slate-100">' + pairRows(EX.phr, "text-indigo-800") + '</ul></div>');
+        const extraHtml = extraParts.length ? '<div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-3 bg-slate-50/60 border border-slate-200 rounded-xl p-3.5">' + extraParts.join("") + '</div>' : '';
+
         const noteHtml = item.celpipNote
           ? '<div class="mt-2.5 px-3 py-2 rounded-lg bg-amber-50 border border-amber-200 text-xs text-amber-800 font-medium">💡 ' + escapeHtml(item.celpipNote) + '</div>'
           : '';
@@ -1644,6 +1662,7 @@
             '<div class="mt-4 flex flex-wrap items-center gap-1.5">' +
               '<span class="text-xs font-semibold text-slate-400 mr-1">相关词：</span>' + relatedHtml +
             '</div>' +
+            extraHtml +
             '<div class="mt-5 bg-slate-50 rounded-xl border border-slate-200 p-4">' +
               '<div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">' +
                 '<span class="text-xs font-bold text-slate-600 flex items-center gap-1.5"><span>🎧</span> 听力训练 · 盲听例句</span>' +

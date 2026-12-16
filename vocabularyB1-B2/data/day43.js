@@ -43,7 +43,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "entertainer",
+        "艺人",
+        "更泛"
+      ],
+      [
+        "artist",
+        "艺术家",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "perform",
+        "表演",
+        "动词"
+      ],
+      [
+        "performance",
+        "表现",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "street performer",
+        "街头艺人"
+      ],
+      [
+        "top performer",
+        "业绩最好的人"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -79,7 +113,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "reasoning",
+        "理由",
+        "reasoning 偏推理过程"
+      ],
+      [
+        "justification",
+        "正当理由",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "rational",
+        "理性的",
+        "少一个 e，读音也不同"
+      ],
+      [
+        "ration",
+        "配给",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "the rationale behind",
+        "背后的道理"
+      ],
+      [
+        "explain the rationale",
+        "说明理由"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -114,7 +182,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "reorganize",
+        "重新组织",
+        "更宽"
+      ],
+      [
+        "reschedule",
+        "改期",
+        "reschedule 只用于时间"
+      ]
+    ],
+    "conf": [
+      [
+        "arrange",
+        "安排",
+        "去掉 re-"
+      ],
+      [
+        "derange",
+        "扰乱",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "rearrange the furniture",
+        "挪家具"
+      ],
+      [
+        "rearrange your schedule",
+        "调整日程"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -148,7 +250,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "math",
+        "数学",
+        "math 最宽"
+      ],
+      [
+        "calculation",
+        "计算",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "algorithm",
+        "算法",
+        "开头读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "mental arithmetic",
+        "心算"
+      ],
+      [
+        "simple arithmetic",
+        "简单算术"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -185,7 +316,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "notice",
+        "通知",
+        "notice 最通用"
+      ],
+      [
+        "newsletter",
+        "简报",
+        "newsletter 定期发"
+      ]
+    ],
+    "conf": [
+      [
+        "bullet",
+        "子弹",
+        "开头相同"
+      ],
+      [
+        "ballot",
+        "选票",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "bulletin board",
+        "公告栏"
+      ],
+      [
+        "news bulletin",
+        "新闻快报"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -219,7 +384,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "sequential",
+        "按顺序的",
+        "更泛"
+      ],
+      [
+        "in date order",
+        "按日期排",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "chronic",
+        "慢性的",
+        "同词根 chron-"
+      ],
+      [
+        "chronicle",
+        "编年史",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in chronological order",
+        "按时间顺序"
+      ],
+      [
+        "reverse chronological",
+        "倒序"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -252,7 +451,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "comic",
+        "喜剧演员",
+        "comic 更口语"
+      ],
+      [
+        "stand-up",
+        "单口喜剧演员",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "comedy",
+        "喜剧",
+        "作品"
+      ],
+      [
+        "comet",
+        "彗星",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "stand-up comedy",
+        "单口喜剧"
+      ],
+      [
+        "class clown",
+        "班上的活宝"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -288,7 +521,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "reliant",
+        "依赖的",
+        "reliant 更正式"
+      ],
+      [
+        "contingent",
+        "取决于……的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "dependant",
+        "受抚养人（英式名词）",
+        "只差一个字母"
+      ],
+      [
+        "dependable",
+        "可靠的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "dependent on",
+        "依赖于"
+      ],
+      [
+        "claim dependents",
+        "申报受抚养人"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -326,7 +593,41 @@ const VOCAB_DATA = [
         "6",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "uncertain",
+        "不确定的",
+        "uncertain 偏未知"
+      ],
+      [
+        "sceptical",
+        "怀疑的",
+        "sceptical 偏不相信"
+      ]
+    ],
+    "conf": [
+      [
+        "dubious",
+        "可疑的",
+        "dubious 带“不太靠谱”"
+      ],
+      [
+        "doubtless",
+        "无疑",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "it is doubtful whether",
+        "是否……很难说"
+      ],
+      [
+        "highly doubtful",
+        "非常值得怀疑"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -361,7 +662,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "attach",
+        "附上",
+        "email 用 attach，信件用 enclose"
+      ],
+      [
+        "surround",
+        "包围",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "enclosure",
+        "附件；围场",
+        "名词"
+      ],
+      [
+        "disclose",
+        "披露",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "please find enclosed",
+        "随信附上"
+      ],
+      [
+        "enclosed space",
+        "封闭空间"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -398,7 +733,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "captivate",
+        "迷住",
+        "captivate 偏美"
+      ],
+      [
+        "intrigue",
+        "激起好奇",
+        "intrigue 偏神秘"
+      ]
+    ],
+    "conf": [
+      [
+        "fascinating",
+        "迷人的（形容事物）",
+        "fascinated 形容人，常混"
+      ]
+    ],
+    "phr": [
+      [
+        "fascination with",
+        "对……的迷恋"
+      ],
+      [
+        "find it fascinating",
+        "觉得很有意思"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -432,7 +796,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "keen",
+        "喜爱的",
+        "keen on 更口语"
+      ],
+      [
+        "attached",
+        "有感情的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "found",
+        "找到；建立",
+        "多一个 u"
+      ],
+      [
+        "fund",
+        "资金",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "be fond of",
+        "喜欢"
+      ],
+      [
+        "fondly",
+        "深情地"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -467,7 +865,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "susceptible",
+        "易受影响的",
+        "susceptible 更宽"
+      ],
+      [
+        "naive",
+        "天真的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "impressive",
+        "令人印象深刻的",
+        "开头相同，意思不同"
+      ]
+    ],
+    "phr": [
+      [
+        "at an impressionable age",
+        "在容易受影响的年纪"
+      ],
+      [
+        "young and impressionable",
+        "年轻易受影响"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -503,7 +930,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "reduce",
+        "减少",
+        "reduce 最通用"
+      ],
+      [
+        "ease",
+        "缓解",
+        "ease 偏压力、疼痛"
+      ]
+    ],
+    "conf": [
+      [
+        "lesson",
+        "课",
+        "读音相同，常考"
+      ],
+      [
+        "loosen",
+        "放松",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "lessen the blow",
+        "减轻打击"
+      ],
+      [
+        "lessen the burden",
+        "减轻负担"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -540,7 +1001,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "source",
+        "来源",
+        "source 最通用"
+      ],
+      [
+        "roots",
+        "根源",
+        "roots 偏家族、文化"
+      ]
+    ],
+    "conf": [
+      [
+        "original",
+        "原始的",
+        "形容词"
+      ],
+      [
+        "origami",
+        "折纸",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "country of origin",
+        "原产国"
+      ],
+      [
+        "of Irish origin",
+        "爱尔兰裔"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -576,7 +1071,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "allegedly",
+        "据称",
+        "allegedly 偏指控"
+      ],
+      [
+        "reportedly",
+        "据报道",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "supposed to",
+        "应该",
+        "supposedly 带怀疑；be supposed to 是“应该”，常混"
+      ]
+    ],
+    "phr": [
+      [
+        "supposedly safe",
+        "按说是安全的"
+      ],
+      [
+        "what is supposedly",
+        "所谓的"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -611,7 +1135,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "unattractive",
+        "不好看的",
+        "更直接"
+      ],
+      [
+        "harsh",
+        "刺眼的",
+        "harsh light"
+      ]
+    ],
+    "conf": [
+      [
+        "flattering",
+        "显好看的",
+        "反义"
+      ],
+      [
+        "flattery",
+        "奉承",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "unflattering photo",
+        "丑照"
+      ],
+      [
+        "unflattering portrayal",
+        "不讨好的描写"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Comedy Night at the School";

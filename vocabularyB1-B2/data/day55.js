@@ -36,7 +36,41 @@ const VOCAB_DATA = [
       "theses"
     ],
     "celpipNote": "写作必备：thesis statement（中心论点句），CELPIP 写作开头就该亮出 thesis。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "dissertation",
+        "学位论文",
+        "北美博士常说 dissertation"
+      ],
+      [
+        "argument",
+        "论点",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "theses",
+        "复数",
+        "不规则复数"
+      ],
+      [
+        "thesaurus",
+        "同义词词典",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "thesis statement",
+        "论点句"
+      ],
+      [
+        "thesis defence",
+        "论文答辩"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -69,7 +103,41 @@ const VOCAB_DATA = [
       "commentarily"
     ],
     "celpipNote": "体育比赛的现场解说是 live commentary；解说员是 commentator。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "analysis",
+        "分析",
+        "analysis 偏深入"
+      ],
+      [
+        "narration",
+        "旁白",
+        "narration 偏讲故事"
+      ]
+    ],
+    "conf": [
+      [
+        "commentator",
+        "评论员",
+        "人"
+      ],
+      [
+        "comment",
+        "评论",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "running commentary",
+        "实况解说"
+      ],
+      [
+        "social commentary",
+        "社会评论"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -99,7 +167,41 @@ const VOCAB_DATA = [
       "editorially"
     ],
     "celpipNote": "读报题：editorial 表达观点，news report 陈述事实，要分清。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "opinion piece",
+        "评论文章",
+        "更通用"
+      ],
+      [
+        "column",
+        "专栏",
+        "column 有固定作者"
+      ]
+    ],
+    "conf": [
+      [
+        "editor",
+        "编辑",
+        "人"
+      ],
+      [
+        "edition",
+        "版本",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "editorial board",
+        "编委会"
+      ],
+      [
+        "editorial decision",
+        "编辑决定"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -126,7 +228,41 @@ const VOCAB_DATA = [
       "captionly"
     ],
     "celpipNote": "看视频练听力可以先 turn on the captions（开字幕），再关掉盲听。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "subtitle",
+        "字幕",
+        "subtitle 偏外语翻译；caption 也给听障者"
+      ],
+      [
+        "label",
+        "标签",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "capture",
+        "捕获",
+        "开头相同"
+      ],
+      [
+        "captain",
+        "船长",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "closed captions",
+        "隐藏式字幕"
+      ],
+      [
+        "photo caption",
+        "图片说明"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -161,7 +297,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "oratory",
+        "演讲术",
+        "oratory 偏口才"
+      ],
+      [
+        "spin",
+        "宣传说辞",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "rhetorical",
+        "修辞的",
+        "形容词"
+      ],
+      [
+        "rhetorical question",
+        "反问句",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "empty rhetoric",
+        "空话"
+      ],
+      [
+        "rhetoric vs. reality",
+        "说辞与现实"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -190,7 +360,41 @@ const VOCAB_DATA = [
       "semanticly"
     ],
     "celpipNote": "It's just semantics（只是说法不同罢了）是日常争论中的常用语。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "meaning-related",
+        "语义的",
+        "描述"
+      ],
+      [
+        "linguistic",
+        "语言的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "semantics",
+        "语义学",
+        "名词"
+      ],
+      [
+        "semitic",
+        "闪族的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "just semantics",
+        "只是措辞问题"
+      ],
+      [
+        "semantic field",
+        "语义场"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -219,7 +423,41 @@ const VOCAB_DATA = [
       "lexically"
     ],
     "celpipNote": "雅思/思培评分里常说 lexical range（词汇丰富度），就是你在背的这些词！",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "vocabulary-related",
+        "词汇的",
+        "描述"
+      ],
+      [
+        "verbal",
+        "言语的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "lexicon",
+        "词汇表",
+        "名词"
+      ],
+      [
+        "logical",
+        "逻辑的",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "lexical resource",
+        "词汇量（评分项）"
+      ],
+      [
+        "lexical item",
+        "词项"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -247,7 +485,41 @@ const VOCAB_DATA = [
       "repertoiring"
     ],
     "celpipNote": "add to your repertoire（扩充你的“技能库”）：学到新句型就能这样说。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "range",
+        "范围",
+        "range 更通用"
+      ],
+      [
+        "collection",
+        "全部作品",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "repertory",
+        "剧目轮演",
+        "同词根"
+      ],
+      [
+        "report",
+        "报告",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "expand your repertoire",
+        "丰富你的本领"
+      ],
+      [
+        "wide repertoire",
+        "曲目广泛"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -276,7 +548,41 @@ const VOCAB_DATA = [
       "completionly"
     ],
     "celpipNote": "Upon completion of the course, you will receive a certificate.（课程结束后颁发证书）",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "finish",
+        "完成",
+        "finish 口语"
+      ],
+      [
+        "conclusion",
+        "结束",
+        "conclusion 偏结尾"
+      ]
+    ],
+    "conf": [
+      [
+        "complexion",
+        "肤色",
+        "只差两个字母，常考"
+      ],
+      [
+        "compilation",
+        "汇编",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "upon completion",
+        "完成后"
+      ],
+      [
+        "near completion",
+        "接近完成"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -308,7 +614,41 @@ const VOCAB_DATA = [
       "maturitily"
     ],
     "celpipNote": "理财：GIC reaches maturity（定期存款到期）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "adulthood",
+        "成年",
+        "adulthood 偏年龄"
+      ],
+      [
+        "wisdom",
+        "成熟，智慧",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "mature",
+        "成熟的",
+        "形容词"
+      ],
+      [
+        "majority",
+        "多数，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "maturity date",
+        "到期日"
+      ],
+      [
+        "reach maturity",
+        "成熟；到期"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "How I Raised My Writing Score";

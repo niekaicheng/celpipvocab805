@@ -39,7 +39,41 @@ const VOCAB_DATA = [
       "invariablily"
     ],
     "celpipNote": "比 always 更正式，写作中可以替换 always。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "always",
+        "总是",
+        "always 最口语"
+      ],
+      [
+        "consistently",
+        "一贯地",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "invariable",
+        "不变的",
+        "形容词"
+      ],
+      [
+        "variable",
+        "可变的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "almost invariably",
+        "几乎总是"
+      ],
+      [
+        "invariably ends up",
+        "总是落得"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -77,7 +111,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "immediately",
+        "立即",
+        "immediately 更正式"
+      ],
+      [
+        "at once",
+        "马上",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "instance",
+        "例子",
+        "开头相同"
+      ],
+      [
+        "constantly",
+        "不断地，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "instant coffee",
+        "速溶咖啡"
+      ],
+      [
+        "instant messaging",
+        "即时通讯"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -110,7 +178,41 @@ const VOCAB_DATA = [
       "severelily"
     ],
     "celpipNote": "新闻：severely damaged（严重受损）、severely injured（重伤）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "seriously",
+        "严重地",
+        "seriously 更口语"
+      ],
+      [
+        "harshly",
+        "严厉地",
+        "severely punished"
+      ]
+    ],
+    "conf": [
+      [
+        "several",
+        "几个",
+        "开头相同，常混"
+      ],
+      [
+        "sincerely",
+        "真诚地",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "severe weather",
+        "恶劣天气"
+      ],
+      [
+        "severely limited",
+        "严重受限"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -149,7 +251,41 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "long",
+        "长的",
+        "long 最通用；lengthy 带“太长”"
+      ],
+      [
+        "prolonged",
+        "持续很久的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "length",
+        "长度",
+        "名词"
+      ],
+      [
+        "lengthen",
+        "加长",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "lengthy discussion",
+        "冗长的讨论"
+      ],
+      [
+        "at length",
+        "详细地；最终"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -176,7 +312,41 @@ const VOCAB_DATA = [
       "foremostly"
     ],
     "celpipNote": "First and foremost, …（首先也是最重要的）是口语题开头的好表达。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "leading",
+        "领先的",
+        "leading 更通用"
+      ],
+      [
+        "chief",
+        "首要的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "forefront",
+        "最前线",
+        "开头相同"
+      ],
+      [
+        "formost 错误拼写",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "first and foremost",
+        "首先"
+      ],
+      [
+        "foremost authority",
+        "最权威的专家"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -207,7 +377,41 @@ const VOCAB_DATA = [
       "decisiving"
     ],
     "celpipNote": "两义：a decisive factor（决定性因素）；a decisive person（果断的人）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "conclusive",
+        "决定性的",
+        "conclusive 偏证据"
+      ],
+      [
+        "resolute",
+        "坚决的",
+        "resolute 偏态度"
+      ]
+    ],
+    "conf": [
+      [
+        "decided",
+        "明确的",
+        "开头相同"
+      ],
+      [
+        "divisive",
+        "分裂的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "decisive victory",
+        "决定性胜利"
+      ],
+      [
+        "decisive leader",
+        "果断的领导"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -237,7 +441,41 @@ const VOCAB_DATA = [
       "marginally"
     ],
     "celpipNote": "only a marginal difference（只有很小的差别）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "slight",
+        "轻微的",
+        "slight 口语"
+      ],
+      [
+        "minimal",
+        "最小的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "marginally",
+        "稍微",
+        "副词"
+      ],
+      [
+        "margin",
+        "边缘；差额",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "marginal cost",
+        "边际成本"
+      ],
+      [
+        "marginal seat",
+        "摇摆选区"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -264,7 +502,41 @@ const VOCAB_DATA = [
       "dually"
     ],
     "celpipNote": "dual citizenship（双重国籍）是移民话题常见词。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "double",
+        "双的",
+        "double 更口语"
+      ],
+      [
+        "twofold",
+        "两倍的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "duel",
+        "决斗",
+        "读音相同，常考"
+      ],
+      [
+        "due",
+        "到期",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "dual citizenship",
+        "双重国籍"
+      ],
+      [
+        "dual-income",
+        "双收入的"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -293,7 +565,41 @@ const VOCAB_DATA = [
       "spontaneously"
     ],
     "celpipNote": "描述性格：She is very spontaneous（她很随性）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "impromptu",
+        "即兴的",
+        "impromptu 偏表演、讲话"
+      ],
+      [
+        "unplanned",
+        "没计划的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "simultaneous",
+        "同时的",
+        "词尾相同，常混"
+      ],
+      [
+        "instantaneous",
+        "瞬间的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "spontaneous combustion",
+        "自燃"
+      ],
+      [
+        "spontaneity",
+        "自发性"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -322,7 +628,41 @@ const VOCAB_DATA = [
       "pragmaticly"
     ],
     "celpipNote": "议论文：We need a pragmatic solution（我们需要务实的解决办法）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "practical",
+        "实际的",
+        "practical 最通用"
+      ],
+      [
+        "realistic",
+        "现实的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "dogmatic",
+        "教条的",
+        "反义，词尾相同"
+      ],
+      [
+        "programmatic",
+        "有计划的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "pragmatist",
+        "实用主义者"
+      ],
+      [
+        "take a pragmatic view",
+        "务实地看"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -352,7 +692,41 @@ const VOCAB_DATA = [
       "authenticly"
     ],
     "celpipNote": "美食点评常用：authentic Italian pizza（正宗意大利披萨）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "genuine",
+        "真的",
+        "genuine 偏非假冒"
+      ],
+      [
+        "original",
+        "原版的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "authoritative",
+        "权威的",
+        "开头相同"
+      ],
+      [
+        "author",
+        "作者",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "authentic cuisine",
+        "地道美食"
+      ],
+      [
+        "authenticity",
+        "真实性"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Choosing a Restaurant for Ten";

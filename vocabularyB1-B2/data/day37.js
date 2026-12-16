@@ -36,7 +36,41 @@ const VOCAB_DATA = [
       "discriminationly"
     ],
     "celpipNote": "在加拿大，因种族、宗教、年龄等歧视求职者或租客是违法的，可向 human rights tribunal 投诉。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "prejudice",
+        "偏见",
+        "prejudice 是想法；discrimination 是行为"
+      ],
+      [
+        "bias",
+        "偏见",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "discriminate",
+        "区别对待（动词）",
+        ""
+      ],
+      [
+        "criminal",
+        "罪犯",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "racial discrimination",
+        "种族歧视"
+      ],
+      [
+        "discriminate between",
+        "区分"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -72,7 +106,41 @@ const VOCAB_DATA = [
         "2",
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "campaigner",
+        "活动家",
+        "英式常用"
+      ],
+      [
+        "advocate",
+        "倡导者",
+        "advocate 偏支持某一方"
+      ]
+    ],
+    "conf": [
+      [
+        "activity",
+        "活动",
+        "开头相同"
+      ],
+      [
+        "actress",
+        "女演员",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "climate activist",
+        "气候活动人士"
+      ],
+      [
+        "activism",
+        "行动主义"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -101,7 +169,41 @@ const VOCAB_DATA = [
       "coalitionly"
     ],
     "celpipNote": "政治：coalition government（联合政府）；社区：a coalition of tenant groups（租客团体联盟）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "alliance",
+        "联盟",
+        "alliance 偏长期"
+      ],
+      [
+        "partnership",
+        "合作关系",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "collision",
+        "碰撞",
+        "读音相近"
+      ],
+      [
+        "collection",
+        "收集",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "coalition partners",
+        "联合执政伙伴"
+      ],
+      [
+        "broad coalition",
+        "广泛联盟"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -133,7 +235,41 @@ const VOCAB_DATA = [
       "ideologily"
     ],
     "celpipNote": "议论文中 decisions should be based on evidence, not ideology（决策应基于证据而非意识形态）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "belief system",
+        "信仰体系",
+        "口语"
+      ],
+      [
+        "doctrine",
+        "教义，学说",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "idealogy",
+        "错误拼写",
+        ""
+      ],
+      [
+        "idea",
+        "想法",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "ideologue",
+        "空想家"
+      ],
+      [
+        "political ideology",
+        "政治意识形态"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -162,7 +298,41 @@ const VOCAB_DATA = [
       "ideologically"
     ],
     "celpipNote": "ideological differences（理念分歧）常用来解释团体为何吵架。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "political",
+        "政治的",
+        "更宽"
+      ],
+      [
+        "doctrinal",
+        "教义的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "idealistic",
+        "理想主义的",
+        "常混"
+      ],
+      [
+        "ideal",
+        "理想的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "ideological divide",
+        "意识形态分歧"
+      ],
+      [
+        "ideologically",
+        "在意识形态上"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -194,7 +364,41 @@ const VOCAB_DATA = [
       "democratting"
     ],
     "celpipNote": "小写泛指“支持民主的人”；大写 Democrat 专指美国民主党人。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "democracy supporter",
+        "民主支持者",
+        "描述"
+      ],
+      [
+        "republican",
+        "共和主义者",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "Democratic",
+        "民主党的",
+        "大写指美国政党"
+      ],
+      [
+        "democratic",
+        "民主的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "social democrat",
+        "社会民主主义者"
+      ],
+      [
+        "New Democratic Party (NDP)",
+        "新民主党（加拿大）"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -223,7 +427,41 @@ const VOCAB_DATA = [
       "feministly"
     ],
     "celpipNote": "中性用词，指支持男女权利平等的人，男女都可以是 feminist。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "women's rights activist",
+        "女权活动人士",
+        "描述"
+      ],
+      [
+        "egalitarian",
+        "平等主义者",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "feminine",
+        "女性化的",
+        "开头相同，意思不同"
+      ],
+      [
+        "female",
+        "女性",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "feminism",
+        "女权主义"
+      ],
+      [
+        "intersectional",
+        "交叉性的"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -253,7 +491,41 @@ const VOCAB_DATA = [
       "racismly"
     ],
     "celpipNote": "学校和职场常有 anti-racism training（反种族歧视培训）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "racial prejudice",
+        "种族偏见",
+        "描述"
+      ],
+      [
+        "bigotry",
+        "偏执",
+        "bigotry 更宽"
+      ]
+    ],
+    "conf": [
+      [
+        "racist",
+        "种族主义者；种族主义的",
+        "人/形容词"
+      ],
+      [
+        "rascal",
+        "无赖",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "systemic racism",
+        "系统性种族主义"
+      ],
+      [
+        "anti-racism",
+        "反种族主义"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -283,7 +555,41 @@ const VOCAB_DATA = [
       "nationalistly"
     ],
     "celpipNote": "加拿大语境：Quebec nationalists 指主张魁北克自治或独立的人。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "patriot",
+        "爱国者",
+        "patriot 偏正面"
+      ],
+      [
+        "separatist",
+        "分离主义者",
+        "魁省语境常见"
+      ]
+    ],
+    "conf": [
+      [
+        "national",
+        "国家的",
+        "中性"
+      ],
+      [
+        "nationalistic",
+        "民族主义的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "Bloc Québécois",
+        "魁人政团"
+      ],
+      [
+        "sovereigntist",
+        "主权派"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -312,7 +618,41 @@ const VOCAB_DATA = [
       "militantly"
     ],
     "celpipNote": "新闻里 militant 常带负面色彩；形容人态度强硬也可用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "radical",
+        "激进的",
+        "radical 偏思想"
+      ],
+      [
+        "aggressive",
+        "好斗的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "military",
+        "军事的",
+        "开头相同"
+      ],
+      [
+        "militia",
+        "民兵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "militant group",
+        "武装团体"
+      ],
+      [
+        "militant tone",
+        "强硬语气"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -343,7 +683,41 @@ const VOCAB_DATA = [
       "partisanning"
     ],
     "celpipNote": "non-partisan（无党派的）常用来形容公正的组织，如 Elections Canada。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "biased",
+        "有偏见的",
+        "biased 更宽"
+      ],
+      [
+        "one-sided",
+        "片面的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "artisan",
+        "工匠",
+        "押韵"
+      ],
+      [
+        "participant",
+        "参与者",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "bipartisan",
+        "两党共同的"
+      ],
+      [
+        "non-partisan",
+        "无党派的"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -375,7 +749,41 @@ const VOCAB_DATA = [
       "constituencily"
     ],
     "celpipNote": "加拿大常把选区叫 riding；constituency 在英国和正式文本里更常见。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "electoral district",
+        "选区",
+        "加拿大正式说法"
+      ],
+      [
+        "riding",
+        "选区",
+        "加拿大口语"
+      ]
+    ],
+    "conf": [
+      [
+        "constituent",
+        "选民",
+        "人"
+      ],
+      [
+        "constitution",
+        "宪法",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in my riding",
+        "在我的选区"
+      ],
+      [
+        "core constituency",
+        "核心支持群体"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -405,7 +813,41 @@ const VOCAB_DATA = [
       "constituently"
     ],
     "celpipNote": "议员办公室的工作之一就是 help constituents（帮助选民解决问题）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "voter",
+        "选民",
+        "voter 更通用"
+      ],
+      [
+        "component",
+        "组成部分",
+        "constituent 也指成分"
+      ]
+    ],
+    "conf": [
+      [
+        "constituency",
+        "选区",
+        "常混"
+      ],
+      [
+        "consistent",
+        "一致的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "constituent parts",
+        "组成部分"
+      ],
+      [
+        "serve constituents",
+        "为选民服务"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -442,7 +884,41 @@ const VOCAB_DATA = [
         "7",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "resident",
+        "居民",
+        "resident 更常用，偏官方"
+      ],
+      [
+        "dweller",
+        "居住者",
+        "city dweller"
+      ]
+    ],
+    "conf": [
+      [
+        "inhibitor",
+        "抑制剂",
+        "开头相近"
+      ],
+      [
+        "habitat",
+        "栖息地",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "inhabitants of the island",
+        "岛上居民"
+      ],
+      [
+        "local population",
+        "当地人口"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Town Hall on Fair Housing";

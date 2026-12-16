@@ -43,7 +43,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "craftsmanship",
+        "手艺",
+        "偏工艺品"
+      ],
+      [
+        "skill",
+        "技巧",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "artist",
+        "艺术家",
+        "人"
+      ],
+      [
+        "artillery",
+        "大炮，开头相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "the artistry of a chef",
+        "厨师的手艺"
+      ],
+      [
+        "sheer artistry",
+        "纯粹的艺术"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -79,7 +113,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "coil",
+        "卷",
+        "coil 偏绳、线"
+      ],
+      [
+        "twist",
+        "扭",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "curd",
+        "凝乳",
+        "一个字母之差"
+      ]
+    ],
+    "phr": [
+      [
+        "curl up with a book",
+        "窝着看书"
+      ],
+      [
+        "curling",
+        "冰壶（加拿大很流行）"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -114,7 +177,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "turn over",
+        "翻",
+        "口语"
+      ],
+      [
+        "toss",
+        "抛",
+        "toss a coin"
+      ]
+    ],
+    "conf": [
+      [
+        "flop",
+        "失败",
+        "元音不同"
+      ],
+      [
+        "flipper",
+        "鳍",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "flip through",
+        "快速翻阅"
+      ],
+      [
+        "flip side",
+        "另一面"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -147,7 +244,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "getaway",
+        "度假",
+        "getaway 更随意"
+      ],
+      [
+        "withdrawal",
+        "撤退",
+        "withdrawal 偏军事、退出"
+      ]
+    ],
+    "conf": [
+      [
+        "retrieve",
+        "取回",
+        "开头相同"
+      ],
+      [
+        "treat",
+        "款待",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "beat a retreat",
+        "匆忙撤退"
+      ],
+      [
+        "corporate retreat",
+        "公司团建"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -179,7 +310,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "dip",
+        "蘸酱",
+        "dip 统称"
+      ],
+      [
+        "sauce",
+        "酱汁",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "salad",
+        "沙拉",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "salsa verde",
+        "青酱"
+      ],
+      [
+        "salsa class",
+        "萨尔萨舞课"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -211,7 +371,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "bunch",
+        "一束",
+        "bunch 更口语"
+      ],
+      [
+        "posy",
+        "小花束",
+        "书面"
+      ]
+    ],
+    "conf": [
+      [
+        "banquet",
+        "宴会",
+        "读音相近，常混"
+      ]
+    ],
+    "phr": [
+      [
+        "bouquet of wine",
+        "酒香"
+      ],
+      [
+        "throw the bouquet",
+        "抛捧花"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -249,7 +438,36 @@ const VOCAB_DATA = [
         "Set 12-1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "figure skater",
+        "花滑运动员",
+        "具体项目"
+      ],
+      [
+        "skateboarder",
+        "滑板手",
+        "滑板不是冰鞋"
+      ]
+    ],
+    "conf": [
+      [
+        "scatter",
+        "分散",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "go skating",
+        "去滑冰"
+      ],
+      [
+        "skating rink",
+        "溜冰场"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -283,7 +501,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "stuff",
+        "塞",
+        "stuff 更口语"
+      ],
+      [
+        "squeeze",
+        "挤",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "clam",
+        "蛤",
+        "一个字母之差"
+      ],
+      [
+        "cramp",
+        "抽筋",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "cram school",
+        "补习班"
+      ],
+      [
+        "crammed with",
+        "塞满了"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -318,7 +570,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "disguise",
+        "伪装",
+        "disguise 偏外表"
+      ],
+      [
+        "pretence",
+        "假装",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "mascara",
+        "睫毛膏",
+        "开头相同"
+      ],
+      [
+        "mask",
+        "面具",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "masquerade as",
+        "冒充"
+      ],
+      [
+        "costume party",
+        "化装派对"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -352,7 +638,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "matchbox",
+        "火柴盒",
+        "matchbox 是盒装，matchbook 是折页纸板"
+      ],
+      [
+        "lighter",
+        "打火机",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "match",
+        "比赛；火柴",
+        "一词多义"
+      ]
+    ],
+    "phr": [
+      [
+        "strike a match",
+        "划火柴"
+      ],
+      [
+        "book of matches",
+        "一包纸板火柴"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Winter Weekend at the Lodge";

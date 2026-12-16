@@ -40,7 +40,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "arrival",
+        "到来",
+        "arrival 最通用；advent 正式，多指新事物出现"
+      ],
+      [
+        "emergence",
+        "出现",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "adventure",
+        "冒险",
+        "开头相同"
+      ],
+      [
+        "Advent",
+        "基督降临节",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "with the advent of",
+        "随着……的出现"
+      ],
+      [
+        "the advent of technology",
+        "科技的兴起"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -74,7 +108,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "collapse",
+        "崩溃",
+        "collapse 偏结构、经济"
+      ],
+      [
+        "ruin",
+        "毁灭",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "downpour",
+        "倾盆大雨",
+        "开头相同"
+      ],
+      [
+        "fall down",
+        "摔倒",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "pride was his downfall",
+        "骄傲是他失败的原因"
+      ],
+      [
+        "bring about the downfall",
+        "导致垮台"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -108,7 +176,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "decrease",
+        "减少",
+        "decrease 最通用"
+      ],
+      [
+        "ease",
+        "缓和",
+        "ease 偏疼痛、压力"
+      ]
+    ],
+    "conf": [
+      [
+        "subsidy",
+        "补贴",
+        "开头相同"
+      ],
+      [
+        "subsidize",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "once things subside",
+        "等事情平息"
+      ],
+      [
+        "the storm subsided",
+        "暴风雨停了"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -147,7 +249,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "predict",
+        "预测",
+        "predict 偏有根据地说出"
+      ],
+      [
+        "anticipate",
+        "预料",
+        "anticipate 还包含准备"
+      ]
+    ],
+    "conf": [
+      [
+        "forsee",
+        "错误拼写",
+        ""
+      ],
+      [
+        "oversee",
+        "监督",
+        "押韵"
+      ]
+    ],
+    "phr": [
+      [
+        "foreseeable future",
+        "可预见的未来"
+      ],
+      [
+        "unforeseen circumstances",
+        "意外情况"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -179,7 +315,36 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "eavesdrop",
+        "偷听",
+        "eavesdrop 是故意的；overhear 是无意的"
+      ],
+      [
+        "hear",
+        "听见",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "overheat",
+        "过热",
+        "只差一个字母"
+      ]
+    ],
+    "phr": [
+      [
+        "overheard that",
+        "无意中听到……"
+      ],
+      [
+        "overheard someone say",
+        "听到某人说"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -215,7 +380,36 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "puncture",
+        "刺破",
+        "puncture 多指轮胎"
+      ],
+      [
+        "penetrate",
+        "穿透",
+        "penetrate 更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "fierce",
+        "凶猛的",
+        "押韵"
+      ]
+    ],
+    "phr": [
+      [
+        "piercing",
+        "刺耳的；穿孔"
+      ],
+      [
+        "ear piercing",
+        "打耳洞"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -252,7 +446,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "condescend to",
+        "屈尊对待",
+        "更正式"
+      ],
+      [
+        "talk down to",
+        "居高临下地说话",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "patron",
+        "顾客；赞助人",
+        "名词"
+      ],
+      [
+        "patriot",
+        "爱国者",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "patronizing tone",
+        "居高临下的语气"
+      ],
+      [
+        "regular patron",
+        "常客"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -287,7 +515,36 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "project",
+        "项目",
+        "project 最通用"
+      ],
+      [
+        "task",
+        "任务",
+        "task 更小"
+      ]
+    ],
+    "conf": [
+      [
+        "undertaker",
+        "殡仪员",
+        "意思完全不同"
+      ]
+    ],
+    "phr": [
+      [
+        "a joint undertaking",
+        "联合项目"
+      ],
+      [
+        "give an undertaking",
+        "作出保证"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -328,7 +585,41 @@ const VOCAB_DATA = [
         "7",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "meet",
+        "遇见",
+        "meet 偏约好的"
+      ],
+      [
+        "come across",
+        "偶遇",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "counter",
+        "柜台；反驳",
+        "词根相同"
+      ],
+      [
+        "encourage",
+        "鼓励",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "close encounter",
+        "近距离接触"
+      ],
+      [
+        "encounter resistance",
+        "遇到阻力"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -366,7 +657,41 @@ const VOCAB_DATA = [
         "1",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "submerge",
+        "浸没",
+        "submerge 偏完全没入水下"
+      ],
+      [
+        "absorb",
+        "使专注",
+        "be absorbed in"
+      ]
+    ],
+    "conf": [
+      [
+        "immerge",
+        "罕见词",
+        ""
+      ],
+      [
+        "emerge",
+        "出现",
+        "反方向"
+      ]
+    ],
+    "phr": [
+      [
+        "immersion program",
+        "沉浸式课程"
+      ],
+      [
+        "immersive",
+        "沉浸式的"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -405,7 +730,41 @@ const VOCAB_DATA = [
         "9",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "encourage",
+        "鼓励",
+        "encourage 偏人"
+      ],
+      [
+        "boost",
+        "推动",
+        "boost 偏数字、经济"
+      ]
+    ],
+    "conf": [
+      [
+        "simulate",
+        "模拟",
+        "少一个 t，常考"
+      ],
+      [
+        "stimulus",
+        "刺激物",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "stimulating",
+        "有启发性的"
+      ],
+      [
+        "economic stimulus",
+        "经济刺激"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -439,7 +798,36 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "eternal",
+        "永恒的",
+        "eternal 更正式"
+      ],
+      [
+        "permanent",
+        "永久的",
+        "permanent 偏实用"
+      ]
+    ],
+    "conf": [
+      [
+        "long-lasting",
+        "持久的",
+        "long-lasting 有期限"
+      ]
+    ],
+    "phr": [
+      [
+        "everlasting gratitude",
+        "永远的感激"
+      ],
+      [
+        "nothing lasts forever",
+        "没有什么能永远"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Last Video Store";

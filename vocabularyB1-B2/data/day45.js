@@ -42,7 +42,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "allocation",
+        "分配",
+        "allocation 偏按计划分"
+      ],
+      [
+        "delivery",
+        "配送",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "distributor",
+        "经销商",
+        "人"
+      ],
+      [
+        "contribution",
+        "贡献，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "distribution centre",
+        "配送中心"
+      ],
+      [
+        "wealth distribution",
+        "财富分配"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -71,7 +105,41 @@ const VOCAB_DATA = [
       "fiscally"
     ],
     "celpipNote": "加拿大联邦政府的 fiscal year（财政年度）从 4 月 1 日开始。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "financial",
+        "财务的",
+        "financial 最宽"
+      ],
+      [
+        "budgetary",
+        "预算的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "physical",
+        "身体的",
+        "读音相近"
+      ],
+      [
+        "fiscally",
+        "副词",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "fiscal year",
+        "财年"
+      ],
+      [
+        "fiscally responsible",
+        "财政上负责的"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -100,7 +168,41 @@ const VOCAB_DATA = [
       "recessionly"
     ],
     "celpipNote": "比 slump 更正式、更长期；depression 是更严重的“大萧条”。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "downturn",
+        "低迷",
+        "downturn 程度轻"
+      ],
+      [
+        "depression",
+        "萧条",
+        "depression 更严重"
+      ]
+    ],
+    "conf": [
+      [
+        "recess",
+        "休会；课间",
+        "开头相同"
+      ],
+      [
+        "reception",
+        "前台",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "double-dip recession",
+        "双底衰退"
+      ],
+      [
+        "recession-proof",
+        "不受衰退影响的"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -135,7 +237,41 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "total",
+        "总的",
+        "total 最通用"
+      ],
+      [
+        "disgusting",
+        "恶心的",
+        "gross 口语也是“恶心”"
+      ]
+    ],
+    "conf": [
+      [
+        "net",
+        "净的",
+        "相对，gross 是税前、毛的"
+      ],
+      [
+        "grocery",
+        "杂货",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "gross income",
+        "总收入"
+      ],
+      [
+        "gross domestic product (GDP)",
+        "国内生产总值"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -162,7 +298,41 @@ const VOCAB_DATA = [
       "dividendly"
     ],
     "celpipNote": "比喻：Learning English early will pay dividends（早学英语以后会有回报）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "payout",
+        "派息",
+        "payout 更口语"
+      ],
+      [
+        "return",
+        "回报",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "divide",
+        "分",
+        "动词"
+      ],
+      [
+        "divider",
+        "隔板",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "pay dividends",
+        "带来回报"
+      ],
+      [
+        "dividend yield",
+        "股息率"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -191,7 +361,41 @@ const VOCAB_DATA = [
       "parring"
     ],
     "celpipNote": "三个固定说法：on a par with（与……同等）、below par（低于标准）、up to par（达到标准）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "standard",
+        "标准",
+        "最通用"
+      ],
+      [
+        "average",
+        "平均水平",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "pair",
+        "一对",
+        "读音相近"
+      ],
+      [
+        "parr",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "below par",
+        "低于正常水平"
+      ],
+      [
+        "on a par with",
+        "与……同等"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -221,7 +425,41 @@ const VOCAB_DATA = [
       "speculationly"
     ],
     "celpipNote": "两个义都常考：housing speculation（炒房）；That's just speculation（那只是猜测）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "guesswork",
+        "猜测",
+        "口语"
+      ],
+      [
+        "gamble",
+        "投机",
+        "gamble 更冒险"
+      ]
+    ],
+    "conf": [
+      [
+        "speculate",
+        "推测；投机",
+        "动词"
+      ],
+      [
+        "spectacle",
+        "奇观",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "rampant speculation",
+        "大肆猜测"
+      ],
+      [
+        "speculative",
+        "投机的"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -253,7 +491,41 @@ const VOCAB_DATA = [
       "subsidily"
     ],
     "celpipNote": "加拿大生活：child care subsidy（托儿补贴）、transit subsidy（交通补贴）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "grant",
+        "拨款",
+        "grant 偏一次性"
+      ],
+      [
+        "allowance",
+        "津贴",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "subsidiary",
+        "子公司",
+        "开头相同，常混"
+      ],
+      [
+        "subsidize",
+        "补贴（动词）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "subsidized housing",
+        "补贴住房"
+      ],
+      [
+        "farm subsidies",
+        "农业补贴"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -292,7 +564,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "wealth",
+        "财富",
+        "wealth 偏钱"
+      ],
+      [
+        "affluence",
+        "富裕",
+        "更书面"
+      ]
+    ],
+    "conf": [
+      [
+        "prosperous",
+        "繁荣的",
+        "形容词"
+      ],
+      [
+        "posterity",
+        "后代，词形相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "economic prosperity",
+        "经济繁荣"
+      ],
+      [
+        "peace and prosperity",
+        "和平与繁荣"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -328,7 +634,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "removal",
+        "清除",
+        "removal 更通用"
+      ],
+      [
+        "discarding",
+        "丢弃",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "disposable",
+        "一次性的",
+        "形容词"
+      ],
+      [
+        "disposition",
+        "性情",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "at your disposal",
+        "随你使用"
+      ],
+      [
+        "garbage disposal",
+        "厨余粉碎机"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -363,7 +703,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "suffer",
+        "遭受",
+        "suffer 偏痛苦"
+      ],
+      [
+        "run up",
+        "累积（债务）",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "occur",
+        "发生",
+        "押韵，常混"
+      ],
+      [
+        "recur",
+        "复发",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "incur a penalty",
+        "招致罚款"
+      ],
+      [
+        "costs incurred",
+        "产生的费用"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -391,7 +765,36 @@ const VOCAB_DATA = [
       "bundling"
     ],
     "celpipNote": "电信公司常推 bundle（捆绑套餐）；冬天家长常说 Bundle up!（穿暖和点！）",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "package",
+        "套餐",
+        "package 最通用"
+      ],
+      [
+        "bunch",
+        "束",
+        "bunch 偏花、钥匙"
+      ]
+    ],
+    "conf": [
+      [
+        "bungle",
+        "搞砸",
+        "一个字母之差"
+      ]
+    ],
+    "phr": [
+      [
+        "bundle up",
+        "穿暖和"
+      ],
+      [
+        "a bundle of nerves",
+        "非常紧张"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -429,7 +832,41 @@ const VOCAB_DATA = [
         "6",
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "moderate",
+        "适度的",
+        "moderate 偏程度"
+      ],
+      [
+        "humble",
+        "谦卑的",
+        "humble 偏态度"
+      ]
+    ],
+    "conf": [
+      [
+        "modern",
+        "现代的",
+        "开头相同"
+      ],
+      [
+        "modesty",
+        "谦虚（名词）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "modest income",
+        "中等收入"
+      ],
+      [
+        "modest about",
+        "对……谦虚"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -456,7 +893,41 @@ const VOCAB_DATA = [
       "compactly"
     ],
     "celpipNote": "租车时 compact car（紧凑型小车）是最便宜的一档。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "small",
+        "小的",
+        "最通用"
+      ],
+      [
+        "condensed",
+        "浓缩的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "impact",
+        "影响",
+        "押韵"
+      ],
+      [
+        "contract",
+        "合同",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "compact disc (CD)",
+        "光盘"
+      ],
+      [
+        "compact SUV",
+        "紧凑型 SUV"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -492,7 +963,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "membership",
+        "会员",
+        "membership 偏身份"
+      ],
+      [
+        "fee",
+        "费用",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "subscript",
+        "下标",
+        "开头相同"
+      ],
+      [
+        "prescription",
+        "处方，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "cancel your subscription",
+        "取消订阅"
+      ],
+      [
+        "by subscription",
+        "订阅制"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -530,7 +1035,41 @@ const VOCAB_DATA = [
         "10",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "proof of purchase",
+        "购物凭证",
+        "正式说法"
+      ],
+      [
+        "invoice",
+        "发票",
+        "invoice 是付款前"
+      ]
+    ],
+    "conf": [
+      [
+        "recipe",
+        "食谱",
+        "开头相近，常混"
+      ],
+      [
+        "receive",
+        "收到",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "upon receipt",
+        "收到后"
+      ],
+      [
+        "acknowledge receipt",
+        "确认收到"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -558,7 +1097,41 @@ const VOCAB_DATA = [
       "hedging"
     ],
     "celpipNote": "hedge your bets（两边下注、留后路）是常用俗语。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "safeguard",
+        "保障",
+        "更宽"
+      ],
+      [
+        "protection",
+        "保护",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "hedgehog",
+        "刺猬",
+        "hedge 也是树篱"
+      ],
+      [
+        "edge",
+        "边缘",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "hedge fund",
+        "对冲基金"
+      ],
+      [
+        "hedge your bets",
+        "两边下注"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -585,7 +1158,41 @@ const VOCAB_DATA = [
       "slumply"
     ],
     "celpipNote": "动词也可以描述人：He slumped onto the sofa（他瘫坐在沙发上）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "decline",
+        "下降",
+        "decline 更平缓"
+      ],
+      [
+        "plunge",
+        "暴跌",
+        "plunge 更突然"
+      ]
+    ],
+    "conf": [
+      [
+        "slum",
+        "贫民窟",
+        "少一个 p"
+      ],
+      [
+        "lump",
+        "肿块",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "slump in sales",
+        "销量下滑"
+      ],
+      [
+        "slumped in a chair",
+        "瘫坐在椅子上"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "How One Family Survived a Hard Year";

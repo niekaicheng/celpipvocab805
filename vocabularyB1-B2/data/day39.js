@@ -34,7 +34,41 @@ const VOCAB_DATA = [
       "priestly"
     ],
     "celpipNote": "天主教 priest（神父）；新教常说 minister / pastor。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "minister",
+        "牧师",
+        "minister 偏新教"
+      ],
+      [
+        "pastor",
+        "牧师",
+        "pastor 偏教区"
+      ]
+    ],
+    "conf": [
+      [
+        "pries",
+        "撬开",
+        "少一个 t"
+      ],
+      [
+        "priestess",
+        "女祭司",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "high priest",
+        "大祭司"
+      ],
+      [
+        "priesthood",
+        "神职"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -65,7 +99,41 @@ const VOCAB_DATA = [
       "secularring"
     ],
     "celpipNote": "魁北克的公共机构强调 secularism（政教分离）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "non-religious",
+        "非宗教的",
+        "口语"
+      ],
+      [
+        "worldly",
+        "世俗的",
+        "worldly 偏物质"
+      ]
+    ],
+    "conf": [
+      [
+        "circular",
+        "圆形的",
+        "押韵"
+      ],
+      [
+        "sector",
+        "部门",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "secular state",
+        "世俗国家"
+      ],
+      [
+        "secularism",
+        "世俗主义"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -96,7 +164,41 @@ const VOCAB_DATA = [
       "missionarily"
     ],
     "celpipNote": "历史阅读里常见；也比喻热心推广某事的人：with missionary zeal。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "evangelist",
+        "福音传道者",
+        "更宽"
+      ],
+      [
+        "preacher",
+        "传道者",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "mission",
+        "任务",
+        "名词"
+      ],
+      [
+        "missionary zeal",
+        "传教般的热情",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "on a mission",
+        "带着使命"
+      ],
+      [
+        "mission statement",
+        "使命宣言"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -130,7 +232,41 @@ const VOCAB_DATA = [
         "1",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "misinformation",
+        "错误信息",
+        "misinformation 偏错误"
+      ],
+      [
+        "spin",
+        "宣传手法",
+        "spin 偏美化"
+      ]
+    ],
+    "conf": [
+      [
+        "propagate",
+        "传播",
+        "同词根"
+      ],
+      [
+        "propeller",
+        "螺旋桨",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "propaganda machine",
+        "宣传机器"
+      ],
+      [
+        "state propaganda",
+        "官方宣传"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -159,7 +295,41 @@ const VOCAB_DATA = [
       "orchestraly"
     ],
     "celpipNote": "Toronto Symphony Orchestra 有学生特价票。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "symphony",
+        "交响乐团",
+        "symphony 也指交响曲"
+      ],
+      [
+        "band",
+        "乐队",
+        "band 偏小型、流行"
+      ]
+    ],
+    "conf": [
+      [
+        "orchestrate",
+        "精心策划",
+        "动词"
+      ],
+      [
+        "orchid",
+        "兰花",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "orchestra pit",
+        "乐池"
+      ],
+      [
+        "chamber orchestra",
+        "室内乐团"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -191,7 +361,41 @@ const VOCAB_DATA = [
       "legendarily"
     ],
     "celpipNote": "口语夸张：Her cooking is legendary（她的厨艺是出了名的好）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "famous",
+        "著名的",
+        "famous 最通用"
+      ],
+      [
+        "iconic",
+        "标志性的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "legend",
+        "传说；图例",
+        "名词"
+      ],
+      [
+        "legible",
+        "易读的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "legendary figure",
+        "传奇人物"
+      ],
+      [
+        "the stuff of legend",
+        "传奇般的事"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -222,7 +426,41 @@ const VOCAB_DATA = [
       "explosiving"
     ],
     "celpipNote": "比喻：an explosive topic（容易引起争吵的话题）；explosive growth（爆发式增长）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "volatile",
+        "易变的",
+        "volatile 偏情绪、局势"
+      ],
+      [
+        "tense",
+        "紧张的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "explosion",
+        "爆炸",
+        "名词"
+      ],
+      [
+        "exclusive",
+        "独家的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "explosive growth",
+        "爆炸式增长"
+      ],
+      [
+        "explosive temper",
+        "暴躁脾气"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -251,7 +489,41 @@ const VOCAB_DATA = [
       "interimming"
     ],
     "celpipNote": "interim CEO（临时首席执行官）；in the interim（在此期间）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "temporary",
+        "临时的",
+        "temporary 最通用"
+      ],
+      [
+        "acting",
+        "代理的",
+        "acting manager"
+      ]
+    ],
+    "conf": [
+      [
+        "interior",
+        "内部的",
+        "开头相同"
+      ],
+      [
+        "internal",
+        "内部的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "interim report",
+        "中期报告"
+      ],
+      [
+        "in the meantime",
+        "与此同时"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -279,7 +551,41 @@ const VOCAB_DATA = [
       "conjunctionly"
     ],
     "celpipNote": "in conjunction with（与……一起）是活动通知常用语。写作中用好连词能提高连贯性分数。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "combination",
+        "结合",
+        "combination 最通用"
+      ],
+      [
+        "connection",
+        "联系",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "conjecture",
+        "推测",
+        "开头相同"
+      ],
+      [
+        "junction",
+        "交叉口",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in conjunction with",
+        "与……一起"
+      ],
+      [
+        "coordinating conjunction",
+        "并列连词"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -309,7 +615,41 @@ const VOCAB_DATA = [
       "consecutiving"
     ],
     "celpipNote": "for the third consecutive year（连续第三年）在新闻和图表题中很常见。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "successive",
+        "连续的",
+        "successive 同义，偏书面"
+      ],
+      [
+        "in a row",
+        "连续",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "consequent",
+        "随之而来的",
+        "开头相近"
+      ],
+      [
+        "concessive",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "back-to-back",
+        "接连的"
+      ],
+      [
+        "three days in a row",
+        "连续三天"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Winter Concert for the Food Bank";

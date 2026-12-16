@@ -37,7 +37,41 @@ const VOCAB_DATA = [
       "deliberating"
     ],
     "celpipNote": "deliberate practice（刻意练习）是学习方法里的高频词；deliberately = on purpose。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "intentional",
+        "故意的",
+        "intentional 更通用"
+      ],
+      [
+        "careful",
+        "慎重的",
+        "deliberate 也指从容"
+      ]
+    ],
+    "conf": [
+      [
+        "deliberately",
+        "故意地",
+        "副词"
+      ],
+      [
+        "delicate",
+        "精致的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "deliberate on",
+        "仔细考虑"
+      ],
+      [
+        "deliberations",
+        "审议"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -68,7 +102,41 @@ const VOCAB_DATA = [
       "cultivating"
     ],
     "celpipNote": "cultivate a reading habit（培养阅读习惯）是写作题里很地道的表达。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "develop",
+        "培养",
+        "develop 最通用"
+      ],
+      [
+        "nurture",
+        "养育",
+        "nurture 偏呵护"
+      ]
+    ],
+    "conf": [
+      [
+        "cultivated",
+        "有教养的",
+        "形容词"
+      ],
+      [
+        "culture",
+        "文化",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "cultivate a friendship",
+        "培养友谊"
+      ],
+      [
+        "cultivated land",
+        "耕地"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -98,7 +166,41 @@ const VOCAB_DATA = [
       "realisation"
     ],
     "celpipNote": "I came to the realization that… = 我意识到……，讲个人经历时很好用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "awareness",
+        "意识",
+        "awareness 偏状态；realization 偏突然明白"
+      ],
+      [
+        "recognition",
+        "认识到",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "realisation",
+        "英式拼写",
+        ""
+      ],
+      [
+        "reality",
+        "现实",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "dawning realization",
+        "逐渐明白"
+      ],
+      [
+        "the realization of a dream",
+        "梦想成真"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -130,7 +232,46 @@ const VOCAB_DATA = [
       "critiquing"
     ],
     "celpipNote": "critique 比 criticism 更中性，指“有理有据的评析”，不一定是负面。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "review",
+        "评论",
+        "review 更通用"
+      ],
+      [
+        "analysis",
+        "分析",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "critic",
+        "评论家",
+        "人"
+      ],
+      [
+        "criticism",
+        "批评（名词）",
+        ""
+      ],
+      [
+        "critical",
+        "批判的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "self-critique",
+        "自我批评"
+      ],
+      [
+        "critique a draft",
+        "点评初稿"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -168,7 +309,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "comparison",
+        "比较",
+        "comparison 更宽"
+      ],
+      [
+        "parallel",
+        "相似之处",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "anthology",
+        "选集",
+        "开头相近"
+      ],
+      [
+        "analog",
+        "模拟的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "draw an analogy between",
+        "在……之间作类比"
+      ],
+      [
+        "false analogy",
+        "错误类比"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -198,7 +373,41 @@ const VOCAB_DATA = [
       "assertionly"
     ],
     "celpipNote": "assertive（自信果断的）在职场是褒义：Be assertive, not aggressive。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "claim",
+        "声称",
+        "claim 最通用"
+      ],
+      [
+        "statement",
+        "陈述",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "assertive",
+        "果断自信的",
+        "形容词"
+      ],
+      [
+        "insertion",
+        "插入，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "back up an assertion",
+        "为主张提供依据"
+      ],
+      [
+        "assertiveness",
+        "自信，坚定"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -231,7 +440,41 @@ const VOCAB_DATA = [
       "validitily"
     ],
     "celpipNote": "两种用法：the validity of an argument（论点是否成立）；passport validity（护照有效期）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "legitimacy",
+        "合法性",
+        "legitimacy 偏合法"
+      ],
+      [
+        "soundness",
+        "可靠性",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "valid",
+        "有效的",
+        "形容词"
+      ],
+      [
+        "validate",
+        "验证",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "validity period",
+        "有效期"
+      ],
+      [
+        "question the validity of",
+        "质疑……的有效性"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -262,7 +505,41 @@ const VOCAB_DATA = [
       "quantitativing"
     ],
     "celpipNote": "和 qualitative（定性的）成对出现：数字是 quantitative，访谈是 qualitative。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "numerical",
+        "数字的",
+        "更口语"
+      ],
+      [
+        "measurable",
+        "可衡量的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "qualitative",
+        "定性的",
+        "只差几个字母，常考"
+      ],
+      [
+        "quantity",
+        "数量",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "quantitative easing",
+        "量化宽松"
+      ],
+      [
+        "quantitative analysis",
+        "定量分析"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -294,7 +571,41 @@ const VOCAB_DATA = [
       "arbitrarily"
     ],
     "celpipNote": "投诉信里说 The rule seems arbitrary（这条规定显得很随意），比 unfair 更精准。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "random",
+        "随机的",
+        "random 偏无规律"
+      ],
+      [
+        "unjustified",
+        "没有理由的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "arbitration",
+        "仲裁",
+        "同词根，意思不同"
+      ],
+      [
+        "arbiter",
+        "仲裁人",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "arbitrary decision",
+        "武断的决定"
+      ],
+      [
+        "arbitrarily",
+        "任意地"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Study Group That Changed Its Rules";

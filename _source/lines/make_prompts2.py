@@ -17,7 +17,7 @@ PLATE_BAD = {'t_cathedral', 't_well', 't_tunnel', 't_reservoir', 't_valve', 't_c
              'c_attic', 'c_marsh', 'c_seawall', 'c_cho_ext', 'c_hall', 'c_football', 'c_tom', 'c_boathouse', 'c_sea', 'c_beach',
              'villa_attic', 'hollis_study', 'dream_river', 't_lodge_ext', 'c_harbour', 't_sea', 't_fort', 't_island', 't_north_harbour', 't_arctic', 't_rink'}
 NOCITY = {'t_sea', 't_fort', 't_island', 't_north_harbour', 't_arctic'}   # far from the city: no towers or fog in the picture
-LETTERS = {1: 'abcdefgh', 2: 'defghijk', 3: 'ghijklmn', 5: 'jklmnopq'}.get(ROUND, 'ghijklmn')
+LETTERS = {1: 'abcdefgh', 2: 'defghijk', 3: 'ghijklmn', 5: 'jklmnopq', 6: 'mnopqrst'}.get(ROUND, 'ghijklmn')
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # ---------- characters: the same wording as the Story Bible portraits (image2/chars), so faces stay the same ----------
@@ -124,7 +124,7 @@ SHOT = {
  'medium': ('(medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3)', [0.5, 0.7], 0.84),
  'keep': ('(medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3)', [0.5, 0.7], 0.84),
  'close': ('(close-up shot, head and shoulders, the face filling the frame, emotional expression, shallow depth of field:1.3)', [0.35, 0.5], 0.88),
- 'insert': ('(extreme close-up insert shot, macro detail, only objects or hands visible, shallow depth of field, softly blurred background:1.35)', [0.3, 0.45], 0.9),
+ 'insert': ('(extreme close-up insert shot, macro detail, only objects visible, no hands, no people, shallow depth of field, softly blurred background:1.35)', [0.3, 0.45], 0.9),
 }
 STYLE = ('painterly concept art illustration, thick visible brushstrokes, hand-painted textures, '
          '(beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), '

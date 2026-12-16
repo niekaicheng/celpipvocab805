@@ -42,7 +42,35 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "matter",
+        "事情",
+        "matter 最通用；affair 多指公共/整体的事务"
+      ]
+    ],
+    "conf": [
+      [
+        "affection",
+        "感情",
+        "拼写相近，affection 是喜爱"
+      ]
+    ],
+    "phr": [
+      [
+        "a matter of public affairs",
+        "公共事务问题"
+      ],
+      [
+        "have an affair",
+        "有外遇"
+      ],
+      [
+        "state of affairs",
+        "局面，事态"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -79,7 +107,36 @@ const VOCAB_DATA = [
         "2",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "search",
+        "搜寻",
+        "search 最通用；hunt 强调花力气找"
+      ],
+      [
+        "look for",
+        "寻找",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "haunt",
+        "闹鬼；萦绕",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "hunt down",
+        "追捕到"
+      ],
+      [
+        "witch hunt",
+        "政治迫害"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -118,7 +175,41 @@ const VOCAB_DATA = [
         "3",
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "aim",
+        "目标",
+        "aim 更具体"
+      ],
+      [
+        "purpose",
+        "目的",
+        "purpose 偏为何存在"
+      ]
+    ],
+    "conf": [
+      [
+        "intension",
+        "内涵",
+        "拼写极近，少见"
+      ],
+      [
+        "attention",
+        "注意",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "with the intention of",
+        "打算"
+      ],
+      [
+        "intentional",
+        "故意的"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -156,7 +247,41 @@ const VOCAB_DATA = [
         "1",
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "reveal",
+        "揭示",
+        "reveal 中性"
+      ],
+      [
+        "uncover",
+        "揭开",
+        "uncover 偏调查"
+      ]
+    ],
+    "conf": [
+      [
+        "exposé",
+        "揭露报道",
+        "多一个重音"
+      ],
+      [
+        "expo",
+        "展览会",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "exposure",
+        "暴露；曝光"
+      ],
+      [
+        "expose oneself to risk",
+        "让自己冒险"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -193,7 +318,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "lower",
+        "降低",
+        "lower 偏数值"
+      ],
+      [
+        "sadden",
+        "使悲伤",
+        "depress 程度更深"
+      ]
+    ],
+    "conf": [
+      [
+        "suppress",
+        "压制",
+        "押韵，意思不同"
+      ],
+      [
+        "oppress",
+        "压迫",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "depression",
+        "抑郁症；萧条"
+      ],
+      [
+        "the Great Depression",
+        "大萧条"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -225,7 +384,36 @@ const VOCAB_DATA = [
       "alleging"
     ],
     "celpipNote": "新闻里常见 It is alleged that…，表示“据称”，说话人不为真假负责。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "claim",
+        "声称",
+        "claim 中性；allege 多指指控且未证实"
+      ],
+      [
+        "accuse",
+        "指控",
+        "accuse 直接点名"
+      ]
+    ],
+    "conf": [
+      [
+        "allegiance",
+        "忠诚",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "allegedly",
+        "据称"
+      ],
+      [
+        "allegation",
+        "指控"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -266,7 +454,36 @@ const VOCAB_DATA = [
         "7",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "probably",
+        "很可能",
+        "probably 口语"
+      ],
+      [
+        "supposedly",
+        "据说",
+        "supposedly 带怀疑"
+      ]
+    ],
+    "conf": [
+      [
+        "presumptuous",
+        "冒昧的",
+        "同词根"
+      ]
+    ],
+    "phr": [
+      [
+        "presume",
+        "推测"
+      ],
+      [
+        "presumably not",
+        "想必不是"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -295,7 +512,36 @@ const VOCAB_DATA = [
       "damnly"
     ],
     "celpipNote": "这是粗口，只需要听懂（电影、日常对话里常有）。CELPIP 写作和口语里不要用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "darn",
+        "该死（温和）",
+        "更礼貌"
+      ],
+      [
+        "very",
+        "非常",
+        "damn good 即 very good"
+      ]
+    ],
+    "conf": [
+      [
+        "dam",
+        "水坝",
+        "读音相同"
+      ]
+    ],
+    "phr": [
+      [
+        "damn it",
+        "该死"
+      ],
+      [
+        "not worth a damn",
+        "一文不值"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -335,7 +581,41 @@ const VOCAB_DATA = [
         "8",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "strong",
+        "强烈的",
+        "strong 日常"
+      ],
+      [
+        "extreme",
+        "极端的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "intensive",
+        "密集的",
+        "intensive 指“集中大量投入”"
+      ],
+      [
+        "tense",
+        "紧张的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "intensity",
+        "强度"
+      ],
+      [
+        "intensify",
+        "加剧"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -375,7 +655,41 @@ const VOCAB_DATA = [
         "Set 12-2",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "appeal",
+        "吸引力",
+        "appeal 更抽象"
+      ],
+      [
+        "sight",
+        "景点",
+        "sights 口语，指景点"
+      ]
+    ],
+    "conf": [
+      [
+        "attractive",
+        "有吸引力的",
+        "形容词"
+      ],
+      [
+        "distraction",
+        "分心",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "tourist attraction",
+        "旅游景点"
+      ],
+      [
+        "the law of attraction",
+        "吸引力法则"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -415,7 +729,41 @@ const VOCAB_DATA = [
         "5",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "marry",
+        "结婚",
+        "marry 最通用；wed 多用于新闻、书面"
+      ],
+      [
+        "get married",
+        "口语",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "wade",
+        "涉水",
+        "读音相近"
+      ],
+      [
+        "wedding",
+        "婚礼",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "newlyweds",
+        "新婚夫妇"
+      ],
+      [
+        "wedded to",
+        "执着于"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Ring Under the Table";

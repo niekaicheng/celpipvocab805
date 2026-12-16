@@ -50,7 +50,36 @@ const VOCAB_DATA = [
         "10",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "regarding",
+        "关于",
+        "regarding 更完整、正式"
+      ],
+      [
+        "about",
+        "关于",
+        "日常"
+      ]
+    ],
+    "conf": [
+      [
+        "reply",
+        "回复",
+        "Re: 是“关于”，不是 reply 的缩写"
+      ]
+    ],
+    "phr": [
+      [
+        "Re: Meeting",
+        "关于会议"
+      ],
+      [
+        "FW (forward)",
+        "转发"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -91,7 +120,41 @@ const VOCAB_DATA = [
         "4",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "advertise",
+        "做广告",
+        "advertise 指花钱宣传"
+      ],
+      [
+        "upgrade",
+        "升级",
+        "promote 也可指升职"
+      ]
+    ],
+    "conf": [
+      [
+        "prompt",
+        "促使",
+        "开头相近"
+      ],
+      [
+        "demote",
+        "降职（反义）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "be promoted to",
+        "升为"
+      ],
+      [
+        "promotional offer",
+        "促销优惠"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -134,7 +197,36 @@ const VOCAB_DATA = [
         "Set 13-1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "in charge",
+        "负责",
+        "in charge of 偏管理"
+      ],
+      [
+        "accountable",
+        "负责的",
+        "accountable 偏追责"
+      ]
+    ],
+    "conf": [
+      [
+        "responsive",
+        "反应快的",
+        "词形相近"
+      ]
+    ],
+    "phr": [
+      [
+        "take responsibility for",
+        "为……负责"
+      ],
+      [
+        "responsible for the delay",
+        "造成延误的"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -175,7 +267,41 @@ const VOCAB_DATA = [
         "9",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "agent",
+        "代理人",
+        "agent 偏商业"
+      ],
+      [
+        "delegate",
+        "代表",
+        "delegate 偏会议"
+      ]
+    ],
+    "conf": [
+      [
+        "represent",
+        "代表",
+        "动词"
+      ],
+      [
+        "representation",
+        "代表，陈述",
+        "名词"
+      ]
+    ],
+    "phr": [
+      [
+        "sales rep",
+        "销售代表（口语）"
+      ],
+      [
+        "a representative sample",
+        "有代表性的样本"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -212,7 +338,41 @@ const VOCAB_DATA = [
         "5",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "booking",
+        "预订",
+        "booking 英式常用"
+      ],
+      [
+        "hesitation",
+        "犹豫",
+        "have reservations 即“有保留意见”"
+      ]
+    ],
+    "conf": [
+      [
+        "reserve",
+        "储备",
+        "动词"
+      ],
+      [
+        "preservation",
+        "保护",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "without reservation",
+        "毫无保留地"
+      ],
+      [
+        "reservation number",
+        "预订号"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -251,7 +411,41 @@ const VOCAB_DATA = [
         "4",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "check",
+        "检查",
+        "check 日常"
+      ],
+      [
+        "examination",
+        "检查",
+        "examination 更细"
+      ]
+    ],
+    "conf": [
+      [
+        "inspector",
+        "检查员",
+        "人"
+      ],
+      [
+        "introspection",
+        "内省",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "on inspection",
+        "经检查"
+      ],
+      [
+        "open for inspection",
+        "开放参观"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -288,7 +482,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "advice",
+        "建议",
+        "advice 是内容；consultation 是咨询这件事"
+      ],
+      [
+        "appointment",
+        "预约",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "consultant",
+        "顾问",
+        "人"
+      ],
+      [
+        "consolation",
+        "安慰",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in consultation with",
+        "与……协商"
+      ],
+      [
+        "consultation fee",
+        "咨询费"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -324,7 +552,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "expert",
+        "专家",
+        "expert 最宽"
+      ],
+      [
+        "consultant",
+        "会诊医生",
+        "英式说法"
+      ]
+    ],
+    "conf": [
+      [
+        "special",
+        "特别的",
+        "形容词"
+      ],
+      [
+        "specialty",
+        "专长",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "specialize in",
+        "专攻"
+      ],
+      [
+        "refer to a specialist",
+        "转诊给专科医生"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -359,7 +621,41 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "technician",
+        "技术员",
+        "technician 更宽"
+      ],
+      [
+        "repairman",
+        "修理工",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "mechanical",
+        "机械的",
+        "形容词"
+      ],
+      [
+        "mechanism",
+        "机制",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "auto mechanic",
+        "汽修工"
+      ],
+      [
+        "mechanics",
+        "力学；运作方式"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -392,7 +688,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "scan",
+        "扫描",
+        "现在多用扫描后发邮件"
+      ],
+      [
+        "email",
+        "电子邮件",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "fix",
+        "修",
+        "元音不同"
+      ],
+      [
+        "facts",
+        "事实，读音相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "fax machine",
+        "传真机"
+      ],
+      [
+        "by fax",
+        "用传真"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -429,7 +759,41 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "front desk",
+        "前台",
+        "front desk 美式常用"
+      ],
+      [
+        "party",
+        "派对",
+        "wedding reception 婚宴"
+      ]
+    ],
+    "conf": [
+      [
+        "receipt",
+        "收据",
+        "都来自 receive，常混"
+      ],
+      [
+        "recession",
+        "经济衰退",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "receptionist",
+        "前台接待员"
+      ],
+      [
+        "give someone a warm reception",
+        "热情接待"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -465,7 +829,36 @@ const VOCAB_DATA = [
         "8",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "invite",
+        "邀请（口语名词）",
+        "an invite 很口语"
+      ],
+      [
+        "request",
+        "请求",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "invitational",
+        "邀请赛",
+        "形容词"
+      ]
+    ],
+    "phr": [
+      [
+        "by invitation only",
+        "凭邀请入场"
+      ],
+      [
+        "RSVP",
+        "请回复"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -502,7 +895,41 @@ const VOCAB_DATA = [
         "8",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "participant",
+        "参与者",
+        "participant 偏积极参与"
+      ],
+      [
+        "guest",
+        "客人",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "attendant",
+        "服务员",
+        "flight attendant"
+      ],
+      [
+        "attendance",
+        "出席人数",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "number of attendees",
+        "到场人数"
+      ],
+      [
+        "registered attendee",
+        "已报名者"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -542,7 +969,41 @@ const VOCAB_DATA = [
         "3",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "obey",
+        "服从",
+        "obey 偏命令、法律"
+      ],
+      [
+        "follow",
+        "遵守",
+        "follow 最口语"
+      ]
+    ],
+    "conf": [
+      [
+        "complain",
+        "抱怨",
+        "开头相同"
+      ],
+      [
+        "compile",
+        "编写",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "compliance",
+        "遵守"
+      ],
+      [
+        "in compliance with",
+        "符合"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -581,7 +1042,41 @@ const VOCAB_DATA = [
         "Set 12-1",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "committee",
+        "委员会",
+        "committee 是小组"
+      ],
+      [
+        "board",
+        "董事会；委员会",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "counsel",
+        "建议；律师",
+        "读音相同，常考"
+      ],
+      [
+        "consul",
+        "领事",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "councillor",
+        "议员"
+      ],
+      [
+        "town council",
+        "镇议会"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -616,7 +1111,36 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "local",
+        "当地的",
+        "local 范围更小"
+      ],
+      [
+        "provincial",
+        "省的",
+        "provincial 是省级"
+      ]
+    ],
+    "conf": [
+      [
+        "religion",
+        "宗教",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "regionally",
+        "在地区上"
+      ],
+      [
+        "regional differences",
+        "地区差异"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -654,7 +1178,36 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "care",
+        "小心",
+        "care 日常"
+      ],
+      [
+        "warning",
+        "警告",
+        "caution 也可作“警告”"
+      ]
+    ],
+    "conf": [
+      [
+        "cautious",
+        "小心的",
+        "形容词"
+      ]
+    ],
+    "phr": [
+      [
+        "err on the side of caution",
+        "宁可谨慎些"
+      ],
+      [
+        "exercise caution",
+        "谨慎行事"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -691,7 +1244,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "leaving",
+        "离开",
+        "口语"
+      ],
+      [
+        "exit",
+        "出口；退出",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "depart",
+        "离开",
+        "动词"
+      ],
+      [
+        "department",
+        "部门",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "a departure from",
+        "背离……"
+      ],
+      [
+        "point of departure",
+        "出发点"
+      ]
+    ]
   },
   {
     "id": 19,
@@ -729,7 +1316,36 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "involve",
+        "使参与",
+        "involve 中性"
+      ],
+      [
+        "attract",
+        "吸引",
+        "engage 强调“让人投入”"
+      ]
+    ],
+    "conf": [
+      [
+        "enrage",
+        "激怒",
+        "一个字母之差"
+      ]
+    ],
+    "phr": [
+      [
+        "engaged",
+        "订婚的；占线的"
+      ],
+      [
+        "engage in conversation",
+        "开始交谈"
+      ]
+    ]
   },
   {
     "id": 20,
@@ -766,7 +1382,36 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "guard",
+        "看守",
+        "guard 站在一个地方；patrol 来回巡视"
+      ],
+      [
+        "monitor",
+        "监控",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "petrol",
+        "汽油",
+        "只差一个字母"
+      ]
+    ],
+    "phr": [
+      [
+        "patrol car",
+        "警车"
+      ],
+      [
+        "border patrol",
+        "边境巡逻"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Busy Week at the Community Centre";

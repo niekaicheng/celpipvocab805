@@ -40,7 +40,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "animal",
+        "动物",
+        "最宽"
+      ],
+      [
+        "creature",
+        "生物",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "mammoth",
+        "猛犸",
+        "开头相同"
+      ],
+      [
+        "mammary",
+        "乳腺的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "marine mammal",
+        "海洋哺乳动物"
+      ],
+      [
+        "mammalian",
+        "哺乳动物的"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -74,7 +108,41 @@ const VOCAB_DATA = [
         "Set 12-1",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "medication",
+        "药物",
+        "最宽"
+      ],
+      [
+        "antiviral",
+        "抗病毒药",
+        "antibiotic 对病毒无效"
+      ]
+    ],
+    "conf": [
+      [
+        "antibody",
+        "抗体",
+        "开头相同"
+      ],
+      [
+        "probiotic",
+        "益生菌",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "antibiotic resistance",
+        "抗生素耐药性"
+      ],
+      [
+        "finish the course",
+        "吃完疗程"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -109,7 +177,36 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "outbreak",
+        "爆发",
+        "outbreak 规模较小、较突然"
+      ],
+      [
+        "pandemic",
+        "大流行",
+        "pandemic 跨国、跨洲"
+      ]
+    ],
+    "conf": [
+      [
+        "endemic",
+        "地方性的",
+        "常年存在于某地"
+      ]
+    ],
+    "phr": [
+      [
+        "epidemic of loneliness",
+        "孤独的蔓延"
+      ],
+      [
+        "reach epidemic proportions",
+        "大规模蔓延"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -138,7 +235,36 @@ const VOCAB_DATA = [
       "outbreakly"
     ],
     "celpipNote": "学校、养老院通知：There is a flu outbreak on the third floor。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "eruption",
+        "爆发",
+        "eruption 偏火山"
+      ],
+      [
+        "flare-up",
+        "发作",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "breakout",
+        "越狱；突破",
+        "前后颠倒"
+      ]
+    ],
+    "phr": [
+      [
+        "outbreak of violence",
+        "暴力爆发"
+      ],
+      [
+        "contain an outbreak",
+        "控制疫情"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -168,7 +294,41 @@ const VOCAB_DATA = [
       "psychiatricly"
     ],
     "celpipNote": "p 不发音；psychiatrist（精神科医生，可开药）≠ psychologist（心理学家）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "mental health",
+        "精神健康的",
+        "更通用、更委婉"
+      ],
+      [
+        "psychological",
+        "心理的",
+        "psychological 不一定是疾病"
+      ]
+    ],
+    "conf": [
+      [
+        "psychic",
+        "通灵的",
+        "开头相同"
+      ],
+      [
+        "psychiatrist",
+        "精神科医生",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "psychiatric ward",
+        "精神科病房"
+      ],
+      [
+        "psychiatric assessment",
+        "精神评估"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -196,7 +356,36 @@ const VOCAB_DATA = [
       "juveniling"
     ],
     "celpipNote": "法律：juvenile court（少年法庭）；批评：juvenile behaviour（幼稚的行为）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "youth",
+        "青少年的",
+        "youth 最常用"
+      ],
+      [
+        "childish",
+        "幼稚的",
+        "juvenile 也可贬义"
+      ]
+    ],
+    "conf": [
+      [
+        "senile",
+        "衰老的",
+        "词尾相同"
+      ]
+    ],
+    "phr": [
+      [
+        "juvenile delinquent",
+        "少年犯"
+      ],
+      [
+        "young offender",
+        "青少年罪犯（加拿大用语）"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -232,7 +421,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "painful",
+        "疼的",
+        "painful 最通用"
+      ],
+      [
+        "aching",
+        "酸痛的",
+        "aching 偏持续"
+      ]
+    ],
+    "conf": [
+      [
+        "soar",
+        "高飞；飙升",
+        "读音相同，常考"
+      ],
+      [
+        "sour",
+        "酸的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "a sight for sore eyes",
+        "令人高兴的人或物"
+      ],
+      [
+        "sore loser",
+        "输不起的人"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -262,7 +485,41 @@ const VOCAB_DATA = [
       "fatally"
     ],
     "celpipNote": "比喻：a fatal mistake（致命错误）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "deadly",
+        "致命的",
+        "deadly 更口语"
+      ],
+      [
+        "lethal",
+        "致命的",
+        "lethal 偏药物、武器"
+      ]
+    ],
+    "conf": [
+      [
+        "fateful",
+        "决定命运的",
+        "同词根"
+      ],
+      [
+        "fetal",
+        "胎儿的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "fatal flaw",
+        "致命缺点"
+      ],
+      [
+        "fatality",
+        "死亡人数"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -299,7 +556,36 @@ const VOCAB_DATA = [
         "3",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "rate",
+        "比率",
+        "rate 最通用"
+      ],
+      [
+        "frequency",
+        "频率",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "incident",
+        "事件",
+        "少一个 e，可数名词，常混"
+      ]
+    ],
+    "phr": [
+      [
+        "incidence rate",
+        "发病率"
+      ],
+      [
+        "low incidence of",
+        "……发生率低"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -328,7 +614,41 @@ const VOCAB_DATA = [
       "onsetting"
     ],
     "celpipNote": "the onset of winter（冬天的到来）也很常用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "start",
+        "开始",
+        "start 最通用"
+      ],
+      [
+        "beginning",
+        "开头",
+        "onset 多指坏事开始"
+      ]
+    ],
+    "conf": [
+      [
+        "outset",
+        "开端",
+        "from the outset 是“一开始”"
+      ],
+      [
+        "upset",
+        "沮丧",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "at the onset of",
+        "在……开始时"
+      ],
+      [
+        "early onset",
+        "早发"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -357,7 +677,41 @@ const VOCAB_DATA = [
       "peripherally"
     ],
     "celpipNote": "peripheral vision（余光、周边视觉），开车话题常见。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "minor",
+        "次要的",
+        "minor 更口语"
+      ],
+      [
+        "marginal",
+        "边缘的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "periphery",
+        "外围",
+        "名词"
+      ],
+      [
+        "perimeter",
+        "周长",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "peripheral device",
+        "外设"
+      ],
+      [
+        "on the periphery",
+        "在边缘"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -394,7 +748,36 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "veterinarian",
+        "兽医",
+        "全称"
+      ],
+      [
+        "check",
+        "审查",
+        "vet 作动词是“审查背景”"
+      ]
+    ],
+    "conf": [
+      [
+        "veteran",
+        "老兵",
+        "也缩写为 vet"
+      ]
+    ],
+    "phr": [
+      [
+        "vetted candidate",
+        "经过审查的人选"
+      ],
+      [
+        "vet clinic",
+        "宠物医院"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -424,7 +807,41 @@ const VOCAB_DATA = [
       "athleticly"
     ],
     "celpipNote": "athletic shoes（运动鞋）；He is very athletic（他很擅长运动）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "sporty",
+        "爱运动的",
+        "sporty 口语"
+      ],
+      [
+        "fit",
+        "健康的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "athletics",
+        "田径",
+        "名词"
+      ],
+      [
+        "aesthetic",
+        "美学的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "athletic shoes",
+        "运动鞋"
+      ],
+      [
+        "athletic scholarship",
+        "体育奖学金"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Notes from a Walk-in Clinic";

@@ -36,7 +36,41 @@ const VOCAB_DATA = [
       "constitutionally"
     ],
     "celpipNote": "a constitutional right（宪法权利）在加拿大新闻里很常见，常和 the Charter of Rights and Freedoms 一起出现。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "legal",
+        "合法的",
+        "更通用"
+      ],
+      [
+        "fundamental",
+        "根本的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "constitution",
+        "宪法",
+        "名词"
+      ],
+      [
+        "institutional",
+        "机构的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "constitutional right",
+        "宪法权利"
+      ],
+      [
+        "Charter of Rights and Freedoms",
+        "权利与自由宪章"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -66,7 +100,41 @@ const VOCAB_DATA = [
       "constitutionly"
     ],
     "celpipNote": "社团、协会也有 constitution（章程）；a strong constitution 指“体质好”。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "charter",
+        "宪章",
+        "charter 偏机构章程"
+      ],
+      [
+        "health",
+        "体质",
+        "strong constitution"
+      ]
+    ],
+    "conf": [
+      [
+        "constituency",
+        "选区",
+        "开头相同，常混"
+      ],
+      [
+        "institution",
+        "机构",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "the Constitution Act, 1982",
+        "1982 年宪法法案"
+      ],
+      [
+        "robust constitution",
+        "强健的体格"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -95,7 +163,41 @@ const VOCAB_DATA = [
       "congressionally"
     ],
     "celpipNote": "这是美国用词。加拿大对应的是 parliamentary（议会的），两个可以对照记。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "legislative",
+        "立法的",
+        "更通用"
+      ],
+      [
+        "parliamentary",
+        "议会的",
+        "加拿大用 parliamentary"
+      ]
+    ],
+    "conf": [
+      [
+        "congregation",
+        "会众",
+        "开头相同"
+      ],
+      [
+        "congress",
+        "国会",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "Congressional Budget Office",
+        "国会预算办公室"
+      ],
+      [
+        "congressional seat",
+        "国会议席"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -127,7 +229,41 @@ const VOCAB_DATA = [
       "legislativing"
     ],
     "celpipNote": "安大略省议会正式名称就是 Legislative Assembly of Ontario。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "lawmaking",
+        "立法的",
+        "口语"
+      ],
+      [
+        "parliamentary",
+        "议会的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "legislature",
+        "立法机关",
+        "名词"
+      ],
+      [
+        "legitimate",
+        "合法的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "legislative assembly",
+        "立法议会"
+      ],
+      [
+        "legislative process",
+        "立法程序"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -158,7 +294,41 @@ const VOCAB_DATA = [
       "legislaturing"
     ],
     "celpipNote": "注意区分：legislation 是“法律/立法”，legislature 是“立法机关”。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "parliament",
+        "议会",
+        "parliament 是具体机构"
+      ],
+      [
+        "assembly",
+        "议会",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "legislation",
+        "法规",
+        "名词，常混"
+      ],
+      [
+        "legislator",
+        "立法者",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "provincial legislature",
+        "省议会"
+      ],
+      [
+        "Queen's Park",
+        "安省议会（代称）"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -190,7 +360,41 @@ const VOCAB_DATA = [
       "parliamentarily"
     ],
     "celpipNote": "加拿大是 parliamentary democracy（议会民主制），在 Ottawa 的 Parliament Hill 开会。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "legislative",
+        "立法的",
+        "更宽"
+      ],
+      [
+        "congressional",
+        "国会的",
+        "美国用"
+      ]
+    ],
+    "conf": [
+      [
+        "parliamentarian",
+        "议员",
+        "人"
+      ],
+      [
+        "Parliament Hill",
+        "国会山",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "parliamentary secretary",
+        "议会秘书"
+      ],
+      [
+        "parliamentary privilege",
+        "议会特权"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -220,7 +424,41 @@ const VOCAB_DATA = [
       "judicially"
     ],
     "celpipNote": "judicial review（司法审查）指法院审查政府决定是否合法。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "legal",
+        "法律的",
+        "更宽"
+      ],
+      [
+        "court",
+        "法庭的",
+        "作定语"
+      ]
+    ],
+    "conf": [
+      [
+        "judicious",
+        "明智的",
+        "只差几个字母，常考"
+      ],
+      [
+        "judiciary",
+        "司法部门",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "judicial review",
+        "司法审查"
+      ],
+      [
+        "judicial independence",
+        "司法独立"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -250,7 +488,41 @@ const VOCAB_DATA = [
       "statuting"
     ],
     "celpipNote": "statute of limitations（诉讼时效）：超过期限就不能再起诉。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "law",
+        "法律",
+        "最通用"
+      ],
+      [
+        "act",
+        "法案",
+        "加拿大常说 Act"
+      ]
+    ],
+    "conf": [
+      [
+        "statue",
+        "雕像",
+        "少一个 t，常考"
+      ],
+      [
+        "stature",
+        "身高",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "statute of limitations",
+        "诉讼时效"
+      ],
+      [
+        "on the statute books",
+        "列入法典"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -282,7 +554,41 @@ const VOCAB_DATA = [
       "statutorily"
     ],
     "celpipNote": "加拿大人常说 stat holiday（法定假日），就是 statutory holiday 的简称，工作题里常考。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "legal",
+        "法定的",
+        "更宽"
+      ],
+      [
+        "mandatory",
+        "强制的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "statuary",
+        "雕像（总称）",
+        "只差一个字母"
+      ],
+      [
+        "stationary",
+        "静止的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "statutory holiday",
+        "法定假日（stat holiday）"
+      ],
+      [
+        "statutory declaration",
+        "法定声明"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -313,7 +619,41 @@ const VOCAB_DATA = [
       "solicitorring"
     ],
     "celpipNote": "加拿大律师头衔常写 Barrister & Solicitor；日常一般直接说 lawyer。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "lawyer",
+        "律师",
+        "加拿大最常用"
+      ],
+      [
+        "attorney",
+        "律师",
+        "美国常用"
+      ]
+    ],
+    "conf": [
+      [
+        "solicit",
+        "招揽",
+        "动词"
+      ],
+      [
+        "barrister",
+        "出庭律师",
+        "英式分工不同"
+      ]
+    ],
+    "phr": [
+      [
+        "Solicitor General",
+        "副总检察长"
+      ],
+      [
+        "no soliciting",
+        "谢绝推销"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -342,7 +682,41 @@ const VOCAB_DATA = [
       "plaintiffly"
     ],
     "celpipNote": "和 defendant（被告）成对出现；小额钱债法庭（Small Claims Court）的新闻里常见。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "claimant",
+        "原告",
+        "claimant 英式"
+      ],
+      [
+        "complainant",
+        "投诉人",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "plaintive",
+        "哀怨的",
+        "开头相同，常混"
+      ],
+      [
+        "defendant",
+        "被告（反义）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "plaintiff's lawyer",
+        "原告律师"
+      ],
+      [
+        "rule in favour of the plaintiff",
+        "判原告胜诉"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -375,7 +749,41 @@ const VOCAB_DATA = [
       "custodily"
     ],
     "celpipNote": "两个意思都常见：joint custody（共同监护）；in police custody（被警方拘留）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "guardianship",
+        "监护",
+        "guardianship 偏法律安排"
+      ],
+      [
+        "detention",
+        "拘留",
+        "detention 偏关押"
+      ]
+    ],
+    "conf": [
+      [
+        "custom",
+        "习俗",
+        "开头相同"
+      ],
+      [
+        "custodian",
+        "看管人",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in police custody",
+        "被警方拘留"
+      ],
+      [
+        "joint custody",
+        "共同监护"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -412,7 +820,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "obedience",
+        "服从",
+        "obedience 偏人对人"
+      ],
+      [
+        "adherence",
+        "遵守",
+        "更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "compliant",
+        "顺从的",
+        "形容词"
+      ],
+      [
+        "complaint",
+        "投诉，字母相近，常混",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "non-compliance",
+        "不遵守"
+      ],
+      [
+        "compliance officer",
+        "合规专员"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -443,7 +885,41 @@ const VOCAB_DATA = [
       "accordancing"
     ],
     "celpipNote": "几乎只用在 in accordance with 里，正式书信很常用：In accordance with our policy, …",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "agreement",
+        "一致",
+        "更通用"
+      ],
+      [
+        "conformity",
+        "符合",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "accordion",
+        "手风琴",
+        "开头相同"
+      ],
+      [
+        "according to",
+        "根据",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in accordance with",
+        "依照"
+      ],
+      [
+        "in accordance with section 5",
+        "依照第 5 条"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Who Decides the Rules for Renters?";

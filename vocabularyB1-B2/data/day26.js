@@ -36,7 +36,41 @@ const VOCAB_DATA = [
       "consently"
     ],
     "celpipNote": "学校活动常要 parental consent form（家长同意书）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "permission",
+        "许可",
+        "permission 偏允许做某事"
+      ],
+      [
+        "agreement",
+        "同意",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "content",
+        "内容；满足",
+        "读音相近"
+      ],
+      [
+        "consensus",
+        "共识",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "informed consent",
+        "知情同意"
+      ],
+      [
+        "age of consent",
+        "法定同意年龄"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -76,7 +110,41 @@ const VOCAB_DATA = [
         "3",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "compassion",
+        "同情",
+        "compassion 带想帮忙的心"
+      ],
+      [
+        "empathy",
+        "共情",
+        "empathy 是感同身受"
+      ]
+    ],
+    "conf": [
+      [
+        "sympathetic",
+        "同情的",
+        "形容词"
+      ],
+      [
+        "symphony",
+        "交响乐",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sympathy card",
+        "慰问卡"
+      ],
+      [
+        "in sympathy with",
+        "赞同"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -111,7 +179,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "feeling",
+        "感觉",
+        "feeling 最通用"
+      ],
+      [
+        "opinion",
+        "看法",
+        "sentiment 偏大众情绪"
+      ]
+    ],
+    "conf": [
+      [
+        "sentimental",
+        "多愁善感的",
+        "形容词"
+      ],
+      [
+        "sediment",
+        "沉淀物",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "consumer sentiment",
+        "消费者信心"
+      ],
+      [
+        "my sentiments exactly",
+        "我完全同意"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -141,7 +243,41 @@ const VOCAB_DATA = [
       "intimating"
     ],
     "celpipNote": "形容场所：an intimate restaurant（小而温馨的餐厅），婚宴、聚会常用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "close",
+        "亲密的",
+        "close 最口语"
+      ],
+      [
+        "personal",
+        "私人的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "intimidate",
+        "恐吓",
+        "开头相同，常混"
+      ],
+      [
+        "intimacy",
+        "亲密",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "intimate knowledge",
+        "深入的了解"
+      ],
+      [
+        "intimate that",
+        "暗示……"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -168,7 +304,36 @@ const VOCAB_DATA = [
       "dilemmaly"
     ],
     "celpipNote": "口语题常考两难选择：I faced a real dilemma: …",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "predicament",
+        "困境",
+        "predicament 更宽，不一定两难"
+      ],
+      [
+        "quandary",
+        "犹豫不决",
+        "更书面"
+      ]
+    ],
+    "conf": [
+      [
+        "problem",
+        "问题",
+        "dilemma 必须是两个都不好的选择"
+      ]
+    ],
+    "phr": [
+      [
+        "on the horns of a dilemma",
+        "左右为难"
+      ],
+      [
+        "ethical dilemma",
+        "伦理困境"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -200,7 +365,41 @@ const VOCAB_DATA = [
       "dignitily"
     ],
     "celpipNote": "养老、医疗话题：treat seniors with dignity（有尊严地对待老人）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "self-respect",
+        "自尊",
+        "self-respect 偏内心"
+      ],
+      [
+        "honour",
+        "荣誉",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "dignitary",
+        "显要人物",
+        "同词根"
+      ],
+      [
+        "divinity",
+        "神性",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "die with dignity",
+        "有尊严地死去"
+      ],
+      [
+        "beneath one's dignity",
+        "有失身份"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -232,7 +431,41 @@ const VOCAB_DATA = [
       "courtesily"
     ],
     "celpipNote": "常用：a courtesy shuttle（免费接驳车）、photo courtesy of…（照片由……提供）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "politeness",
+        "礼貌",
+        "politeness 最通用"
+      ],
+      [
+        "respect",
+        "尊重",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "curtsy",
+        "屈膝礼",
+        "读音相近"
+      ],
+      [
+        "court",
+        "法院",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "courtesy car",
+        "代步车"
+      ],
+      [
+        "by courtesy of",
+        "蒙……提供"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -267,7 +500,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "brag",
+        "吹嘘",
+        "brag 更口语、更贬"
+      ],
+      [
+        "show off",
+        "炫耀",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "boost",
+        "提升",
+        "元音不同"
+      ],
+      [
+        "boat",
+        "船",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "boast of",
+        "吹嘘"
+      ],
+      [
+        "the hotel boasts",
+        "酒店拥有"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -296,7 +563,36 @@ const VOCAB_DATA = [
       "gossipping"
     ],
     "celpipNote": "职场题：I avoid office gossip（我不参与办公室八卦）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "rumour",
+        "谣言",
+        "rumour 内容未证实"
+      ],
+      [
+        "chatter",
+        "闲聊",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "gospel",
+        "福音",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "gossip column",
+        "八卦专栏"
+      ],
+      [
+        "idle gossip",
+        "闲言碎语"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -332,7 +628,36 @@ const VOCAB_DATA = [
         "3",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "praise",
+        "称赞",
+        "praise 更正式"
+      ],
+      [
+        "flattery",
+        "奉承",
+        "flattery 带不真诚"
+      ]
+    ],
+    "conf": [
+      [
+        "complement",
+        "补充",
+        "只差一个字母，常考"
+      ]
+    ],
+    "phr": [
+      [
+        "backhanded compliment",
+        "明褒暗贬"
+      ],
+      [
+        "complimentary",
+        "免费赠送的"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -362,7 +687,36 @@ const VOCAB_DATA = [
       "admirationly"
     ],
     "celpipNote": "I have great admiration for… 是口语题描述榜样人物的好开头。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "respect",
+        "尊敬",
+        "respect 更通用"
+      ],
+      [
+        "esteem",
+        "尊重",
+        "esteem 更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "admission",
+        "入场；承认",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "full of admiration",
+        "充满钦佩"
+      ],
+      [
+        "mutual admiration",
+        "互相欣赏"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -392,7 +746,41 @@ const VOCAB_DATA = [
       "obsessionly"
     ],
     "celpipNote": "加拿大人常开玩笑说 Hockey is a national obsession。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "fixation",
+        "执念",
+        "fixation 偏心理学"
+      ],
+      [
+        "passion",
+        "热情",
+        "passion 偏正面"
+      ]
+    ],
+    "conf": [
+      [
+        "possession",
+        "拥有",
+        "押韵"
+      ],
+      [
+        "obsolete",
+        "过时",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "obsessed with",
+        "痴迷于"
+      ],
+      [
+        "obsessive-compulsive",
+        "强迫症的"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -422,7 +810,41 @@ const VOCAB_DATA = [
       "impulsing"
     ],
     "celpipNote": "impulse buying（冲动消费）是理财话题高频词。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "urge",
+        "冲动",
+        "urge 偏强烈的欲望"
+      ],
+      [
+        "whim",
+        "一时兴起",
+        "whim 更随意"
+      ]
+    ],
+    "conf": [
+      [
+        "impulsive",
+        "冲动的",
+        "形容词"
+      ],
+      [
+        "pulse",
+        "脉搏",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "on a whim",
+        "一时兴起"
+      ],
+      [
+        "impulse control",
+        "冲动控制"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -452,7 +874,36 @@ const VOCAB_DATA = [
       "bizarring"
     ],
     "celpipNote": "语气比 strange 更强；口语里常说 That's so bizarre!",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "weird",
+        "奇怪的",
+        "weird 口语"
+      ],
+      [
+        "odd",
+        "古怪的",
+        "odd 程度轻"
+      ]
+    ],
+    "conf": [
+      [
+        "bazaar",
+        "集市",
+        "读音相同，常考"
+      ]
+    ],
+    "phr": [
+      [
+        "bizarrely",
+        "古怪地"
+      ],
+      [
+        "bizarre twist",
+        "离奇的转折"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Neighbour Who Knew Everything";

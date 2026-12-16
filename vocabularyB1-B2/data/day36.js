@@ -39,7 +39,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "agreement",
+        "同意",
+        "agreement 更泛"
+      ],
+      [
+        "unanimity",
+        "全体一致",
+        "unanimity 是没人反对"
+      ]
+    ],
+    "conf": [
+      [
+        "census",
+        "人口普查",
+        "押韵"
+      ],
+      [
+        "consent",
+        "同意",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "build consensus",
+        "凝聚共识"
+      ],
+      [
+        "consensus view",
+        "普遍看法"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -69,7 +103,41 @@ const VOCAB_DATA = [
       "intently"
     ],
     "celpipNote": "be intent on doing（一心要做）；letter of intent（意向书）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "intention",
+        "意图",
+        "intention 更口语"
+      ],
+      [
+        "purpose",
+        "目的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "intense",
+        "强烈的",
+        "一个字母之差"
+      ],
+      [
+        "content",
+        "内容",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "for all intents and purposes",
+        "实际上"
+      ],
+      [
+        "intent on",
+        "一心要"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -97,7 +165,41 @@ const VOCAB_DATA = [
       "stancing"
     ],
     "celpipNote": "take a strong stance on…（对……持坚定立场）写议论文很好用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "position",
+        "立场",
+        "position 最通用"
+      ],
+      [
+        "attitude",
+        "态度",
+        "attitude 偏情绪"
+      ]
+    ],
+    "conf": [
+      [
+        "stand",
+        "站立",
+        "同词根"
+      ],
+      [
+        "distance",
+        "距离",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "take a firm stance",
+        "态度坚决"
+      ],
+      [
+        "neutral stance",
+        "中立立场"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -127,7 +229,41 @@ const VOCAB_DATA = [
       "essencing"
     ],
     "celpipNote": "In essence, …（本质上/简而言之）可以用来总结观点；Time is of the essence（时间紧迫）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "core",
+        "核心",
+        "core 口语"
+      ],
+      [
+        "heart",
+        "要点",
+        "the heart of the matter"
+      ]
+    ],
+    "conf": [
+      [
+        "essential",
+        "必要的",
+        "形容词"
+      ],
+      [
+        "presence",
+        "存在",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "of the essence",
+        "至关重要"
+      ],
+      [
+        "in essence",
+        "本质上"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -158,7 +294,41 @@ const VOCAB_DATA = [
       "presuming"
     ],
     "celpipNote": "礼貌推测：I presume you're the new manager?（我想您就是新经理吧？）",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "assume",
+        "假设",
+        "assume 中性；presume 有一定根据"
+      ],
+      [
+        "suppose",
+        "猜想",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "presumptuous",
+        "冒昧的",
+        "形容词"
+      ],
+      [
+        "resume",
+        "继续",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "presumed dead",
+        "推定死亡"
+      ],
+      [
+        "Dr Livingstone, I presume?",
+        "您就是……吧？"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -190,7 +360,41 @@ const VOCAB_DATA = [
       "conceiving"
     ],
     "celpipNote": "It is hard to conceive of… = 很难想象……",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "imagine",
+        "想象",
+        "imagine 最通用"
+      ],
+      [
+        "devise",
+        "设计",
+        "devise 偏方案"
+      ]
+    ],
+    "conf": [
+      [
+        "perceive",
+        "察觉",
+        "押韵，常混"
+      ],
+      [
+        "receive",
+        "收到",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "conceivable",
+        "可想象的"
+      ],
+      [
+        "inconceivable",
+        "难以想象的"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -220,7 +424,41 @@ const VOCAB_DATA = [
       "justificationly"
     ],
     "celpipNote": "投诉信：There is no justification for such a price increase.",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "reason",
+        "理由",
+        "reason 最通用"
+      ],
+      [
+        "grounds",
+        "依据",
+        "grounds 偏正式"
+      ]
+    ],
+    "conf": [
+      [
+        "justice",
+        "公正",
+        "同词根"
+      ],
+      [
+        "justify",
+        "证明合理（动词）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "with justification",
+        "有理由地"
+      ],
+      [
+        "no justification whatsoever",
+        "完全没道理"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -258,7 +496,36 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "ranking",
+        "排名",
+        "ranking 偏顺序"
+      ],
+      [
+        "chain of command",
+        "指挥链",
+        "军队、公司"
+      ]
+    ],
+    "conf": [
+      [
+        "heresy",
+        "异端",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "pecking order",
+        "等级次序（口语）"
+      ],
+      [
+        "hierarchical",
+        "等级的"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -285,7 +552,41 @@ const VOCAB_DATA = [
       "paradigmly"
     ],
     "celpipNote": "paradigm shift（思维模式的根本转变），讲远程办公、科技变化时常用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "model",
+        "模式",
+        "model 最通用"
+      ],
+      [
+        "framework",
+        "框架",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "paradox",
+        "悖论",
+        "开头相同"
+      ],
+      [
+        "parallel",
+        "平行",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "paradigm shift",
+        "范式转变"
+      ],
+      [
+        "old paradigm",
+        "旧模式"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -317,7 +618,41 @@ const VOCAB_DATA = [
       "implicitting"
     ],
     "celpipNote": "和 explicit（明说的）相对；implicit trust（完全信任）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "implied",
+        "暗示的",
+        "implied 更口语"
+      ],
+      [
+        "unspoken",
+        "不言明的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "explicit",
+        "明确的",
+        "反义，常考"
+      ],
+      [
+        "implicate",
+        "牵连",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "implicit bias",
+        "隐性偏见"
+      ],
+      [
+        "implicitly",
+        "含蓄地"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -353,7 +688,41 @@ const VOCAB_DATA = [
         "1",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "roundabout",
+        "迂回的",
+        "口语"
+      ],
+      [
+        "secondary",
+        "间接的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "directly",
+        "直接地",
+        "反义"
+      ],
+      [
+        "in direct",
+        "错误分写",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "indirect speech",
+        "间接引语"
+      ],
+      [
+        "indirect tax",
+        "间接税"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -383,7 +752,41 @@ const VOCAB_DATA = [
       "symbolicly"
     ],
     "celpipNote": "a symbolic gesture（象征性的举动），例如种一棵树纪念某人。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "representative",
+        "代表性的",
+        "更泛"
+      ],
+      [
+        "token",
+        "象征性的",
+        "a token gesture 带“敷衍”"
+      ]
+    ],
+    "conf": [
+      [
+        "symbol",
+        "符号",
+        "名词"
+      ],
+      [
+        "cymbal",
+        "铙钹，读音相同",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "symbolic meaning",
+        "象征意义"
+      ],
+      [
+        "symbolize",
+        "象征"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -413,7 +816,41 @@ const VOCAB_DATA = [
       "denoting"
     ],
     "celpipNote": "读图表、地图题：The red dots denote schools（红点表示学校）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "indicate",
+        "表示",
+        "indicate 更通用"
+      ],
+      [
+        "mean",
+        "意思是",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "connote",
+        "暗含",
+        "方向不同，常考"
+      ],
+      [
+        "donate",
+        "捐赠",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "denotation",
+        "字面意义"
+      ],
+      [
+        "denoted by",
+        "用……表示"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "How Our Office Chose a New Schedule";

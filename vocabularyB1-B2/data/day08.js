@@ -42,7 +42,41 @@ const VOCAB_DATA = [
         "6",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "property",
+        "房产",
+        "property 最常用"
+      ],
+      [
+        "land",
+        "土地",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "state",
+        "州；状态",
+        "少一个 e"
+      ],
+      [
+        "real estate",
+        "房地产",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "estate sale",
+        "遗产拍卖"
+      ],
+      [
+        "housing estate",
+        "住宅区"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -78,7 +112,36 @@ const VOCAB_DATA = [
         "4",
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "facility",
+        "设施",
+        "facility 指具体场所"
+      ],
+      [
+        "convenience",
+        "便利",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "amenable",
+        "顺从的",
+        "词形相近"
+      ]
+    ],
+    "phr": [
+      [
+        "basic amenities",
+        "基本设施"
+      ],
+      [
+        "close to amenities",
+        "靠近生活设施"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -113,7 +176,41 @@ const VOCAB_DATA = [
         "7",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "shared",
+        "共用的",
+        "shared 日常"
+      ],
+      [
+        "public",
+        "公共的",
+        "public 对所有人开放"
+      ]
+    ],
+    "conf": [
+      [
+        "community",
+        "社区",
+        "名词"
+      ],
+      [
+        "commune",
+        "公社",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "communal area",
+        "公共区域"
+      ],
+      [
+        "communal living",
+        "集体居住"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -149,7 +246,36 @@ const VOCAB_DATA = [
         "3",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "boat",
+        "船",
+        "ferry 是固定航线、载人载车的渡船"
+      ],
+      [
+        "shuttle",
+        "班车，穿梭",
+        "shuttle 不一定在水上"
+      ]
+    ],
+    "conf": [
+      [
+        "fairy",
+        "仙女",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "ferry terminal",
+        "渡轮码头"
+      ],
+      [
+        "catch the ferry",
+        "赶渡轮"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -182,7 +308,41 @@ const VOCAB_DATA = [
         "1",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "picture",
+        "图片",
+        "picture 最宽泛"
+      ],
+      [
+        "likeness",
+        "肖像",
+        "likeness 偏“像不像”"
+      ]
+    ],
+    "conf": [
+      [
+        "portray",
+        "描绘",
+        "动词"
+      ],
+      [
+        "portion",
+        "部分",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "portrait mode",
+        "人像模式"
+      ],
+      [
+        "self-portrait",
+        "自画像"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -215,7 +375,36 @@ const VOCAB_DATA = [
         "8",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "competition",
+        "比赛",
+        "competition 最宽"
+      ],
+      [
+        "championship",
+        "锦标赛",
+        "championship 指决冠军的赛事"
+      ]
+    ],
+    "conf": [
+      [
+        "tour",
+        "旅游",
+        "前缀相同"
+      ]
+    ],
+    "phr": [
+      [
+        "enter a tournament",
+        "参赛"
+      ],
+      [
+        "knockout tournament",
+        "淘汰赛"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -251,7 +440,41 @@ const VOCAB_DATA = [
         "5",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "praise",
+        "称赞",
+        "praise 用语言"
+      ],
+      [
+        "clap",
+        "拍手",
+        "clap 只指动作"
+      ]
+    ],
+    "conf": [
+      [
+        "applause",
+        "掌声",
+        "名词"
+      ],
+      [
+        "apply",
+        "申请",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "applaud someone for",
+        "为……称赞某人"
+      ],
+      [
+        "a round of applause",
+        "一阵掌声"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -287,7 +510,36 @@ const VOCAB_DATA = [
         "7",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "rotate",
+        "旋转",
+        "rotate 偏技术"
+      ],
+      [
+        "twist",
+        "扭",
+        "twist 是扭转"
+      ]
+    ],
+    "conf": [
+      [
+        "spine",
+        "脊柱",
+        "多一个 e"
+      ]
+    ],
+    "phr": [
+      [
+        "spin off",
+        "派生出"
+      ],
+      [
+        "spin out of control",
+        "失控"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -324,7 +576,41 @@ const VOCAB_DATA = [
         "9",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "communicate",
+        "传达",
+        "communicate 指交流"
+      ],
+      [
+        "express",
+        "表达",
+        "express 强调情感"
+      ]
+    ],
+    "conf": [
+      [
+        "conveyor belt",
+        "传送带",
+        "同词根"
+      ],
+      [
+        "convoy",
+        "车队",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "convey that",
+        "表达……"
+      ],
+      [
+        "convey thanks",
+        "表示感谢"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -362,7 +648,41 @@ const VOCAB_DATA = [
         "Set 12-1",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "see",
+        "看见",
+        "perceive 强调“察觉、理解”"
+      ],
+      [
+        "regard",
+        "看待",
+        "regard as 与 perceive as 近义"
+      ]
+    ],
+    "conf": [
+      [
+        "receive",
+        "收到",
+        "一个字母之差"
+      ],
+      [
+        "conceive",
+        "构想",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "perception",
+        "感知，看法"
+      ],
+      [
+        "perceived as",
+        "被认为是"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -397,7 +717,36 @@ const VOCAB_DATA = [
         "6",
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "ignore",
+        "忽视",
+        "ignore 多有意；overlook 多是没注意到"
+      ],
+      [
+        "miss",
+        "错过",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "oversee",
+        "监督",
+        "开头相同；看管 vs. 没注意"
+      ]
+    ],
+    "phr": [
+      [
+        "overlook the fact that",
+        "忽视……这一事实"
+      ],
+      [
+        "overlooking the lake",
+        "俯瞰湖面"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -431,7 +780,36 @@ const VOCAB_DATA = [
         "2",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "barrier",
+        "障碍",
+        "barrier 常指实体的或制度的"
+      ],
+      [
+        "hurdle",
+        "难关",
+        "hurdle 偏需要跨过的一步"
+      ]
+    ],
+    "conf": [
+      [
+        "obstinate",
+        "固执的",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "an obstacle to",
+        "……的障碍"
+      ],
+      [
+        "obstacle course",
+        "障碍赛道"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -458,7 +836,36 @@ const VOCAB_DATA = [
         "4",
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "quick fix",
+        "权宜之计",
+        "意思几乎相同"
+      ],
+      [
+        "stopgap",
+        "临时替代",
+        "stopgap 偏书面"
+      ]
+    ],
+    "conf": [
+      [
+        "Band-Aid",
+        "创可贴",
+        "字面意思"
+      ]
+    ],
+    "phr": [
+      [
+        "a short-term fix",
+        "短期办法"
+      ],
+      [
+        "a long-term solution",
+        "长久之计"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -497,7 +904,41 @@ const VOCAB_DATA = [
         "3",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "planned",
+        "计划的",
+        "planned 已决定；proposed 还在提议阶段"
+      ],
+      [
+        "suggested",
+        "建议的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "proposal",
+        "提议",
+        "名词"
+      ],
+      [
+        "purposed",
+        "有目的的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "proposed changes",
+        "拟议的修改"
+      ],
+      [
+        "as proposed",
+        "按提议"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -534,7 +975,41 @@ const VOCAB_DATA = [
         "9",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "repair",
+        "修理",
+        "repair 修坏的东西；restore 恢复原状"
+      ],
+      [
+        "renovate",
+        "翻新",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "restaurant",
+        "餐厅",
+        "开头相近"
+      ],
+      [
+        "store",
+        "储存",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "restore order",
+        "恢复秩序"
+      ],
+      [
+        "restore confidence",
+        "重建信心"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -569,7 +1044,41 @@ const VOCAB_DATA = [
         "6",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "build",
+        "建造",
+        "build 最通用"
+      ],
+      [
+        "construct",
+        "建造",
+        "construct 偏大型工程"
+      ]
+    ],
+    "conf": [
+      [
+        "direct",
+        "直接的",
+        "押韵"
+      ],
+      [
+        "elect",
+        "选举",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "erection",
+        "建造"
+      ],
+      [
+        "stand erect",
+        "笔直站立"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -603,7 +1112,36 @@ const VOCAB_DATA = [
         "6",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "federal government",
+        "联邦政府",
+        "正式说法"
+      ],
+      [
+        "Ottawa",
+        "渥太华（代指加拿大联邦政府）",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "fed up",
+        "受够了",
+        "完全不同的口语"
+      ]
+    ],
+    "phr": [
+      [
+        "the feds stepped in",
+        "联邦政府出手"
+      ],
+      [
+        "federal funding",
+        "联邦拨款"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Saving the Old Ferry Terminal";

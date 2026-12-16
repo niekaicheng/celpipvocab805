@@ -626,6 +626,7 @@
 
   <script>
     // ==================== 1. 完整 17 词数据 ====================
+    const WORD_EXTRA = {"conduct": {"syn": [["carry out", "进行", "口语"], ["behaviour", "行为", "conduct 作名词偏正式"]], "conf": [["conductor", "列车员；指挥", "人"], ["deduct", "扣除，押韵", ""]], "phr": [["code of conduct", "行为准则"], ["conduct yourself", "表现（得体）"]]}, "practical": {"syn": [["realistic", "现实的", "realistic 偏判断"], ["hands-on", "动手的", "hands-on 偏实践"]], "conf": [["practicable", "可行的", "只差几个字母"], ["practically", "几乎", ""]], "phr": [["for all practical purposes", "实际上"], ["practical joke", "恶作剧"]]}, "participant": {"syn": [["attendee", "参加者", "attendee 偏到场"], ["contributor", "贡献者", ""]], "conf": [["participle", "分词", "只差一个字母"], ["participate", "参加", ""]], "phr": [["active participant", "积极参与者"], ["study participant", "研究对象"]]}, "instruction": {"syn": [["direction", "指示", "directions 偏怎么走"], ["guideline", "指引", "guideline 偏原则"]], "conf": [["instructor", "教练", "人"], ["construction", "建筑，押韵", ""]], "phr": [["follow instructions", "按说明操作"], ["on the instruction of", "奉……之命"]]}, "component": {"syn": [["part", "部分", "part 最通用"], ["element", "要素", "element 偏抽象"]], "conf": [["competent", "有能力的", "开头相同"], ["composite", "合成的", ""]], "phr": [["key component", "关键部分"], ["component parts", "零部件"]]}, "capable": {"syn": [["able", "能够的", "able to 后接动词，capable of 后接 -ing"], ["competent", "胜任的", ""]], "conf": [["capacity", "容量", "同词根"], ["culpable", "有罪的，押韵", ""]], "phr": [["capable of doing", "能够做"], ["in capable hands", "由能人负责"]]}, "venture": {"syn": [["enterprise", "企业", "enterprise 偏规模"], ["undertaking", "事业", ""]], "conf": [["adventure", "冒险", "多了 ad-"], ["vulture", "秃鹫", ""]], "phr": [["joint venture", "合资企业"], ["venture capital", "风险投资"]]}, "shareholder": {"syn": [["stockholder", "股东", "北美常用 stockholder"], ["investor", "投资者", "更宽"]], "conf": [["stakeholder", "利益相关者", "只差一个字母，常混"], ["shareowner", "", ""]], "phr": [["majority shareholder", "大股东"], ["shareholder meeting", "股东大会"]]}, "association": {"syn": [["organization", "组织", "organization 最宽泛"], ["society", "学会，协会", "society 偏学术、慈善"]], "conf": [["associate", "同事；联系", "动词/名词"]], "phr": [["in association with", "与……合作"], ["guilt by association", "因交往而被牵连"]]}, "convert": {"syn": [["transform", "转变", "transform 偏彻底改变"], ["change", "改变", "最通用"]], "conf": [["covert", "隐蔽的", "少一个 n，常看错"], ["convent", "修道院", ""]], "phr": [["converter", "转换器"], ["convert into", "转换成"]]}, "acquisition": {"syn": [["purchase", "购买", "purchase 最通用"], ["takeover", "收购", "takeover 偏公司"]], "conf": [["acquisitive", "贪得的", "形容词"], ["requisition", "征用", ""]], "phr": [["mergers and acquisitions", "并购"], ["language acquisition", "语言习得"]]}, "extension": {"syn": [["extra time", "延期", "口语"], ["expansion", "扩张", "expansion 偏规模变大"]], "conf": [["extent", "程度", "同词根，常混"], ["extensive", "广泛的", ""]], "phr": [["phone extension", "电话分机"], ["by extension", "引申来说"]]}, "expansion": {"syn": [["growth", "增长", "growth 最通用"], ["enlargement", "扩大", "偏物理"]], "conf": [["expense", "花费", "开头相同"], ["expanse", "广阔区域", ""]], "phr": [["expansion plans", "扩张计划"], ["rapid expansion", "快速扩张"]]}, "innovation": {"syn": [["invention", "发明", "invention 是全新的东西；innovation 是新做法"], ["breakthrough", "突破", ""]], "conf": [["renovation", "翻新", "押韵，常混"], ["innovator", "创新者", ""]], "phr": [["technological innovation", "技术创新"], ["innovative", "创新的"]]}, "substitute": {"syn": [["replacement", "替代品", "replacement 最通用"], ["stand-in", "替身", "口语"]], "conf": [["substitution", "替换", "名词"], ["substance", "物质", ""]], "phr": [["substitute teacher", "代课老师"], ["no substitute for", "无可替代"]]}, "attraction": {"syn": [["appeal", "吸引力", "appeal 更抽象"], ["sight", "景点", "sights 口语，指景点"]], "conf": [["attractive", "有吸引力的", "形容词"], ["distraction", "分心", ""]], "phr": [["tourist attraction", "旅游景点"], ["the law of attraction", "吸引力法则"]]}, "invent": {"syn": [["create", "创造", "create 最通用"], ["make up", "编造", "invent 也可指捏造"]], "conf": [["discover", "发现", "invent 是造出新东西，discover 是找到已有的"], ["inventory", "库存", ""]], "phr": [["invention", "发明"], ["reinvent the wheel", "做重复的无用功"]]}};   // 近义词 / 易混淆词 / 固定词组（_tools/enrich_day1_3.py 生成）
     const VOCAB_DATA = [
       {
         id: 1,
@@ -1468,6 +1469,8 @@
     }
 
     // ==================== 6. 词汇卡片与四步连读 ====================
+    window.sayText = function (btnEl) { speakReliable(btnEl.getAttribute("data-say"), "en", btnEl); };
+
     window.playItem = async function(index, field, btnEl) {
       const item = VOCAB_DATA[index];
       if (!item) return;
@@ -1655,6 +1658,21 @@
           '<span class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-600 text-xs font-medium">' + escapeHtml(r) + '</span>'
         )).join("");
 
+        // 近义词辨析、易混淆词、固定词组（_tools/enrich.json，2026-12-16）
+        const sayBtn = (t) => '<button type="button" data-say="' + escapeHtml(t) + '" onclick="sayText(this)" class="text-blue-600 hover:text-blue-800 text-xs ml-1" title="朗读">🔊</button>';
+        const pairRows = (arr, cls) => (arr || []).map(x => (
+          '<li class="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 py-1">' +
+            '<span class="font-bold ' + cls + '">' + escapeHtml(x[0]) + '</span>' + sayBtn(x[0]) +
+            '<span class="text-slate-600 text-xs sm:text-sm">' + escapeHtml(x[1]) + '</span>' +
+            (x[2] ? '<span class="text-slate-500 text-xs">— ' + escapeHtml(x[2]) + '</span>' : '') +
+          '</li>')).join("");
+        const EX = WORD_EXTRA[item.word] || {};
+        const extraParts = [];
+        if (EX.syn && EX.syn.length) extraParts.push('<div><div class="text-xs font-semibold text-emerald-700 mb-1">近义词辨析</div><ul class="divide-y divide-slate-100">' + pairRows(EX.syn, "text-emerald-800") + '</ul></div>');
+        if (EX.conf && EX.conf.length) extraParts.push('<div><div class="text-xs font-semibold text-rose-700 mb-1">易混淆词</div><ul class="divide-y divide-slate-100">' + pairRows(EX.conf, "text-rose-800") + '</ul></div>');
+        if (EX.phr && EX.phr.length) extraParts.push('<div><div class="text-xs font-semibold text-indigo-700 mb-1">固定词组</div><ul class="divide-y divide-slate-100">' + pairRows(EX.phr, "text-indigo-800") + '</ul></div>');
+        const extraHtml = extraParts.length ? '<div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-3 bg-slate-50/60 border border-slate-200 rounded-xl p-3.5">' + extraParts.join("") + '</div>' : '';
+
         const noteHtml = item.celpipNote
           ? '<div class="mt-2.5 px-3 py-2 rounded-lg bg-amber-50 border border-amber-200 text-xs text-amber-800 font-medium">💡 ' + escapeHtml(item.celpipNote) + '</div>'
           : '';
@@ -1702,6 +1720,7 @@
             '<div class="mt-4 flex flex-wrap items-center gap-1.5">' +
               '<span class="text-xs font-semibold text-slate-400 mr-1">相关词：</span>' + relatedHtml +
             '</div>' +
+            extraHtml +
             '<div class="mt-5 bg-slate-50 rounded-xl border border-slate-200 p-4">' +
               '<div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">' +
                 '<span class="text-xs font-bold text-slate-600 flex items-center gap-1.5"><span>🎧</span> 听力训练 · 盲听例句</span>' +

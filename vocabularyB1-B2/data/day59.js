@@ -32,7 +32,41 @@ const VOCAB_DATA = [
       "cathedrally"
     ],
     "celpipNote": "cathedral ceiling（拱形挑高天花板）在房屋广告里常见。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "church",
+        "教堂",
+        "church 更小"
+      ],
+      [
+        "basilica",
+        "大教堂",
+        "天主教特称"
+      ]
+    ],
+    "conf": [
+      [
+        "cathedra",
+        "主教座",
+        "少了 -l"
+      ],
+      [
+        "cathartic",
+        "宣泄的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "cathedral ceiling",
+        "挑高天花板"
+      ],
+      [
+        "cathedral city",
+        "有大教堂的城市"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -61,7 +95,41 @@ const VOCAB_DATA = [
       "monumently"
     ],
     "celpipNote": "monumental task（艰巨的任务）也很常用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "memorial",
+        "纪念物",
+        "memorial 偏纪念死者"
+      ],
+      [
+        "landmark",
+        "地标",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "momentum",
+        "势头",
+        "开头相近"
+      ],
+      [
+        "monumental",
+        "巨大的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "national monument",
+        "国家纪念地"
+      ],
+      [
+        "monument to",
+        "……的纪念碑"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -89,7 +157,36 @@ const VOCAB_DATA = [
       "windowsillly"
     ],
     "celpipNote": "也写作 window sill。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "ledge",
+        "窗台",
+        "ledge 更宽"
+      ],
+      [
+        "window frame",
+        "窗框",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "window seat",
+        "窗边座位",
+        "不同"
+      ]
+    ],
+    "phr": [
+      [
+        "on the windowsill",
+        "在窗台上"
+      ],
+      [
+        "window box",
+        "窗槛花箱"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -117,7 +214,41 @@ const VOCAB_DATA = [
       "crating"
     ],
     "celpipNote": "养狗常说 crate training（笼训）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "box",
+        "箱子",
+        "box 最通用"
+      ],
+      [
+        "case",
+        "箱",
+        "case 偏装酒、饮料"
+      ]
+    ],
+    "conf": [
+      [
+        "create",
+        "创造",
+        "多一个 e，读音不同"
+      ],
+      [
+        "grate",
+        "炉格",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "crate training",
+        "狗笼训练"
+      ],
+      [
+        "crate of apples",
+        "一箱苹果"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -146,7 +277,41 @@ const VOCAB_DATA = [
       "plasterring"
     ],
     "celpipNote": "北美创可贴说 Band-Aid，英式说 plaster；plaster cast（石膏模型/石膏绷带）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "cast",
+        "石膏",
+        "cast 是骨折打的"
+      ],
+      [
+        "band-aid",
+        "创可贴",
+        "加拿大说 band-aid"
+      ]
+    ],
+    "conf": [
+      [
+        "pilaster",
+        "壁柱",
+        "多一个 i"
+      ],
+      [
+        "master",
+        "主人",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "plaster cast",
+        "石膏模型"
+      ],
+      [
+        "plastered with",
+        "贴满了"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -172,7 +337,41 @@ const VOCAB_DATA = [
       "vially"
     ],
     "celpipNote": "医疗新闻常见：vials of vaccine（疫苗小瓶）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "bottle",
+        "瓶",
+        "bottle 最通用"
+      ],
+      [
+        "ampoule",
+        "安瓿",
+        "ampoule 是密封的"
+      ]
+    ],
+    "conf": [
+      [
+        "vile",
+        "卑鄙的",
+        "读音相同，常考"
+      ],
+      [
+        "viral",
+        "病毒的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "a vial of",
+        "一小瓶"
+      ],
+      [
+        "vial of blood",
+        "一管血"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -201,7 +400,41 @@ const VOCAB_DATA = [
       "headsetting"
     ],
     "celpipNote": "CELPIP 考试就是戴 headset 答题的！",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "headphones",
+        "耳机",
+        "headphones 一般无麦克风"
+      ],
+      [
+        "earbuds",
+        "入耳式耳机",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "headrest",
+        "头枕",
+        "开头相同"
+      ],
+      [
+        "head start",
+        "领先",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "VR headset",
+        "VR 头显"
+      ],
+      [
+        "wireless headset",
+        "无线耳机"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -229,7 +462,36 @@ const VOCAB_DATA = [
       "mudguardly"
     ],
     "celpipNote": "北美多叫 fender；英式叫 mudguard。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "fender",
+        "挡泥板",
+        "北美更常说 fender"
+      ],
+      [
+        "splash guard",
+        "挡溅板",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "mudslide",
+        "泥石流",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "fender bender",
+        "小剐蹭"
+      ],
+      [
+        "muddy",
+        "泥泞的"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -257,7 +519,46 @@ const VOCAB_DATA = [
       "badging"
     ],
     "celpipNote": "公司里 security badge（门禁工牌）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "name tag",
+        "名牌",
+        "name tag 更口语"
+      ],
+      [
+        "pin",
+        "别针",
+        "pin 小"
+      ],
+      [
+        "ID card",
+        "证件",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "budge",
+        "挪动",
+        "元音不同"
+      ],
+      [
+        "badger",
+        "獾",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "badge of honour",
+        "荣誉的象征"
+      ],
+      [
+        "show your badge",
+        "出示证件"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -283,7 +584,41 @@ const VOCAB_DATA = [
       "lapelly"
     ],
     "celpipNote": "十一月加拿大人在 lapel 上别 poppy（虞美人花）纪念阵亡将士。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "collar",
+        "领子",
+        "collar 是领口"
+      ],
+      [
+        "cuff",
+        "袖口",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "label",
+        "标签",
+        "只差字母顺序，常看错"
+      ],
+      [
+        "apple",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "lapel pin",
+        "翻领别针"
+      ],
+      [
+        "lapel microphone",
+        "领夹麦克风"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -319,7 +654,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "shawl",
+        "披肩",
+        "shawl 更大"
+      ],
+      [
+        "muffler",
+        "围巾",
+        "旧称"
+      ]
+    ],
+    "conf": [
+      [
+        "scarf (v.)",
+        "狼吞虎咽",
+        "北美口语 scarf down"
+      ],
+      [
+        "scar",
+        "伤疤",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "scarves",
+        "复数"
+      ],
+      [
+        "scarf down food",
+        "狼吞虎咽"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -347,7 +716,41 @@ const VOCAB_DATA = [
       "slung"
     ],
     "celpipNote": "不规则：sling – slung – slung。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "strap",
+        "吊带",
+        "strap 更泛"
+      ],
+      [
+        "catapult",
+        "弹弓",
+        "sling 也指投石器"
+      ]
+    ],
+    "conf": [
+      [
+        "slang",
+        "俚语",
+        "元音不同"
+      ],
+      [
+        "cling",
+        "紧抓",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "arm in a sling",
+        "手臂打着吊带"
+      ],
+      [
+        "sling it over",
+        "随手扔过去"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -376,7 +779,41 @@ const VOCAB_DATA = [
       "disinfectantly"
     ],
     "celpipNote": "工作场景：wipe the counter with disinfectant（用消毒剂擦柜台）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "sanitizer",
+        "消毒剂",
+        "sanitizer 偏手部"
+      ],
+      [
+        "antiseptic",
+        "抗菌剂",
+        "antiseptic 用于伤口"
+      ]
+    ],
+    "conf": [
+      [
+        "disinfect",
+        "消毒（动词）",
+        ""
+      ],
+      [
+        "disinfest",
+        "除虫",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "disinfectant wipes",
+        "消毒湿巾"
+      ],
+      [
+        "bleach",
+        "漂白剂"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -406,7 +843,41 @@ const VOCAB_DATA = [
       "hologramming"
     ],
     "celpipNote": "加拿大钞票和护照上都有防伪 hologram。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "3D image",
+        "3D 图像",
+        "描述"
+      ],
+      [
+        "projection",
+        "投影",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "holograph",
+        "亲笔手稿",
+        "只差一个字母"
+      ],
+      [
+        "hollow",
+        "空心的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "hologram sticker",
+        "全息防伪贴"
+      ],
+      [
+        "holographic",
+        "全息的"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Day as a Museum Volunteer";

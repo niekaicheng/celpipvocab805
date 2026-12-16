@@ -1,0 +1,200 @@
+# Day 16
+venue|location=地点=location 最通用；venue 专指办活动的场所;site=场地=site 偏工地或网站|avenue=大街=词尾相同|venue for=……的举办地;change of venue=更换地点
+junction|intersection=十字路口=北美更常说 intersection;crossroads=十字路口；关键时刻|function=功能=押韵;conjunction=连词|T-junction=丁字路口;at this junction=在这个关头
+canal|channel=水道；频道=channel 多为天然的;waterway=水路=更泛|cannal=错误拼写=只有一个 n;channel=通道|canal boat=运河船;the Panama Canal=巴拿马运河
+coastal|seaside=海边的=seaside 偏度假;shoreline=海岸线|costal=肋骨的=少一个 a;coast=海岸（名词）|coastal erosion=海岸侵蚀;coastal waters=近海
+municipal|city=城市的=作定语更口语;local=地方的|municipality=市（名词）;metropolitan=大都市的|municipal by-law=市政条例;municipal tax=市政税
+shuttle|bus=巴士=shuttle 是固定两点间往返;transfer=接送|shuffle=洗牌；拖着脚走=读音相近|space shuttle=航天飞机;shuttle between=往返于
+frontier|border=边境=border 是线；frontier 偏未开发的边缘地带;cutting edge=前沿|front=前面=同词根;frontal|push back the frontiers of=拓展……的边界;the final frontier=最后的边疆
+reservoir|tank=水箱=tank 小；reservoir 是大水库;supply=储备|reservation=预订=开头相同;reserve=储备|a reservoir of talent=人才储备;reservoir dam=水库大坝
+cargo|freight=货运=freight 偏运输服务;goods=货物|car go=无此词;cargo pants=工装裤|cargo hold=货舱;cargo bike=载货自行车
+lorry|truck=卡车=加拿大说 truck;van=厢式货车|lorry vs. lolly=棒棒糖（英式）=读音相近|lorry park=货车停车场;articulated lorry=铰接式卡车
+cab|taxi=出租车=两者同义；cab 更口语;Uber=网约车|cab vs. cabin=小屋；船舱=cab 也指驾驶室|hail a cab=拦出租车;cab driver=出租车司机
+aboard|on board=在船/机上=on board 更通用;onboard=机载的|abroad=在国外=字母顺序不同，常考|come aboard=上船/加入;welcome aboard=欢迎加入
+# Day 17
+endorsement|approval=批准=approval 偏同意;backing=支持=backing 偏资金、政治|endowment=捐赠基金=开头相同|endorsement deal=代言合同;win the endorsement of=获得……的支持
+endorse|support=支持=support 最通用；endorse 是公开表态支持;approve=批准|indorse=旧拼写;endure=忍受=开头相近|endorse a cheque=在支票背面签名;publicly endorse=公开支持
+donor|contributor=捐款人=contributor 也可指撰稿人;sponsor=赞助人=sponsor 有回报|donar=错误拼写;donate=捐赠（动词）|anonymous donor=匿名捐赠者;donor card=器官捐献卡
+trustee|guardian=监护人=guardian 偏照顾人;board member=董事=更口语|trusty=可靠的=形容词;trustworthy|act as trustee=担任受托人;trustee of the estate=遗产受托人
+purchaser|buyer=买家=buyer 日常；purchaser 正式;customer=顾客|purchase=购买=动词/名词;pursuer=追求者|purchase order=采购订单;proof of purchase=购物凭证
+aggregate|total=总数=total 最通用;combined=合计的|aggravate=加重；激怒=开头相近，常混|aggregate score=总分;in the aggregate=总的来说
+memo|note=便条=note 更短更随意;notice=通知=notice 张贴公开|memory=记忆=memo 是 memorandum 的缩写|memo line=支票备注栏;didn't get the memo=没收到通知（口语）
+compile|gather=收集=gather 只是收;assemble=汇集|comply=遵守=开头相同;compel=迫使|compilation=汇编;compile data=整理数据
+supervise|oversee=监督=oversee 偏整体负责;manage=管理=manage 范围更广|supersede=取代=开头相同|supervisor=主管;closely supervised=严格监督
+supervision|oversight=监管=oversight 也指疏忽;monitoring=监控|supervisor=主管=人;vision=视力|under the supervision of=在……的监督下;adult supervision=成年人看护
+instruct|direct=指示=direct 更直接;teach=教=instruct 偏正式授课|construct=建造=押韵;instinct=本能|instructions=说明书;as instructed=按指示
+terminate|end=结束=end 最通用;cancel=取消=cancel 是不再进行|terminal=航站楼；终端=同词根;determinate|termination=终止;terminate early=提前终止
+commence|begin=开始=begin 最通用；commence 正式，多见于通知;start=开始|commerce=商业=只差几个字母;comment=评论|commencement=毕业典礼（北美）;commence immediately=立即开始
+defer|postpone=推迟=postpone 是推迟日期；defer 也可推迟付款或决定;delay=延误|differ=不同=只差一个字母;refer=提到|defer to=听从;deferred payment=延期付款
+subordinate|junior=下级=junior 偏资历浅;assistant=助理|subordinate vs. coordinate=协调=词尾相同|be subordinate to=从属于;subordinate clause=从句
+contingent|dependent=依赖的=contingent on 正式;conditional=有条件的|contingency=应急=名词;continent=大陆|contingency plan=应急计划;contingent upon approval=视批准而定
+# Day 18
+ceremony|celebration=庆祝=celebration 更热闹;event=活动=最泛|ceremonial=礼仪的=形容词;sermon=布道|stand on ceremony=拘泥礼节;opening ceremony=开幕式
+dedicate|devote=献身于=devote 情感更深;commit=投入=commit 偏承诺|dedicate vs. delegate=委派=开头相近;medicate=给药|dedicate a building=为建筑举行落成仪式;dedicated line=专线
+autograph|signature=签名=signature 用于文件；autograph 是名人签给粉丝;sign=签|autobiography=自传=前缀 auto- 相同|autograph book=签名簿;autographed copy=签名本
+magician|illusionist=幻术师=更正式;conjurer=变戏法的人=偏旧|magistrate=治安法官=开头相同|magic trick=魔术;work like magic=效果神奇
+animation|cartoon=卡通=cartoon 指作品；animation 指技术或类型;liveliness=活力=animation 也指生气勃勃|animal=动物=开头相同;animosity=敌意|animated=动画的；生动的;suspended animation=假死状态
+workout|exercise=锻炼=exercise 最通用;training=训练=training 偏系统|work out=锻炼；算出（动词，分开写）=workout 是名词|full-body workout=全身锻炼;work out a solution=想出办法
+teen|teenager=青少年=teen 更口语;adolescent=青春期少年=学术用|teens=十几岁（13–19）=in her teens|teen years=青少年时期;young adult=年轻人
+diaper|nappy=尿布=英式说法;pull-up=拉拉裤|diaper vs. diaphragm=横膈膜=开头相近|diaper bag=妈咪包;diaper rash=尿布疹
+curtain|blind=百叶窗=blind 可卷起;drape=厚窗帘=drapes 北美常用|certain=确定的=读音相近|curtain call=谢幕;behind the curtain=幕后
+takeaway|takeout=外卖=北美更常说 takeout;lesson=教训，收获|take away=拿走（动词）=分开写是动词|key takeaway=要点;takeout menu=外卖菜单
+boredom|tedium=单调乏味=更书面;monotony=单调=monotony 偏重复|bored=感到无聊的=boring 是令人无聊的，常混|die of boredom=无聊死了;relieve boredom=解闷
+tension|stress=压力=stress 偏个人;strain=紧张关系=strain 偏消耗|tension vs. attention=注意力=词尾相同;tenstion=错误拼写|ease tension=缓和紧张;muscle tension=肌肉紧张
+tempt|lure=引诱=lure 带陷阱意味;attract=吸引=attract 中性|attempt=尝试=多了 at-;temper=脾气|temptation=诱惑;tempt fate=冒险
+bet|wager=赌注=wager 更正式;gamble=赌博=gamble 偏冒险行为|bat=球棒=元音不同;beat=打|you bet=当然;safe bet=稳妥的选择
+incredible|amazing=惊人的=amazing 口语;unbelievable=难以置信=unbelievable 偏真不敢信|incredulous=不相信的=指人的表情|incredibly=极其;sound incredible=听起来难以置信
+remarkable|extraordinary=非凡的=extraordinary 程度更高;notable=值得注意的|remarkably=出奇地=副词;remark=评论|remarkable for=因……而著名;nothing remarkable=平淡无奇
+favourable|positive=积极的=positive 更口语;advantageous=有利的=更正式|favourite=最喜欢的=开头相同|favourable conditions=有利条件;compare favourably with=比得上
+neutral|impartial=公正的=impartial 强调不偏袒;unbiased=无偏见的|natural=自然的=读音相近，常混|neutral ground=中立地带;in neutral=挂空挡
+moreover|furthermore=此外=两者都正式;in addition=另外=更通用|however=然而=转折，不是递进|what's more=更重要的是（口语）;on top of that=除此之外
+typically|usually=通常=usually 最口语;generally=一般来说|typical=典型的=形容词;typing=打字|typically speaking=一般而言;atypical=非典型的
+# Day 19
+advent|arrival=到来=arrival 最通用；advent 正式，多指新事物出现;emergence=出现|adventure=冒险=开头相同;Advent=基督降临节|with the advent of=随着……的出现;the advent of technology=科技的兴起
+downfall|collapse=崩溃=collapse 偏结构、经济;ruin=毁灭|downpour=倾盆大雨=开头相同;fall down=摔倒|pride was his downfall=骄傲是他失败的原因;bring about the downfall=导致垮台
+subside|decrease=减少=decrease 最通用;ease=缓和=ease 偏疼痛、压力|subsidy=补贴=开头相同;subsidize|once things subside=等事情平息;the storm subsided=暴风雨停了
+foresee|predict=预测=predict 偏有根据地说出;anticipate=预料=anticipate 还包含准备|forsee=错误拼写;oversee=监督=押韵|foreseeable future=可预见的未来;unforeseen circumstances=意外情况
+overhear|eavesdrop=偷听=eavesdrop 是故意的；overhear 是无意的;hear=听见|overheat=过热=只差一个字母|overheard that=无意中听到……;overheard someone say=听到某人说
+pierce|puncture=刺破=puncture 多指轮胎;penetrate=穿透=penetrate 更正式|pierce vs. fierce=凶猛的=押韵|piercing=刺耳的；穿孔;ear piercing=打耳洞
+patronize|condescend to=屈尊对待=更正式;talk down to=居高临下地说话=口语|patron=顾客；赞助人=名词;patriot=爱国者|patronizing tone=居高临下的语气;regular patron=常客
+undertaking|project=项目=project 最通用;task=任务=task 更小|undertaker=殡仪员=意思完全不同|a joint undertaking=联合项目;give an undertaking=作出保证
+encounter|meet=遇见=meet 偏约好的;come across=偶遇=口语|counter=柜台；反驳=词根相同;encourage=鼓励|close encounter=近距离接触;encounter resistance=遇到阻力
+immerse|submerge=浸没=submerge 偏完全没入水下;absorb=使专注=be absorbed in|immerge=罕见词;emerge=出现=反方向|immersion program=沉浸式课程;immersive=沉浸式的
+stimulate|encourage=鼓励=encourage 偏人;boost=推动=boost 偏数字、经济|simulate=模拟=少一个 t，常考;stimulus=刺激物|stimulating=有启发性的;economic stimulus=经济刺激
+everlasting|eternal=永恒的=eternal 更正式;permanent=永久的=permanent 偏实用|ever-lasting vs. long-lasting=持久的=long-lasting 有期限|everlasting gratitude=永远的感激;nothing lasts forever=没有什么能永远
+# Day 20
+behalf|on the part of=代表=更正式;representing=代表|on behalf of vs. in behalf of=为了……的利益（美式）=常混|on behalf of the team=代表团队;speak on someone's behalf=替某人说话
+prominent|famous=有名的=famous 口语;notable=知名的=notable 较正式|predominant=占主导的=开头相近;eminent=杰出的|play a prominent role=发挥重要作用;prominently displayed=显眼地展示
+nominate|propose=提议=propose 偏方案;recommend=推荐=recommend 更宽|dominate=支配=押韵;denominate|nominee=被提名人;nomination=提名
+electoral|election-related=选举的=口语;voting=投票的|electrical=电的=开头相同，意思完全不同;elector=选民|electoral reform=选举改革;electoral roll=选民名册
+bureaucracy|red tape=繁文缛节=red tape 指手续;administration=行政机构|bureau=局=同词根;democracy=民主=词尾相同|bureaucratic=官僚的;cut red tape=简化手续
+mandatory|compulsory=强制的=compulsory 偏教育、法律;required=必须的=最口语|mandate=授权；命令=名词/动词;monetary=货币的|mandatory retirement=强制退休;make it mandatory=把它定为强制
+advisory|consultative=咨询的=更正式;warning=警告=weather advisory 是天气警告|adviser / advisor=顾问=人;advisable=可取的|boil-water advisory=煮沸饮用水通知;in an advisory capacity=以顾问身份
+submission|entry=参赛作品=entry 偏比赛;application=申请|submit=提交=动词;submissive=顺从的|submission deadline=截稿日期;in submission=屈服
+commentator|analyst=分析员=analyst 偏数据;pundit=专家评论员=pundit 偏政治节目|commentary=评论（内容）=名词;comment|sports commentator=体育解说;a political commentator=政治评论员
+vocal|outspoken=直言的=outspoken 偏个性;loud=大声的|vocal vs. verbal=口头的=vocal 是“声音/直言”;local=当地的|vocal cords=声带;vocal about=对……直言
+tribute|homage=敬意=homage 更正式;honour=荣誉|tributary=支流=同词根;attribute=属性|pay tribute to=向……致敬;tribute act=模仿乐队
+momentum|impetus=推动力=impetus 偏起因;drive=动力|moment=片刻=同词根;memento=纪念品|build momentum=积聚势头;keep up the momentum=保持势头
+optimism|hope=希望=hope 更具体;positivity=积极=口语|optimum=最佳=开头相同|cautious optimism=谨慎乐观;grounds for optimism=乐观的理由
+creator|maker=制造者=maker 偏实物;founder=创始人=founder 偏机构|creature=生物=词形相近;creation=创作|content creator=内容创作者;creative=有创意的
+specialty|speciality=专长=英式拼写;forte=强项=forte 偏个人擅长|special=特别的=形容词;specialist=专家|specialty store=专卖店;local delicacy=当地美食
+instrumental|key=关键的=key 口语;vital=至关重要的|instrument=乐器；工具=名词;incremental=逐步的|instrumental in doing=在……中起重要作用;instrumental track=纯音乐
+exaggerate|overstate=夸大=overstate 更正式;blow out of proportion=小题大做=口语|exasperate=激怒=开头相近|exaggeration=夸张;without exaggeration=毫不夸张
+# Day 21
+genuine|real=真的=real 最通用;authentic=正宗的=authentic 偏来源、风格|genius=天才=开头相同|the genuine article=正品;genuinely=真心地
+desirable|attractive=有吸引力的=attractive 更口语;preferable=更好的|desirous=渴望的=书面;desired=想要的|highly desirable=非常抢手;desirable outcome=理想结果
+akin|similar=相似的=similar 最通用；akin to 偏书面;comparable=可比的|a kin=亲属=kin 是名词|akin to=类似于;kindred spirit=志同道合的人
+stern|strict=严格的=strict 偏规定；stern 偏表情、语气;harsh=严厉的=harsh 带刻薄|stern vs. bow=船头=stern 也是船尾|stern-faced=板着脸的;from stem to stern=从头到尾
+scarce|rare=稀有的=rare 偏少见；scarce 偏供不应求;limited=有限的|scarcely=几乎不=副词;scare=吓唬|make yourself scarce=走开;scarcity=稀缺
+critically|seriously=严重地=critically ill 是病危;analytically=分析地|critically vs. critical=关键的=形容词;crucially|critically acclaimed=广受好评;critical thinking=批判性思维
+drastically|dramatically=大幅度地=dramatically 也常用;sharply=急剧地=sharply 偏数字|drastic=极端的=形容词;dramatic|drastic measures=极端措施;drastically cut=大幅削减
+marginally|slightly=稍微=slightly 最口语;a little=一点|marginal=边缘的=形容词;margin=页边；差额|by a narrow margin=以微弱差距;margin of error=误差范围
+practically|almost=几乎=almost 最口语;virtually=几乎=virtually 更正式|practical=实用的=形容词，意思不同;practicably|practically speaking=实际上说;practically nothing=几乎没有
+promptly|immediately=立即=immediately 更通用;on time=准时=promptly at 9 即 9 点整|prompt=迅速的；提示=形容词/名词|reply promptly=及时回复;promptly at noon=中午准时
+readily|easily=容易地=easily 口语;willingly=乐意地=readily agree 即爽快答应|ready=准备好的=形容词;steadily=稳定地|readily accessible=容易获得的;readily admit=坦率承认
+remarkably|unusually=异常地=unusually 偏不寻常;surprisingly=令人惊讶地|remarkable=非凡的=形容词|remarkably well=出奇地好;remarkably similar=惊人地相似
+vigorously|energetically=精力充沛地=偏动作;strongly=强烈地=vigorously oppose 即强烈反对|rigorously=严格地=只差开头一个字母，常考|vigorous exercise=剧烈运动;vigorously defend=极力辩护
+flawlessly|perfectly=完美地=perfectly 最通用;smoothly=顺利地=smoothly 偏过程|flaw=缺陷=名词;floor=地板，读音相近|without a hitch=顺利地;flawless performance=完美的表演
+independently|alone=独自=alone 偏没人陪;separately=分别地=separately 偏分开处理|independent=独立的=形容词;dependently|independently owned=独立经营的;work on your own=独自工作
+# Day 22
+excursion|outing=出游=outing 更口语;day trip=一日游|incursion=入侵=词尾相同;excursus|go on an excursion=去远足;shore excursion=上岸观光（邮轮）
+atlas|map book=地图册=口语;gazetteer=地名词典|Atlas=阿特拉斯（神话人物）=大写专有名词|road atlas=公路地图;anatomy atlas=解剖图谱
+arctic|polar=极地的=polar 包括南北极;freezing=严寒的=arctic 口语指“极冷”|Antarctic=南极的=多了 Ant-|Arctic Circle=北极圈;arctic temperatures=严寒气温
+continental|mainland=大陆的=mainland 偏与岛对比;intercontinental=洲际的|continent=大陆=名词;contingent=取决于……的|continental shelf=大陆架;the continental US=美国本土
+maritime|marine=海洋的=marine 偏海洋生物;nautical=航海的=nautical 偏航行技术|Maritimes=加拿大沿海三省=大写专有名词;martial=军事的|maritime law=海事法;Maritime provinces=沿海省份
+elevation|altitude=海拔=altitude 偏飞行高度;height=高度=最通用|elevator=电梯=同词根;evaluation=评估|above sea level=海拔;elevate=提升
+rocky|stony=多石的=stony 也指冷漠;unstable=不稳的=rocky 口语指“不顺”|rocket=火箭=开头相同|rocky road=坎坷的路;Rocky Mountains=落基山脉
+anchor|moor=系泊=moor 用绳子拴在岸边;host=主持人=news anchor 即新闻主播|anker=错误拼写;angle=角度|anchor store=主力店;weigh anchor=起锚
+overboard|over the side=落水=口语;into the water=掉进水里|overboard vs. aboard=在船上=反义|go overboard=做得过头;throw overboard=抛弃
+garrison|fort=要塞=fort 指建筑；garrison 指驻军;base=基地|garrison vs. guardian=守护者=开头相近|garrison town=驻军城镇;garrison duty=驻守任务
+combustion|burning=燃烧=burning 最口语;ignition=点火=ignition 是开始燃烧|combust=燃烧=动词;compulsion=强迫|spontaneous combustion=自燃;combustion chamber=燃烧室
+propulsion|thrust=推力=thrust 偏力的大小;drive=驱动|propeller=螺旋桨=同词根;repulsion=排斥|jet propulsion=喷气推进;electric propulsion=电力推进
+hazardous|dangerous=危险的=dangerous 最通用；hazardous 多见于标识、规定;toxic=有毒的|hazard=危险（名词）;haphazard=随意的|hazard lights=危险警示灯;hazardous to health=危害健康
+suburbia|the suburbs=郊区=口语;outskirts=市郊=outskirts 偏边缘|suburban=郊区的=形容词;urban=城市的|suburban sprawl=郊区蔓延;commuter belt=通勤带
+suburbanization|urban sprawl=城市蔓延=常带批评;decentralization=分散化|urbanization=城市化=相反方向|suburbanization of=……的郊区化;post-war suburbanization=战后郊区化
+dialect|accent=口音=accent 只是发音不同；dialect 连词汇语法也不同;vernacular=方言=更学术|dialogue=对话=开头相同;dialectic=辩证法|regional dialect=地方方言;speak with an accent=带口音说话
+theme|topic=话题=topic 是讨论的内容；theme 是贯穿的主旨;motif=母题|thyme=百里香=读音相同;team=团队|theme song=主题曲;themed party=主题派对
+trophy|award=奖项=award 更泛;cup=奖杯=cup 偏体育|atrophy=萎缩=多了 a-|trophy case=奖杯陈列柜;trophy wife=花瓶妻子（贬义）
+novice|beginner=初学者=beginner 最口语;rookie=新手=rookie 偏工作、体育|novel=小说；新颖的=同词根;notice=注意|complete novice=完全的新手;novice level=初级水平
+# Day 23
+microbiome|gut flora=肠道菌群=旧说法;microorganisms=微生物|microbe=微生物=单个;biome=生物群落|gut health=肠道健康;microbiome research=微生物组研究
+probiotic|good bacteria=有益菌=口语;prebiotic=益生元=prebiotic 是益生菌的食物|antibiotic=抗生素=作用相反|probiotic supplements=益生菌补充剂;fermented foods=发酵食品
+phosphorus|phosphate=磷酸盐=化合物;mineral=矿物质|phosphorous=含磷的（形容词）=拼写只差一个字母|phosphorus fertilizer=磷肥;white phosphorus=白磷
+sulphur|sulfur=硫=美式拼写;brimstone=硫磺=古旧说法|sulphate=硫酸盐=化合物;sulphite|sulphur smell=硫磺味;rotten-egg smell=臭鸡蛋味
+contaminate|pollute=污染=pollute 偏环境;infect=感染=infect 偏病菌|contemplate=沉思=开头相同|cross-contamination=交叉污染;contaminated site=污染场地
+susceptibility|vulnerability=脆弱性=vulnerability 更宽;sensitivity=敏感|susceptible=易受影响的=形容词;suspicious=怀疑的|susceptible to=易受……影响;susceptibility to flu=易患流感
+deterioration|decline=下降=decline 偏数量;decay=腐烂=decay 偏物质|determination=决心=开头相近|deteriorate=恶化（动词）;in a state of deterioration=处于恶化状态
+adversely|negatively=负面地=negatively 口语;badly=严重地|adverse vs. averse=反感的=averse to 是不喜欢，常考;adversary=对手|adverse effects=副作用;adverse weather=恶劣天气
+ineffective|useless=没用的=useless 口语;inefficient=效率低的=inefficient 是“费时费力”|inefficient=效率低的=ineffective 是“没效果”，常混|prove ineffective=证明无效;ineffective leader=无能的领导
+simulation|imitation=模仿=imitation 偏模仿外形;model=模型|stimulation=刺激=多一个 t，常考;simulator=模拟器|computer simulation=计算机模拟;simulation exercise=模拟演练
+terminology|jargon=行话=jargon 带贬义，外行听不懂;vocabulary=词汇|terminal=终端=同词根;technology=技术|legal terminology=法律术语;in layman's terms=用通俗的话说
+profound|deep=深的=deep 最通用;far-reaching=深远的=far-reaching 偏影响|profuse=大量的=开头相近|profoundly=深刻地;profound impact=深远影响
+cactus|succulent=多肉植物=范围更大;desert plant=沙漠植物|cacti=复数=不规则复数|prickly as a cactus=扎手;cactus garden=仙人掌园
+aspen|poplar=杨树=aspen 是杨属的一种;birch=白桦=都是白树皮|aspen vs. aspire=渴望=开头相同|quaking aspen=颤杨;aspen grove=白杨林
+ignite|light=点燃=light 最口语;spark=激发=spark 偏引起|ignore=忽视=开头相同;ignition=点火|ignition key=点火钥匙;ignite passion=点燃热情
+splinter|sliver=碎片=sliver 更细长;fragment=碎片=fragment 偏一块|splint=夹板=少了 -er|splinter group=分裂出去的小派别;get a splinter out=拔刺
+outlive|survive=幸存=survive 偏经历危险后活下来;outlast=比……持久|outlook=前景=前缀相同|outlive one's usefulness=不再有用;outlive a spouse=比配偶活得久
+outgrow|grow out of=长大后不再=口语;outstrip=超过|outgrowth=结果；产物=名词|outgrow a phase=度过某个阶段;outgrow the space=空间不够用了
+# Day 24
+tender|bid=投标=bid 更口语;offer=报价=offer 最泛|tender vs. tenderness=温柔=tender 也是“温柔的”;tenant=租客|legal tender=法定货币;tender loving care=悉心照料
+turnover|revenue=收入=revenue 偏收入总额;attrition=人员流失=更正式|turnover vs. overturn=翻倒=前后颠倒|staff turnover rate=员工流失率;annual turnover=年营业额
+portfolio|collection=作品集=collection 更泛;holdings=持有资产=偏投资|portfolio vs. folio=对开本=folio 是纸张|diversified portfolio=多元化投资组合;minister without portfolio=不管部长
+inventory|stock=库存=stock 更口语;list=清单|invention=发明=开头相同;inventive|inventory check=盘点;keep track of inventory=跟踪库存
+commodity|goods=商品=goods 最通用;product=产品|commodious=宽敞的=罕见;community=社区，开头相近|commodity market=大宗商品市场;a rare commodity=稀缺之物
+counterpart|equivalent=对等物=equivalent 偏数值;peer=同行=peer 偏同级的人|counterfeit=伪造的=开头相同|his Canadian counterpart=加拿大的对应官员;opposite number=对应的人（英式）
+practitioner|professional=专业人员=最宽;practising doctor=执业医生|practitioner vs. practice=执业，练习=practice 是名词|general practitioner (GP)=全科医生;nurse practitioner=执业护士
+trainee|apprentice=学徒=apprentice 偏手艺行业;intern=实习生=intern 偏学生|trainer=教练=-er 与 -ee 方向相反|trainee teacher=实习教师;on-the-job training=在职培训
+recipient|receiver=接收者=receiver 更口语;beneficiary=受益人=beneficiary 偏保险、遗嘱|recipe=食谱=开头相同|recipient of=……的获得者;organ recipient=器官受赠者
+respondent|participant=参与者=participant 更泛;interviewee=受访者=面对面采访|responder=响应者=first responder 是急救人员|survey respondent=问卷受访者;the respondent (law)=被告
+resignation|departure=离职=departure 更委婉;quitting=辞职=口语|resign=辞职=动词;re-sign=续签，读音不同|letter of resignation=辞职信;with resignation=无可奈何地
+collaboration|cooperation=合作=cooperation 偏配合；collaboration 偏共同创作;partnership=伙伴关系|collaborator=合作者=也可指“通敌者”;corroboration=证实|in close collaboration=密切合作;collaborative=合作的
+affiliate|branch=分支=branch 偏同一公司;partner=伙伴|affiliate vs. affinity=亲和=开头相同|affiliate marketing=联盟营销;affiliated with=隶属于
+subsidiary|branch=分公司=branch 不是独立法人；subsidiary 是独立子公司;secondary=次要的|subsidy=补贴=开头相同|subsidiary rights=附属版权;wholly owned=全资的
+franchise|chain=连锁店=chain 是总称;licence=许可|franchise vs. frankness=坦率=开头相近|franchisee=加盟商;the franchise (vote)=选举权
+benchmark|standard=标准=standard 最通用;yardstick=衡量标准=更口语|bench=长凳=开头相同;landmark=地标|benchmark test=基准测试;set the bar=设定标准
+appraisal|assessment=评估=assessment 更宽;evaluation=评价|appraise=评估（动词）;apprise=告知，常混|performance review=绩效评估;appraised value=评估价
+# Day 25
+mammal|animal=动物=最宽;creature=生物|mammoth=猛犸=开头相同;mammary=乳腺的|marine mammal=海洋哺乳动物;mammalian=哺乳动物的
+antibiotic|medication=药物=最宽;antiviral=抗病毒药=antibiotic 对病毒无效|antibody=抗体=开头相同;probiotic=益生菌|antibiotic resistance=抗生素耐药性;finish the course=吃完疗程
+epidemic|outbreak=爆发=outbreak 规模较小、较突然;pandemic=大流行=pandemic 跨国、跨洲|endemic=地方性的=常年存在于某地|epidemic of loneliness=孤独的蔓延;reach epidemic proportions=大规模蔓延
+outbreak|eruption=爆发=eruption 偏火山;flare-up=发作=口语|breakout=越狱；突破=前后颠倒|outbreak of violence=暴力爆发;contain an outbreak=控制疫情
+psychiatric|mental health=精神健康的=更通用、更委婉;psychological=心理的=psychological 不一定是疾病|psychic=通灵的=开头相同;psychiatrist=精神科医生|psychiatric ward=精神科病房;psychiatric assessment=精神评估
+juvenile|youth=青少年的=youth 最常用;childish=幼稚的=juvenile 也可贬义|juvenile vs. senile=衰老的=词尾相同|juvenile delinquent=少年犯;young offender=青少年罪犯（加拿大用语）
+sore|painful=疼的=painful 最通用;aching=酸痛的=aching 偏持续|soar=高飞；飙升=读音相同，常考;sour=酸的|a sight for sore eyes=令人高兴的人或物;sore loser=输不起的人
+fatal|deadly=致命的=deadly 更口语;lethal=致命的=lethal 偏药物、武器|fatal vs. fateful=决定命运的=同词根;fetal=胎儿的|fatal flaw=致命缺点;fatality=死亡人数
+incidence|rate=比率=rate 最通用;frequency=频率|incident=事件=少一个 e，可数名词，常混|incidence rate=发病率;low incidence of=……发生率低
+onset|start=开始=start 最通用;beginning=开头=onset 多指坏事开始|outset=开端=from the outset 是“一开始”;upset=沮丧|at the onset of=在……开始时;early onset=早发
+peripheral|minor=次要的=minor 更口语;marginal=边缘的|periphery=外围=名词;perimeter=周长|peripheral device=外设;on the periphery=在边缘
+vet|veterinarian=兽医=全称;check=审查=vet 作动词是“审查背景”|veteran=老兵=也缩写为 vet|vetted candidate=经过审查的人选;vet clinic=宠物医院
+athletic|sporty=爱运动的=sporty 口语;fit=健康的|athletics=田径=名词;aesthetic=美学的|athletic shoes=运动鞋;athletic scholarship=体育奖学金
+# Day 26
+consent|permission=许可=permission 偏允许做某事;agreement=同意|content=内容；满足=读音相近;consensus=共识|informed consent=知情同意;age of consent=法定同意年龄
+sympathy|compassion=同情=compassion 带想帮忙的心;empathy=共情=empathy 是感同身受|sympathetic=同情的=形容词;symphony=交响乐|sympathy card=慰问卡;in sympathy with=赞同
+sentiment|feeling=感觉=feeling 最通用;opinion=看法=sentiment 偏大众情绪|sentimental=多愁善感的=形容词;sediment=沉淀物|consumer sentiment=消费者信心;my sentiments exactly=我完全同意
+intimate|close=亲密的=close 最口语;personal=私人的|intimidate=恐吓=开头相同，常混;intimacy=亲密|intimate knowledge=深入的了解;intimate that=暗示……
+dilemma|predicament=困境=predicament 更宽，不一定两难;quandary=犹豫不决=更书面|dilemma vs. problem=问题=dilemma 必须是两个都不好的选择|on the horns of a dilemma=左右为难;ethical dilemma=伦理困境
+dignity|self-respect=自尊=self-respect 偏内心;honour=荣誉|dignitary=显要人物=同词根;divinity=神性|die with dignity=有尊严地死去;beneath one's dignity=有失身份
+courtesy|politeness=礼貌=politeness 最通用;respect=尊重|curtsy=屈膝礼=读音相近;court=法院|courtesy car=代步车;by courtesy of=蒙……提供
+boast|brag=吹嘘=brag 更口语、更贬;show off=炫耀|boost=提升=元音不同;boat=船|boast of=吹嘘;the hotel boasts=酒店拥有
+gossip|rumour=谣言=rumour 内容未证实;chatter=闲聊|gossip vs. gospel=福音=开头相近|gossip column=八卦专栏;idle gossip=闲言碎语
+compliment|praise=称赞=praise 更正式;flattery=奉承=flattery 带不真诚|complement=补充=只差一个字母，常考|backhanded compliment=明褒暗贬;complimentary=免费赠送的
+admiration|respect=尊敬=respect 更通用;esteem=尊重=esteem 更正式|admission=入场；承认=开头相同|full of admiration=充满钦佩;mutual admiration=互相欣赏
+obsession|fixation=执念=fixation 偏心理学;passion=热情=passion 偏正面|possession=拥有=押韵;obsolete=过时|obsessed with=痴迷于;obsessive-compulsive=强迫症的
+impulse|urge=冲动=urge 偏强烈的欲望;whim=一时兴起=whim 更随意|impulsive=冲动的=形容词;pulse=脉搏|on a whim=一时兴起;impulse control=冲动控制
+bizarre|weird=奇怪的=weird 口语;odd=古怪的=odd 程度轻|bazaar=集市=读音相同，常考|bizarrely=古怪地;bizarre twist=离奇的转折
+# Day 27
+clip|fasten=扣紧=fasten 更泛;excerpt=摘录=clip 也是视频片段|clap=拍手=元音不同;clipper=剪刀|clip-on=夹式的;at a fast clip=快速地
+suite|apartment=公寓=basement suite 是加拿大说法;set=一套|suit=西装；适合=少一个 e，读音也不同，常考;sweet=甜的，读音相同|software suite=软件套装;en suite=带独立卫浴的
+rack|shelf=架子=shelf 是平板;stand=支架|wreck=残骸=读音相近;rock=岩石|rack your brain=绞尽脑汁;off the rack=现成的（衣服）
+prop|support=支撑=support 最通用;brace=支架|prop vs. proper=适当的=开头相同|prop up=支撑；扶持;props to you=向你致敬（俚语）
+tray|platter=大浅盘=platter 是盛菜的;plate=盘子|tray vs. trail=小路=开头相同;stray=走失|in-tray=待处理文件盘;tray table=小桌板
+tile|slate=石板=slate 偏屋顶材料;panel=面板|title=标题=多一个 t;till=收银机|tile floor=瓷砖地;grout=瓷砖缝
+strap|band=带子=band 偏环状;belt=腰带|strip=条=元音不同;trap=陷阱|strapped for cash=手头紧;strap in=系好安全带
+cord|cable=电缆=cable 更粗;string=细绳=string 更细|chord=和弦=读音相同，常考;code=代码|cut the cord=剪掉有线电视;vocal cords=声带
+lid|cover=盖子=cover 最宽;cap=瓶盖=cap 小、拧的|lit=点亮的=读音相近;lip=嘴唇|keep a lid on=控制住;flip your lid=大发脾气
+wardrobe|closet=衣柜=北美更常说 closet;dresser=五斗柜|wardrobe vs. warden=看守=开头相同|wardrobe malfunction=走光;capsule wardrobe=精简衣橱
+garment|clothing=衣服=clothing 不可数;outfit=一套衣服|garment vs. garnish=装饰菜=开头相同|garment bag=西装袋;garment district=服装区
+rig|equipment=设备=equipment 最宽;fix=操纵=rig 作动词带作弊|rig vs. rug=小地毯=元音不同|rigged game=被操纵的比赛;oil rig worker=石油钻井工
+gauge|meter=仪表=meter 偏计量;measure=测量|gouge=挖=读音相近;gage=旧拼写|gauge interest=估计兴趣;pressure gauge=压力表
+vest|waistcoat=马甲=英式说法;tank top=背心|vast=巨大的=元音不同;invest=投资|vested interest=既得利益;life vest=救生衣
+valve|tap=水龙头=tap 是出水口；valve 是控制开关;switch=开关|valve vs. value=价值=只差一个字母|safety valve=安全阀;heart valve=心脏瓣膜

@@ -41,7 +41,41 @@ const VOCAB_DATA = [
         "4",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "vertebral",
+        "椎骨的",
+        "医学用语"
+      ],
+      [
+        "back",
+        "背部",
+        "日常"
+      ]
+    ],
+    "conf": [
+      [
+        "spinach",
+        "菠菜",
+        "开头相同"
+      ],
+      [
+        "spiral",
+        "螺旋",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "spinal cord injury",
+        "脊髓损伤"
+      ],
+      [
+        "spinal tap",
+        "腰椎穿刺"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -75,7 +109,36 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "joint pain",
+        "关节痛",
+        "口语描述"
+      ],
+      [
+        "rheumatism",
+        "风湿",
+        "更老的说法"
+      ]
+    ],
+    "conf": [
+      [
+        "arteries",
+        "动脉",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "rheumatoid arthritis",
+        "类风湿关节炎"
+      ],
+      [
+        "arthritic",
+        "关节炎的"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -113,7 +176,36 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "hole",
+        "洞",
+        "日常"
+      ],
+      [
+        "tooth decay",
+        "蛀牙",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "captivity",
+        "囚禁",
+        "词形相近"
+      ]
+    ],
+    "phr": [
+      [
+        "chest cavity",
+        "胸腔"
+      ],
+      [
+        "fill a cavity",
+        "补牙"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -147,7 +239,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "chewing",
+        "咀嚼",
+        "日常说法"
+      ],
+      [
+        "biting",
+        "咬",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "masticate",
+        "咀嚼",
+        "动词"
+      ],
+      [
+        "meditation",
+        "冥想",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "chew your food",
+        "细嚼"
+      ],
+      [
+        "chew on",
+        "仔细考虑"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -181,7 +307,36 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "EMT",
+        "急救员",
+        "美式缩写"
+      ],
+      [
+        "first responder",
+        "第一响应者",
+        "包括警察消防"
+      ]
+    ],
+    "conf": [
+      [
+        "paralegal",
+        "律师助理",
+        "前缀相同"
+      ]
+    ],
+    "phr": [
+      [
+        "call 911",
+        "打 911"
+      ],
+      [
+        "emergency medical services",
+        "急救服务"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -216,7 +371,41 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "infection",
+        "感染",
+        "infection 更常用"
+      ],
+      [
+        "spread",
+        "传播",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "contagious",
+        "传染的",
+        "形容词"
+      ],
+      [
+        "contiguous",
+        "相邻的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "contagious laughter",
+        "有感染力的笑声"
+      ],
+      [
+        "social contagion",
+        "社会传染"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -255,7 +444,41 @@ const VOCAB_DATA = [
         "10",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "catch",
+        "感染",
+        "catch a cold 更口语"
+      ],
+      [
+        "shrink",
+        "收缩",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "contract",
+        "合同",
+        "同形不同义，CELPIP 中“合同”最常见"
+      ],
+      [
+        "contact",
+        "接触",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "contract an illness",
+        "患病"
+      ],
+      [
+        "contraction",
+        "收缩"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -297,7 +520,41 @@ const VOCAB_DATA = [
         "Set 13-1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "ease",
+        "缓解",
+        "ease 更通用"
+      ],
+      [
+        "reduce",
+        "减少",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "relief",
+        "缓解（名词）",
+        ""
+      ],
+      [
+        "believe",
+        "相信，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "relieved to hear",
+        "听到……松了一口气"
+      ],
+      [
+        "relieve someone of",
+        "解除某人的……"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -331,7 +588,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "deal with",
+        "处理",
+        "deal with 最通用"
+      ],
+      [
+        "manage",
+        "设法应付",
+        "manage 偏成功做到"
+      ]
+    ],
+    "conf": [
+      [
+        "copy",
+        "复制",
+        "开头相同"
+      ],
+      [
+        "scope",
+        "范围",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "coping strategy",
+        "应对策略"
+      ],
+      [
+        "cope under pressure",
+        "在压力下应对"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -363,7 +654,36 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "hardship",
+        "困难",
+        "hardship 偏长期"
+      ],
+      [
+        "nightmare",
+        "噩梦",
+        "nightmare 口语夸张"
+      ]
+    ],
+    "conf": [
+      [
+        "ordinal",
+        "序数的",
+        "词形相近"
+      ]
+    ],
+    "phr": [
+      [
+        "survive an ordeal",
+        "熬过磨难"
+      ],
+      [
+        "the whole ordeal",
+        "整件糟心事"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -395,7 +715,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "go red",
+        "脸红",
+        "口语"
+      ],
+      [
+        "flush",
+        "涨红",
+        "flush 也可因热或生气"
+      ]
+    ],
+    "conf": [
+      [
+        "brush",
+        "刷",
+        "一个字母之差"
+      ],
+      [
+        "blusher",
+        "腮红",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "blush at",
+        "因……脸红"
+      ],
+      [
+        "spare someone's blushes",
+        "免得某人难堪"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -432,7 +786,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "embarrass",
+        "使尴尬",
+        "embarrass 程度较轻；mortify 是“羞死了”"
+      ],
+      [
+        "humiliate",
+        "羞辱",
+        "humiliate 是别人故意让你难堪"
+      ]
+    ],
+    "conf": [
+      [
+        "mortal",
+        "凡人",
+        "同词根"
+      ],
+      [
+        "mortgage",
+        "房贷",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "mortified to discover",
+        "发现后无地自容"
+      ],
+      [
+        "mortifying",
+        "令人难堪的"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -467,7 +855,41 @@ const VOCAB_DATA = [
         "Set 12-1",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "mock",
+        "嘲笑",
+        "mock 偏恶意"
+      ],
+      [
+        "joke about",
+        "开玩笑",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "tear",
+        "撕",
+        "开头相近"
+      ],
+      [
+        "tea",
+        "茶",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "tease apart",
+        "梳理清楚"
+      ],
+      [
+        "a big tease",
+        "爱开玩笑的人"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -502,7 +924,36 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "malice",
+        "恶意",
+        "malice 更正式、法律用"
+      ],
+      [
+        "resentment",
+        "怨恨",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "despite",
+        "尽管",
+        "despite 不加 of；in spite of 要加 of"
+      ]
+    ],
+    "phr": [
+      [
+        "spiteful",
+        "恶意的"
+      ],
+      [
+        "despite the rain",
+        "尽管下雨"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -539,7 +990,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "compassion",
+        "同情",
+        "compassion 偏感受；mercy 偏行为（宽恕、饶过）"
+      ],
+      [
+        "kindness",
+        "善意",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "merciful",
+        "仁慈的",
+        "形容词"
+      ],
+      [
+        "mercenary",
+        "雇佣兵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "beg for mercy",
+        "求饶"
+      ],
+      [
+        "mercy killing",
+        "安乐死"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -574,7 +1059,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "isolation",
+        "孤立",
+        "isolation 偏物理上的孤立"
+      ],
+      [
+        "estrangement",
+        "疏远",
+        "estrangement 多指家人关系"
+      ]
+    ],
+    "conf": [
+      [
+        "alien",
+        "外星人；外国人",
+        "同词根"
+      ],
+      [
+        "alienate",
+        "使疏远",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "alienate customers",
+        "疏远顾客"
+      ],
+      [
+        "feel alienated",
+        "觉得被疏远"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -611,7 +1130,41 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "interruption",
+        "打断",
+        "interruption 让事情中断"
+      ],
+      [
+        "diversion",
+        "消遣",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "distinction",
+        "区别",
+        "开头相同"
+      ],
+      [
+        "destruction",
+        "破坏",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "drive someone to distraction",
+        "让人发疯"
+      ],
+      [
+        "a welcome distraction",
+        "好的消遣"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -648,7 +1201,41 @@ const VOCAB_DATA = [
         "10",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "commitment",
+        "投入",
+        "commitment 偏承诺"
+      ],
+      [
+        "devotion",
+        "忠诚，热爱",
+        "devotion 情感更深"
+      ]
+    ],
+    "conf": [
+      [
+        "dedicate",
+        "奉献",
+        "动词"
+      ],
+      [
+        "medication",
+        "药物",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "dedicated to",
+        "致力于"
+      ],
+      [
+        "a dedication ceremony",
+        "落成仪式"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Long Night in the ER";

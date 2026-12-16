@@ -2,6 +2,7 @@
 const fs = require('fs');
 const CUR = JSON.parse(fs.readFileSync('_tools/curriculum.json', 'utf8'));
 // 考频：每个词在 14 套 CELPIP 练习题（10 套 + Set 12–13）里出现的套数和次数，由 _source/tmp/cnt.py 统计
+const EXTRA = fs.existsSync('_tools/enrich.json') ? JSON.parse(fs.readFileSync('_tools/enrich.json', 'utf8')) : {};   // 近义词 / 易混淆词 / 固定词组
 const FREQ = fs.existsSync('_tools/freq.json') ? JSON.parse(fs.readFileSync('_tools/freq.json', 'utf8')) : {};
 const head = fs.readFileSync('_tools/head.txt', 'utf8').replace(/<title>[\s\S]*?<\/title>/, '<title>CELPIP CLB 7 每日词汇 · Day __D__</title>');
 function forms(w, extra) { const f = new Set([w]); if (!w.includes(' ')) { ['s','es','ed','d','ing','ly'].forEach(s => f.add(w + s)); if (/y$/.test(w)) { const b = w.slice(0,-1); ['ies','ied','ily'].forEach(s => f.add(b+s)); } if (/e$/.test(w)) { const b = w.slice(0,-1); f.add(b+'ing'); } if (/[^aeiou][aeiou][bdgmnprt]$/.test(w)) { const c = w.slice(-1); f.add(w+c+'ed'); f.add(w+c+'ing'); } } (extra||[]).forEach(x => f.add(x.toLowerCase())); return [...f]; }
@@ -15,7 +16,7 @@ for (const c of CUR) {
   const theme = m[1] + lv + (m[2] || '');
   const layer = c.tier === 1 || D.level === 'B1' ? '第一层' : (D.level === 'Story' ? '第三层' : '第二层');
   const meta = { day: c.day, uid: c.uid || c.day, level: D.level, theme, themeEn: D.themeEn, subtitle: layer + (c.cat ? ' · 场景 ' + c.cat : '') + '：' + theme + ' 全 ' + D.words.length + ' 词' };
-  const V = D.words.map((x, i) => ({ id: i + 1, word: x.word, pos: x.pos, ipa: x.ipa, zh: x.zh, en: x.def, collocations: x.col || [], example: x.ex, exampleZh: x.exZh, related: x.rel || [], stems: forms(x.word.toLowerCase(), x.forms), celpipNote: x.tip || '', freq: FREQ[x.word] || null }));
+  const V = D.words.map((x, i) => ({ id: i + 1, word: x.word, pos: x.pos, ipa: x.ipa, zh: x.zh, en: x.def, collocations: x.col || [], example: x.ex, exampleZh: x.exZh, related: x.rel || [], stems: forms(x.word.toLowerCase(), x.forms), celpipNote: x.tip || '', freq: FREQ[x.word] || null, syn: (EXTRA[x.word] || {}).syn || [], conf: (EXTRA[x.word] || {}).conf || [], phr: (EXTRA[x.word] || {}).phr || [] }));
   const rx = V.map(v => new RegExp('\\b(' + v.stems.map(s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')\\b', 'i'));
   const P = D.passage.sentences.map((s, i) => ({ id: i + 1, en: s.en, zh: s.zh, words: V.filter((v, k) => rx[k].test(s.en)).map(v => v.word) }));
   const Q = D.questions.map((q, i) => ({ question: (i + 1) + '. ' + q.q, options: q.options, answer: q.answer, explanation: q.explain }));

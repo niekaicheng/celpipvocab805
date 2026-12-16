@@ -46,7 +46,36 @@ const VOCAB_DATA = [
         "6",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "debate",
+        "辩论",
+        "debate 中性；controversy 带公开、激烈的争议"
+      ],
+      [
+        "dispute",
+        "争端",
+        "dispute 多为双方具体纠纷"
+      ]
+    ],
+    "conf": [
+      [
+        "controversial",
+        "有争议的",
+        "形容词"
+      ]
+    ],
+    "phr": [
+      [
+        "stir up controversy",
+        "引发争议"
+      ],
+      [
+        "without controversy",
+        "没有异议"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -80,7 +109,36 @@ const VOCAB_DATA = [
         "2",
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "disagreement",
+        "分歧",
+        "disagreement 日常、轻"
+      ],
+      [
+        "conflict",
+        "冲突",
+        "conflict 更严重"
+      ]
+    ],
+    "conf": [
+      [
+        "despite",
+        "尽管",
+        "拼写相近"
+      ]
+    ],
+    "phr": [
+      [
+        "in dispute",
+        "有争议的"
+      ],
+      [
+        "beyond dispute",
+        "毋庸置疑"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -116,7 +174,41 @@ const VOCAB_DATA = [
         "2",
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "take legal action",
+        "采取法律行动",
+        "更正式的说法"
+      ],
+      [
+        "prosecute",
+        "起诉（刑事）",
+        "prosecute 由政府提起"
+      ]
+    ],
+    "conf": [
+      [
+        "suit",
+        "诉讼；西装",
+        "名词 lawsuit"
+      ],
+      [
+        "sew",
+        "缝",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "sue for damages",
+        "起诉索赔"
+      ],
+      [
+        "be sued by",
+        "被……起诉"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -152,7 +244,36 @@ const VOCAB_DATA = [
         "4",
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "careless",
+        "粗心的",
+        "careless 日常；negligent 带法律责任"
+      ],
+      [
+        "irresponsible",
+        "不负责任的",
+        "范围更宽"
+      ]
+    ],
+    "conf": [
+      [
+        "negligible",
+        "微不足道的",
+        "只差几个字母，意思完全不同"
+      ]
+    ],
+    "phr": [
+      [
+        "negligence",
+        "疏忽（名词）"
+      ],
+      [
+        "gross negligence",
+        "重大过失"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -185,7 +306,36 @@ const VOCAB_DATA = [
         "2",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "authority",
+        "权力，当局",
+        "authority 更宽泛"
+      ],
+      [
+        "scope",
+        "范围",
+        "scope 不限于法律"
+      ]
+    ],
+    "conf": [
+      [
+        "jury",
+        "陪审团",
+        "同词根"
+      ]
+    ],
+    "phr": [
+      [
+        "fall within the jurisdiction of",
+        "属于……管辖"
+      ],
+      [
+        "have jurisdiction over",
+        "对……有管辖权"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -219,7 +369,36 @@ const VOCAB_DATA = [
         "8",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "passing",
+        "通过（法律）",
+        "passing 更口语"
+      ],
+      [
+        "introduction",
+        "颁布，引入",
+        "introduction 也指提出法案"
+      ]
+    ],
+    "conf": [
+      [
+        "enforcement",
+        "执行",
+        "法律先 enact 再 enforce"
+      ]
+    ],
+    "phr": [
+      [
+        "enact a law",
+        "制定法律"
+      ],
+      [
+        "come into force",
+        "生效"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -254,7 +433,36 @@ const VOCAB_DATA = [
         "6",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "representative",
+        "代议制的",
+        "指选代表"
+      ],
+      [
+        "fair",
+        "公平的",
+        "日常说法"
+      ]
+    ],
+    "conf": [
+      [
+        "Democrat",
+        "（美国）民主党人",
+        "大写专有名词"
+      ]
+    ],
+    "phr": [
+      [
+        "democracy",
+        "民主（名词）"
+      ],
+      [
+        "democratically elected",
+        "民主选举产生的"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -288,7 +496,36 @@ const VOCAB_DATA = [
         "5",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "drive",
+        "（募捐等）运动",
+        "a fundraising drive"
+      ],
+      [
+        "movement",
+        "社会运动",
+        "movement 规模更大、更长期"
+      ]
+    ],
+    "conf": [
+      [
+        "champagne",
+        "香槟",
+        "拼写相近"
+      ]
+    ],
+    "phr": [
+      [
+        "campaign against",
+        "发起反对……的运动"
+      ],
+      [
+        "awareness campaign",
+        "宣传活动"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -325,7 +562,41 @@ const VOCAB_DATA = [
         "5",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "assign",
+        "分配",
+        "assign 指分派任务"
+      ],
+      [
+        "appoint",
+        "任命",
+        "appoint 指任命职位"
+      ]
+    ],
+    "conf": [
+      [
+        "design",
+        "设计",
+        "词形相近"
+      ],
+      [
+        "signature",
+        "签名",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "designated driver",
+        "指定司机（不喝酒的人）"
+      ],
+      [
+        "designate as",
+        "指定为"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -358,7 +629,31 @@ const VOCAB_DATA = [
         "1",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "consider",
+        "认为",
+        "consider 日常；deem 正式，常见于规定"
+      ]
+    ],
+    "conf": [
+      [
+        "seem",
+        "似乎",
+        "押韵、易混"
+      ]
+    ],
+    "phr": [
+      [
+        "deemed to be",
+        "被视为"
+      ],
+      [
+        "as you deem fit",
+        "你认为合适的"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -394,7 +689,36 @@ const VOCAB_DATA = [
         "5",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "reject",
+        "拒绝",
+        "reject 是不接受"
+      ],
+      [
+        "fire",
+        "解雇",
+        "fire 口语，dismiss 正式"
+      ]
+    ],
+    "conf": [
+      [
+        "dismay",
+        "沮丧",
+        "词形相近"
+      ]
+    ],
+    "phr": [
+      [
+        "dismiss as",
+        "把……斥为"
+      ],
+      [
+        "be dismissed from",
+        "被……解雇"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -427,7 +751,36 @@ const VOCAB_DATA = [
         "5",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "ignore",
+        "忽视",
+        "ignore 常有意；disregard 更正式"
+      ],
+      [
+        "neglect",
+        "疏忽",
+        "neglect 指没照顾好"
+      ]
+    ],
+    "conf": [
+      [
+        "regard",
+        "看待；尊重",
+        "去掉 dis- 意思相反"
+      ]
+    ],
+    "phr": [
+      [
+        "in disregard of",
+        "不顾"
+      ],
+      [
+        "with total disregard",
+        "完全不顾"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -463,7 +816,41 @@ const VOCAB_DATA = [
         "8",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "give",
+        "给",
+        "grant 是正式“批准、授予”"
+      ],
+      [
+        "allow",
+        "允许",
+        "allow 日常"
+      ]
+    ],
+    "conf": [
+      [
+        "grand",
+        "宏大的",
+        "少一个 t"
+      ],
+      [
+        "guarantee",
+        "保证",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "take for granted",
+        "视为理所当然"
+      ],
+      [
+        "granted, …",
+        "诚然，……"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -496,7 +883,36 @@ const VOCAB_DATA = [
         "6",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "harmful",
+        "有害的",
+        "harmful 日常；detrimental 正式、多指长期影响"
+      ],
+      [
+        "damaging",
+        "有破坏性的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "determined",
+        "坚定的",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "detrimental to health",
+        "有害健康"
+      ],
+      [
+        "prove detrimental",
+        "证明是有害的"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -532,7 +948,36 @@ const VOCAB_DATA = [
         "10",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "principle",
+        "原则",
+        "principle 更宽"
+      ],
+      [
+        "morals",
+        "道德",
+        "morals 偏个人"
+      ]
+    ],
+    "conf": [
+      [
+        "ethnic",
+        "民族的",
+        "多一个 n，完全不同"
+      ]
+    ],
+    "phr": [
+      [
+        "code of ethics",
+        "道德准则"
+      ],
+      [
+        "ethical",
+        "合乎道德的"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -567,7 +1012,36 @@ const VOCAB_DATA = [
         "5",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "promote",
+        "促进",
+        "promote 强调推广；foster 强调长期培养"
+      ],
+      [
+        "encourage",
+        "鼓励",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "faster",
+        "更快",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "foster care",
+        "寄养"
+      ],
+      [
+        "foster a sense of",
+        "培养……感"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -608,7 +1082,36 @@ const VOCAB_DATA = [
         "Set 12-2",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "attraction",
+        "吸引力",
+        "appeal 偏“让人喜欢”"
+      ],
+      [
+        "plea",
+        "恳求",
+        "plea 更情绪化"
+      ]
+    ],
+    "conf": [
+      [
+        "apply",
+        "申请",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "lose its appeal",
+        "失去吸引力"
+      ],
+      [
+        "launch an appeal",
+        "发起呼吁/上诉"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -642,7 +1145,36 @@ const VOCAB_DATA = [
         "Set 13-1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "situation",
+        "情况",
+        "situation 日常；circumstances 多用复数，指条件"
+      ],
+      [
+        "condition",
+        "条件",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "circumference",
+        "周长",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "in/under the circumstances",
+        "在这种情况下"
+      ],
+      [
+        "due to circumstances beyond our control",
+        "由于不可抗力"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Dog Park Dispute";

@@ -40,7 +40,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "fragment",
+        "碎片",
+        "fragment 偏较大的一块"
+      ],
+      [
+        "speck",
+        "微粒",
+        "speck 偏一个小点"
+      ]
+    ],
+    "conf": [
+      [
+        "particular",
+        "特别的",
+        "开头相同"
+      ],
+      [
+        "article",
+        "文章",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "particle physics",
+        "粒子物理"
+      ],
+      [
+        "dust particles",
+        "灰尘颗粒"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -71,7 +105,41 @@ const VOCAB_DATA = [
       "spectrumming"
     ],
     "celpipNote": "a wide spectrum of opinions（各种各样的观点）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "range",
+        "范围",
+        "range 最通用"
+      ],
+      [
+        "scale",
+        "尺度",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "spectre",
+        "幽灵",
+        "开头相同"
+      ],
+      [
+        "spectacle",
+        "奇观",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "autism spectrum",
+        "自闭症谱系"
+      ],
+      [
+        "at the other end of the spectrum",
+        "在另一个极端"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -104,7 +172,41 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "loop",
+        "环路",
+        "loop 更口语"
+      ],
+      [
+        "route",
+        "路线",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "circus",
+        "马戏团",
+        "开头相同"
+      ],
+      [
+        "circle",
+        "圆",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "short circuit",
+        "短路"
+      ],
+      [
+        "the lecture circuit",
+        "巡回演讲"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -140,7 +242,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "width",
+        "宽度",
+        "width 最通用"
+      ],
+      [
+        "radius",
+        "半径",
+        "diameter 的一半"
+      ]
+    ],
+    "conf": [
+      [
+        "perimeter",
+        "周长",
+        "词尾相同"
+      ],
+      [
+        "dimension",
+        "尺寸",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in diameter",
+        "直径为"
+      ],
+      [
+        "diametrically opposed",
+        "截然相反"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -170,7 +306,41 @@ const VOCAB_DATA = [
       "variantly"
     ],
     "celpipNote": "\"colour\" 是 \"color\" 的拼写变体（spelling variant）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "version",
+        "版本",
+        "version 最通用"
+      ],
+      [
+        "variation",
+        "变化",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "variable",
+        "变量",
+        "同词根"
+      ],
+      [
+        "variance",
+        "方差",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "new COVID variant",
+        "新的新冠变种"
+      ],
+      [
+        "spelling variant",
+        "不同拼法"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -200,7 +370,41 @@ const VOCAB_DATA = [
       "numerically"
     ],
     "celpipNote": "in numerical order（按数字顺序排列）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "numeric",
+        "数字的",
+        "同义"
+      ],
+      [
+        "quantitative",
+        "定量的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "numerous",
+        "众多的",
+        "开头相同，常混"
+      ],
+      [
+        "numeral",
+        "数字",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "numerical order",
+        "数字顺序"
+      ],
+      [
+        "numerically",
+        "在数字上"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -225,7 +429,36 @@ const VOCAB_DATA = [
       "coefficiently"
     ],
     "celpipNote": "学术词，理解即可：3x 中的 3 就是系数。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "factor",
+        "系数",
+        "factor 更通用"
+      ],
+      [
+        "multiplier",
+        "乘数",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "efficient",
+        "有效率的",
+        "词尾相同"
+      ]
+    ],
+    "phr": [
+      [
+        "correlation coefficient",
+        "相关系数"
+      ],
+      [
+        "coefficient of friction",
+        "摩擦系数"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -253,7 +486,41 @@ const VOCAB_DATA = [
       "regressionly"
     ],
     "celpipNote": "学术统计词；软件里 regression bug（回归错误）指改动后旧功能出问题。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "decline",
+        "倒退",
+        "更通用"
+      ],
+      [
+        "reversion",
+        "恢复原状",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "recession",
+        "经济衰退",
+        "一个字母之差，常混"
+      ],
+      [
+        "progression",
+        "进展（反义）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "regression to the mean",
+        "均值回归"
+      ],
+      [
+        "linear regression",
+        "线性回归"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -282,7 +549,41 @@ const VOCAB_DATA = [
       "variancing"
     ],
     "celpipNote": "be at variance with（与……不一致）是正式表达。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "difference",
+        "差异",
+        "最通用"
+      ],
+      [
+        "discrepancy",
+        "不符",
+        "discrepancy 偏账目"
+      ]
+    ],
+    "conf": [
+      [
+        "variant",
+        "变体",
+        "常混"
+      ],
+      [
+        "variety",
+        "多样性",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "at variance with",
+        "与……不一致"
+      ],
+      [
+        "zoning variance",
+        "规划特许"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -311,7 +612,41 @@ const VOCAB_DATA = [
       "mutationly"
     ],
     "celpipNote": "生物学术词，理解即可。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "change",
+        "变化",
+        "最通用"
+      ],
+      [
+        "alteration",
+        "改变",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "mutiny",
+        "兵变",
+        "开头相同"
+      ],
+      [
+        "mutant",
+        "突变体",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "genetic mutation",
+        "基因突变"
+      ],
+      [
+        "mutate",
+        "变异"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -341,7 +676,41 @@ const VOCAB_DATA = [
       "neuronning"
     ],
     "celpipNote": "学术词，理解即可。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "nerve cell",
+        "神经细胞",
+        "同义，更口语"
+      ],
+      [
+        "synapse",
+        "突触",
+        "神经元之间的连接"
+      ]
+    ],
+    "conf": [
+      [
+        "neutron",
+        "中子",
+        "只差一个字母，常考"
+      ],
+      [
+        "neural",
+        "神经的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "motor neuron",
+        "运动神经元"
+      ],
+      [
+        "mirror neuron",
+        "镜像神经元"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -369,7 +738,41 @@ const VOCAB_DATA = [
       "neurally"
     ],
     "celpipNote": "neural network（神经网络）是 AI 话题常见词。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "nervous",
+        "神经的",
+        "nervous 日常多指“紧张”"
+      ],
+      [
+        "cerebral",
+        "大脑的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "neutral",
+        "中立的",
+        "字母顺序不同，常考"
+      ],
+      [
+        "neuron",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "neural network",
+        "神经网络"
+      ],
+      [
+        "neural pathway",
+        "神经通路"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Science of Learning a Language";

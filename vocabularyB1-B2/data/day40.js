@@ -34,7 +34,41 @@ const VOCAB_DATA = [
       "locusly"
     ],
     "celpipNote": "学术词；心理学 locus of control（控制点）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "centre",
+        "中心",
+        "centre 最通用"
+      ],
+      [
+        "focal point",
+        "焦点",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "locust",
+        "蝗虫",
+        "多一个 t"
+      ],
+      [
+        "local",
+        "当地的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "locus of control",
+        "控制点（心理学）"
+      ],
+      [
+        "loci",
+        "复数"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -64,7 +98,41 @@ const VOCAB_DATA = [
       "inductionly"
     ],
     "celpipNote": "生活常见：induction cooktop（电磁炉）；职场：induction training（入职培训）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "orientation",
+        "入职介绍",
+        "加拿大常用 orientation"
+      ],
+      [
+        "onboarding",
+        "入职流程",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "deduction",
+        "推断；扣除",
+        "前缀不同"
+      ],
+      [
+        "introduction",
+        "介绍",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "induction cooktop",
+        "电磁炉"
+      ],
+      [
+        "Hall of Fame induction",
+        "入选名人堂"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -93,7 +161,41 @@ const VOCAB_DATA = [
       "amplituding"
     ],
     "celpipNote": "物理学术词，理解即可：振幅越大，声音越响。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "magnitude",
+        "量级",
+        "magnitude 偏大小"
+      ],
+      [
+        "range",
+        "幅度",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "amplify",
+        "放大",
+        "动词"
+      ],
+      [
+        "aptitude",
+        "天资，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "wave amplitude",
+        "波幅"
+      ],
+      [
+        "amplifier",
+        "放大器"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -123,7 +225,41 @@ const VOCAB_DATA = [
       "synthesisly"
     ],
     "celpipNote": "a synthesis of old and new（新旧融合）；synthetic fabric（合成面料）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "combination",
+        "结合",
+        "最通用"
+      ],
+      [
+        "integration",
+        "整合",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "synthetic",
+        "合成的",
+        "形容词"
+      ],
+      [
+        "thesis",
+        "论文",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "synthesize",
+        "综合"
+      ],
+      [
+        "synthesis of ideas",
+        "观点的综合"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -152,7 +288,41 @@ const VOCAB_DATA = [
       "substitutionly"
     ],
     "celpipNote": "餐厅菜单：No substitutions（不可换菜）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "replacement",
+        "替换",
+        "replacement 最通用"
+      ],
+      [
+        "swap",
+        "调换",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "substitute",
+        "替代品",
+        "名词/动词"
+      ],
+      [
+        "subscription",
+        "订阅",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "no substitutions",
+        "不可替换"
+      ],
+      [
+        "substitute teacher",
+        "代课老师"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -181,7 +351,41 @@ const VOCAB_DATA = [
       "computationly"
     ],
     "celpipNote": "学术词，理解即可。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "calculation",
+        "计算",
+        "calculation 更口语"
+      ],
+      [
+        "arithmetic",
+        "算术",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "compulsion",
+        "强迫",
+        "开头相近"
+      ],
+      [
+        "computer",
+        "电脑",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "computational",
+        "计算的"
+      ],
+      [
+        "by my calculation",
+        "按我的计算"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -210,7 +414,41 @@ const VOCAB_DATA = [
       "finiting"
     ],
     "celpipNote": "环保话题：Fresh water is a finite resource（淡水是有限资源）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "limited",
+        "有限的",
+        "limited 最通用"
+      ],
+      [
+        "restricted",
+        "受限的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "infinite",
+        "无限的",
+        "反义，读音也变"
+      ],
+      [
+        "fine",
+        "好的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "finite resources",
+        "有限资源"
+      ],
+      [
+        "finite verb",
+        "限定动词"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -238,7 +476,41 @@ const VOCAB_DATA = [
       "syntacticly"
     ],
     "celpipNote": "语言学术词；编程里 syntax error（语法错误）很常见。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "grammatical",
+        "语法的",
+        "grammatical 更通用"
+      ],
+      [
+        "structural",
+        "结构的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "synthetic",
+        "合成的",
+        "开头相同，常混"
+      ],
+      [
+        "syntax",
+        "句法（名词）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "syntax error",
+        "语法错误"
+      ],
+      [
+        "sentence structure",
+        "句子结构"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -274,7 +546,41 @@ const VOCAB_DATA = [
         "2",
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "frequency",
+        "频率",
+        "frequency 偏次数"
+      ],
+      [
+        "spread",
+        "扩散",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "prevalent",
+        "普遍的",
+        "形容词"
+      ],
+      [
+        "prevail",
+        "获胜，盛行",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "prevalence rate",
+        "患病率"
+      ],
+      [
+        "the prevalence of smartphones",
+        "智能手机的普及"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -302,7 +608,41 @@ const VOCAB_DATA = [
       "ionly"
     ],
     "celpipNote": "最常见：lithium-ion battery（锂离子电池），手机和电动车都用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "charged particle",
+        "带电粒子",
+        "描述"
+      ],
+      [
+        "atom",
+        "原子",
+        "ion 是带电的原子"
+      ]
+    ],
+    "conf": [
+      [
+        "iron",
+        "铁",
+        "多一个 r"
+      ],
+      [
+        "eon",
+        "永世，读音相同",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "lithium-ion",
+        "锂离子"
+      ],
+      [
+        "ionic",
+        "离子的"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -330,7 +670,36 @@ const VOCAB_DATA = [
       "quadrillionly"
     ],
     "celpipNote": "数量级：million 百万 → billion 十亿 → trillion 万亿 → quadrillion 千万亿。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "thousand trillion",
+        "一千万亿",
+        "描述"
+      ],
+      [
+        "billion",
+        "十亿",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "quadrille",
+        "方块舞",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "a quadrillion times",
+        "无数次（夸张）"
+      ],
+      [
+        "trillion",
+        "万亿"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Tour of the Science Building";

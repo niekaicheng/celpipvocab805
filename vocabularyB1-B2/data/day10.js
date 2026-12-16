@@ -42,7 +42,36 @@ const VOCAB_DATA = [
         "5",
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "legal action",
+        "法律行动",
+        "更正式"
+      ],
+      [
+        "case",
+        "案件",
+        "case 最宽"
+      ]
+    ],
+    "conf": [
+      [
+        "suit",
+        "诉讼",
+        "suit 也可表示西装"
+      ]
+    ],
+    "phr": [
+      [
+        "win a lawsuit",
+        "胜诉"
+      ],
+      [
+        "face a lawsuit",
+        "面临诉讼"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -79,7 +108,36 @@ const VOCAB_DATA = [
         "2",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "hearing",
+        "听证",
+        "hearing 比 trial 早、短"
+      ],
+      [
+        "test",
+        "测试",
+        "trial 指试用、试验"
+      ]
+    ],
+    "conf": [
+      [
+        "trail",
+        "小路",
+        "字母顺序不同，常写错"
+      ]
+    ],
+    "phr": [
+      [
+        "trial and error",
+        "反复试验"
+      ],
+      [
+        "on trial",
+        "受审"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -115,7 +173,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "dishonest",
+        "不诚实的",
+        "日常"
+      ],
+      [
+        "fake",
+        "假的",
+        "fake 口语，fraudulent 带法律含义"
+      ]
+    ],
+    "conf": [
+      [
+        "fraud",
+        "欺诈（名词）",
+        ""
+      ],
+      [
+        "feudal",
+        "封建的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "fraudulent claim",
+        "虚假索赔"
+      ],
+      [
+        "credit card fraud",
+        "信用卡诈骗"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -153,7 +245,36 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "punish",
+        "惩罚",
+        "punish 更宽、更重"
+      ],
+      [
+        "fine",
+        "罚款",
+        "fine 专指罚钱"
+      ]
+    ],
+    "conf": [
+      [
+        "penalty",
+        "罚款，处罚",
+        "名词"
+      ]
+    ],
+    "phr": [
+      [
+        "be penalized for late payment",
+        "因逾期付款被罚"
+      ],
+      [
+        "unfairly penalized",
+        "被不公平地处罚"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -190,7 +311,36 @@ const VOCAB_DATA = [
         "2",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "qualify",
+        "使有资格",
+        "qualify 偏满足条件"
+      ],
+      [
+        "allow",
+        "允许",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "title",
+        "标题",
+        "entitle 也可指“给……命名”"
+      ]
+    ],
+    "phr": [
+      [
+        "sense of entitlement",
+        "特权感"
+      ],
+      [
+        "entitlement",
+        "应得权利"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -228,7 +378,41 @@ const VOCAB_DATA = [
         "4",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "misuse",
+        "误用",
+        "misuse 不一定恶意；abuse 带恶意、伤害"
+      ],
+      [
+        "mistreat",
+        "虐待",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "accuse",
+        "指控",
+        "押韵"
+      ],
+      [
+        "amuse",
+        "逗乐",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "child abuse",
+        "虐待儿童"
+      ],
+      [
+        "abuse of trust",
+        "滥用信任"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -263,7 +447,36 @@ const VOCAB_DATA = [
         "3",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "annoyance",
+        "烦恼",
+        "annoyance 指感觉"
+      ],
+      [
+        "pain",
+        "讨厌的事",
+        "a pain 很口语"
+      ]
+    ],
+    "conf": [
+      [
+        "nuance",
+        "细微差别",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "make a nuisance of oneself",
+        "惹人烦"
+      ],
+      [
+        "nuisance call",
+        "骚扰电话"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -301,7 +514,36 @@ const VOCAB_DATA = [
         "1",
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "object",
+        "反对",
+        "object 偏正式表态"
+      ],
+      [
+        "demonstrate",
+        "示威",
+        "demonstration 是集会"
+      ]
+    ],
+    "conf": [
+      [
+        "protect",
+        "保护",
+        "只差一个字母"
+      ]
+    ],
+    "phr": [
+      [
+        "under protest",
+        "不情愿地"
+      ],
+      [
+        "peaceful protest",
+        "和平抗议"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -336,7 +578,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "open-minded",
+        "思想开放的",
+        "日常"
+      ],
+      [
+        "generous",
+        "大方的",
+        "a liberal amount 即“大量的”"
+      ]
+    ],
+    "conf": [
+      [
+        "literal",
+        "字面的",
+        "开头相近"
+      ],
+      [
+        "liberty",
+        "自由",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "liberal arts",
+        "文科"
+      ],
+      [
+        "take liberties",
+        "放肆"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -370,7 +646,36 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "united",
+        "团结一致的",
+        "united 偏行动"
+      ],
+      [
+        "in agreement",
+        "意见一致",
+        "更口语"
+      ]
+    ],
+    "conf": [
+      [
+        "anonymous",
+        "匿名的",
+        "拼写相近，常考"
+      ]
+    ],
+    "phr": [
+      [
+        "unanimously",
+        "一致地"
+      ],
+      [
+        "by unanimous vote",
+        "全票通过"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -397,7 +702,36 @@ const VOCAB_DATA = [
         "10",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "current situation",
+        "现状",
+        "日常说法"
+      ],
+      [
+        "the way things are",
+        "现状",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "status",
+        "地位",
+        "单独用意思不同"
+      ]
+    ],
+    "phr": [
+      [
+        "upset the status quo",
+        "打破现状"
+      ],
+      [
+        "preserve the status quo",
+        "维持现状"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -438,7 +772,36 @@ const VOCAB_DATA = [
         "6",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "defend",
+        "为……辩护",
+        "defend 偏反驳批评"
+      ],
+      [
+        "explain",
+        "解释",
+        "justify 强调说明合理"
+      ]
+    ],
+    "conf": [
+      [
+        "justice",
+        "公正",
+        "名词"
+      ]
+    ],
+    "phr": [
+      [
+        "justification",
+        "理由"
+      ],
+      [
+        "the end justifies the means",
+        "为达目的不择手段"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -473,7 +836,36 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "value",
+        "价值",
+        "value 更通用"
+      ],
+      [
+        "strength",
+        "优点",
+        "strength 日常"
+      ]
+    ],
+    "conf": [
+      [
+        "benefit",
+        "好处",
+        "benefit 是带来的好处"
+      ]
+    ],
+    "phr": [
+      [
+        "judge on merit",
+        "按实力评判"
+      ],
+      [
+        "merit-based",
+        "基于能力的"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -512,7 +904,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "fairly",
+        "公平地",
+        "fairly 日常"
+      ],
+      [
+        "impartially",
+        "不偏不倚地",
+        "更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "objection",
+        "反对",
+        "名词"
+      ],
+      [
+        "subjectively",
+        "主观地",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "objective",
+        "目标；客观的"
+      ],
+      [
+        "objectively true",
+        "客观上正确"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -546,7 +972,36 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "weaken",
+        "削弱",
+        "weaken 最通用；undermine 强调暗中、逐渐"
+      ],
+      [
+        "damage",
+        "损害",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "underline",
+        "强调",
+        "开头相同，意思不同"
+      ]
+    ],
+    "phr": [
+      [
+        "undermine authority",
+        "削弱权威"
+      ],
+      [
+        "undermine someone's efforts",
+        "破坏某人的努力"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -584,7 +1039,41 @@ const VOCAB_DATA = [
         "3",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "organization",
+        "组织",
+        "organization 最宽"
+      ],
+      [
+        "establishment",
+        "机构",
+        "establishment 偏正式"
+      ]
+    ],
+    "conf": [
+      [
+        "institute",
+        "研究所",
+        "名词/动词"
+      ],
+      [
+        "instruction",
+        "指示",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "institutional",
+        "机构的"
+      ],
+      [
+        "a national institution",
+        "国家象征"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -622,7 +1111,36 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "ministers",
+        "牧师们",
+        "复数说法"
+      ],
+      [
+        "priests",
+        "神父们",
+        "priest 指天主教等"
+      ]
+    ],
+    "conf": [
+      [
+        "clerk",
+        "职员",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "clergyman",
+        "神职人员"
+      ],
+      [
+        "the clergy and laity",
+        "神职人员与平信徒"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -662,7 +1180,41 @@ const VOCAB_DATA = [
         "3",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "gathering",
+        "聚会",
+        "gathering 日常"
+      ],
+      [
+        "meeting",
+        "会议",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "assemble",
+        "组装；集合",
+        "动词"
+      ],
+      [
+        "resemble",
+        "像",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "assembly line",
+        "流水线"
+      ],
+      [
+        "freedom of assembly",
+        "集会自由"
+      ]
+    ]
   },
   {
     "id": 19,
@@ -698,7 +1250,41 @@ const VOCAB_DATA = [
         "1",
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "spoken",
+        "口头的",
+        "spoken 更日常"
+      ],
+      [
+        "oral",
+        "口头的",
+        "oral 也指口腔"
+      ]
+    ],
+    "conf": [
+      [
+        "verb",
+        "动词",
+        "名词"
+      ],
+      [
+        "vocal",
+        "嗓音的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "verbally",
+        "口头地"
+      ],
+      [
+        "verbal skills",
+        "语言表达能力"
+      ]
+    ]
   },
   {
     "id": 20,
@@ -732,7 +1318,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "leader",
+        "领导人",
+        "泛称"
+      ],
+      [
+        "first minister",
+        "首席部长",
+        "正式说法"
+      ]
+    ],
+    "conf": [
+      [
+        "premiere",
+        "首映",
+        "多一个 e，意思完全不同"
+      ],
+      [
+        "premium",
+        "保险费",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "the provincial premier",
+        "省长"
+      ],
+      [
+        "premier league",
+        "顶级联赛"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Bar on Main Street";

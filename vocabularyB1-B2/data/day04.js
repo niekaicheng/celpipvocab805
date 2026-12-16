@@ -41,7 +41,35 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "matter",
+        "事情",
+        "matter 最通用；affair 多指公共/整体的事务"
+      ]
+    ],
+    "conf": [
+      [
+        "affection",
+        "感情",
+        "拼写相近，affection 是喜爱"
+      ]
+    ],
+    "phr": [
+      [
+        "a matter of public affairs",
+        "公共事务问题"
+      ],
+      [
+        "have an affair",
+        "有外遇"
+      ],
+      [
+        "state of affairs",
+        "局面，事态"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -78,7 +106,36 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "spiritual",
+        "精神上的，灵性的",
+        "spiritual 不一定指某种宗教"
+      ],
+      [
+        "faithful",
+        "虔诚的；忠实的",
+        "faithful 强调忠诚"
+      ]
+    ],
+    "conf": [
+      [
+        "religion",
+        "宗教（名词）",
+        "religious 是形容词"
+      ]
+    ],
+    "phr": [
+      [
+        "religious beliefs",
+        "宗教信仰"
+      ],
+      [
+        "religiously",
+        "一丝不苟地（口语）"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -109,7 +166,41 @@ const VOCAB_DATA = [
       "conservatively",
       "conservativing"
     ],
-    "celpipNote": "除政治立场外，conservative estimate（保守估计）在 CELPIP 职场和财务对话中非常高频。"
+    "celpipNote": "除政治立场外，conservative estimate（保守估计）在 CELPIP 职场和财务对话中非常高频。",
+    "syn": [
+      [
+        "traditional",
+        "传统的",
+        "traditional 中性；conservative 强调不愿改变"
+      ],
+      [
+        "cautious",
+        "谨慎的",
+        "a conservative estimate 里就是“保守/谨慎”"
+      ]
+    ],
+    "conf": [
+      [
+        "conservation",
+        "保护（自然）",
+        "conservative 是“保守”，不是“环保”"
+      ],
+      [
+        "conservatory",
+        "温室；音乐学院",
+        "词形相近"
+      ]
+    ],
+    "phr": [
+      [
+        "the Conservative Party",
+        "保守党"
+      ],
+      [
+        "on the conservative side",
+        "偏保守地"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -141,7 +232,36 @@ const VOCAB_DATA = [
       "justicing",
       "injustice"
     ],
-    "celpipNote": "social justice（社会公正）和 justice system（司法制度）是社会议题讨论中的核心词块。"
+    "celpipNote": "social justice（社会公正）和 justice system（司法制度）是社会议题讨论中的核心词块。",
+    "syn": [
+      [
+        "fairness",
+        "公平",
+        "fairness 日常；justice 偏法律、社会层面"
+      ],
+      [
+        "equity",
+        "公平（照顾差异）",
+        "equity 多用于政策"
+      ]
+    ],
+    "conf": [
+      [
+        "justify",
+        "证明合理（动词）",
+        "justice 是名词“公正”"
+      ]
+    ],
+    "phr": [
+      [
+        "do justice to",
+        "充分体现……的好处"
+      ],
+      [
+        "miscarriage of justice",
+        "误判"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -172,7 +292,41 @@ const VOCAB_DATA = [
       "countied",
       "countily"
     ],
-    "celpipNote": "在安大略省等加拿大地区，county（郡/县）常指城市周边的农村或区域性行政区，如 Prince Edward County。"
+    "celpipNote": "在安大略省等加拿大地区，county（郡/县）常指城市周边的农村或区域性行政区，如 Prince Edward County。",
+    "syn": [
+      [
+        "region",
+        "地区",
+        "region 范围不固定"
+      ],
+      [
+        "district",
+        "区",
+        "district 多是城市里的区"
+      ]
+    ],
+    "conf": [
+      [
+        "country",
+        "国家",
+        "少一个 n 意思完全不同"
+      ],
+      [
+        "council",
+        "议会",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "county court",
+        "县法院"
+      ],
+      [
+        "county road",
+        "县道"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -204,7 +358,36 @@ const VOCAB_DATA = [
       "minoritied",
       "minoritily"
     ],
-    "celpipNote": "visible minority（少数族裔）是加拿大政府统计与职场招聘表格中的标准官方用语。"
+    "celpipNote": "visible minority（少数族裔）是加拿大政府统计与职场招聘表格中的标准官方用语。",
+    "syn": [
+      [
+        "small number",
+        "少数",
+        "minority 多指群体中较少的一方"
+      ]
+    ],
+    "conf": [
+      [
+        "minor",
+        "次要的；未成年人",
+        "minority 也可指“未成年”，但多指少数群体"
+      ],
+      [
+        "majority",
+        "多数",
+        "反义词"
+      ]
+    ],
+    "phr": [
+      [
+        "a minority of",
+        "一小部分"
+      ],
+      [
+        "minority shareholder",
+        "小股东"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -242,7 +425,41 @@ const VOCAB_DATA = [
         "8",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "small",
+        "小的",
+        "minor 强调“不重要、不严重”"
+      ],
+      [
+        "slight",
+        "轻微的",
+        "slight 多修饰变化、程度"
+      ]
+    ],
+    "conf": [
+      [
+        "miner",
+        "矿工",
+        "读音相同"
+      ],
+      [
+        "minority",
+        "少数",
+        "名词"
+      ]
+    ],
+    "phr": [
+      [
+        "minor in",
+        "辅修"
+      ],
+      [
+        "a minor",
+        "未成年人"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -282,7 +499,36 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "variety",
+        "多样",
+        "variety 指种类多；diversity 多指人群、文化"
+      ]
+    ],
+    "conf": [
+      [
+        "diversion",
+        "绕行；消遣",
+        "词形相近"
+      ],
+      [
+        "divert",
+        "转移",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "a diversity of",
+        "各种各样的"
+      ],
+      [
+        "biodiversity",
+        "生物多样性"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -313,7 +559,31 @@ const VOCAB_DATA = [
       "racially",
       "race"
     ],
-    "celpipNote": "作形容词修饰名词，如 racial equality（种族平等）、racial discrimination（种族歧视）。"
+    "celpipNote": "作形容词修饰名词，如 racial equality（种族平等）、racial discrimination（种族歧视）。",
+    "syn": [
+      [
+        "ethnic",
+        "民族的",
+        "ethnic 指文化、语言群体；racial 指种族"
+      ]
+    ],
+    "conf": [
+      [
+        "racist",
+        "种族主义的（贬义）",
+        "racial 是中性的"
+      ]
+    ],
+    "phr": [
+      [
+        "racial profiling",
+        "种族定性执法"
+      ],
+      [
+        "racially diverse",
+        "种族多元的"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -341,7 +611,36 @@ const VOCAB_DATA = [
       "veteraning",
       "veteranly"
     ],
-    "celpipNote": "每年 11 月 11 日加拿大的 Remembrance Day（国殇日）都会向退伍军人（veterans）致敬；也可指“资深从业者”。"
+    "celpipNote": "每年 11 月 11 日加拿大的 Remembrance Day（国殇日）都会向退伍军人（veterans）致敬；也可指“资深从业者”。",
+    "syn": [
+      [
+        "expert",
+        "专家",
+        "veteran 强调经验多、年头长"
+      ],
+      [
+        "old hand",
+        "老手（口语）",
+        "old hand 更口语"
+      ]
+    ],
+    "conf": [
+      [
+        "veterinarian",
+        "兽医",
+        "简写 vet 都可能是二者"
+      ]
+    ],
+    "phr": [
+      [
+        "Veterans Day / Remembrance Day",
+        "老兵纪念日"
+      ],
+      [
+        "a veteran of",
+        "……方面的老手"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -379,7 +678,36 @@ const VOCAB_DATA = [
         "8",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "debatable",
+        "有待商榷的",
+        "debatable 语气较轻"
+      ],
+      [
+        "disputed",
+        "有争议的",
+        "disputed 多指事实、领土"
+      ]
+    ],
+    "conf": [
+      [
+        "controversy",
+        "争议（名词）",
+        "controversial 是形容词"
+      ]
+    ],
+    "phr": [
+      [
+        "a controversial figure",
+        "有争议的人物"
+      ],
+      [
+        "remain controversial",
+        "仍存争议"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -409,7 +737,36 @@ const VOCAB_DATA = [
       "associationly",
       "associate"
     ],
-    "celpipNote": "neighbourhood association（邻里协会）和 condo/homeowners' association（业主委员会）在社区投诉和通知类阅读中极常见。"
+    "celpipNote": "neighbourhood association（邻里协会）和 condo/homeowners' association（业主委员会）在社区投诉和通知类阅读中极常见。",
+    "syn": [
+      [
+        "organization",
+        "组织",
+        "organization 最宽泛"
+      ],
+      [
+        "society",
+        "学会，协会",
+        "society 偏学术、慈善"
+      ]
+    ],
+    "conf": [
+      [
+        "associate",
+        "同事；联系",
+        "动词/名词"
+      ]
+    ],
+    "phr": [
+      [
+        "in association with",
+        "与……合作"
+      ],
+      [
+        "guilt by association",
+        "因交往而被牵连"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -452,7 +809,41 @@ const VOCAB_DATA = [
         "9",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "appealing",
+        "吸引人的",
+        "appealing 语气更轻"
+      ],
+      [
+        "tempting",
+        "诱人的",
+        "tempting 带“想要但可能不该”"
+      ]
+    ],
+    "conf": [
+      [
+        "attraction",
+        "吸引力；景点",
+        "名词"
+      ],
+      [
+        "attracted",
+        "被吸引的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "attractive to",
+        "对……有吸引力"
+      ],
+      [
+        "an attractive offer",
+        "诱人的报价"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -481,7 +872,41 @@ const VOCAB_DATA = [
       "idealing",
       "ideally"
     ],
-    "celpipNote": "形容地理位置、方案或时机极其合适时，可用 ideal location / ideal solution 替代普通的 good。"
+    "celpipNote": "形容地理位置、方案或时机极其合适时，可用 ideal location / ideal solution 替代普通的 good。",
+    "syn": [
+      [
+        "perfect",
+        "完美的",
+        "ideal 是“理想中最合适的”"
+      ],
+      [
+        "optimal",
+        "最佳的",
+        "optimal 偏正式、技术"
+      ]
+    ],
+    "conf": [
+      [
+        "idea",
+        "想法",
+        "少一个 l，意思不同"
+      ],
+      [
+        "idol",
+        "偶像",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "ideally",
+        "理想情况下"
+      ],
+      [
+        "high ideals",
+        "崇高理想"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -519,7 +944,36 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "modern",
+        "现代的",
+        "modern 范围宽；contemporary 强调“当今这个时代”"
+      ],
+      [
+        "current",
+        "当前的",
+        "current 指此刻"
+      ]
+    ],
+    "conf": [
+      [
+        "temporary",
+        "临时的",
+        "去掉 con- 意思完全不同"
+      ]
+    ],
+    "phr": [
+      [
+        "contemporary with",
+        "与……同时代"
+      ],
+      [
+        "a contemporary of",
+        "同时代的人"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -558,7 +1012,36 @@ const VOCAB_DATA = [
         "Set 13-1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "many",
+        "许多",
+        "numerous 更正式"
+      ],
+      [
+        "countless",
+        "无数的",
+        "countless 更夸张"
+      ]
+    ],
+    "conf": [
+      [
+        "numerical",
+        "数字的",
+        "词形相近"
+      ]
+    ],
+    "phr": [
+      [
+        "numerous times",
+        "很多次"
+      ],
+      [
+        "too numerous to mention",
+        "多得说不完"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -590,7 +1073,41 @@ const VOCAB_DATA = [
       "distinct",
       "distinguish"
     ],
-    "celpipNote": "make a clear distinction between A and B（在 A 和 B 之间作出明确区分）是分析问题时的黄金句型。"
+    "celpipNote": "make a clear distinction between A and B（在 A 和 B 之间作出明确区分）是分析问题时的黄金句型。",
+    "syn": [
+      [
+        "difference",
+        "区别",
+        "distinction 强调“区分”的动作或标准"
+      ],
+      [
+        "honour",
+        "荣誉",
+        "with distinction 指优异成绩"
+      ]
+    ],
+    "conf": [
+      [
+        "distinct",
+        "明显的；不同的",
+        "形容词"
+      ],
+      [
+        "distinctive",
+        "有特色的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "draw a distinction between",
+        "区分"
+      ],
+      [
+        "without distinction",
+        "不加区别"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -619,7 +1136,36 @@ const VOCAB_DATA = [
       "mutualing",
       "mutually"
     ],
-    "celpipNote": "mutual respect（相互尊重）和 mutual understanding（相互理解）是解决社区矛盾、邻里纠纷类题目的高频收尾词。"
+    "celpipNote": "mutual respect（相互尊重）和 mutual understanding（相互理解）是解决社区矛盾、邻里纠纷类题目的高频收尾词。",
+    "syn": [
+      [
+        "shared",
+        "共同的",
+        "shared 指共同拥有"
+      ],
+      [
+        "reciprocal",
+        "互惠的",
+        "reciprocal 更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "common",
+        "共同的；普通的",
+        "mutual friend 习惯说 mutual，不说 common"
+      ]
+    ],
+    "phr": [
+      [
+        "mutual friend",
+        "共同的朋友"
+      ],
+      [
+        "the feeling is mutual",
+        "我也有同感"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Town Hall on the Old Warehouse";

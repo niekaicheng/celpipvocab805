@@ -66,7 +66,7 @@ def make_plates():
 
 def all_items():
     I = json.load(open(PROMPTS, encoding='utf-8'))
-    for r in (2, 3, 4, 5):
+    for r in (2, 3, 4, 5, 6):
         f = os.path.join(ROOT, 'sd', f'prompts_lines2_r{r}.json')
         if os.path.exists(f): I += json.load(open(f, encoding='utf-8'))
     return I

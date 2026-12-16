@@ -35,7 +35,41 @@ const VOCAB_DATA = [
       "gustly"
     ],
     "celpipNote": "天气预报：winds gusting to 80 km/h（阵风达每小时 80 公里）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "blast",
+        "一阵强风",
+        "blast 更猛"
+      ],
+      [
+        "breeze",
+        "微风",
+        "breeze 轻柔"
+      ]
+    ],
+    "conf": [
+      [
+        "gusto",
+        "热情",
+        "开头相同"
+      ],
+      [
+        "guest",
+        "客人",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "gusty winds",
+        "阵风"
+      ],
+      [
+        "a gust of laughter",
+        "一阵笑声"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -63,7 +97,36 @@ const VOCAB_DATA = [
       "maglevly"
     ],
     "celpipNote": "maglev = magnetic levitation（磁悬浮）的缩写。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "bullet train",
+        "高铁",
+        "bullet train 不一定是磁悬浮"
+      ],
+      [
+        "high-speed rail",
+        "高速铁路",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "magnet",
+        "磁铁",
+        "maglev 来自 magnetic levitation"
+      ]
+    ],
+    "phr": [
+      [
+        "magnetic levitation",
+        "磁悬浮"
+      ],
+      [
+        "high-speed line",
+        "高速线"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -94,7 +157,41 @@ const VOCAB_DATA = [
       "sunburn"
     ],
     "celpipNote": "美式多写 sunburned。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "sunburned",
+        "晒伤的",
+        "北美常拼 sunburned"
+      ],
+      [
+        "tanned",
+        "晒黑的",
+        "tanned 是好看的晒黑"
+      ]
+    ],
+    "conf": [
+      [
+        "sunbathe",
+        "晒日光浴",
+        "动作"
+      ],
+      [
+        "sunburst",
+        "阳光突现",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sunscreen",
+        "防晒霜"
+      ],
+      [
+        "peel after a sunburn",
+        "晒伤后脱皮"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -121,7 +218,41 @@ const VOCAB_DATA = [
       "hissly"
     ],
     "celpipNote": "描写声音：The cat hissed at the dog（猫冲狗嘶嘶叫）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "whistle",
+        "鸣笛",
+        "whistle 是尖哨声"
+      ],
+      [
+        "buzz",
+        "嗡嗡声",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "kiss",
+        "吻",
+        "押韵"
+      ],
+      [
+        "his",
+        "他的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "hiss at someone",
+        "对某人发嘘声"
+      ],
+      [
+        "hissing sound",
+        "嘶嘶声"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -153,7 +284,36 @@ const VOCAB_DATA = [
       "shining"
     ],
     "celpipNote": "shine – shone – shone（发光）；表示“擦亮”时用 shined。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "shined",
+        "擦亮了",
+        "shine 作“擦亮”时过去式用 shined"
+      ],
+      [
+        "glowed",
+        "发光了",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "shown",
+        "显示（show 的过去分词）",
+        "读音相近，常混"
+      ]
+    ],
+    "phr": [
+      [
+        "the sun shone",
+        "阳光照耀"
+      ],
+      [
+        "shine through",
+        "显露出来"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -180,7 +340,36 @@ const VOCAB_DATA = [
       "sconing"
     ],
     "celpipNote": "发音有 /skoʊn/ 和 /skɑːn/ 两种。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "biscuit",
+        "小圆饼（北美）",
+        "北美 biscuit 类似 scone"
+      ],
+      [
+        "muffin",
+        "松饼",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "stone",
+        "石头",
+        "一个字母之差"
+      ]
+    ],
+    "phr": [
+      [
+        "scones with jam",
+        "配果酱的司康"
+      ],
+      [
+        "tea and scones",
+        "下午茶"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -210,7 +399,41 @@ const VOCAB_DATA = [
       "brothly"
     ],
     "celpipNote": "chicken broth（鸡汤）是生病时常喝的。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "stock",
+        "高汤",
+        "stock 偏做菜用的底汤"
+      ],
+      [
+        "soup",
+        "汤",
+        "soup 最宽"
+      ]
+    ],
+    "conf": [
+      [
+        "brothel",
+        "妓院",
+        "开头相同"
+      ],
+      [
+        "brother",
+        "兄弟",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "too many cooks spoil the broth",
+        "人多误事"
+      ],
+      [
+        "bone broth",
+        "骨头汤"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -241,7 +464,41 @@ const VOCAB_DATA = [
       "excellencing"
     ],
     "celpipNote": "奖项名称常见：Award for Excellence in Teaching。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "distinction",
+        "卓越",
+        "distinction 偏荣誉"
+      ],
+      [
+        "quality",
+        "品质",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "excellency",
+        "阁下（尊称）",
+        "多一个 y"
+      ],
+      [
+        "excellent",
+        "优秀的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "centre of excellence",
+        "卓越中心"
+      ],
+      [
+        "pursuit of excellence",
+        "追求卓越"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -278,7 +535,41 @@ const VOCAB_DATA = [
         "1",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "compliance",
+        "服从",
+        "compliance 偏规则"
+      ],
+      [
+        "submission",
+        "顺从",
+        "submission 带屈服"
+      ]
+    ],
+    "conf": [
+      [
+        "obedient",
+        "顺从的",
+        "形容词"
+      ],
+      [
+        "audience",
+        "观众，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "dog obedience class",
+        "狗狗训练课"
+      ],
+      [
+        "blind obedience",
+        "盲从"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -306,7 +597,41 @@ const VOCAB_DATA = [
       "reconciliationly"
     ],
     "celpipNote": "加拿大每年 9 月 30 日是 National Day for Truth and Reconciliation（真相与和解日）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "reunion",
+        "重聚",
+        "reunion 偏见面"
+      ],
+      [
+        "peace-making",
+        "和解",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "reconcile",
+        "调和",
+        "动词"
+      ],
+      [
+        "recollection",
+        "回忆",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "Truth and Reconciliation Commission",
+        "真相与和解委员会"
+      ],
+      [
+        "bank reconciliation",
+        "银行对账"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -335,7 +660,41 @@ const VOCAB_DATA = [
       "hoardingly"
     ],
     "celpipNote": "疫情时 panic buying and hoarding（恐慌性抢购囤货）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "stockpiling",
+        "囤积",
+        "stockpiling 偏战略储备"
+      ],
+      [
+        "billboard",
+        "广告牌",
+        "北美说 billboard"
+      ]
+    ],
+    "conf": [
+      [
+        "hording",
+        "错误拼写",
+        ""
+      ],
+      [
+        "horde",
+        "人群",
+        "读音相同"
+      ]
+    ],
+    "phr": [
+      [
+        "panic buying",
+        "恐慌性购买"
+      ],
+      [
+        "compulsive hoarding",
+        "强迫性囤积"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -364,7 +723,41 @@ const VOCAB_DATA = [
       "probationly"
     ],
     "celpipNote": "职场高频：a three-month probation period（三个月试用期）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "trial period",
+        "试用期",
+        "口语"
+      ],
+      [
+        "parole",
+        "假释",
+        "parole 是出狱后监督"
+      ]
+    ],
+    "conf": [
+      [
+        "probe",
+        "调查",
+        "开头相同"
+      ],
+      [
+        "proportion",
+        "比例",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "on probation",
+        "在试用期/缓刑中"
+      ],
+      [
+        "probation officer",
+        "缓刑监督官"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -393,7 +786,41 @@ const VOCAB_DATA = [
       "exemptly"
     ],
     "celpipNote": "Basic groceries are exempt from sales tax（基本食品免销售税）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "excused",
+        "免除的",
+        "口语"
+      ],
+      [
+        "immune",
+        "免受……的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "except",
+        "除了",
+        "只差几个字母，常混"
+      ],
+      [
+        "excerpt",
+        "摘录",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "tax-exempt",
+        "免税的"
+      ],
+      [
+        "exemption",
+        "豁免"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -422,7 +849,41 @@ const VOCAB_DATA = [
       "frontally"
     ],
     "celpipNote": "frontal lobe（额叶）负责计划和自控。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "head-on",
+        "正面的",
+        "head-on collision"
+      ],
+      [
+        "front",
+        "前面的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "frontier",
+        "边境",
+        "开头相同"
+      ],
+      [
+        "frontage",
+        "临街面",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "frontal lobe",
+        "额叶"
+      ],
+      [
+        "full-frontal",
+        "全面正面的"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Letters from Two Grandmothers";

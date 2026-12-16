@@ -43,7 +43,36 @@ const VOCAB_DATA = [
         "Set 12-2",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "dedication",
+        "奉献",
+        "dedication 强调投入的热情"
+      ],
+      [
+        "promise",
+        "承诺",
+        "promise 日常"
+      ]
+    ],
+    "conf": [
+      [
+        "commission",
+        "佣金；委员会",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "commitment to",
+        "对……的投入"
+      ],
+      [
+        "a long-term commitment",
+        "长期承诺"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -79,7 +108,36 @@ const VOCAB_DATA = [
         "4",
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "payment",
+        "付款",
+        "payment 最宽"
+      ],
+      [
+        "reimbursement",
+        "报销",
+        "reimbursement 是退还垫付的钱"
+      ]
+    ],
+    "conf": [
+      [
+        "compassion",
+        "同情",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "in compensation for",
+        "作为……的补偿"
+      ],
+      [
+        "workers' compensation",
+        "工伤赔偿"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -116,7 +174,41 @@ const VOCAB_DATA = [
         "6",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "coach",
+        "教练",
+        "coach 偏技能训练"
+      ],
+      [
+        "adviser",
+        "顾问",
+        "adviser 给建议"
+      ]
+    ],
+    "conf": [
+      [
+        "mentee",
+        "被指导者",
+        "反义"
+      ],
+      [
+        "monitor",
+        "监视",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "mentorship",
+        "导师制"
+      ],
+      [
+        "act as a mentor",
+        "当导师"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -155,7 +247,41 @@ const VOCAB_DATA = [
         "3",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "basic",
+        "基础的",
+        "basic 更口语"
+      ],
+      [
+        "beginner",
+        "初学者的",
+        "beginner 常作定语"
+      ]
+    ],
+    "conf": [
+      [
+        "introduction",
+        "介绍",
+        "名词"
+      ],
+      [
+        "introvert",
+        "内向者",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "introductory price",
+        "首发优惠价"
+      ],
+      [
+        "introductory remarks",
+        "开场白"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -192,7 +318,36 @@ const VOCAB_DATA = [
         "Set 12-2",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "coming",
+        "即将来临的",
+        "coming 更口语"
+      ],
+      [
+        "approaching",
+        "临近的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "oncoming",
+        "迎面而来的",
+        "oncoming traffic 是对向来车"
+      ]
+    ],
+    "phr": [
+      [
+        "in the upcoming weeks",
+        "接下来几周"
+      ],
+      [
+        "upcoming release",
+        "即将上映/发布"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -227,7 +382,36 @@ const VOCAB_DATA = [
         "2",
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "upcoming",
+        "即将到来的",
+        "forthcoming 更正式"
+      ],
+      [
+        "available",
+        "可用的",
+        "not forthcoming 指“没有提供”"
+      ]
+    ],
+    "conf": [
+      [
+        "forthright",
+        "直率的",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "forthcoming with information",
+        "愿意提供信息"
+      ],
+      [
+        "no help was forthcoming",
+        "没人帮忙"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -264,7 +448,41 @@ const VOCAB_DATA = [
         "7",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "delay",
+        "延误",
+        "delay 常是被动的，postpone 是主动安排"
+      ],
+      [
+        "put off",
+        "推迟",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "cancel",
+        "取消",
+        "不再举行"
+      ],
+      [
+        "propose",
+        "提议",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "postpone until",
+        "推迟到"
+      ],
+      [
+        "postponement",
+        "推迟"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -300,7 +518,41 @@ const VOCAB_DATA = [
         "10",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "continue",
+        "继续",
+        "continue 日常"
+      ],
+      [
+        "go ahead",
+        "开始做",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "precede",
+        "在……之前",
+        "拼写相近，常考"
+      ],
+      [
+        "proceeds",
+        "收益",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "proceed to",
+        "接着去做"
+      ],
+      [
+        "proceed with caution",
+        "谨慎行事"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -335,7 +587,41 @@ const VOCAB_DATA = [
         "1",
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "carry out",
+        "执行",
+        "口语"
+      ],
+      [
+        "execute",
+        "执行",
+        "execute 偏技术、命令"
+      ]
+    ],
+    "conf": [
+      [
+        "complement",
+        "补充",
+        "押韵"
+      ],
+      [
+        "compliment",
+        "称赞",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "implementation",
+        "实施"
+      ],
+      [
+        "implement a policy",
+        "实施政策"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -371,7 +657,36 @@ const VOCAB_DATA = [
         "6",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "help",
+        "帮助",
+        "facilitate 正式，强调让事情更容易"
+      ],
+      [
+        "enable",
+        "使能够",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "facility",
+        "设施",
+        "同词根"
+      ]
+    ],
+    "phr": [
+      [
+        "facilitator",
+        "主持人，协调人"
+      ],
+      [
+        "facilitate the process",
+        "推动流程"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -406,7 +721,41 @@ const VOCAB_DATA = [
         "1",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "cause",
+        "引起",
+        "prompt 强调“促使某人做”"
+      ],
+      [
+        "trigger",
+        "触发",
+        "trigger 更突然"
+      ]
+    ],
+    "conf": [
+      [
+        "prompted",
+        "受到促使的",
+        ""
+      ],
+      [
+        "promptly",
+        "立刻地",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "at the prompt",
+        "根据提示"
+      ],
+      [
+        "prompt payment",
+        "及时付款"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -443,7 +792,36 @@ const VOCAB_DATA = [
         "2",
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "offer",
+        "出价",
+        "offer 更通用"
+      ],
+      [
+        "tender",
+        "投标",
+        "tender 偏正式、政府"
+      ]
+    ],
+    "conf": [
+      [
+        "bet",
+        "打赌",
+        "元音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "bid farewell",
+        "告别"
+      ],
+      [
+        "make a bid for",
+        "争取"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -478,7 +856,41 @@ const VOCAB_DATA = [
         "10",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "balance",
+        "平衡",
+        "balance 更宽"
+      ],
+      [
+        "compensate for",
+        "弥补",
+        "更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "outset",
+        "开始",
+        "from the outset"
+      ],
+      [
+        "onset",
+        "开始（病）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "carbon offset",
+        "碳抵消"
+      ],
+      [
+        "offset against",
+        "与……相抵"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -512,7 +924,36 @@ const VOCAB_DATA = [
         "6",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "outdated",
+        "过时的",
+        "outdated 更口语"
+      ],
+      [
+        "old-fashioned",
+        "老式的",
+        "old-fashioned 指风格"
+      ]
+    ],
+    "conf": [
+      [
+        "absolute",
+        "绝对的",
+        "开头读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "render obsolete",
+        "使过时"
+      ],
+      [
+        "obsolescence",
+        "淘汰"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -549,7 +990,36 @@ const VOCAB_DATA = [
         "6",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "feasible",
+        "可行的",
+        "feasible 强调能做到"
+      ],
+      [
+        "workable",
+        "行得通的",
+        "更口语"
+      ]
+    ],
+    "conf": [
+      [
+        "valuable",
+        "有价值的",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "commercially viable",
+        "商业上可行"
+      ],
+      [
+        "viability",
+        "可行性"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -584,7 +1054,36 @@ const VOCAB_DATA = [
         "6",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "acknowledgement",
+        "承认",
+        "acknowledgement 偏正式确认"
+      ],
+      [
+        "credit",
+        "功劳",
+        "get credit for"
+      ]
+    ],
+    "conf": [
+      [
+        "recognize",
+        "认出；认可",
+        "动词"
+      ]
+    ],
+    "phr": [
+      [
+        "beyond recognition",
+        "面目全非"
+      ],
+      [
+        "facial recognition",
+        "人脸识别"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -622,7 +1121,36 @@ const VOCAB_DATA = [
         "10",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "responsibility",
+        "责任",
+        "responsibility 是该做什么；accountability 是出事后要负责"
+      ],
+      [
+        "liability",
+        "法律责任",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "accountant",
+        "会计",
+        "同词根"
+      ]
+    ],
+    "phr": [
+      [
+        "hold accountable",
+        "追究责任"
+      ],
+      [
+        "lack of accountability",
+        "缺乏问责"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The New Community Centre";

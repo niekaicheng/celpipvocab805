@@ -44,7 +44,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "bid",
+        "投标",
+        "bid 更口语"
+      ],
+      [
+        "offer",
+        "报价",
+        "offer 最泛"
+      ]
+    ],
+    "conf": [
+      [
+        "tenderness",
+        "温柔",
+        "tender 也是“温柔的”"
+      ],
+      [
+        "tenant",
+        "租客",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "legal tender",
+        "法定货币"
+      ],
+      [
+        "tender loving care",
+        "悉心照料"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -75,7 +109,36 @@ const VOCAB_DATA = [
       "turnoverring"
     ],
     "celpipNote": "high staff turnover（员工流失率高）是职场话题高频说法。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "revenue",
+        "收入",
+        "revenue 偏收入总额"
+      ],
+      [
+        "attrition",
+        "人员流失",
+        "更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "overturn",
+        "翻倒",
+        "前后颠倒"
+      ]
+    ],
+    "phr": [
+      [
+        "staff turnover rate",
+        "员工流失率"
+      ],
+      [
+        "annual turnover",
+        "年营业额"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -108,7 +171,36 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "collection",
+        "作品集",
+        "collection 更泛"
+      ],
+      [
+        "holdings",
+        "持有资产",
+        "偏投资"
+      ]
+    ],
+    "conf": [
+      [
+        "folio",
+        "对开本",
+        "folio 是纸张"
+      ]
+    ],
+    "phr": [
+      [
+        "diversified portfolio",
+        "多元化投资组合"
+      ],
+      [
+        "minister without portfolio",
+        "不管部长"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -144,7 +236,41 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "stock",
+        "库存",
+        "stock 更口语"
+      ],
+      [
+        "list",
+        "清单",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "invention",
+        "发明",
+        "开头相同"
+      ],
+      [
+        "inventive",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "inventory check",
+        "盘点"
+      ],
+      [
+        "keep track of inventory",
+        "跟踪库存"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -180,7 +306,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "goods",
+        "商品",
+        "goods 最通用"
+      ],
+      [
+        "product",
+        "产品",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "commodious",
+        "宽敞的",
+        "罕见"
+      ],
+      [
+        "community",
+        "社区，开头相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "commodity market",
+        "大宗商品市场"
+      ],
+      [
+        "a rare commodity",
+        "稀缺之物"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -213,7 +373,36 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "equivalent",
+        "对等物",
+        "equivalent 偏数值"
+      ],
+      [
+        "peer",
+        "同行",
+        "peer 偏同级的人"
+      ]
+    ],
+    "conf": [
+      [
+        "counterfeit",
+        "伪造的",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "his Canadian counterpart",
+        "加拿大的对应官员"
+      ],
+      [
+        "opposite number",
+        "对应的人（英式）"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -252,7 +441,36 @@ const VOCAB_DATA = [
         "4",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "professional",
+        "专业人员",
+        "最宽"
+      ],
+      [
+        "practising doctor",
+        "执业医生",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "practice",
+        "执业，练习",
+        "practice 是名词"
+      ]
+    ],
+    "phr": [
+      [
+        "general practitioner (GP)",
+        "全科医生"
+      ],
+      [
+        "nurse practitioner",
+        "执业护士"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -283,7 +501,36 @@ const VOCAB_DATA = [
       "traineing"
     ],
     "celpipNote": "-ee 表示“被……的人”：trainee 被培训者，trainer 培训者。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "apprentice",
+        "学徒",
+        "apprentice 偏手艺行业"
+      ],
+      [
+        "intern",
+        "实习生",
+        "intern 偏学生"
+      ]
+    ],
+    "conf": [
+      [
+        "trainer",
+        "教练",
+        "-er 与 -ee 方向相反"
+      ]
+    ],
+    "phr": [
+      [
+        "trainee teacher",
+        "实习教师"
+      ],
+      [
+        "on-the-job training",
+        "在职培训"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -319,7 +566,36 @@ const VOCAB_DATA = [
         "4",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "receiver",
+        "接收者",
+        "receiver 更口语"
+      ],
+      [
+        "beneficiary",
+        "受益人",
+        "beneficiary 偏保险、遗嘱"
+      ]
+    ],
+    "conf": [
+      [
+        "recipe",
+        "食谱",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "recipient of",
+        "……的获得者"
+      ],
+      [
+        "organ recipient",
+        "器官受赠者"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -349,7 +625,36 @@ const VOCAB_DATA = [
       "respondently"
     ],
     "celpipNote": "阅读图表题常见：60% of respondents said…（60% 的受访者说……）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "participant",
+        "参与者",
+        "participant 更泛"
+      ],
+      [
+        "interviewee",
+        "受访者",
+        "面对面采访"
+      ]
+    ],
+    "conf": [
+      [
+        "responder",
+        "响应者",
+        "first responder 是急救人员"
+      ]
+    ],
+    "phr": [
+      [
+        "survey respondent",
+        "问卷受访者"
+      ],
+      [
+        "the respondent (law)",
+        "被告"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -378,7 +683,41 @@ const VOCAB_DATA = [
       "resignationly"
     ],
     "celpipNote": "hand in / submit a letter of resignation（递交辞职信），CELPIP 写作邮件题可能考。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "departure",
+        "离职",
+        "departure 更委婉"
+      ],
+      [
+        "quitting",
+        "辞职",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "resign",
+        "辞职",
+        "动词"
+      ],
+      [
+        "re-sign",
+        "续签，读音不同",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "letter of resignation",
+        "辞职信"
+      ],
+      [
+        "with resignation",
+        "无可奈何地"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -414,7 +753,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "cooperation",
+        "合作",
+        "cooperation 偏配合；collaboration 偏共同创作"
+      ],
+      [
+        "partnership",
+        "伙伴关系",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "collaborator",
+        "合作者",
+        "也可指“通敌者”"
+      ],
+      [
+        "corroboration",
+        "证实",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in close collaboration",
+        "密切合作"
+      ],
+      [
+        "collaborative",
+        "合作的"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -445,7 +818,36 @@ const VOCAB_DATA = [
       "affiliating"
     ],
     "celpipNote": "be affiliated with（与……有关联/隶属于）常出现在医院、大学介绍里。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "branch",
+        "分支",
+        "branch 偏同一公司"
+      ],
+      [
+        "partner",
+        "伙伴",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "affinity",
+        "亲和",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "affiliate marketing",
+        "联盟营销"
+      ],
+      [
+        "affiliated with",
+        "隶属于"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -477,7 +879,36 @@ const VOCAB_DATA = [
       "subsidiarily"
     ],
     "celpipNote": "注意区分 subsidiary（子公司）和 subsidy（补贴）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "branch",
+        "分公司",
+        "branch 不是独立法人；subsidiary 是独立子公司"
+      ],
+      [
+        "secondary",
+        "次要的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "subsidy",
+        "补贴",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "subsidiary rights",
+        "附属版权"
+      ],
+      [
+        "wholly owned",
+        "全资的"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -508,7 +939,36 @@ const VOCAB_DATA = [
       "franchising"
     ],
     "celpipNote": "加拿大很多 Tim Hortons 都是 franchise（加盟店），老板叫 franchise owner。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "chain",
+        "连锁店",
+        "chain 是总称"
+      ],
+      [
+        "licence",
+        "许可",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "frankness",
+        "坦率",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "franchisee",
+        "加盟商"
+      ],
+      [
+        "the franchise (vote)",
+        "选举权"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -535,7 +995,41 @@ const VOCAB_DATA = [
       "benchmarkly"
     ],
     "celpipNote": "CLB 就是 Canadian Language Benchmarks（加拿大语言基准）！",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "standard",
+        "标准",
+        "standard 最通用"
+      ],
+      [
+        "yardstick",
+        "衡量标准",
+        "更口语"
+      ]
+    ],
+    "conf": [
+      [
+        "bench",
+        "长凳",
+        "开头相同"
+      ],
+      [
+        "landmark",
+        "地标",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "benchmark test",
+        "基准测试"
+      ],
+      [
+        "set the bar",
+        "设定标准"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -571,7 +1065,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "assessment",
+        "评估",
+        "assessment 更宽"
+      ],
+      [
+        "evaluation",
+        "评价",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "appraise",
+        "评估（动词）",
+        ""
+      ],
+      [
+        "apprise",
+        "告知，常混",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "performance review",
+        "绩效评估"
+      ],
+      [
+        "appraised value",
+        "评估价"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "From Trainee to Franchise Owner";

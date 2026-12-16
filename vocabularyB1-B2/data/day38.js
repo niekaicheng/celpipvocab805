@@ -42,7 +42,41 @@ const VOCAB_DATA = [
         "Set 12-2",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "bill",
+        "账单",
+        "bill 更口语"
+      ],
+      [
+        "receipt",
+        "收据",
+        "receipt 是付款后的凭证"
+      ]
+    ],
+    "conf": [
+      [
+        "invoke",
+        "援引",
+        "开头相同"
+      ],
+      [
+        "voice",
+        "声音",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "invoice number",
+        "发票号"
+      ],
+      [
+        "outstanding invoice",
+        "未付发票"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -79,7 +113,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "record",
+        "记录",
+        "record 更泛"
+      ],
+      [
+        "repository",
+        "存储库",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "achieve",
+        "达成",
+        "字母相近，常混"
+      ],
+      [
+        "archaic",
+        "古老的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "archived email",
+        "归档邮件"
+      ],
+      [
+        "in the archives",
+        "在档案中"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -109,7 +177,41 @@ const VOCAB_DATA = [
       "derivativing"
     ],
     "celpipNote": "评论电影/音乐：The movie felt derivative（缺乏原创）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "by-product",
+        "副产品",
+        "口语"
+      ],
+      [
+        "spin-off",
+        "衍生品",
+        "spin-off 偏作品、公司"
+      ]
+    ],
+    "conf": [
+      [
+        "derive",
+        "源于",
+        "动词"
+      ],
+      [
+        "decorative",
+        "装饰的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "derivative work",
+        "衍生作品"
+      ],
+      [
+        "derived from",
+        "源自"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -138,7 +240,41 @@ const VOCAB_DATA = [
       "genericly"
     ],
     "celpipNote": "药店：Would you like the generic version?（要不要通用名仿制药？更便宜）",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "general",
+        "一般的",
+        "general 最通用"
+      ],
+      [
+        "unbranded",
+        "无品牌的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "genetic",
+        "基因的",
+        "一个字母之差，常考"
+      ],
+      [
+        "genre",
+        "类型",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "generic brand",
+        "无品牌产品"
+      ],
+      [
+        "generic name",
+        "通用名"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -168,7 +304,41 @@ const VOCAB_DATA = [
       "saucing"
     ],
     "celpipNote": "注意和 source（来源）发音相近，听力要分清。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "dressing",
+        "调味汁",
+        "dressing 用于沙拉"
+      ],
+      [
+        "gravy",
+        "肉汁",
+        "gravy 用于肉、土豆"
+      ]
+    ],
+    "conf": [
+      [
+        "source",
+        "来源",
+        "读音相近，常考"
+      ],
+      [
+        "saucer",
+        "茶托",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "hot sauce",
+        "辣酱"
+      ],
+      [
+        "on the sauce",
+        "酗酒（俚语）"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -201,7 +371,41 @@ const VOCAB_DATA = [
       "mouldy"
     ],
     "celpipNote": "加拿大拼作 mould。租房投诉常见：There is mould in the bathroom。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "mould",
+        "霉；模具",
+        "英式拼写"
+      ],
+      [
+        "fungus",
+        "真菌",
+        "fungus 更宽"
+      ]
+    ],
+    "conf": [
+      [
+        "mole",
+        "痣；鼹鼠",
+        "少一个 d"
+      ],
+      [
+        "mild",
+        "温和的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "break the mold",
+        "打破常规"
+      ],
+      [
+        "moldy",
+        "发霉的"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -228,7 +432,41 @@ const VOCAB_DATA = [
       "tickly"
     ],
     "celpipNote": "加拿大夏季户外要防 ticks（蜱虫）；What makes him tick?（是什么驱动他？）",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "check",
+        "打勾",
+        "北美常说 check"
+      ],
+      [
+        "mark",
+        "标记",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "tic",
+        "抽搐",
+        "读音相同"
+      ],
+      [
+        "thick",
+        "厚的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "tick off",
+        "惹恼；划掉"
+      ],
+      [
+        "what makes him tick",
+        "是什么驱使他"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -256,7 +494,41 @@ const VOCAB_DATA = [
       "versing"
     ],
     "celpipNote": "歌曲结构：verse（主歌）+ chorus（副歌）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "stanza",
+        "诗节",
+        "stanza 是诗的一段"
+      ],
+      [
+        "lyric",
+        "歌词",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "versus",
+        "对抗",
+        "开头相同"
+      ],
+      [
+        "version",
+        "版本",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "chapter and verse",
+        "详细出处"
+      ],
+      [
+        "in verse",
+        "用诗体"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -287,7 +559,41 @@ const VOCAB_DATA = [
       "crappy"
     ],
     "celpipNote": "粗俗口语，只需听懂。考试口语、写作里不要用，可以换成 terrible / nonsense。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "rubbish",
+        "废话；垃圾",
+        "英式、较文明"
+      ],
+      [
+        "nonsense",
+        "胡说",
+        "最礼貌"
+      ]
+    ],
+    "conf": [
+      [
+        "crab",
+        "螃蟹",
+        "一个字母之差"
+      ],
+      [
+        "crop",
+        "庄稼",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "cut the crap",
+        "别废话（粗）"
+      ],
+      [
+        "crappy",
+        "很差的（粗）"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -313,7 +619,36 @@ const VOCAB_DATA = [
       "bastardly"
     ],
     "celpipNote": "非常粗俗的骂人话，只需在电影、小说里听懂；自己不要说。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "jerk",
+        "混蛋",
+        "jerk 较温和"
+      ],
+      [
+        "scoundrel",
+        "恶棍",
+        "书面"
+      ]
+    ],
+    "conf": [
+      [
+        "mustard",
+        "芥末",
+        "押韵（玩笑）"
+      ]
+    ],
+    "phr": [
+      [
+        "illegitimate child",
+        "非婚生子女（正式）"
+      ],
+      [
+        "lucky dog",
+        "幸运儿（礼貌说法）"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -342,7 +677,41 @@ const VOCAB_DATA = [
       "ramming"
     ],
     "celpipNote": "电脑参数 RAM（内存）大写；新闻：A car rammed into a store（车撞进商店）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "crash into",
+        "撞上",
+        "口语"
+      ],
+      [
+        "memory",
+        "内存",
+        "RAM 大写是内存"
+      ]
+    ],
+    "conf": [
+      [
+        "rum",
+        "朗姆酒",
+        "元音不同"
+      ],
+      [
+        "ran",
+        "跑（过去式）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "ram-raid",
+        "开车撞店抢劫"
+      ],
+      [
+        "ram it home",
+        "反复强调"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -369,7 +738,41 @@ const VOCAB_DATA = [
       "corpsly"
     ],
     "celpipNote": "发音 /kɔːr/，p 和 s 都不发音！注意别和 corpse（尸体）混淆。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "unit",
+        "部队，单位",
+        "最宽"
+      ],
+      [
+        "force",
+        "部队",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "corpse",
+        "尸体",
+        "多一个 e，读音也不同，常考"
+      ],
+      [
+        "core",
+        "核心，读音相同",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "Peace Corps",
+        "和平队"
+      ],
+      [
+        "the diplomatic corps",
+        "外交使团"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -398,7 +801,41 @@ const VOCAB_DATA = [
       "maly"
     ],
     "celpipNote": "口语、偏乡村或老式说法；正式场合用 mother。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "mom",
+        "妈",
+        "北美最常用"
+      ],
+      [
+        "mother",
+        "母亲",
+        "正式"
+      ]
+    ],
+    "conf": [
+      [
+        "MA",
+        "文学硕士",
+        "大写缩写"
+      ],
+      [
+        "ma'am",
+        "女士",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "ma and pa store",
+        "夫妻小店"
+      ],
+      [
+        "mama",
+        "妈妈（儿语）"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -434,7 +871,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "royal",
+        "王室成员",
+        "royal 泛称"
+      ],
+      [
+        "heir",
+        "继承人",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "prints",
+        "印刷品",
+        "读音相近"
+      ],
+      [
+        "principal",
+        "校长",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "Prince Charming",
+        "白马王子"
+      ],
+      [
+        "PEI",
+        "爱德华王子岛缩写"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -461,7 +932,41 @@ const VOCAB_DATA = [
       "chapelly"
     ],
     "celpipNote": "机场和医院里常有 chapel / prayer room（祈祷室）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "church",
+        "教堂",
+        "church 更大"
+      ],
+      [
+        "cathedral",
+        "大教堂",
+        "最大"
+      ]
+    ],
+    "conf": [
+      [
+        "chapter",
+        "章节",
+        "开头相同"
+      ],
+      [
+        "chaplain",
+        "牧师（医院、军队）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "wedding chapel",
+        "婚礼小教堂"
+      ],
+      [
+        "chapel of rest",
+        "停灵室"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Cleaning Out Grandpa's House";

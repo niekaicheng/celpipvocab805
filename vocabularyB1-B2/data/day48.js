@@ -42,7 +42,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "persuade",
+        "劝说",
+        "persuade 偏用道理"
+      ],
+      [
+        "cause",
+        "引起",
+        "induce 也可指引发"
+      ]
+    ],
+    "conf": [
+      [
+        "deduce",
+        "推断",
+        "前缀不同"
+      ],
+      [
+        "reduce",
+        "减少",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "induce labour",
+        "催产"
+      ],
+      [
+        "drowsiness-inducing",
+        "致困的"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -72,7 +106,41 @@ const VOCAB_DATA = [
       "seizing"
     ],
     "celpipNote": "seize the opportunity / chance（抓住机会）是口语题常用表达。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "grab",
+        "抓住",
+        "grab 更口语"
+      ],
+      [
+        "confiscate",
+        "没收",
+        "confiscate 专指没收"
+      ]
+    ],
+    "conf": [
+      [
+        "cease",
+        "停止",
+        "读音相近，常混"
+      ],
+      [
+        "siege",
+        "围攻",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "seize the day",
+        "及时行乐"
+      ],
+      [
+        "seizure",
+        "癫痫发作；查封"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -103,7 +171,41 @@ const VOCAB_DATA = [
       "renderring"
     ],
     "celpipNote": "render + 宾语 + 形容词：The storm rendered the road impassable。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "make",
+        "使",
+        "render 正式，后接形容词"
+      ],
+      [
+        "provide",
+        "提供",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "rend",
+        "撕裂",
+        "少一个 er"
+      ],
+      [
+        "tender",
+        "投标",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "render assistance",
+        "提供帮助"
+      ],
+      [
+        "render obsolete",
+        "使过时"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -132,7 +234,41 @@ const VOCAB_DATA = [
       "alterationly"
     ],
     "celpipNote": "裁缝店招牌常见 Alterations（改衣服）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "modification",
+        "修改",
+        "modification 偏技术"
+      ],
+      [
+        "change",
+        "改变",
+        "最通用"
+      ]
+    ],
+    "conf": [
+      [
+        "altercation",
+        "争吵",
+        "只差一个 c，常考"
+      ],
+      [
+        "alternation",
+        "交替",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "clothing alterations",
+        "改衣服"
+      ],
+      [
+        "minor alteration",
+        "小改动"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -162,7 +298,41 @@ const VOCAB_DATA = [
       "adaptationly"
     ],
     "celpipNote": "移民话题：adaptation to a new culture（适应新文化）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "adjustment",
+        "调整",
+        "adjustment 偏小改动"
+      ],
+      [
+        "version",
+        "版本",
+        "作品改编"
+      ]
+    ],
+    "conf": [
+      [
+        "adoption",
+        "采纳；领养",
+        "一个字母之差，常考"
+      ],
+      [
+        "adaptor",
+        "转换插头",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "screen adaptation",
+        "影视改编"
+      ],
+      [
+        "climate adaptation",
+        "气候适应"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -197,7 +367,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "renovation",
+        "翻新",
+        "renovation 可以改成新的；restoration 恢复原样"
+      ],
+      [
+        "repair",
+        "修理",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "restaurant",
+        "餐厅",
+        "开头相同"
+      ],
+      [
+        "rest",
+        "休息",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "restoration project",
+        "修复工程"
+      ],
+      [
+        "the Restoration",
+        "王政复辟（英国史）"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -228,7 +432,41 @@ const VOCAB_DATA = [
       "disposing"
     ],
     "celpipNote": "必须和 of 连用：dispose of old batteries safely。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "discard",
+        "丢弃",
+        "discard 更口语"
+      ],
+      [
+        "get rid of",
+        "处理掉",
+        "最口语"
+      ]
+    ],
+    "conf": [
+      [
+        "disposed",
+        "倾向于",
+        "be disposed to 意思不同"
+      ],
+      [
+        "depose",
+        "罢黜",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "dispose of",
+        "处理掉"
+      ],
+      [
+        "well-disposed towards",
+        "对……有好感"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -255,7 +493,41 @@ const VOCAB_DATA = [
       "discardly"
     ],
     "celpipNote": "比 throw away 更正式，常见于说明书：Discard after use。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "throw away",
+        "扔掉",
+        "最口语"
+      ],
+      [
+        "dump",
+        "丢弃",
+        "dump 更随便"
+      ]
+    ],
+    "conf": [
+      [
+        "discord",
+        "不和",
+        "元音不同"
+      ],
+      [
+        "discount",
+        "折扣",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "discard pile",
+        "弃牌堆"
+      ],
+      [
+        "discarded items",
+        "被丢弃的东西"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -290,7 +562,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "redirect",
+        "改道",
+        "redirect 更通用"
+      ],
+      [
+        "distract",
+        "分散注意",
+        "distract 偏注意力"
+      ]
+    ],
+    "conf": [
+      [
+        "diverse",
+        "多样的",
+        "开头相同"
+      ],
+      [
+        "divest",
+        "剥夺",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "divert funds",
+        "挪用资金"
+      ],
+      [
+        "diversion",
+        "绕行路线"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -327,7 +633,41 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "raise",
+        "抬高",
+        "raise 最通用"
+      ],
+      [
+        "promote",
+        "提升",
+        "promote 偏职位"
+      ]
+    ],
+    "conf": [
+      [
+        "elevator",
+        "电梯",
+        "名词"
+      ],
+      [
+        "alleviate",
+        "减轻，读音相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "elevated blood pressure",
+        "血压偏高"
+      ],
+      [
+        "elevate your game",
+        "提高水平"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -356,7 +696,41 @@ const VOCAB_DATA = [
       "alignly"
     ],
     "celpipNote": "职场：Our goals are aligned（我们的目标一致）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "line up",
+        "排成一行",
+        "口语"
+      ],
+      [
+        "match",
+        "匹配",
+        "align with 偏方向一致"
+      ]
+    ],
+    "conf": [
+      [
+        "alien",
+        "外星人",
+        "开头相同"
+      ],
+      [
+        "malign",
+        "诽谤",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "align yourself with",
+        "与……站在一起"
+      ],
+      [
+        "out of alignment",
+        "没对齐"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -389,7 +763,41 @@ const VOCAB_DATA = [
       "unifily"
     ],
     "celpipNote": "a unified approach（统一的做法）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "unite",
+        "联合",
+        "unite 偏人"
+      ],
+      [
+        "integrate",
+        "整合",
+        "integrate 偏系统"
+      ]
+    ],
+    "conf": [
+      [
+        "unity",
+        "团结",
+        "名词"
+      ],
+      [
+        "uniform",
+        "统一的；制服",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "unified approach",
+        "统一的方法"
+      ],
+      [
+        "unifying force",
+        "凝聚力量"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -419,7 +827,41 @@ const VOCAB_DATA = [
       "circulating"
     ],
     "celpipNote": "Please circulate this email to your team（请把邮件转发给团队）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "spread",
+        "传播",
+        "spread 最通用"
+      ],
+      [
+        "distribute",
+        "分发",
+        "distribute 偏实物"
+      ]
+    ],
+    "conf": [
+      [
+        "circular",
+        "圆的；传单",
+        "形容词/名词"
+      ],
+      [
+        "calculate",
+        "计算",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "circulate an email",
+        "群发邮件"
+      ],
+      [
+        "in circulation",
+        "在流通中"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -446,7 +888,41 @@ const VOCAB_DATA = [
       "fetchly"
     ],
     "celpipNote": "和狗玩捡球游戏叫 play fetch；The house fetched $900,000（房子卖了九十万）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "get",
+        "去拿",
+        "get 最口语"
+      ],
+      [
+        "retrieve",
+        "取回",
+        "retrieve 偏找回"
+      ]
+    ],
+    "conf": [
+      [
+        "fetish",
+        "迷恋",
+        "开头相同"
+      ],
+      [
+        "stretch",
+        "伸展",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "play fetch",
+        "扔东西让狗捡"
+      ],
+      [
+        "far-fetched",
+        "牵强的"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -476,7 +952,41 @@ const VOCAB_DATA = [
       "inspectly"
     ],
     "celpipNote": "买房前要 have the house inspected（请人验房）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "examine",
+        "检查",
+        "examine 更细"
+      ],
+      [
+        "check",
+        "检查",
+        "最口语"
+      ]
+    ],
+    "conf": [
+      [
+        "inspector",
+        "检查员",
+        "人"
+      ],
+      [
+        "expect",
+        "期望，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "inspect the premises",
+        "检查场所"
+      ],
+      [
+        "on closer inspection",
+        "仔细一看"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -505,7 +1015,41 @@ const VOCAB_DATA = [
       "embarkly"
     ],
     "celpipNote": "embark on + 新事业/旅程，写个人经历很好用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "begin",
+        "开始",
+        "最通用"
+      ],
+      [
+        "launch",
+        "启动",
+        "launch 偏项目"
+      ]
+    ],
+    "conf": [
+      [
+        "embargo",
+        "禁运",
+        "开头相同"
+      ],
+      [
+        "embarrass",
+        "使尴尬",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "embark on",
+        "着手"
+      ],
+      [
+        "disembark",
+        "下船"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Saving the Old Station";

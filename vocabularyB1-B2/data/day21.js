@@ -45,7 +45,36 @@ const VOCAB_DATA = [
         "4",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "real",
+        "真的",
+        "real 最通用"
+      ],
+      [
+        "authentic",
+        "正宗的",
+        "authentic 偏来源、风格"
+      ]
+    ],
+    "conf": [
+      [
+        "genius",
+        "天才",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "the genuine article",
+        "正品"
+      ],
+      [
+        "genuinely",
+        "真心地"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -82,7 +111,41 @@ const VOCAB_DATA = [
         "5",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "attractive",
+        "有吸引力的",
+        "attractive 更口语"
+      ],
+      [
+        "preferable",
+        "更好的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "desirous",
+        "渴望的",
+        "书面"
+      ],
+      [
+        "desired",
+        "想要的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "highly desirable",
+        "非常抢手"
+      ],
+      [
+        "desirable outcome",
+        "理想结果"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -117,7 +180,36 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "similar",
+        "相似的",
+        "similar 最通用；akin to 偏书面"
+      ],
+      [
+        "comparable",
+        "可比的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "a kin",
+        "亲属",
+        "kin 是名词"
+      ]
+    ],
+    "phr": [
+      [
+        "akin to",
+        "类似于"
+      ],
+      [
+        "kindred spirit",
+        "志同道合的人"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -152,7 +244,36 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "strict",
+        "严格的",
+        "strict 偏规定；stern 偏表情、语气"
+      ],
+      [
+        "harsh",
+        "严厉的",
+        "harsh 带刻薄"
+      ]
+    ],
+    "conf": [
+      [
+        "bow",
+        "船头",
+        "stern 也是船尾"
+      ]
+    ],
+    "phr": [
+      [
+        "stern-faced",
+        "板着脸的"
+      ],
+      [
+        "from stem to stern",
+        "从头到尾"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -190,7 +311,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "rare",
+        "稀有的",
+        "rare 偏少见；scarce 偏供不应求"
+      ],
+      [
+        "limited",
+        "有限的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "scarcely",
+        "几乎不",
+        "副词"
+      ],
+      [
+        "scare",
+        "吓唬",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "make yourself scarce",
+        "走开"
+      ],
+      [
+        "scarcity",
+        "稀缺"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -230,7 +385,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "seriously",
+        "严重地",
+        "critically ill 是病危"
+      ],
+      [
+        "analytically",
+        "分析地",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "critical",
+        "关键的",
+        "形容词"
+      ],
+      [
+        "crucially",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "critically acclaimed",
+        "广受好评"
+      ],
+      [
+        "critical thinking",
+        "批判性思维"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -268,7 +457,41 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "dramatically",
+        "大幅度地",
+        "dramatically 也常用"
+      ],
+      [
+        "sharply",
+        "急剧地",
+        "sharply 偏数字"
+      ]
+    ],
+    "conf": [
+      [
+        "drastic",
+        "极端的",
+        "形容词"
+      ],
+      [
+        "dramatic",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "drastic measures",
+        "极端措施"
+      ],
+      [
+        "drastically cut",
+        "大幅削减"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -306,7 +529,41 @@ const VOCAB_DATA = [
         "2",
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "slightly",
+        "稍微",
+        "slightly 最口语"
+      ],
+      [
+        "a little",
+        "一点",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "marginal",
+        "边缘的",
+        "形容词"
+      ],
+      [
+        "margin",
+        "页边；差额",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "by a narrow margin",
+        "以微弱差距"
+      ],
+      [
+        "margin of error",
+        "误差范围"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -343,7 +600,41 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "almost",
+        "几乎",
+        "almost 最口语"
+      ],
+      [
+        "virtually",
+        "几乎",
+        "virtually 更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "practical",
+        "实用的",
+        "形容词，意思不同"
+      ],
+      [
+        "practicably",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "practically speaking",
+        "实际上说"
+      ],
+      [
+        "practically nothing",
+        "几乎没有"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -380,7 +671,36 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "immediately",
+        "立即",
+        "immediately 更通用"
+      ],
+      [
+        "on time",
+        "准时",
+        "promptly at 9 即 9 点整"
+      ]
+    ],
+    "conf": [
+      [
+        "prompt",
+        "迅速的；提示",
+        "形容词/名词"
+      ]
+    ],
+    "phr": [
+      [
+        "reply promptly",
+        "及时回复"
+      ],
+      [
+        "promptly at noon",
+        "中午准时"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -418,7 +738,41 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "easily",
+        "容易地",
+        "easily 口语"
+      ],
+      [
+        "willingly",
+        "乐意地",
+        "readily agree 即爽快答应"
+      ]
+    ],
+    "conf": [
+      [
+        "ready",
+        "准备好的",
+        "形容词"
+      ],
+      [
+        "steadily",
+        "稳定地",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "readily accessible",
+        "容易获得的"
+      ],
+      [
+        "readily admit",
+        "坦率承认"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -455,7 +809,36 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "unusually",
+        "异常地",
+        "unusually 偏不寻常"
+      ],
+      [
+        "surprisingly",
+        "令人惊讶地",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "remarkable",
+        "非凡的",
+        "形容词"
+      ]
+    ],
+    "phr": [
+      [
+        "remarkably well",
+        "出奇地好"
+      ],
+      [
+        "remarkably similar",
+        "惊人地相似"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -493,7 +876,36 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "energetically",
+        "精力充沛地",
+        "偏动作"
+      ],
+      [
+        "strongly",
+        "强烈地",
+        "vigorously oppose 即强烈反对"
+      ]
+    ],
+    "conf": [
+      [
+        "rigorously",
+        "严格地",
+        "只差开头一个字母，常考"
+      ]
+    ],
+    "phr": [
+      [
+        "vigorous exercise",
+        "剧烈运动"
+      ],
+      [
+        "vigorously defend",
+        "极力辩护"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -532,7 +944,41 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "perfectly",
+        "完美地",
+        "perfectly 最通用"
+      ],
+      [
+        "smoothly",
+        "顺利地",
+        "smoothly 偏过程"
+      ]
+    ],
+    "conf": [
+      [
+        "flaw",
+        "缺陷",
+        "名词"
+      ],
+      [
+        "floor",
+        "地板，读音相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "without a hitch",
+        "顺利地"
+      ],
+      [
+        "flawless performance",
+        "完美的表演"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -569,7 +1015,41 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "alone",
+        "独自",
+        "alone 偏没人陪"
+      ],
+      [
+        "separately",
+        "分别地",
+        "separately 偏分开处理"
+      ]
+    ],
+    "conf": [
+      [
+        "independent",
+        "独立的",
+        "形容词"
+      ],
+      [
+        "dependently",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "independently owned",
+        "独立经营的"
+      ],
+      [
+        "work on your own",
+        "独自工作"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "My Year-End Review";

@@ -46,7 +46,41 @@ const VOCAB_DATA = [
         "6",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "celebration",
+        "庆祝",
+        "celebration 更热闹"
+      ],
+      [
+        "event",
+        "活动",
+        "最泛"
+      ]
+    ],
+    "conf": [
+      [
+        "ceremonial",
+        "礼仪的",
+        "形容词"
+      ],
+      [
+        "sermon",
+        "布道",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "stand on ceremony",
+        "拘泥礼节"
+      ],
+      [
+        "opening ceremony",
+        "开幕式"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -84,7 +118,41 @@ const VOCAB_DATA = [
         "2",
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "devote",
+        "献身于",
+        "devote 情感更深"
+      ],
+      [
+        "commit",
+        "投入",
+        "commit 偏承诺"
+      ]
+    ],
+    "conf": [
+      [
+        "delegate",
+        "委派",
+        "开头相近"
+      ],
+      [
+        "medicate",
+        "给药",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "dedicate a building",
+        "为建筑举行落成仪式"
+      ],
+      [
+        "dedicated line",
+        "专线"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -118,7 +186,36 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "signature",
+        "签名",
+        "signature 用于文件；autograph 是名人签给粉丝"
+      ],
+      [
+        "sign",
+        "签",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "autobiography",
+        "自传",
+        "前缀 auto- 相同"
+      ]
+    ],
+    "phr": [
+      [
+        "autograph book",
+        "签名簿"
+      ],
+      [
+        "autographed copy",
+        "签名本"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -153,7 +250,36 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "illusionist",
+        "幻术师",
+        "更正式"
+      ],
+      [
+        "conjurer",
+        "变戏法的人",
+        "偏旧"
+      ]
+    ],
+    "conf": [
+      [
+        "magistrate",
+        "治安法官",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "magic trick",
+        "魔术"
+      ],
+      [
+        "work like magic",
+        "效果神奇"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -190,7 +316,41 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "cartoon",
+        "卡通",
+        "cartoon 指作品；animation 指技术或类型"
+      ],
+      [
+        "liveliness",
+        "活力",
+        "animation 也指生气勃勃"
+      ]
+    ],
+    "conf": [
+      [
+        "animal",
+        "动物",
+        "开头相同"
+      ],
+      [
+        "animosity",
+        "敌意",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "animated",
+        "动画的；生动的"
+      ],
+      [
+        "suspended animation",
+        "假死状态"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -224,7 +384,36 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "exercise",
+        "锻炼",
+        "exercise 最通用"
+      ],
+      [
+        "training",
+        "训练",
+        "training 偏系统"
+      ]
+    ],
+    "conf": [
+      [
+        "work out",
+        "锻炼；算出（动词，分开写）",
+        "workout 是名词"
+      ]
+    ],
+    "phr": [
+      [
+        "full-body workout",
+        "全身锻炼"
+      ],
+      [
+        "work out a solution",
+        "想出办法"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -262,7 +451,36 @@ const VOCAB_DATA = [
         "1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "teenager",
+        "青少年",
+        "teen 更口语"
+      ],
+      [
+        "adolescent",
+        "青春期少年",
+        "学术用"
+      ]
+    ],
+    "conf": [
+      [
+        "teens",
+        "十几岁（13–19）",
+        "in her teens"
+      ]
+    ],
+    "phr": [
+      [
+        "teen years",
+        "青少年时期"
+      ],
+      [
+        "young adult",
+        "年轻人"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -298,7 +516,36 @@ const VOCAB_DATA = [
       "which": [
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "nappy",
+        "尿布",
+        "英式说法"
+      ],
+      [
+        "pull-up",
+        "拉拉裤",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "diaphragm",
+        "横膈膜",
+        "开头相近"
+      ]
+    ],
+    "phr": [
+      [
+        "diaper bag",
+        "妈咪包"
+      ],
+      [
+        "diaper rash",
+        "尿布疹"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -333,7 +580,36 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "blind",
+        "百叶窗",
+        "blind 可卷起"
+      ],
+      [
+        "drape",
+        "厚窗帘",
+        "drapes 北美常用"
+      ]
+    ],
+    "conf": [
+      [
+        "certain",
+        "确定的",
+        "读音相近"
+      ]
+    ],
+    "phr": [
+      [
+        "curtain call",
+        "谢幕"
+      ],
+      [
+        "behind the curtain",
+        "幕后"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -370,7 +646,36 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "takeout",
+        "外卖",
+        "北美更常说 takeout"
+      ],
+      [
+        "lesson",
+        "教训，收获",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "take away",
+        "拿走（动词）",
+        "分开写是动词"
+      ]
+    ],
+    "phr": [
+      [
+        "key takeaway",
+        "要点"
+      ],
+      [
+        "takeout menu",
+        "外卖菜单"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -407,7 +712,36 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "tedium",
+        "单调乏味",
+        "更书面"
+      ],
+      [
+        "monotony",
+        "单调",
+        "monotony 偏重复"
+      ]
+    ],
+    "conf": [
+      [
+        "bored",
+        "感到无聊的",
+        "boring 是令人无聊的，常混"
+      ]
+    ],
+    "phr": [
+      [
+        "die of boredom",
+        "无聊死了"
+      ],
+      [
+        "relieve boredom",
+        "解闷"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -442,7 +776,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "stress",
+        "压力",
+        "stress 偏个人"
+      ],
+      [
+        "strain",
+        "紧张关系",
+        "strain 偏消耗"
+      ]
+    ],
+    "conf": [
+      [
+        "attention",
+        "注意力",
+        "词尾相同"
+      ],
+      [
+        "tenstion",
+        "错误拼写",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "ease tension",
+        "缓和紧张"
+      ],
+      [
+        "muscle tension",
+        "肌肉紧张"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -478,7 +846,41 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "lure",
+        "引诱",
+        "lure 带陷阱意味"
+      ],
+      [
+        "attract",
+        "吸引",
+        "attract 中性"
+      ]
+    ],
+    "conf": [
+      [
+        "attempt",
+        "尝试",
+        "多了 at-"
+      ],
+      [
+        "temper",
+        "脾气",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "temptation",
+        "诱惑"
+      ],
+      [
+        "tempt fate",
+        "冒险"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -517,7 +919,41 @@ const VOCAB_DATA = [
         "Set 12-1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "wager",
+        "赌注",
+        "wager 更正式"
+      ],
+      [
+        "gamble",
+        "赌博",
+        "gamble 偏冒险行为"
+      ]
+    ],
+    "conf": [
+      [
+        "bat",
+        "球棒",
+        "元音不同"
+      ],
+      [
+        "beat",
+        "打",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "you bet",
+        "当然"
+      ],
+      [
+        "safe bet",
+        "稳妥的选择"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -555,7 +991,36 @@ const VOCAB_DATA = [
         "8",
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "amazing",
+        "惊人的",
+        "amazing 口语"
+      ],
+      [
+        "unbelievable",
+        "难以置信",
+        "unbelievable 偏真不敢信"
+      ]
+    ],
+    "conf": [
+      [
+        "incredulous",
+        "不相信的",
+        "指人的表情"
+      ]
+    ],
+    "phr": [
+      [
+        "incredibly",
+        "极其"
+      ],
+      [
+        "sound incredible",
+        "听起来难以置信"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -591,7 +1056,41 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "extraordinary",
+        "非凡的",
+        "extraordinary 程度更高"
+      ],
+      [
+        "notable",
+        "值得注意的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "remarkably",
+        "出奇地",
+        "副词"
+      ],
+      [
+        "remark",
+        "评论",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "remarkable for",
+        "因……而著名"
+      ],
+      [
+        "nothing remarkable",
+        "平淡无奇"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -631,7 +1130,36 @@ const VOCAB_DATA = [
         "5",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "positive",
+        "积极的",
+        "positive 更口语"
+      ],
+      [
+        "advantageous",
+        "有利的",
+        "更正式"
+      ]
+    ],
+    "conf": [
+      [
+        "favourite",
+        "最喜欢的",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "favourable conditions",
+        "有利条件"
+      ],
+      [
+        "compare favourably with",
+        "比得上"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -667,7 +1195,36 @@ const VOCAB_DATA = [
         "Set 12-1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "impartial",
+        "公正的",
+        "impartial 强调不偏袒"
+      ],
+      [
+        "unbiased",
+        "无偏见的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "natural",
+        "自然的",
+        "读音相近，常混"
+      ]
+    ],
+    "phr": [
+      [
+        "neutral ground",
+        "中立地带"
+      ],
+      [
+        "in neutral",
+        "挂空挡"
+      ]
+    ]
   },
   {
     "id": 19,
@@ -705,7 +1262,36 @@ const VOCAB_DATA = [
         "4",
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "furthermore",
+        "此外",
+        "两者都正式"
+      ],
+      [
+        "in addition",
+        "另外",
+        "更通用"
+      ]
+    ],
+    "conf": [
+      [
+        "however",
+        "然而",
+        "转折，不是递进"
+      ]
+    ],
+    "phr": [
+      [
+        "what's more",
+        "更重要的是（口语）"
+      ],
+      [
+        "on top of that",
+        "除此之外"
+      ]
+    ]
   },
   {
     "id": 20,
@@ -743,7 +1329,41 @@ const VOCAB_DATA = [
         "1",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "usually",
+        "通常",
+        "usually 最口语"
+      ],
+      [
+        "generally",
+        "一般来说",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "typical",
+        "典型的",
+        "形容词"
+      ],
+      [
+        "typing",
+        "打字",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "typically speaking",
+        "一般而言"
+      ],
+      [
+        "atypical",
+        "非典型的"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Big Family Weekend";

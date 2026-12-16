@@ -35,7 +35,41 @@ const VOCAB_DATA = [
       "exertly"
     ],
     "celpipNote": "exert pressure on someone（对某人施压）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "apply",
+        "施加",
+        "apply pressure 同义"
+      ],
+      [
+        "exercise",
+        "行使",
+        "exercise authority"
+      ]
+    ],
+    "conf": [
+      [
+        "exit",
+        "出口",
+        "开头相同"
+      ],
+      [
+        "expert",
+        "专家",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "exert yourself",
+        "努力"
+      ],
+      [
+        "exertion",
+        "用力"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -70,7 +104,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "restrict",
+        "限制",
+        "restrict 最通用"
+      ],
+      [
+        "limit",
+        "限制",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "constraint",
+        "约束（名词）",
+        ""
+      ],
+      [
+        "construe",
+        "理解，开头相同",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "time constraints",
+        "时间限制"
+      ],
+      [
+        "feel constrained",
+        "感到拘束"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -101,7 +169,41 @@ const VOCAB_DATA = [
       "accustomming"
     ],
     "celpipNote": "常用 be/get accustomed to + doing/名词 = get used to。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "adapt",
+        "适应",
+        "adapt 更通用"
+      ],
+      [
+        "get used to",
+        "习惯",
+        "最口语"
+      ]
+    ],
+    "conf": [
+      [
+        "custom",
+        "习俗",
+        "同词根"
+      ],
+      [
+        "customer",
+        "顾客",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "be accustomed to doing",
+        "习惯做"
+      ],
+      [
+        "as is customary",
+        "按惯例"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -136,7 +238,41 @@ const VOCAB_DATA = [
       "which": [
         "8"
       ]
-    }
+    },
+    "syn": [
+      [
+        "drag",
+        "拖",
+        "drag 更费力"
+      ],
+      [
+        "transport",
+        "运输",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "hall",
+        "大厅",
+        "读音相同"
+      ],
+      [
+        "whole",
+        "整个，读音相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "long haul",
+        "长途；长期"
+      ],
+      [
+        "haul someone over the coals",
+        "严厉训斥"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -167,7 +303,41 @@ const VOCAB_DATA = [
       "batterring"
     ],
     "celpipNote": "天气新闻：The coast was battered by strong winds；厨房：pancake batter。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "beat",
+        "敲打",
+        "beat 最通用"
+      ],
+      [
+        "pound",
+        "重击",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "butter",
+        "黄油",
+        "元音不同"
+      ],
+      [
+        "better",
+        "更好",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "battered wife",
+        "受虐妻子"
+      ],
+      [
+        "pancake batter",
+        "煎饼面糊"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -194,7 +364,41 @@ const VOCAB_DATA = [
       "clutchly"
     ],
     "celpipNote": "开手动挡车要踩 clutch（离合器）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "grasp",
+        "抓紧",
+        "grasp 更正式"
+      ],
+      [
+        "grip",
+        "紧握",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "crutch",
+        "拐杖",
+        "一个字母之差"
+      ],
+      [
+        "clutter",
+        "杂乱",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "clutch at straws",
+        "抓救命稻草"
+      ],
+      [
+        "in the clutch",
+        "关键时刻"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -221,7 +425,41 @@ const VOCAB_DATA = [
       "tuckly"
     ],
     "celpipNote": "tuck the kids in（给孩子掖好被子）是睡前常用语。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "insert",
+        "插入",
+        "更正式"
+      ],
+      [
+        "fold",
+        "折",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "tusk",
+        "獠牙",
+        "押韵"
+      ],
+      [
+        "tug",
+        "拉",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "tuck in",
+        "吃吧；掖好被子"
+      ],
+      [
+        "tucked away",
+        "藏在角落的"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -251,7 +489,41 @@ const VOCAB_DATA = [
       "sewn"
     ],
     "celpipNote": "发音 /soʊ/ 同 so；过去分词 sewn。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "stitch",
+        "缝",
+        "stitch 偏一针一线"
+      ],
+      [
+        "mend",
+        "缝补",
+        "mend 偏修补"
+      ]
+    ],
+    "conf": [
+      [
+        "sow",
+        "播种",
+        "读音相同，常考"
+      ],
+      [
+        "so",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sew up",
+        "搞定"
+      ],
+      [
+        "sewing kit",
+        "针线包"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -288,7 +560,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "crochet",
+        "钩织",
+        "用钩针"
+      ],
+      [
+        "weave",
+        "编织",
+        "weave 用织布机"
+      ]
+    ],
+    "conf": [
+      [
+        "nit",
+        "虱卵",
+        "读音相同"
+      ],
+      [
+        "knot",
+        "结",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "close-knit",
+        "关系紧密的"
+      ],
+      [
+        "knit your brows",
+        "皱眉"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -315,7 +621,41 @@ const VOCAB_DATA = [
       "hatchly"
     ],
     "celpipNote": "hatch a plan（暗中策划一个计划）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "incubate",
+        "孵化",
+        "incubate 偏保温过程"
+      ],
+      [
+        "devise",
+        "策划",
+        "hatch a plan 偏偷偷策划"
+      ]
+    ],
+    "conf": [
+      [
+        "hutch",
+        "笼子",
+        "元音不同"
+      ],
+      [
+        "catch",
+        "抓住",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "escape hatch",
+        "逃生口"
+      ],
+      [
+        "don't count your chickens before they hatch",
+        "别高兴得太早"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -350,7 +690,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "rush",
+        "冲",
+        "rush 最通用"
+      ],
+      [
+        "sprint",
+        "冲刺",
+        "sprint 偏跑步"
+      ]
+    ],
+    "conf": [
+      [
+        "dish",
+        "盘子",
+        "元音不同"
+      ],
+      [
+        "dashboard",
+        "仪表盘",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "dash off",
+        "匆匆完成"
+      ],
+      [
+        "dash someone's hopes",
+        "使希望破灭"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -377,7 +751,41 @@ const VOCAB_DATA = [
       "transplantly"
     ],
     "celpipNote": "园艺：transplant tomato seedlings（移栽番茄苗）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "transfer",
+        "转移",
+        "更泛"
+      ],
+      [
+        "relocate",
+        "迁移",
+        "relocate 偏搬家"
+      ]
+    ],
+    "conf": [
+      [
+        "implant",
+        "植入物",
+        "前缀不同"
+      ],
+      [
+        "transport",
+        "运输",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "heart transplant",
+        "心脏移植"
+      ],
+      [
+        "city transplant",
+        "新搬来的人"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -406,7 +814,41 @@ const VOCAB_DATA = [
       "stabbing"
     ],
     "celpipNote": "have a stab at something = try（试一试），口语常用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "pierce",
+        "刺穿",
+        "pierce 不一定是攻击"
+      ],
+      [
+        "jab",
+        "戳",
+        "jab 偏快速轻戳"
+      ]
+    ],
+    "conf": [
+      [
+        "stub",
+        "存根",
+        "元音不同"
+      ],
+      [
+        "stable",
+        "稳定",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "have a stab at",
+        "试一试"
+      ],
+      [
+        "stab in the back",
+        "背后捅刀"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -435,7 +877,41 @@ const VOCAB_DATA = [
       "fluctuationly"
     ],
     "celpipNote": "读图表题：sharp fluctuations in prices（价格剧烈波动）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "variation",
+        "变化",
+        "variation 更宽"
+      ],
+      [
+        "swing",
+        "摆动",
+        "swing 偏大起大落"
+      ]
+    ],
+    "conf": [
+      [
+        "fluctuate",
+        "波动（动词）",
+        ""
+      ],
+      [
+        "flu",
+        "流感",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "market fluctuations",
+        "市场波动"
+      ],
+      [
+        "seasonal fluctuations",
+        "季节性波动"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -465,7 +941,41 @@ const VOCAB_DATA = [
       "swaily"
     ],
     "celpipNote": "两义都常见：trees sway（树摇曳）；sway someone's opinion（左右某人看法）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "swing",
+        "摆动",
+        "swing 幅度更大"
+      ],
+      [
+        "influence",
+        "影响",
+        "sway 作名词也是“影响力”"
+      ]
+    ],
+    "conf": [
+      [
+        "swap",
+        "交换",
+        "一个字母之差"
+      ],
+      [
+        "away",
+        "离开",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "hold sway",
+        "有支配力"
+      ],
+      [
+        "sway public opinion",
+        "左右舆论"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -495,7 +1005,41 @@ const VOCAB_DATA = [
       "clung"
     ],
     "celpipNote": "不规则：cling – clung – clung。cling to hope（抱着希望不放）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "hold on",
+        "抓住",
+        "口语"
+      ],
+      [
+        "stick",
+        "粘住",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "clink",
+        "叮当声",
+        "一个字母之差"
+      ],
+      [
+        "sling",
+        "吊带",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "cling film",
+        "保鲜膜"
+      ],
+      [
+        "clingy",
+        "黏人的"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Night of the Windstorm";

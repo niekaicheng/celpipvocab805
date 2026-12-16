@@ -36,7 +36,41 @@ const VOCAB_DATA = [
       "utterancing"
     ],
     "celpipNote": "较书面，语言学和新闻里常见，指“说出口的一句话”。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "remark",
+        "评论",
+        "remark 更口语"
+      ],
+      [
+        "statement",
+        "陈述",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "utter",
+        "说出；完全的",
+        "动/形"
+      ],
+      [
+        "utterly",
+        "完全地",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "a single utterance",
+        "一句话"
+      ],
+      [
+        "public utterances",
+        "公开言论"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -65,7 +99,41 @@ const VOCAB_DATA = [
       "shrugging"
     ],
     "celpipNote": "shrug off（不当回事、甩掉）：She shrugged off the criticism。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "shrug off",
+        "不在意",
+        "口语短语"
+      ],
+      [
+        "dismiss",
+        "不理会",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "shrub",
+        "灌木",
+        "一个字母之差"
+      ],
+      [
+        "shrink",
+        "缩小",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "shrug it off",
+        "不当回事"
+      ],
+      [
+        "with a shrug",
+        "耸耸肩"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -99,7 +167,41 @@ const VOCAB_DATA = [
         "3",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "throw",
+        "扔",
+        "throw 最通用；toss 轻轻抛"
+      ],
+      [
+        "flip",
+        "抛（硬币）",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "tosh",
+        "胡说",
+        "一个字母之差"
+      ],
+      [
+        "loss",
+        "损失",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "toss and turn",
+        "辗转反侧"
+      ],
+      [
+        "toss-up",
+        "难以决定的事"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -128,7 +230,41 @@ const VOCAB_DATA = [
       "slamming"
     ],
     "celpipNote": "新闻标题常用 slam 表示“抨击”：Residents slam new parking fees。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "bang",
+        "砰地关上",
+        "bang 偏声音"
+      ],
+      [
+        "criticize",
+        "抨击",
+        "slam 也指批评"
+      ]
+    ],
+    "conf": [
+      [
+        "slum",
+        "贫民窟",
+        "元音不同"
+      ],
+      [
+        "slim",
+        "苗条",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "slam dunk",
+        "扣篮；十拿九稳"
+      ],
+      [
+        "grand slam",
+        "大满贯"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -156,7 +292,41 @@ const VOCAB_DATA = [
       "scrambling"
     ],
     "celpipNote": "scrambled eggs（炒蛋）就来自这个词；a scramble for seats（抢座位）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "rush",
+        "匆忙",
+        "rush 最通用"
+      ],
+      [
+        "struggle",
+        "争抢",
+        "struggle 偏费力"
+      ]
+    ],
+    "conf": [
+      [
+        "scrabble",
+        "乱摸（游戏 Scrabble）",
+        "只差一个字母"
+      ],
+      [
+        "ramble",
+        "漫谈",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "scrambled eggs",
+        "炒蛋"
+      ],
+      [
+        "scramble to get",
+        "争着去拿"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -193,7 +363,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "totter",
+        "蹒跚",
+        "更书面"
+      ],
+      [
+        "stun",
+        "震惊",
+        "staggered 也可指惊呆"
+      ]
+    ],
+    "conf": [
+      [
+        "staggering",
+        "惊人的",
+        "形容词"
+      ],
+      [
+        "swagger",
+        "大摇大摆",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "staggered hours",
+        "错峰时间"
+      ],
+      [
+        "staggering amount",
+        "惊人的数量"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -227,7 +431,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "procession",
+        "游行队伍",
+        "procession 偏庄严"
+      ],
+      [
+        "march",
+        "游行，行军",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "parody",
+        "戏仿",
+        "开头相近"
+      ],
+      [
+        "paradise",
+        "天堂",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "rain on someone's parade",
+        "扫某人的兴"
+      ],
+      [
+        "parade route",
+        "游行路线"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -256,7 +494,41 @@ const VOCAB_DATA = [
       "strollly"
     ],
     "celpipNote": "派生词 stroller（婴儿推车）在加拿大非常常用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "wander",
+        "漫步",
+        "wander 没有明确方向"
+      ],
+      [
+        "amble",
+        "缓行",
+        "更书面"
+      ]
+    ],
+    "conf": [
+      [
+        "stroller",
+        "婴儿车",
+        "北美常说"
+      ],
+      [
+        "scroll",
+        "滚动，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "take a stroll",
+        "散步"
+      ],
+      [
+        "evening stroll",
+        "傍晚散步"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -283,7 +555,41 @@ const VOCAB_DATA = [
       "chantly"
     ],
     "celpipNote": "球迷和抗议人群常 chant；宗教场合也有 chanting。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "recite",
+        "背诵",
+        "recite 偏一个人"
+      ],
+      [
+        "shout",
+        "喊",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "chart",
+        "图表",
+        "一个字母之差"
+      ],
+      [
+        "chance",
+        "机会",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "chant slogans",
+        "喊口号"
+      ],
+      [
+        "Gregorian chant",
+        "格列高利圣咏"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -312,7 +618,41 @@ const VOCAB_DATA = [
       "preachly"
     ],
     "celpipNote": "Practise what you preach（言行一致）是常用俗语。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "lecture",
+        "说教",
+        "lecture 口语也指唠叨"
+      ],
+      [
+        "sermonize",
+        "说教",
+        "更书面"
+      ]
+    ],
+    "conf": [
+      [
+        "teach",
+        "教",
+        "押韵"
+      ],
+      [
+        "peach",
+        "桃",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "preach to the choir",
+        "对已经认同的人说教"
+      ],
+      [
+        "practise what you preach",
+        "言行一致"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -342,7 +682,41 @@ const VOCAB_DATA = [
       "evoking"
     ],
     "celpipNote": "描述音乐、气味、照片时很好用：The smell evokes memories of my childhood。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "bring back",
+        "唤起",
+        "口语"
+      ],
+      [
+        "arouse",
+        "激起",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "invoke",
+        "援引",
+        "只差开头，常考"
+      ],
+      [
+        "provoke",
+        "激怒",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "evoke a response",
+        "引起反应"
+      ],
+      [
+        "evocative",
+        "唤起回忆的"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -371,7 +745,41 @@ const VOCAB_DATA = [
       "proclaimly"
     ],
     "celpipNote": "政府可以 proclaim 某天为纪念日；也可夸张地说 He proclaimed himself the best cook。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "declare",
+        "宣布",
+        "declare 最通用"
+      ],
+      [
+        "announce",
+        "宣布",
+        "announce 偏通知"
+      ]
+    ],
+    "conf": [
+      [
+        "reclaim",
+        "收回",
+        "押韵"
+      ],
+      [
+        "acclaim",
+        "称赞",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "proclamation",
+        "宣言"
+      ],
+      [
+        "self-proclaimed",
+        "自封的"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -407,7 +815,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "shock",
+        "震惊",
+        "shock 最通用"
+      ],
+      [
+        "horrify",
+        "使恐惧",
+        "horrify 程度更深"
+      ]
+    ],
+    "conf": [
+      [
+        "appeal",
+        "吸引力",
+        "开头相同"
+      ],
+      [
+        "apply",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "appalling",
+        "骇人的，极差的"
+      ],
+      [
+        "appalled at",
+        "对……震惊"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -444,7 +886,41 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "astonish",
+        "使惊讶",
+        "astonish 偏惊讶"
+      ],
+      [
+        "daze",
+        "使发晕",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "stunt",
+        "特技",
+        "多一个 t"
+      ],
+      [
+        "sun",
+        "太阳",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "stun gun",
+        "电击枪"
+      ],
+      [
+        "stunning",
+        "极美的"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "The Day the Parade Was Cancelled";

@@ -1,0 +1,29 @@
+c11|19|medium|c_kitchen|D|the old farmer sitting at the kitchen table in lamplight, glasses on his nose, carefully writing numbers in a worn notebook beside an old tin cash box, concentrating
+c14|35|medium|c_kitchen|D,N|the old farmer at the kitchen table turning his worn notebook toward the young man with glasses to show him a page, both looking at it, quiet smile
+c15|46|mwide|c_town|N|the young man with glasses standing in front of a wooden notice board on the main street, looking at a big sheet of paper covered with many different handwritings in coloured pens, two neighbours reading beside him
+c16|11|mwide|c_marsh|h,N|the small woman scientist in a green field jacket and the young man with glasses kneeling on a wooden boardwalk, smiling down at hundreds of small silver fish in a clear narrow marsh channel
+c16|29|medium|c_harbour|D|the old farmer at an outdoor wooden table by the harbour, sprinkling coarse grey salt over golden smoked fish, proud and focused
+c18|3|medium|c_kitchen|E,N|the old woman at the kitchen table reading out an elegant cream invitation card with gold edges, eyebrows raised, the young man with glasses listening with a cup of tea
+c18|66|medium|c_kitchen|M,N,E|by the fire at night the tall white-bearded old man putting two small glowing green stones on the wooden table, the young man with glasses and the old woman leaning in to look, faces lit green
+c1|21|medium|c_bay_day|M|the tall old man with a neat white beard standing by the bay, two small green dice in his open palm at chest height, looking at them with a soft secret smile, the bay shining behind him
+c2|14|mwide|c_marsh|O|the thin young teacher crouching in the salt marsh with children in yellow rubber boots, showing them a lump of black mud full of tiny roots, the children leaning in, curious
+c3|32|medium|c_farm_ext|M,D,N|night by a small fire outside the farmhouse: the tall white-bearded old man looking down in surprise at a bright green glow from his hand, the old farmer and the young man with glasses staring
+c8|28|medium|c_bay_night|M|the tall white-bearded old man standing on the shore at night, a faint green glow in his loose fist, the glowing bay behind him, calm determined face
+t16|8|medium|villa_kitchen|C|the small woman with a silver-streaked black bob at a kitchen table at night, an old cassette recorder in front of her, writing tide times in a notebook, listening carefully
+t19|13|medium|villa_attic|E,N|the old woman with short silver hair opening an old wooden wardrobe, a white dress and an old hand-sewn coat hanging inside, a sad fond smile, the young man with glasses beside her
+t19|21|medium|villa_kitchen|N,Y|the young man with glasses and the woman in the sports wheelchair at a table, reading an old letter together, worried faces, a lamp between them
+t1|20|medium|villa_porch|M|the tall white-bearded old man on a balcony over the grey sea at dusk, two small green stones in his palm, faintly shining, his eyes on the incoming tide
+t28|2|mwide|pier_road|O|young trainees in work clothes kneeling around a turned-over paving stone on an old street, laughing, writing their names on it with a marker, a thin young man with messy hair watching proudly
+t2|11|mwide|bayline_meeting|L|a meeting room: the tired Latina woman manager in a charcoal blazer frowning at a thin glossy proposal on the table, colleagues around her
+t30|52|medium|villa_kitchen|E,N|the old woman and the young man with glasses at the kitchen table in the morning, holding up a newspaper with a big photo on the front page, delighted
+t31|13|medium|t_sea|M,I|on a small boat at sea the tall white-bearded old man and a young man with a shaved head leaning over a dead smoking engine, worried, grey sea around them
+t32|39|mwide|clinic|R|a small clinic waiting room, an old sea atlas open on the wall above a bench, waiting patients and two children looking up at the map, the small doctor walking past
+t32|7|medium|villa_kitchen|N|the young man with glasses at the kitchen table smiling as he opens a thick bundle of long letters with foreign stamps
+t33|3|medium|pier_road|O,N|the thin young man with messy hair crouching by a dug trench in an old street, holding up a small pale wood splinter to show the young man with glasses
+t33|7|medium||B|the quiet older woman in a green cardigan in a library, carefully holding an antique match near a rough stone, a tiny bright flame, fascinated
+t34|55|medium|pier_road|T,N|at midnight on an old street the broad-shouldered man with a reddish-brown beard and flat cap striking an old match, a small blue flame lighting his face, the young man with glasses watching
+t35|10|medium|villa_kitchen|E,N|the old woman with short silver hair at the kitchen table with a calculator and a street map, pointing at the numbers, surprised, the young man with glasses looking over her shoulder
+t3|14|medium|t_basement|N|the young man with glasses alone at a small table in a dark basement, writing in a small log book by glowing light, shaken, pale face
+t4|7|medium|hollis_study|H,N|the small frail bald old man with round glasses explaining something with an old map of the city on a table, the young man with glasses listening
+t4|9|medium|hollis_study|M,H,N|the tall white-bearded old man throwing two green dice onto a table covered in maps, the frail old man and the young man with glasses watching them roll, amazed
+t5|18|medium|t_basement|O|the thin young man with messy light brown hair sitting with a sketchbook, drawing quickly, excited eyes

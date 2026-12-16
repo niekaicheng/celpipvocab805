@@ -45,7 +45,41 @@ const VOCAB_DATA = [
         "3",
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "housing",
+        "住房",
+        "housing 偏长期、政策"
+      ],
+      [
+        "lodging",
+        "住宿",
+        "lodging 偏短期"
+      ]
+    ],
+    "conf": [
+      [
+        "accommodate",
+        "容纳；迁就",
+        "动词"
+      ],
+      [
+        "accumulation",
+        "积累",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "accommodation and meals",
+        "食宿"
+      ],
+      [
+        "make accommodations for",
+        "为……做出安排"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -81,7 +115,36 @@ const VOCAB_DATA = [
         "1",
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "windscreen",
+        "挡风玻璃",
+        "英式说法"
+      ],
+      [
+        "front window",
+        "前窗",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "wind shield",
+        "分开写是“挡风墙”",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "windshield washer fluid",
+        "玻璃水"
+      ],
+      [
+        "windshield crack",
+        "挡风玻璃裂缝"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -116,7 +179,41 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "bonnet",
+        "引擎盖",
+        "英式说法"
+      ],
+      [
+        "cover",
+        "盖子",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "hook",
+        "钩子",
+        "一个字母之差"
+      ],
+      [
+        "neighbourhood",
+        "社区，hood 也是俚语“街区”",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "under the hood",
+        "引擎盖下；内部原理"
+      ],
+      [
+        "pop the hood",
+        "打开引擎盖"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -152,7 +249,41 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "edge",
+        "边缘",
+        "edge 最通用"
+      ],
+      [
+        "wheel",
+        "车轮",
+        "rim 是轮圈"
+      ]
+    ],
+    "conf": [
+      [
+        "ream",
+        "一令纸",
+        "读音相近"
+      ],
+      [
+        "brim",
+        "帽檐，杯口",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "the Pacific Rim",
+        "环太平洋"
+      ],
+      [
+        "rimmed glasses",
+        "有框眼镜"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -186,7 +317,31 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "driver",
+        "司机",
+        "driver 最常用；motorist 多见于新闻、广播"
+      ]
+    ],
+    "conf": [
+      [
+        "motorcyclist",
+        "骑摩托的人",
+        "前缀相同"
+      ]
+    ],
+    "phr": [
+      [
+        "motorists are urged to",
+        "提醒驾车者"
+      ],
+      [
+        "stranded motorist",
+        "被困的司机"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -222,7 +377,41 @@ const VOCAB_DATA = [
         "2",
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "drive",
+        "驾驶",
+        "drive 是开车整体；steer 是控制方向"
+      ],
+      [
+        "guide",
+        "引导",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "stare",
+        "盯着",
+        "读音相近"
+      ],
+      [
+        "steal",
+        "偷",
+        "拼写相近"
+      ]
+    ],
+    "phr": [
+      [
+        "steer clear of",
+        "避开"
+      ],
+      [
+        "steer the conversation",
+        "引导话题"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -256,7 +445,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "tip over",
+        "翻倒",
+        "口语"
+      ],
+      [
+        "reverse",
+        "推翻",
+        "reverse a decision 近义"
+      ]
+    ],
+    "conf": [
+      [
+        "overtake",
+        "超车",
+        "开头相同"
+      ],
+      [
+        "turnover",
+        "营业额；人员流动",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "overturn a ruling",
+        "推翻判决"
+      ],
+      [
+        "overturned truck",
+        "翻倒的卡车"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -293,7 +516,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "pump up",
+        "打气",
+        "口语"
+      ],
+      [
+        "exaggerate",
+        "夸大",
+        "inflate 数字时近义"
+      ]
+    ],
+    "conf": [
+      [
+        "inflation",
+        "通货膨胀",
+        "名词"
+      ],
+      [
+        "deflate",
+        "放气（反义）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "inflated ego",
+        "自负"
+      ],
+      [
+        "inflatable",
+        "充气的"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -330,7 +587,41 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "block",
+        "堵塞",
+        "block 最通用"
+      ],
+      [
+        "jam",
+        "卡住",
+        "traffic jam"
+      ]
+    ],
+    "conf": [
+      [
+        "clock",
+        "钟",
+        "一个字母之差"
+      ],
+      [
+        "clogs",
+        "木底鞋",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "unclog",
+        "疏通"
+      ],
+      [
+        "clogged arteries",
+        "动脉堵塞"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -366,7 +657,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "dirt",
+        "污垢",
+        "dirt 最通用；grime 是长期积的黑垢"
+      ],
+      [
+        "filth",
+        "污秽",
+        "filth 更恶心"
+      ]
+    ],
+    "conf": [
+      [
+        "crime",
+        "犯罪",
+        "一个字母之差"
+      ],
+      [
+        "grim",
+        "严峻的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "grimy",
+        "脏兮兮的"
+      ],
+      [
+        "city grime",
+        "城市污垢"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -402,7 +727,41 @@ const VOCAB_DATA = [
         "8",
         "10"
       ]
-    }
+    },
+    "syn": [
+      [
+        "wipe",
+        "擦",
+        "wipe 用布擦干净"
+      ],
+      [
+        "scrub",
+        "刷洗",
+        "scrub 用力"
+      ]
+    ],
+    "conf": [
+      [
+        "rob",
+        "抢劫",
+        "元音不同"
+      ],
+      [
+        "rug",
+        "小地毯",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "rub someone the wrong way",
+        "惹人不快"
+      ],
+      [
+        "rub off on",
+        "影响到"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -439,7 +798,41 @@ const VOCAB_DATA = [
       "which": [
         "1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "tear",
+        "撕",
+        "tear 最通用"
+      ],
+      [
+        "split",
+        "裂开",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "ripe",
+        "成熟的",
+        "多一个 e"
+      ],
+      [
+        "reap",
+        "收获",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "rip-off",
+        "宰客的东西"
+      ],
+      [
+        "rip up",
+        "撕碎"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -474,7 +867,36 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "hut",
+        "小屋",
+        "hut 偏住人"
+      ],
+      [
+        "lose",
+        "失去",
+        "shed weight 是减肥"
+      ]
+    ],
+    "conf": [
+      [
+        "she'd",
+        "she had/would 的缩写",
+        "读音相同"
+      ]
+    ],
+    "phr": [
+      [
+        "shed light on",
+        "阐明"
+      ],
+      [
+        "tool shed",
+        "工具棚"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -508,7 +930,41 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "pile",
+        "堆",
+        "pile 可能乱放；stack 是整齐叠放"
+      ],
+      [
+        "heap",
+        "一大堆",
+        "heap 很凌乱"
+      ]
+    ],
+    "conf": [
+      [
+        "stalk",
+        "茎；跟踪",
+        "读音相近"
+      ],
+      [
+        "stake",
+        "桩",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "stacks of",
+        "大量的"
+      ],
+      [
+        "stack up against",
+        "与……相比"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -544,7 +1000,41 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "rack",
+        "架子",
+        "rack 是整个挂架"
+      ],
+      [
+        "hook",
+        "钩子",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "hangar",
+        "飞机库",
+        "读音相同，常混"
+      ],
+      [
+        "hunger",
+        "饥饿",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "hang up",
+        "挂断电话；挂起来"
+      ],
+      [
+        "hang out",
+        "闲逛"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -580,7 +1070,41 @@ const VOCAB_DATA = [
         "8",
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "fertilizer",
+        "肥料",
+        "fertilizer 可以是化肥"
+      ],
+      [
+        "mulch",
+        "覆盖物",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "compose",
+        "组成",
+        "开头相同"
+      ],
+      [
+        "composite",
+        "合成的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "green bin",
+        "绿色厨余桶（安省）"
+      ],
+      [
+        "composting program",
+        "堆肥项目"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -612,7 +1136,36 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "farm",
+        "农场",
+        "farm 最宽"
+      ],
+      [
+        "grove",
+        "小树林",
+        "grove 常指橘子、橄榄林"
+      ]
+    ],
+    "conf": [
+      [
+        "orchid",
+        "兰花",
+        "拼写相近"
+      ]
+    ],
+    "phr": [
+      [
+        "pick-your-own orchard",
+        "自摘果园"
+      ],
+      [
+        "fruit orchard",
+        "果园"
+      ]
+    ]
   },
   {
     "id": 18,
@@ -650,7 +1203,41 @@ const VOCAB_DATA = [
       "which": [
         "4"
       ]
-    }
+    },
+    "syn": [
+      [
+        "chicken",
+        "鸡",
+        "chicken 具体"
+      ],
+      [
+        "fowl",
+        "禽类",
+        "更老、更书面"
+      ]
+    ],
+    "conf": [
+      [
+        "paltry",
+        "少得可怜的",
+        "读音相近"
+      ],
+      [
+        "pottery",
+        "陶器",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "poultry products",
+        "禽肉产品"
+      ],
+      [
+        "poultry seasoning",
+        "禽肉调味料"
+      ]
+    ]
   },
   {
     "id": 19,
@@ -686,7 +1273,41 @@ const VOCAB_DATA = [
         "4",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "hygiene",
+        "卫生",
+        "hygiene 偏个人卫生"
+      ],
+      [
+        "sewage",
+        "污水",
+        "sewage 指污水本身"
+      ]
+    ],
+    "conf": [
+      [
+        "sanity",
+        "理智",
+        "开头相同"
+      ],
+      [
+        "sanitizer",
+        "消毒剂",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sanitation department",
+        "环卫部门"
+      ],
+      [
+        "hand sanitizer",
+        "洗手液"
+      ]
+    ]
   },
   {
     "id": 20,
@@ -721,7 +1342,41 @@ const VOCAB_DATA = [
       "which": [
         "9"
       ]
-    }
+    },
+    "syn": [
+      [
+        "electricity",
+        "电",
+        "全国通用；hydro 是安省、魁省等的口语"
+      ],
+      [
+        "power",
+        "电力",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "hydrant",
+        "消防栓",
+        "开头相同"
+      ],
+      [
+        "hydrate",
+        "补水",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "hydro bill",
+        "电费单"
+      ],
+      [
+        "hydroelectric",
+        "水力发电的"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "My First Winter in the Old House";

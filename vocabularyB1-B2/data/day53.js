@@ -37,7 +37,41 @@ const VOCAB_DATA = [
       "differentiating"
     ],
     "celpipNote": "differentiate between fact and opinion（区分事实与观点）是阅读题核心能力。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "distinguish",
+        "区分",
+        "distinguish 更通用"
+      ],
+      [
+        "tell apart",
+        "分辨",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "different",
+        "不同的",
+        "形容词"
+      ],
+      [
+        "differential",
+        "差别的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "differentiate between A and B",
+        "区分 A 和 B"
+      ],
+      [
+        "product differentiation",
+        "产品差异化"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -66,7 +100,41 @@ const VOCAB_DATA = [
       "overlapping"
     ],
     "celpipNote": "My two classes overlap（我的两门课时间冲突）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "coincide",
+        "同时发生",
+        "coincide 偏时间"
+      ],
+      [
+        "intersect",
+        "交叉",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "overload",
+        "超载",
+        "开头相同"
+      ],
+      [
+        "overlay",
+        "覆盖",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "overlapping schedules",
+        "时间冲突"
+      ],
+      [
+        "some overlap",
+        "有部分重叠"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -99,7 +167,41 @@ const VOCAB_DATA = [
       "which": [
         "2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "involve",
+        "涉及",
+        "involve 最通用"
+      ],
+      [
+        "require",
+        "需要",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "detail",
+        "细节",
+        "押韵"
+      ],
+      [
+        "entitle",
+        "使有权",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "what the job entails",
+        "这份工作包括什么"
+      ],
+      [
+        "entail a risk",
+        "带来风险"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -127,7 +229,41 @@ const VOCAB_DATA = [
       "magnituding"
     ],
     "celpipNote": "We did not realize the magnitude of the problem（我们没意识到问题有多严重）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "scale",
+        "规模",
+        "scale 最通用"
+      ],
+      [
+        "size",
+        "大小",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "magnificent",
+        "壮丽的",
+        "开头相同"
+      ],
+      [
+        "multitude",
+        "众多，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "order of magnitude",
+        "数量级"
+      ],
+      [
+        "earthquake magnitude",
+        "地震震级"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -157,7 +293,41 @@ const VOCAB_DATA = [
       "precisionly"
     ],
     "celpipNote": "描述技术工作：work with great precision。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "accuracy",
+        "准确",
+        "accuracy 偏结果对不对；precision 偏精细一致"
+      ],
+      [
+        "exactness",
+        "精确",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "precise",
+        "精确的",
+        "形容词"
+      ],
+      [
+        "decision",
+        "决定，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "with surgical precision",
+        "精准无比"
+      ],
+      [
+        "precision engineering",
+        "精密工程"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -190,7 +360,41 @@ const VOCAB_DATA = [
       "claritily"
     ],
     "celpipNote": "写作评分看重 clarity：观点清楚比用难词更重要。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "clearness",
+        "清楚",
+        "少用"
+      ],
+      [
+        "lucidity",
+        "清晰",
+        "更书面"
+      ]
+    ],
+    "conf": [
+      [
+        "charity",
+        "慈善",
+        "一个字母之差，常看错"
+      ],
+      [
+        "clarify",
+        "澄清（动词）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "for the sake of clarity",
+        "为了清楚起见"
+      ],
+      [
+        "moment of clarity",
+        "顿悟时刻"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -222,7 +426,41 @@ const VOCAB_DATA = [
       "scrutinily"
     ],
     "celpipNote": "come under scrutiny（受到审查）常用于政府、公司被调查。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "examination",
+        "检查",
+        "更通用"
+      ],
+      [
+        "inspection",
+        "检查",
+        "inspection 偏实地"
+      ]
+    ],
+    "conf": [
+      [
+        "scrutinize",
+        "仔细审查（动词）",
+        ""
+      ],
+      [
+        "mutiny",
+        "兵变，押韵",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "come under scrutiny",
+        "受到审查"
+      ],
+      [
+        "close scrutiny",
+        "严密审查"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -253,7 +491,41 @@ const VOCAB_DATA = [
       "whatsoeverring"
     ],
     "celpipNote": "放在否定名词后加强语气：I have no idea whatsoever（我一点都不知道）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "at all",
+        "丝毫",
+        "at all 更口语"
+      ],
+      [
+        "of any kind",
+        "任何种类的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "whatever",
+        "无论什么",
+        "常混"
+      ],
+      [
+        "whosoever",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "no doubt whatsoever",
+        "毫无疑问"
+      ],
+      [
+        "nothing whatsoever",
+        "什么也没有"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -288,7 +560,36 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "although",
+        "虽然",
+        "although 引导从句，albeit 后接词组"
+      ],
+      [
+        "though",
+        "虽然",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "albino",
+        "白化病者",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "albeit briefly",
+        "尽管很短暂"
+      ],
+      [
+        "albeit reluctantly",
+        "虽然不情愿"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -319,7 +620,41 @@ const VOCAB_DATA = [
       "amidding"
     ],
     "celpipNote": "新闻标题高频：Prices rise amid supply problems。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "among",
+        "在……之中",
+        "among 后接可数复数"
+      ],
+      [
+        "during",
+        "在……期间",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "amidst",
+        "在……之中",
+        "同义，更书面"
+      ],
+      [
+        "admit",
+        "承认",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "amid fears",
+        "在担忧之中"
+      ],
+      [
+        "amid the chaos",
+        "在混乱中"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -350,7 +685,41 @@ const VOCAB_DATA = [
       "interestinglily"
     ],
     "celpipNote": "口语、写作中引出意外发现：Interestingly, …",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "curiously",
+        "奇怪的是",
+        "curiously 带一点意外"
+      ],
+      [
+        "notably",
+        "值得注意的是",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "interested",
+        "感兴趣的",
+        "形容人"
+      ],
+      [
+        "interesting",
+        "有趣的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "interestingly enough",
+        "有意思的是"
+      ],
+      [
+        "oddly enough",
+        "奇怪的是"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -382,7 +751,41 @@ const VOCAB_DATA = [
       "thoroughlily"
     ],
     "celpipNote": "I thoroughly enjoyed it（我非常喜欢）是口语里常见的强调说法。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "completely",
+        "完全地",
+        "最通用"
+      ],
+      [
+        "carefully",
+        "仔细地",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "throughly 错误拼写",
+        "",
+        ""
+      ],
+      [
+        "throughout",
+        "遍及",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "thoroughly enjoy",
+        "非常喜欢"
+      ],
+      [
+        "thoroughly recommend",
+        "强烈推荐"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -415,7 +818,41 @@ const VOCAB_DATA = [
       "partiallily"
     ],
     "celpipNote": "I partially agree（我部分同意）是讨论题里很好用的让步表达。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "partly",
+        "部分地",
+        "partly 更口语，原因用 partly"
+      ],
+      [
+        "in part",
+        "部分地",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "partial to",
+        "偏爱",
+        "partial 也有“偏心”义"
+      ],
+      [
+        "partiality",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "partially sighted",
+        "视力受损的"
+      ],
+      [
+        "partially refunded",
+        "部分退款"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Fact or Opinion? A Lesson at the Library";

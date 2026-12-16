@@ -33,7 +33,41 @@ const VOCAB_DATA = [
       "agroundly"
     ],
     "celpipNote": "固定搭配 run aground（船搁浅）。也可比喻计划“搁浅”。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "stranded",
+        "搁浅的",
+        "stranded 也指人被困"
+      ],
+      [
+        "beached",
+        "搁浅在岸上的",
+        "偏鲸鱼"
+      ]
+    ],
+    "conf": [
+      [
+        "around",
+        "周围",
+        "少一个 g，常看错"
+      ],
+      [
+        "ground",
+        "地面",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "run aground",
+        "搁浅"
+      ],
+      [
+        "go aground on",
+        "在……搁浅"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -60,7 +94,41 @@ const VOCAB_DATA = [
       "boardwalkly"
     ],
     "celpipNote": "多伦多 The Beaches 社区的 boardwalk 是夏天散步的好地方。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "promenade",
+        "海滨步道",
+        "promenade 不一定是木板"
+      ],
+      [
+        "pier",
+        "码头",
+        "pier 伸入水中"
+      ]
+    ],
+    "conf": [
+      [
+        "board walk",
+        "错误分写",
+        ""
+      ],
+      [
+        "sidewalk",
+        "人行道",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "boardwalk shops",
+        "木板路上的小店"
+      ],
+      [
+        "along the waterfront",
+        "沿着海滨"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -87,7 +155,36 @@ const VOCAB_DATA = [
       "plazaly"
     ],
     "celpipNote": "加拿大口语里 plaza 常指路边的小型商场（strip mall），里面有超市、药店。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "square",
+        "广场",
+        "square 更通用"
+      ],
+      [
+        "mall",
+        "商场",
+        "shopping plaza 在加拿大常指露天商场"
+      ]
+    ],
+    "conf": [
+      [
+        "piazza",
+        "意大利广场",
+        "拼写相近"
+      ]
+    ],
+    "phr": [
+      [
+        "strip plaza",
+        "沿街商场"
+      ],
+      [
+        "town square",
+        "城镇广场"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -118,7 +215,36 @@ const VOCAB_DATA = [
       "laundromatting"
     ],
     "celpipNote": "很多老公寓没有洗衣机，租房时要问 Is there laundry in the building?",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "laundry",
+        "洗衣房",
+        "laundry 也指要洗的衣服"
+      ],
+      [
+        "dry cleaner",
+        "干洗店",
+        "dry cleaner 不是自助"
+      ]
+    ],
+    "conf": [
+      [
+        "laundry",
+        "洗衣物",
+        "常混"
+      ]
+    ],
+    "phr": [
+      [
+        "do the laundry",
+        "洗衣服"
+      ],
+      [
+        "coin-operated",
+        "投币的"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -147,7 +273,36 @@ const VOCAB_DATA = [
       "stairwellly"
     ],
     "celpipNote": "火灾演习：Use the stairwell, not the elevator（走楼梯，别坐电梯）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "staircase",
+        "楼梯",
+        "staircase 指楼梯本身"
+      ],
+      [
+        "stairway",
+        "楼梯",
+        "同义"
+      ]
+    ],
+    "conf": [
+      [
+        "stair rail",
+        "扶手",
+        "不同部位"
+      ]
+    ],
+    "phr": [
+      [
+        "fire exit",
+        "消防出口"
+      ],
+      [
+        "take the stairs",
+        "走楼梯"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -174,7 +329,41 @@ const VOCAB_DATA = [
       "vaultly"
     ],
     "celpipNote": "体育：pole vault（撑竿跳）；建筑：vaulted ceiling（拱形天花板）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "safe",
+        "保险箱",
+        "safe 小，可移动"
+      ],
+      [
+        "strongroom",
+        "保险库",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "fault",
+        "过错",
+        "押韵"
+      ],
+      [
+        "volt",
+        "伏特，读音相近",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "pole vault",
+        "撑竿跳"
+      ],
+      [
+        "vaulted ceiling",
+        "拱形天花板"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -210,7 +399,41 @@ const VOCAB_DATA = [
         "Set 13-1",
         "Set 13-2"
       ]
-    }
+    },
+    "syn": [
+      [
+        "stadium",
+        "体育场",
+        "stadium 多为露天"
+      ],
+      [
+        "rink",
+        "冰场",
+        "rink 指冰面"
+      ]
+    ],
+    "conf": [
+      [
+        "area",
+        "区域",
+        "多一个 n"
+      ],
+      [
+        "aroma",
+        "香味",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "political arena",
+        "政治舞台"
+      ],
+      [
+        "enter the arena",
+        "进入竞争"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -246,7 +469,41 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "cabin",
+        "小木屋",
+        "cabin 偏私人"
+      ],
+      [
+        "inn",
+        "小旅馆",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "dodge",
+        "躲避",
+        "押韵"
+      ],
+      [
+        "lounge",
+        "休息室",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "lodge a complaint",
+        "正式投诉"
+      ],
+      [
+        "hunting lodge",
+        "狩猎小屋"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -280,7 +537,41 @@ const VOCAB_DATA = [
       "which": [
         "7"
       ]
-    }
+    },
+    "syn": [
+      [
+        "waiting room",
+        "候诊室",
+        "更通用"
+      ],
+      [
+        "lobby",
+        "大堂",
+        "lobby 是入口大厅"
+      ]
+    ],
+    "conf": [
+      [
+        "lunge",
+        "猛冲",
+        "少一个 o"
+      ],
+      [
+        "lodge",
+        "小屋",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "lounge around",
+        "闲逛，懒散"
+      ],
+      [
+        "lounge chair",
+        "躺椅"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -315,7 +606,36 @@ const VOCAB_DATA = [
       "which": [
         "3"
       ]
-    }
+    },
+    "syn": [
+      [
+        "arrangement",
+        "安排",
+        "arrangement 更泛"
+      ],
+      [
+        "design",
+        "设计",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "lay out",
+        "摆出；解释（动词，分开）",
+        "layout 是名词"
+      ]
+    ],
+    "phr": [
+      [
+        "open-concept layout",
+        "开放式格局"
+      ],
+      [
+        "page layout",
+        "版面设计"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -345,7 +665,41 @@ const VOCAB_DATA = [
       "paving"
     ],
     "celpipNote": "pave the way for（为……铺路）是议论文常用表达。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "surface",
+        "铺面",
+        "surface 偏路面材料"
+      ],
+      [
+        "lay",
+        "铺设",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "pace",
+        "步伐",
+        "只差一个字母"
+      ],
+      [
+        "pavement",
+        "人行道（英）/路面（北美）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "pave the way for",
+        "为……铺平道路"
+      ],
+      [
+        "paved road",
+        "柏油路"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "A Walking Tour of Our Neighbourhood";

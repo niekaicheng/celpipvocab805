@@ -43,7 +43,41 @@ const VOCAB_DATA = [
       "which": [
         "6"
       ]
-    }
+    },
+    "syn": [
+      [
+        "grasp",
+        "抓住",
+        "grasp 也指理解"
+      ],
+      [
+        "hold",
+        "握",
+        "最通用"
+      ]
+    ],
+    "conf": [
+      [
+        "gripe",
+        "抱怨",
+        "多一个 e"
+      ],
+      [
+        "grab",
+        "抓取",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "get a grip",
+        "冷静下来"
+      ],
+      [
+        "come to grips with",
+        "着手解决"
+      ]
+    ]
   },
   {
     "id": 2,
@@ -70,7 +104,41 @@ const VOCAB_DATA = [
       "blastly"
     ],
     "celpipNote": "口语：We had a blast!（我们玩得超开心！）",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "explosion",
+        "爆炸",
+        "explosion 更正式"
+      ],
+      [
+        "gust",
+        "一阵风",
+        "gust 偏风"
+      ]
+    ],
+    "conf": [
+      [
+        "blessed",
+        "有福的",
+        "读音不同"
+      ],
+      [
+        "last",
+        "最后",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "have a blast",
+        "玩得很开心"
+      ],
+      [
+        "full blast",
+        "开到最大"
+      ]
+    ]
   },
   {
     "id": 3,
@@ -105,7 +173,36 @@ const VOCAB_DATA = [
         "1",
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "migraine",
+        "偏头痛",
+        "migraine 更严重"
+      ],
+      [
+        "hassle",
+        "麻烦事",
+        "口语"
+      ]
+    ],
+    "conf": [
+      [
+        "heartache",
+        "心痛",
+        "一个字母之差"
+      ]
+    ],
+    "phr": [
+      [
+        "splitting headache",
+        "剧烈头痛"
+      ],
+      [
+        "give someone a headache",
+        "让人头疼"
+      ]
+    ]
   },
   {
     "id": 4,
@@ -135,7 +232,36 @@ const VOCAB_DATA = [
       "handicapping"
     ],
     "celpipNote": "指残疾时现在常用 disability / accessible parking；handicap 多指“不利条件”。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "disadvantage",
+        "不利条件",
+        "更通用"
+      ],
+      [
+        "disability",
+        "残疾",
+        "现在常用 disability，handicap 偏旧"
+      ]
+    ],
+    "conf": [
+      [
+        "handicraft",
+        "手工艺",
+        "开头相同"
+      ]
+    ],
+    "phr": [
+      [
+        "accessible parking",
+        "无障碍停车位"
+      ],
+      [
+        "handicap in golf",
+        "高尔夫差点"
+      ]
+    ]
   },
   {
     "id": 5,
@@ -164,7 +290,41 @@ const VOCAB_DATA = [
       "thouly"
     ],
     "celpipNote": "只在莎士比亚、古诗、宗教文本里出现，听懂即可。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "you",
+        "你",
+        "现代说法"
+      ],
+      [
+        "thee",
+        "你（宾格）",
+        "thou 是主格"
+      ]
+    ],
+    "conf": [
+      [
+        "though",
+        "虽然",
+        "多了 -gh，读音不同"
+      ],
+      [
+        "thousand 缩写 K",
+        "",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "holier-than-thou",
+        "自以为圣洁的"
+      ],
+      [
+        "thou shalt not",
+        "你不可"
+      ]
+    ]
   },
   {
     "id": 6,
@@ -202,7 +362,41 @@ const VOCAB_DATA = [
         "5",
         "Set 13-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "thick",
+        "浓的",
+        "thick 最口语"
+      ],
+      [
+        "crowded",
+        "拥挤的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "dance",
+        "跳舞",
+        "读音相近"
+      ],
+      [
+        "density",
+        "密度（名词）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "densely populated",
+        "人口稠密"
+      ],
+      [
+        "dense forest",
+        "茂密的森林"
+      ]
+    ]
   },
   {
     "id": 7,
@@ -238,7 +432,41 @@ const VOCAB_DATA = [
       "which": [
         "Set 12-1"
       ]
-    }
+    },
+    "syn": [
+      [
+        "unfavourable",
+        "不利的",
+        "更口语"
+      ],
+      [
+        "harmful",
+        "有害的",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "averse",
+        "反感的",
+        "少一个 d，常考"
+      ],
+      [
+        "adversary",
+        "对手",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "adverse reaction",
+        "不良反应"
+      ],
+      [
+        "adverse conditions",
+        "恶劣条件"
+      ]
+    ]
   },
   {
     "id": 8,
@@ -273,7 +501,41 @@ const VOCAB_DATA = [
       "which": [
         "5"
       ]
-    }
+    },
+    "syn": [
+      [
+        "complete",
+        "完整的",
+        "complete 偏不缺"
+      ],
+      [
+        "meticulous",
+        "一丝不苟的",
+        "meticulous 更细"
+      ]
+    ],
+    "conf": [
+      [
+        "through",
+        "通过",
+        "少一个 o，常混"
+      ],
+      [
+        "though",
+        "虽然",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "thoroughly",
+        "彻底地"
+      ],
+      [
+        "a thorough cleaning",
+        "彻底清洁"
+      ]
+    ]
   },
   {
     "id": 9,
@@ -301,7 +563,41 @@ const VOCAB_DATA = [
       "primitiving"
     ],
     "celpipNote": "primitive camping（无设施的野营）是加拿大露营常见说法。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "basic",
+        "简陋的",
+        "basic 中性"
+      ],
+      [
+        "crude",
+        "粗糙的",
+        "crude 偏工艺差"
+      ]
+    ],
+    "conf": [
+      [
+        "primary",
+        "首要的",
+        "开头相同"
+      ],
+      [
+        "primate",
+        "灵长类",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "primitive camping",
+        "原始露营（无设施）"
+      ],
+      [
+        "primitive instinct",
+        "原始本能"
+      ]
+    ]
   },
   {
     "id": 10,
@@ -328,7 +624,41 @@ const VOCAB_DATA = [
       "bustly"
     ],
     "celpipNote": "go bust（破产）；boom and bust（繁荣与萧条）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "break",
+        "弄坏",
+        "口语；bust 更俚语"
+      ],
+      [
+        "statue",
+        "雕像",
+        "bust 只有头胸部"
+      ]
+    ],
+    "conf": [
+      [
+        "burst",
+        "爆裂",
+        "多一个 r"
+      ],
+      [
+        "boost",
+        "提升",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "go bust",
+        "破产"
+      ],
+      [
+        "drug bust",
+        "缉毒行动"
+      ]
+    ]
   },
   {
     "id": 11,
@@ -356,7 +686,41 @@ const VOCAB_DATA = [
       "fringing"
     ],
     "celpipNote": "fringe benefits（附加福利，如牙医保险）；Fringe Festival（边缘艺术节）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "edge",
+        "边缘",
+        "edge 最通用"
+      ],
+      [
+        "margin",
+        "边缘",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "fridge",
+        "冰箱",
+        "只差一个字母"
+      ],
+      [
+        "bangs",
+        "刘海（北美）",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "fringe benefits",
+        "附加福利"
+      ],
+      [
+        "lunatic fringe",
+        "极端派"
+      ]
+    ]
   },
   {
     "id": 12,
@@ -383,7 +747,41 @@ const VOCAB_DATA = [
       "questly"
     ],
     "celpipNote": "in my quest for a good apartment（我找好公寓的漫长过程中）有幽默感。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "search",
+        "寻找",
+        "search 最通用"
+      ],
+      [
+        "pursuit",
+        "追求",
+        "pursuit 偏目标"
+      ]
+    ],
+    "conf": [
+      [
+        "question",
+        "问题",
+        "同词根"
+      ],
+      [
+        "request",
+        "请求",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "in quest of",
+        "寻求"
+      ],
+      [
+        "quest for knowledge",
+        "求知"
+      ]
+    ]
   },
   {
     "id": 13,
@@ -412,7 +810,41 @@ const VOCAB_DATA = [
       "vowelly"
     ],
     "celpipNote": "练口语发音：ship /ɪ/ vs sheep /iː/ 是长短元音的区别。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "vocal sound",
+        "元音",
+        "描述"
+      ],
+      [
+        "consonant",
+        "辅音",
+        "相对的概念"
+      ]
+    ],
+    "conf": [
+      [
+        "bowel",
+        "肠",
+        "押韵"
+      ],
+      [
+        "vow",
+        "誓言",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "vowel sound",
+        "元音"
+      ],
+      [
+        "short vowel",
+        "短元音"
+      ]
+    ]
   },
   {
     "id": 14,
@@ -442,7 +874,36 @@ const VOCAB_DATA = [
       "luggaging"
     ],
     "celpipNote": "不可数：two pieces of luggage，不说 two luggages。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "baggage",
+        "行李",
+        "baggage 更正式，北美机场常用"
+      ],
+      [
+        "suitcase",
+        "行李箱",
+        "单个箱子"
+      ]
+    ],
+    "conf": [
+      [
+        "luggage 不可数",
+        "不能说 a luggage，要说 a piece of luggage",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "luggage allowance",
+        "行李限额"
+      ],
+      [
+        "excess baggage",
+        "超重行李"
+      ]
+    ]
   },
   {
     "id": 15,
@@ -472,7 +933,41 @@ const VOCAB_DATA = [
       "stung"
     ],
     "celpipNote": "不规则：sting – stung – stung。a police sting（警方诱捕行动）。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "prick",
+        "刺",
+        "prick 更轻"
+      ],
+      [
+        "burn",
+        "灼痛",
+        ""
+      ]
+    ],
+    "conf": [
+      [
+        "stink",
+        "发臭",
+        "一个字母之差"
+      ],
+      [
+        "string",
+        "绳子",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "sting operation",
+        "诱捕行动"
+      ],
+      [
+        "take the sting out of",
+        "减轻打击"
+      ]
+    ]
   },
   {
     "id": 16,
@@ -503,7 +998,41 @@ const VOCAB_DATA = [
       "dimming"
     ],
     "celpipNote": "take a dim view of（不赞成）是正式表达。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "faint",
+        "微弱的",
+        "faint 偏声音、光线、记忆"
+      ],
+      [
+        "gloomy",
+        "昏暗的",
+        "gloomy 带阴沉"
+      ]
+    ],
+    "conf": [
+      [
+        "dime",
+        "一角硬币",
+        "多一个 e"
+      ],
+      [
+        "dumb",
+        "笨的",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "dim-witted",
+        "笨的"
+      ],
+      [
+        "take a dim view of",
+        "不赞成"
+      ]
+    ]
   },
   {
     "id": 17,
@@ -530,7 +1059,41 @@ const VOCAB_DATA = [
       "scoutly"
     ],
     "celpipNote": "scout out a place（先去探探路）也很常用。",
-    "freq": null
+    "freq": null,
+    "syn": [
+      [
+        "explorer",
+        "探险者",
+        "explorer 更宽"
+      ],
+      [
+        "recruiter",
+        "招聘者",
+        "talent scout 是星探"
+      ]
+    ],
+    "conf": [
+      [
+        "scoot",
+        "快走",
+        "元音不同"
+      ],
+      [
+        "shout",
+        "喊",
+        ""
+      ]
+    ],
+    "phr": [
+      [
+        "Girl Guides",
+        "女童子军（加拿大）"
+      ],
+      [
+        "scout out",
+        "搜寻"
+      ]
+    ]
   }
 ];
 const PASSAGE_TITLE = "Our First Camping Trip";
