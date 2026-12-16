@@ -1,0 +1,5521 @@
+{
+"slip": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"stretch": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"submerge": {
+"tests": 1,
+"n": 2,
+"which": [
+"1"
+]
+},
+"expanse": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"halt": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"daunting": {
+"tests": 1,
+"n": 1,
+"which": [
+"7"
+]
+},
+"transition": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"complimentary": {
+"tests": 1,
+"n": 2,
+"which": [
+"1"
+]
+},
+"confectionery": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"flavour": {
+"tests": 2,
+"n": 5,
+"which": [
+"1",
+"Set 12-1"
+]
+},
+"lining": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"maintenance": {
+"tests": 3,
+"n": 6,
+"which": [
+"3",
+"7",
+"Set 13-2"
+]
+},
+"parcel": {
+"tests": 1,
+"n": 2,
+"which": [
+"1"
+]
+},
+"ranch": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"reside": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"residence": {
+"tests": 5,
+"n": 6,
+"which": [
+"2",
+"4",
+"5",
+"6",
+"7"
+]
+},
+"strip": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"stripe": {
+"tests": 1,
+"n": 3,
+"which": [
+"3"
+]
+},
+"villa": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"youthful": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"belongings": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"tenant": {
+"tests": 1,
+"n": 2,
+"which": [
+"3"
+]
+},
+"landlord": {
+"tests": 2,
+"n": 13,
+"which": [
+"5",
+"10"
+]
+},
+"cautious": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"cited": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"norm": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"outperform": {
+"tests": 1,
+"n": 2,
+"which": [
+"3"
+]
+},
+"devise": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"obsolete": {
+"tests": 2,
+"n": 2,
+"which": [
+"6",
+"Set 13-1"
+]
+},
+"predecessor": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"surplus": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"extravagant": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"unproductive": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"entrepreneur": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"implemented": {
+"tests": 2,
+"n": 2,
+"which": [
+"1",
+"8"
+]
+},
+"stringent": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"curb": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"excess": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"competent": {
+"tests": 2,
+"n": 3,
+"which": [
+"9",
+"10"
+]
+},
+"paid off": {
+"tests": 1,
+"n": 2,
+"which": [
+"8"
+]
+},
+"receptionist": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"innovative": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"cottage": {
+"tests": 2,
+"n": 14,
+"which": [
+"9",
+"Set 13-2"
+]
+},
+"dwelling": {
+"tests": 1,
+"n": 1,
+"which": [
+"7"
+]
+},
+"balking at": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"costly": {
+"tests": 3,
+"n": 6,
+"which": [
+"3",
+"8",
+"Set 12-2"
+]
+},
+"tackle": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"worn out": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"communal": {
+"tests": 2,
+"n": 3,
+"which": [
+"7",
+"9"
+]
+},
+"porch": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"thoughtful": {
+"tests": 2,
+"n": 3,
+"which": [
+"1",
+"10"
+]
+},
+"surge": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"cramped": {
+"tests": 2,
+"n": 2,
+"which": [
+"5",
+"9"
+]
+},
+"pottery": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 12-1"
+]
+},
+"trolley": {
+"tests": 1,
+"n": 2,
+"which": [
+"6"
+]
+},
+"orientation": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"predator": {
+"tests": 2,
+"n": 3,
+"which": [
+"3",
+"4"
+]
+},
+"real estate": {
+"tests": 3,
+"n": 5,
+"which": [
+"3",
+"6",
+"7"
+]
+},
+"rival": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"scarcity": {
+"tests": 1,
+"n": 2,
+"which": [
+"4"
+]
+},
+"viable": {
+"tests": 3,
+"n": 5,
+"which": [
+"4",
+"6",
+"7"
+]
+},
+"estate": {
+"tests": 3,
+"n": 5,
+"which": [
+"3",
+"6",
+"7"
+]
+},
+"heritage": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"suburb": {
+"tests": 4,
+"n": 19,
+"which": [
+"1",
+"3",
+"5",
+"9"
+]
+},
+"scattered": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"prevailing": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"tendency": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"back of": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"bait": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"blade": {
+"tests": 1,
+"n": 6,
+"which": [
+"5"
+]
+},
+"exploit": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"accountable": {
+"tests": 1,
+"n": 2,
+"which": [
+"5"
+]
+},
+"adversity": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"assure": {
+"tests": 2,
+"n": 2,
+"which": [
+"6",
+"Set 12-2"
+]
+},
+"authorization": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"backlog": {
+"tests": 1,
+"n": 1,
+"which": [
+"4"
+]
+},
+"belligerent": {
+"tests": 1,
+"n": 2,
+"which": [
+"8"
+]
+},
+"bold": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"bulk": {
+"tests": 3,
+"n": 10,
+"which": [
+"2",
+"3",
+"Set 12-2"
+]
+},
+"bump": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"campaign": {
+"tests": 3,
+"n": 3,
+"which": [
+"1",
+"5",
+"Set 12-1"
+]
+},
+"capture": {
+"tests": 3,
+"n": 6,
+"which": [
+"1",
+"8",
+"10"
+]
+},
+"circumstance": {
+"tests": 2,
+"n": 2,
+"which": [
+"Set 13-1",
+"Set 13-2"
+]
+},
+"peril": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"violation": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"postpone": {
+"tests": 2,
+"n": 2,
+"which": [
+"7",
+"Set 12-2"
+]
+},
+"intervene": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"proposed": {
+"tests": 2,
+"n": 10,
+"which": [
+"3",
+"9"
+]
+},
+"hostile": {
+"tests": 2,
+"n": 3,
+"which": [
+"5",
+"7"
+]
+},
+"intimidating": {
+"tests": 1,
+"n": 2,
+"which": [
+"8"
+]
+},
+"scoff": {
+"tests": 1,
+"n": 2,
+"which": [
+"7"
+]
+},
+"spiteful": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"disgust": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"trick": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"weird": {
+"tests": 1,
+"n": 2,
+"which": [
+"3"
+]
+},
+"metropolises": {
+"tests": 1,
+"n": 2,
+"which": [
+"6"
+]
+},
+"infrastructure": {
+"tests": 4,
+"n": 9,
+"which": [
+"5",
+"6",
+"Set 12-2",
+"Set 13-2"
+]
+},
+"citywide": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"renovate": {
+"tests": 4,
+"n": 5,
+"which": [
+"3",
+"4",
+"7",
+"10"
+]
+},
+"sustainable": {
+"tests": 2,
+"n": 2,
+"which": [
+"4",
+"7"
+]
+},
+"applaud": {
+"tests": 3,
+"n": 3,
+"which": [
+"3",
+"5",
+"6"
+]
+},
+"amenities": {
+"tests": 1,
+"n": 2,
+"which": [
+"5"
+]
+},
+"foster": {
+"tests": 2,
+"n": 2,
+"which": [
+"5",
+"10"
+]
+},
+"skeptical": {
+"tests": 2,
+"n": 2,
+"which": [
+"2",
+"3"
+]
+},
+"mandated": {
+"tests": 1,
+"n": 3,
+"which": [
+"3"
+]
+},
+"suburban": {
+"tests": 2,
+"n": 4,
+"which": [
+"4",
+"9"
+]
+},
+"impose": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"wreak havoc": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"dwindle": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"in light of": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"regulator": {
+"tests": 1,
+"n": 8,
+"which": [
+"5"
+]
+},
+"convention": {
+"tests": 3,
+"n": 6,
+"which": [
+"6",
+"Set 12-2",
+"Set 13-1"
+]
+},
+"feasible": {
+"tests": 2,
+"n": 2,
+"which": [
+"3",
+"4"
+]
+},
+"bid": {
+"tests": 2,
+"n": 2,
+"which": [
+"2",
+"5"
+]
+},
+"pointed out": {
+"tests": 2,
+"n": 3,
+"which": [
+"3",
+"6"
+]
+},
+"burden": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"invest": {
+"tests": 3,
+"n": 11,
+"which": [
+"5",
+"9",
+"Set 13-2"
+]
+},
+"tangible": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"expectation": {
+"tests": 3,
+"n": 3,
+"which": [
+"9",
+"Set 12-2",
+"Set 13-1"
+]
+},
+"assumption": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"basis": {
+"tests": 5,
+"n": 5,
+"which": [
+"5",
+"8",
+"9",
+"Set 12-1",
+"Set 12-2"
+]
+},
+"facilitate": {
+"tests": 2,
+"n": 2,
+"which": [
+"6",
+"7"
+]
+},
+"comprise": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"diminish": {
+"tests": 4,
+"n": 4,
+"which": [
+"1",
+"4",
+"7",
+"Set 13-2"
+]
+},
+"extend": {
+"tests": 6,
+"n": 7,
+"which": [
+"2",
+"4",
+"6",
+"9",
+"10",
+"Set 13-2"
+]
+},
+"forthcoming": {
+"tests": 2,
+"n": 2,
+"which": [
+"2",
+"4"
+]
+},
+"guardian": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"immense": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"obstacle": {
+"tests": 2,
+"n": 4,
+"which": [
+"2",
+"Set 13-1"
+]
+},
+"permanent": {
+"tests": 5,
+"n": 8,
+"which": [
+"2",
+"4",
+"8",
+"10",
+"Set 13-1"
+]
+},
+"possess": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"prevalent": {
+"tests": 2,
+"n": 2,
+"which": [
+"6",
+"Set 12-1"
+]
+},
+"problematic": {
+"tests": 1,
+"n": 2,
+"which": [
+"9"
+]
+},
+"provided": {
+"tests": 8,
+"n": 12,
+"which": [
+"1",
+"2",
+"3",
+"4",
+"6",
+"8",
+"Set 12-1",
+"Set 12-2"
+]
+},
+"recent": {
+"tests": 8,
+"n": 22,
+"which": [
+"1",
+"2",
+"3",
+"4",
+"8",
+"9",
+"10",
+"Set 12-2"
+]
+},
+"revolve": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"scatter": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"security": {
+"tests": 3,
+"n": 8,
+"which": [
+"2",
+"7",
+"Set 12-2"
+]
+},
+"situated": {
+"tests": 1,
+"n": 2,
+"which": [
+"5"
+]
+},
+"spacious": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"constant": {
+"tests": 1,
+"n": 2,
+"which": [
+"9"
+]
+},
+"visual": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"striking": {
+"tests": 2,
+"n": 3,
+"which": [
+"3",
+"Set 12-1"
+]
+},
+"intended": {
+"tests": 6,
+"n": 10,
+"which": [
+"4",
+"5",
+"6",
+"7",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"census": {
+"tests": 1,
+"n": 3,
+"which": [
+"7"
+]
+},
+"democratic": {
+"tests": 2,
+"n": 2,
+"which": [
+"6",
+"10"
+]
+},
+"demonstration": {
+"tests": 1,
+"n": 2,
+"which": [
+"10"
+]
+},
+"domestic": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"enactment": {
+"tests": 2,
+"n": 2,
+"which": [
+"8",
+"Set 12-2"
+]
+},
+"jurisdiction": {
+"tests": 2,
+"n": 2,
+"which": [
+"2",
+"6"
+]
+},
+"loyalist": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"organ": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"radical": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"republican-backed": {
+"tests": 1,
+"n": 2,
+"which": [
+"6"
+]
+},
+"senator": {
+"tests": 1,
+"n": 2,
+"which": [
+"6"
+]
+},
+"sovereignty": {
+"tests": 1,
+"n": 10,
+"which": [
+"6"
+]
+},
+"spin": {
+"tests": 2,
+"n": 3,
+"which": [
+"7",
+"9"
+]
+},
+"supporter": {
+"tests": 2,
+"n": 3,
+"which": [
+"1",
+"4"
+]
+},
+"territory": {
+"tests": 1,
+"n": 2,
+"which": [
+"3"
+]
+},
+"uphold": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"inherently": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"coarse": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"contentious": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"contradicts": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"friction": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 12-1"
+]
+},
+"gloomily": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"harshly": {
+"tests": 1,
+"n": 2,
+"which": [
+"10"
+]
+},
+"indifferent": {
+"tests": 2,
+"n": 2,
+"which": [
+"8",
+"Set 13-1"
+]
+},
+"insult": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"manipulative": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"passive": {
+"tests": 2,
+"n": 2,
+"which": [
+"1",
+"5"
+]
+},
+"pessimistic": {
+"tests": 3,
+"n": 3,
+"which": [
+"4",
+"5",
+"8"
+]
+},
+"resent": {
+"tests": 2,
+"n": 2,
+"which": [
+"9",
+"Set 13-2"
+]
+},
+"shun": {
+"tests": 1,
+"n": 2,
+"which": [
+"8"
+]
+},
+"slap": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"even": {
+"tests": 14,
+"n": 79,
+"which": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"Set 12-1",
+"Set 12-2",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"anxiety": {
+"tests": 2,
+"n": 4,
+"which": [
+"4",
+"9"
+]
+},
+"chaotic": {
+"tests": 2,
+"n": 2,
+"which": [
+"5",
+"9"
+]
+},
+"appalled": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"upset": {
+"tests": 10,
+"n": 13,
+"which": [
+"1",
+"3",
+"5",
+"7",
+"8",
+"9",
+"10",
+"Set 12-1",
+"Set 12-2",
+"Set 13-2"
+]
+},
+"commitment": {
+"tests": 3,
+"n": 6,
+"which": [
+"1",
+"Set 12-2",
+"Set 13-1"
+]
+},
+"comply": {
+"tests": 2,
+"n": 3,
+"which": [
+"3",
+"6"
+]
+},
+"compromise": {
+"tests": 1,
+"n": 1,
+"which": [
+"7"
+]
+},
+"cooperation": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"cubicle": {
+"tests": 1,
+"n": 2,
+"which": [
+"6"
+]
+},
+"delegate": {
+"tests": 2,
+"n": 2,
+"which": [
+"10",
+"Set 12-2"
+]
+},
+"grudgingly complies": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"implementation": {
+"tests": 1,
+"n": 1,
+"which": [
+"4"
+]
+},
+"managerial": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"measure up": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"mentor": {
+"tests": 2,
+"n": 3,
+"which": [
+"6",
+"Set 13-2"
+]
+},
+"overlook": {
+"tests": 4,
+"n": 5,
+"which": [
+"3",
+"5",
+"6",
+"8"
+]
+},
+"point out": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"proceed": {
+"tests": 2,
+"n": 2,
+"which": [
+"10",
+"Set 13-2"
+]
+},
+"prompt": {
+"tests": 2,
+"n": 3,
+"which": [
+"1",
+"Set 12-2"
+]
+},
+"reformulated": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"revise": {
+"tests": 1,
+"n": 5,
+"which": [
+"Set 13-1"
+]
+},
+"rush through": {
+"tests": 1,
+"n": 2,
+"which": [
+"3"
+]
+},
+"hold off on": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 12-2"
+]
+},
+"mediate": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"work ethic": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"engagement": {
+"tests": 2,
+"n": 4,
+"which": [
+"4",
+"6"
+]
+},
+"candidate": {
+"tests": 2,
+"n": 3,
+"which": [
+"6",
+"7"
+]
+},
+"opt out of": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"deposit": {
+"tests": 5,
+"n": 17,
+"which": [
+"2",
+"5",
+"9",
+"10",
+"Set 13-1"
+]
+},
+"crucial": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"confusion": {
+"tests": 4,
+"n": 4,
+"which": [
+"9",
+"Set 12-1",
+"Set 12-2",
+"Set 13-2"
+]
+},
+"hastily": {
+"tests": 1,
+"n": 2,
+"which": [
+"5"
+]
+},
+"distracted": {
+"tests": 2,
+"n": 2,
+"which": [
+"1",
+"6"
+]
+},
+"pressured": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"excel": {
+"tests": 2,
+"n": 2,
+"which": [
+"8",
+"Set 13-1"
+]
+},
+"fraction": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"precisely": {
+"tests": 2,
+"n": 2,
+"which": [
+"5",
+"Set 13-2"
+]
+},
+"offset": {
+"tests": 2,
+"n": 4,
+"which": [
+"10",
+"Set 13-1"
+]
+},
+"inferred": {
+"tests": 1,
+"n": 1,
+"which": [
+"7"
+]
+},
+"figured out": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"demonstrating": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"commission": {
+"tests": 1,
+"n": 2,
+"which": [
+"2"
+]
+},
+"fluctuate": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"merchant": {
+"tests": 3,
+"n": 3,
+"which": [
+"2",
+"8",
+"Set 12-2"
+]
+},
+"monetary": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"out of the question": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"remainder": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"shrewdly": {
+"tests": 1,
+"n": 2,
+"which": [
+"5"
+]
+},
+"soared": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"speculate": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"squander": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"volume": {
+"tests": 2,
+"n": 3,
+"which": [
+"7",
+"Set 12-2"
+]
+},
+"nonetheless": {
+"tests": 4,
+"n": 5,
+"which": [
+"2",
+"3",
+"4",
+"Set 12-1"
+]
+},
+"despite": {
+"tests": 6,
+"n": 13,
+"which": [
+"2",
+"4",
+"5",
+"9",
+"Set 12-1",
+"Set 13-2"
+]
+},
+"therefore": {
+"tests": 4,
+"n": 6,
+"which": [
+"3",
+"6",
+"Set 12-1",
+"Set 12-2"
+]
+},
+"optimistic": {
+"tests": 4,
+"n": 5,
+"which": [
+"7",
+"9",
+"Set 12-2",
+"Set 13-1"
+]
+},
+"persistent": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"ardent": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"overcome": {
+"tests": 3,
+"n": 3,
+"which": [
+"3",
+"6",
+"Set 12-2"
+]
+},
+"flourishing": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"in bulk": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 12-2"
+]
+},
+"vendor": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"rate": {
+"tests": 7,
+"n": 33,
+"which": [
+"4",
+"5",
+"6",
+"7",
+"Set 12-2",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"claim": {
+"tests": 11,
+"n": 20,
+"which": [
+"1",
+"3",
+"4",
+"5",
+"6",
+"7",
+"9",
+"10",
+"Set 12-1",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"convey": {
+"tests": 3,
+"n": 3,
+"which": [
+"3",
+"9",
+"Set 13-1"
+]
+},
+"indicate": {
+"tests": 8,
+"n": 13,
+"which": [
+"1",
+"3",
+"9",
+"10",
+"Set 12-1",
+"Set 12-2",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"initially": {
+"tests": 7,
+"n": 11,
+"which": [
+"3",
+"4",
+"6",
+"9",
+"10",
+"Set 12-2",
+"Set 13-1"
+]
+},
+"insist": {
+"tests": 4,
+"n": 7,
+"which": [
+"2",
+"3",
+"6",
+"8"
+]
+},
+"intrigue": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"intrigued": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"lavishly": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"not to mention": {
+"tests": 3,
+"n": 3,
+"which": [
+"2",
+"3",
+"5"
+]
+},
+"odd": {
+"tests": 1,
+"n": 1,
+"which": [
+"4"
+]
+},
+"passage": {
+"tests": 11,
+"n": 37,
+"which": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"Set 13-2"
+]
+},
+"preference": {
+"tests": 5,
+"n": 8,
+"which": [
+"4",
+"7",
+"Set 12-1",
+"Set 12-2",
+"Set 13-2"
+]
+},
+"reluctantly": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"sentimentally": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"skepticism": {
+"tests": 2,
+"n": 2,
+"which": [
+"9",
+"Set 12-2"
+]
+},
+"stark": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"indicator": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"convincing": {
+"tests": 1,
+"n": 2,
+"which": [
+"5"
+]
+},
+"contrast": {
+"tests": 4,
+"n": 6,
+"which": [
+"8",
+"9",
+"10",
+"Set 13-1"
+]
+},
+"explanation": {
+"tests": 4,
+"n": 4,
+"which": [
+"3",
+"7",
+"9",
+"10"
+]
+},
+"relevant": {
+"tests": 3,
+"n": 5,
+"which": [
+"2",
+"3",
+"10"
+]
+},
+"underestimate": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"deem": {
+"tests": 2,
+"n": 3,
+"which": [
+"1",
+"6"
+]
+},
+"derive": {
+"tests": 1,
+"n": 1,
+"which": [
+"4"
+]
+},
+"discriminate": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"disdain": {
+"tests": 1,
+"n": 2,
+"which": [
+"9"
+]
+},
+"dispute": {
+"tests": 2,
+"n": 3,
+"which": [
+"2",
+"4"
+]
+},
+"disregard": {
+"tests": 2,
+"n": 2,
+"which": [
+"5",
+"Set 12-2"
+]
+},
+"eligible": {
+"tests": 3,
+"n": 8,
+"which": [
+"6",
+"9",
+"Set 13-2"
+]
+},
+"elite": {
+"tests": 2,
+"n": 2,
+"which": [
+"Set 12-1",
+"Set 13-2"
+]
+},
+"endeavor": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"equity": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"instructor": {
+"tests": 3,
+"n": 7,
+"which": [
+"3",
+"6",
+"Set 12-2"
+]
+},
+"introductory": {
+"tests": 2,
+"n": 3,
+"which": [
+"3",
+"Set 12-2"
+]
+},
+"superiority": {
+"tests": 2,
+"n": 2,
+"which": [
+"2",
+"6"
+]
+},
+"foreigner": {
+"tests": 1,
+"n": 2,
+"which": [
+"8"
+]
+},
+"socialize": {
+"tests": 3,
+"n": 4,
+"which": [
+"3",
+"9",
+"Set 12-2"
+]
+},
+"intellectual": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"exception": {
+"tests": 4,
+"n": 10,
+"which": [
+"1",
+"2",
+"3",
+"Set 13-1"
+]
+},
+"exceptional": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"conventional": {
+"tests": 1,
+"n": 2,
+"which": [
+"6"
+]
+},
+"ethic": {
+"tests": 2,
+"n": 5,
+"which": [
+"10",
+"Set 12-2"
+]
+},
+"correlation": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"external": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"flawed": {
+"tests": 1,
+"n": 3,
+"which": [
+"5"
+]
+},
+"patent": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"sequence": {
+"tests": 1,
+"n": 2,
+"which": [
+"6"
+]
+},
+"staple": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"substance": {
+"tests": 2,
+"n": 3,
+"which": [
+"1",
+"Set 12-1"
+]
+},
+"unprecedented": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"fortified": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"itchy": {
+"tests": 1,
+"n": 2,
+"which": [
+"8"
+]
+},
+"manicure": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"plague": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"therapeutic": {
+"tests": 2,
+"n": 3,
+"which": [
+"4",
+"9"
+]
+},
+"ailing": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"ailment": {
+"tests": 2,
+"n": 2,
+"which": [
+"9",
+"Set 13-1"
+]
+},
+"susceptible": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"symptom": {
+"tests": 1,
+"n": 1,
+"which": [
+"4"
+]
+},
+"perceive": {
+"tests": 4,
+"n": 4,
+"which": [
+"3",
+"9",
+"Set 12-1",
+"Set 12-2"
+]
+},
+"comprehend": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"as long as": {
+"tests": 6,
+"n": 10,
+"which": [
+"3",
+"5",
+"6",
+"9",
+"10",
+"Set 13-2"
+]
+},
+"consistent": {
+"tests": 2,
+"n": 2,
+"which": [
+"6",
+"8"
+]
+},
+"drastic": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"ailments": {
+"tests": 2,
+"n": 2,
+"which": [
+"9",
+"Set 13-1"
+]
+},
+"prescribe": {
+"tests": 2,
+"n": 4,
+"which": [
+"1",
+"3"
+]
+},
+"alleviate": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"pharmaceutical": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"sustain": {
+"tests": 2,
+"n": 2,
+"which": [
+"1",
+"6"
+]
+},
+"hygiene": {
+"tests": 1,
+"n": 4,
+"which": [
+"1"
+]
+},
+"metabolic": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"vulnerable": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 12-2"
+]
+},
+"antiseptic": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"soothe": {
+"tests": 2,
+"n": 2,
+"which": [
+"4",
+"9"
+]
+},
+"into account": {
+"tests": 5,
+"n": 6,
+"which": [
+"2",
+"4",
+"6",
+"8",
+"Set 13-1"
+]
+},
+"thrive": {
+"tests": 3,
+"n": 4,
+"which": [
+"3",
+"6",
+"8"
+]
+},
+"sedentary": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 12-1"
+]
+},
+"obesity": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"regulate": {
+"tests": 2,
+"n": 3,
+"which": [
+"2",
+"Set 12-2"
+]
+},
+"cure": {
+"tests": 1,
+"n": 2,
+"which": [
+"9"
+]
+},
+"immune": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"concede": {
+"tests": 1,
+"n": 2,
+"which": [
+"3"
+]
+},
+"eager": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"flourish": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"grind": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"intensify": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"league": {
+"tests": 3,
+"n": 5,
+"which": [
+"1",
+"7",
+"8"
+]
+},
+"overwhelming": {
+"tests": 2,
+"n": 2,
+"which": [
+"2",
+"5"
+]
+},
+"persist": {
+"tests": 3,
+"n": 3,
+"which": [
+"5",
+"6",
+"Set 12-1"
+]
+},
+"prospect": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"recognition": {
+"tests": 2,
+"n": 3,
+"which": [
+"6",
+"10"
+]
+},
+"reinforce": {
+"tests": 2,
+"n": 3,
+"which": [
+"3",
+"5"
+]
+},
+"show the way": {
+"tests": 1,
+"n": 2,
+"which": [
+"8"
+]
+},
+"tournament": {
+"tests": 2,
+"n": 3,
+"which": [
+"8",
+"Set 12-1"
+]
+},
+"virtue of": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"ecstatic": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"enthusiast": {
+"tests": 4,
+"n": 5,
+"which": [
+"8",
+"Set 12-2",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"self-esteem": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"succeed in": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"intensive": {
+"tests": 1,
+"n": 2,
+"which": [
+"6"
+]
+},
+"devil": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"greedy": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"inevitable": {
+"tests": 3,
+"n": 3,
+"which": [
+"2",
+"Set 12-1",
+"Set 13-1"
+]
+},
+"irresponsibly": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"puzzle": {
+"tests": 3,
+"n": 10,
+"which": [
+"5",
+"9",
+"Set 12-1"
+]
+},
+"vice": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"associate": {
+"tests": 7,
+"n": 9,
+"which": [
+"1",
+"3",
+"6",
+"7",
+"9",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"drive": {
+"tests": 12,
+"n": 43,
+"which": [
+"1",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"Set 12-1",
+"Set 12-2",
+"Set 13-2"
+]
+},
+"interact": {
+"tests": 1,
+"n": 2,
+"which": [
+"3"
+]
+},
+"acquired": {
+"tests": 1,
+"n": 4,
+"which": [
+"5"
+]
+},
+"excessive": {
+"tests": 6,
+"n": 6,
+"which": [
+"1",
+"2",
+"4",
+"Set 12-1",
+"Set 12-2",
+"Set 13-2"
+]
+},
+"unconventional": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"dismayed": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"defect": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"accusation": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"negligent": {
+"tests": 2,
+"n": 2,
+"which": [
+"4",
+"5"
+]
+},
+"controversy": {
+"tests": 4,
+"n": 5,
+"which": [
+"1",
+"2",
+"6",
+"Set 12-1"
+]
+},
+"dismiss": {
+"tests": 3,
+"n": 4,
+"which": [
+"1",
+"5",
+"7"
+]
+},
+"due process": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"discretion": {
+"tests": 1,
+"n": 2,
+"which": [
+"10"
+]
+},
+"defy": {
+"tests": 1,
+"n": 2,
+"which": [
+"3"
+]
+},
+"band-aid solution": {
+"tests": 2,
+"n": 3,
+"which": [
+"4",
+"5"
+]
+},
+"standardize": {
+"tests": 3,
+"n": 15,
+"which": [
+"3",
+"4",
+"5"
+]
+},
+"escort": {
+"tests": 1,
+"n": 3,
+"which": [
+"6"
+]
+},
+"copious": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"confess": {
+"tests": 2,
+"n": 2,
+"which": [
+"4",
+"9"
+]
+},
+"feds": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"harassment": {
+"tests": 1,
+"n": 2,
+"which": [
+"4"
+]
+},
+"litigation": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"neglectful": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"racket": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"utilize": {
+"tests": 3,
+"n": 4,
+"which": [
+"1",
+"6",
+"9"
+]
+},
+"efficacy": {
+"tests": 1,
+"n": 2,
+"which": [
+"9"
+]
+},
+"significantly": {
+"tests": 4,
+"n": 6,
+"which": [
+"2",
+"3",
+"Set 12-2",
+"Set 13-2"
+]
+},
+"assembled": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"accommodate": {
+"tests": 7,
+"n": 8,
+"which": [
+"1",
+"2",
+"3",
+"4",
+"7",
+"Set 12-1",
+"Set 13-2"
+]
+},
+"vital": {
+"tests": 1,
+"n": 2,
+"which": [
+"9"
+]
+},
+"grudgingly": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"incident": {
+"tests": 4,
+"n": 7,
+"which": [
+"3",
+"4",
+"5",
+"Set 12-2"
+]
+},
+"repercussion": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"revoke": {
+"tests": 1,
+"n": 3,
+"which": [
+"4"
+]
+},
+"slander": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"sue": {
+"tests": 2,
+"n": 3,
+"which": [
+"2",
+"4"
+]
+},
+"suspect": {
+"tests": 4,
+"n": 4,
+"which": [
+"5",
+"7",
+"9",
+"Set 13-2"
+]
+},
+"withhold": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"fatigue": {
+"tests": 2,
+"n": 2,
+"which": [
+"5",
+"Set 13-2"
+]
+},
+"fall into": {
+"tests": 1,
+"n": 1,
+"which": [
+"4"
+]
+},
+"blow": {
+"tests": 2,
+"n": 3,
+"which": [
+"4",
+"Set 13-1"
+]
+},
+"fed": {
+"tests": 2,
+"n": 2,
+"which": [
+"6",
+"Set 12-1"
+]
+},
+"all through": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"voluntary": {
+"tests": 2,
+"n": 3,
+"which": [
+"9",
+"Set 12-1"
+]
+},
+"minister": {
+"tests": 2,
+"n": 3,
+"which": [
+"6",
+"10"
+]
+},
+"precedent": {
+"tests": 1,
+"n": 3,
+"which": [
+"6"
+]
+},
+"municipality": {
+"tests": 1,
+"n": 2,
+"which": [
+"6"
+]
+},
+"revenue": {
+"tests": 5,
+"n": 12,
+"which": [
+"2",
+"4",
+"9",
+"Set 12-2",
+"Set 13-1"
+]
+},
+"proponents": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"stakeholders": {
+"tests": 3,
+"n": 7,
+"which": [
+"3",
+"6",
+"Set 13-2"
+]
+},
+"resolution": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"accountability": {
+"tests": 2,
+"n": 2,
+"which": [
+"10",
+"Set 13-2"
+]
+},
+"grievances": {
+"tests": 1,
+"n": 2,
+"which": [
+"5"
+]
+},
+"compensation": {
+"tests": 3,
+"n": 6,
+"which": [
+"3",
+"4",
+"5"
+]
+},
+"designated": {
+"tests": 3,
+"n": 7,
+"which": [
+"2",
+"5",
+"9"
+]
+},
+"detrimental": {
+"tests": 2,
+"n": 3,
+"which": [
+"6",
+"Set 13-1"
+]
+},
+"rather": {
+"tests": 9,
+"n": 13,
+"which": [
+"1",
+"2",
+"4",
+"5",
+"6",
+"8",
+"9",
+"10",
+"Set 13-2"
+]
+},
+"over time": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"comfort": {
+"tests": 3,
+"n": 4,
+"which": [
+"9",
+"10",
+"Set 13-1"
+]
+},
+"though": {
+"tests": 13,
+"n": 30,
+"which": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"10",
+"Set 12-1",
+"Set 12-2",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"through": {
+"tests": 13,
+"n": 30,
+"which": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"8",
+"9",
+"10",
+"Set 12-1",
+"Set 12-2",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"decay": {
+"tests": 2,
+"n": 2,
+"which": [
+"1",
+"8"
+]
+},
+"erected": {
+"tests": 2,
+"n": 2,
+"which": [
+"6",
+"10"
+]
+},
+"fragment": {
+"tests": 1,
+"n": 2,
+"which": [
+"7"
+]
+},
+"myth": {
+"tests": 2,
+"n": 3,
+"which": [
+"1",
+"3"
+]
+},
+"notable": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"renaissance": {
+"tests": 1,
+"n": 3,
+"which": [
+"10"
+]
+},
+"renowned": {
+"tests": 1,
+"n": 2,
+"which": [
+"10"
+]
+},
+"restored": {
+"tests": 3,
+"n": 4,
+"which": [
+"8",
+"9",
+"Set 13-1"
+]
+},
+"ritual": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"tomb": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"tribe": {
+"tests": 2,
+"n": 14,
+"which": [
+"5",
+"7"
+]
+},
+"fossil": {
+"tests": 3,
+"n": 5,
+"which": [
+"1",
+"9",
+"10"
+]
+},
+"therapist": {
+"tests": 1,
+"n": 1,
+"which": [
+"4"
+]
+},
+"interpretation": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 13-2"
+]
+},
+"harmless": {
+"tests": 3,
+"n": 4,
+"which": [
+"1",
+"8",
+"Set 12-1"
+]
+},
+"resin": {
+"tests": 2,
+"n": 3,
+"which": [
+"1",
+"10"
+]
+},
+"spruce": {
+"tests": 1,
+"n": 2,
+"which": [
+"1"
+]
+},
+"wild": {
+"tests": 5,
+"n": 10,
+"which": [
+"1",
+"4",
+"7",
+"Set 12-1",
+"Set 13-1"
+]
+},
+"aquatic": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"ecology": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 12-1"
+]
+},
+"objective": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"realms": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"indigenous": {
+"tests": 4,
+"n": 5,
+"which": [
+"2",
+"7",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"log cabin": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"expedition": {
+"tests": 1,
+"n": 2,
+"which": [
+"7"
+]
+},
+"strand": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"amphibian": {
+"tests": 1,
+"n": 2,
+"which": [
+"10"
+]
+},
+"retriever": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"conservation": {
+"tests": 4,
+"n": 6,
+"which": [
+"2",
+"6",
+"10",
+"Set 13-2"
+]
+},
+"evolve": {
+"tests": 2,
+"n": 3,
+"which": [
+"9",
+"Set 12-1"
+]
+},
+"foliage": {
+"tests": 1,
+"n": 1,
+"which": [
+"7"
+]
+},
+"subsist": {
+"tests": 1,
+"n": 1,
+"which": [
+"7"
+]
+},
+"depleted": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"anthropologists": {
+"tests": 1,
+"n": 1,
+"which": [
+"7"
+]
+},
+"infer": {
+"tests": 1,
+"n": 3,
+"which": [
+"7"
+]
+},
+"synthetic": {
+"tests": 1,
+"n": 3,
+"which": [
+"1"
+]
+},
+"irreversible": {
+"tests": 1,
+"n": 2,
+"which": [
+"1"
+]
+},
+"advocate": {
+"tests": 4,
+"n": 8,
+"which": [
+"1",
+"4",
+"Set 12-1",
+"Set 13-2"
+]
+},
+"nutrition": {
+"tests": 2,
+"n": 3,
+"which": [
+"10",
+"Set 12-1"
+]
+},
+"in moderation": {
+"tests": 1,
+"n": 2,
+"which": [
+"1"
+]
+},
+"fortify": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"charter a bus": {
+"tests": 1,
+"n": 3,
+"which": [
+"3"
+]
+},
+"outing": {
+"tests": 1,
+"n": 2,
+"which": [
+"3"
+]
+},
+"sturdy": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"refrain": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"beaver": {
+"tests": 1,
+"n": 4,
+"which": [
+"Set 13-2"
+]
+},
+"backpack": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"gear": {
+"tests": 2,
+"n": 7,
+"which": [
+"7",
+"Set 13-1"
+]
+},
+"explore": {
+"tests": 5,
+"n": 9,
+"which": [
+"3",
+"7",
+"8",
+"10",
+"Set 12-1"
+]
+},
+"accompany": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"incorporate": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"touched on": {
+"tests": 1,
+"n": 2,
+"which": [
+"3"
+]
+},
+"came up with": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"navigate": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"drew": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"upcoming": {
+"tests": 4,
+"n": 8,
+"which": [
+"6",
+"Set 12-1",
+"Set 12-2",
+"Set 13-1"
+]
+},
+"extensive": {
+"tests": 3,
+"n": 4,
+"which": [
+"2",
+"3",
+"8"
+]
+},
+"extent": {
+"tests": 2,
+"n": 2,
+"which": [
+"3",
+"6"
+]
+},
+"get off": {
+"tests": 3,
+"n": 3,
+"which": [
+"3",
+"7",
+"8"
+]
+},
+"hazard": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"mediterranean": {
+"tests": 1,
+"n": 2,
+"which": [
+"5"
+]
+},
+"sprawling": {
+"tests": 1,
+"n": 2,
+"which": [
+"6"
+]
+},
+"influx": {
+"tests": 1,
+"n": 1,
+"which": [
+"4"
+]
+},
+"lively": {
+"tests": 2,
+"n": 2,
+"which": [
+"Set 12-1",
+"Set 12-2"
+]
+},
+"mingle": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"exotic": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"came across": {
+"tests": 1,
+"n": 2,
+"which": [
+"10"
+]
+},
+"make up for": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"carnival": {
+"tests": 2,
+"n": 6,
+"which": [
+"4",
+"Set 13-1"
+]
+},
+"spectators": {
+"tests": 3,
+"n": 3,
+"which": [
+"6",
+"8",
+"Set 13-1"
+]
+},
+"vendors": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"clown": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"amused": {
+"tests": 2,
+"n": 2,
+"which": [
+"5",
+"10"
+]
+},
+"intricate": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"portraits": {
+"tests": 2,
+"n": 3,
+"which": [
+"1",
+"6"
+]
+},
+"elaborate": {
+"tests": 3,
+"n": 5,
+"which": [
+"7",
+"Set 12-2",
+"Set 13-1"
+]
+},
+"glamorous": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"sugary": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"stuffed": {
+"tests": 2,
+"n": 2,
+"which": [
+"Set 12-1",
+"Set 13-2"
+]
+},
+"decoration": {
+"tests": 1,
+"n": 2,
+"which": [
+"1"
+]
+},
+"revive": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"accessory": {
+"tests": 1,
+"n": 2,
+"which": [
+"1"
+]
+},
+"affluent": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"amenity": {
+"tests": 2,
+"n": 3,
+"which": [
+"4",
+"5"
+]
+},
+"anticipate": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"apparently": {
+"tests": 3,
+"n": 3,
+"which": [
+"5",
+"8",
+"Set 12-1"
+]
+},
+"appeal": {
+"tests": 7,
+"n": 14,
+"which": [
+"3",
+"5",
+"7",
+"9",
+"10",
+"Set 12-2",
+"Set 13-2"
+]
+},
+"appreciation": {
+"tests": 3,
+"n": 3,
+"which": [
+"9",
+"Set 12-1",
+"Set 12-2"
+]
+},
+"appropriate": {
+"tests": 5,
+"n": 6,
+"which": [
+"1",
+"2",
+"10",
+"Set 12-1",
+"Set 13-2"
+]
+},
+"arousal": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"assemble": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"at any cost": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"auction": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"bemoan": {
+"tests": 1,
+"n": 2,
+"which": [
+"8"
+]
+},
+"bolster": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"elegant": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"texture": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"additive": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 12-1"
+]
+},
+"fussy": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"incentive": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"grant": {
+"tests": 5,
+"n": 7,
+"which": [
+"2",
+"4",
+"7",
+"8",
+"10"
+]
+},
+"compelling": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"critic": {
+"tests": 5,
+"n": 11,
+"which": [
+"1",
+"2",
+"4",
+"9",
+"Set 12-1"
+]
+},
+"distinct": {
+"tests": 3,
+"n": 3,
+"which": [
+"2",
+"3",
+"Set 13-2"
+]
+},
+"dub": {
+"tests": 1,
+"n": 2,
+"which": [
+"5"
+]
+},
+"genre": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"narrative": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"overshadowed by": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"popularity": {
+"tests": 6,
+"n": 7,
+"which": [
+"1",
+"3",
+"6",
+"9",
+"10",
+"Set 12-2"
+]
+},
+"portray": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 12-2"
+]
+},
+"sarcasm": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"spectacle": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"spectacular": {
+"tests": 3,
+"n": 3,
+"which": [
+"2",
+"6",
+"9"
+]
+},
+"stunning": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"plot": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"go": {
+"tests": 14,
+"n": 151,
+"which": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"Set 12-1",
+"Set 12-2",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"contemplative": {
+"tests": 1,
+"n": 2,
+"which": [
+"1"
+]
+},
+"err": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"heed": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"take into account": {
+"tests": 1,
+"n": 2,
+"which": [
+"2"
+]
+},
+"manner": {
+"tests": 3,
+"n": 5,
+"which": [
+"2",
+"3",
+"Set 12-1"
+]
+},
+"virtue": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"moral": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"assured": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"importance": {
+"tests": 3,
+"n": 5,
+"which": [
+"2",
+"Set 12-1",
+"Set 13-1"
+]
+},
+"ferry": {
+"tests": 2,
+"n": 6,
+"which": [
+"3",
+"6"
+]
+},
+"ashore": {
+"tests": 1,
+"n": 3,
+"which": [
+"7"
+]
+},
+"definitely": {
+"tests": 5,
+"n": 8,
+"which": [
+"1",
+"3",
+"7",
+"Set 12-1",
+"Set 13-1"
+]
+},
+"hardly": {
+"tests": 3,
+"n": 4,
+"which": [
+"1",
+"3",
+"4"
+]
+},
+"got around to": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"grip": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"modest": {
+"tests": 3,
+"n": 4,
+"which": [
+"5",
+"6",
+"8"
+]
+},
+"inhabitant": {
+"tests": 2,
+"n": 2,
+"which": [
+"7",
+"9"
+]
+},
+"tender": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"municipal": {
+"tests": 3,
+"n": 4,
+"which": [
+"4",
+"6",
+"8"
+]
+},
+"layout": {
+"tests": 1,
+"n": 2,
+"which": [
+"3"
+]
+},
+"instruct": {
+"tests": 2,
+"n": 2,
+"which": [
+"10",
+"Set 13-2"
+]
+},
+"suite": {
+"tests": 2,
+"n": 6,
+"which": [
+"4",
+"Set 13-2"
+]
+},
+"proposal": {
+"tests": 2,
+"n": 8,
+"which": [
+"3",
+"5"
+]
+},
+"committee": {
+"tests": 4,
+"n": 6,
+"which": [
+"1",
+"3",
+"6",
+"Set 13-2"
+]
+},
+"gross": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"portfolio": {
+"tests": 1,
+"n": 2,
+"which": [
+"6"
+]
+},
+"conduct": {
+"tests": 4,
+"n": 5,
+"which": [
+"5",
+"10",
+"Set 12-2",
+"Set 13-1"
+]
+},
+"practitioner": {
+"tests": 2,
+"n": 8,
+"which": [
+"4",
+"9"
+]
+},
+"particle": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"stun": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"sympathy": {
+"tests": 2,
+"n": 2,
+"which": [
+"3",
+"Set 12-2"
+]
+},
+"inventory": {
+"tests": 1,
+"n": 6,
+"which": [
+"7"
+]
+},
+"toss": {
+"tests": 2,
+"n": 2,
+"which": [
+"3",
+"Set 13-2"
+]
+},
+"commodity": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"activist": {
+"tests": 2,
+"n": 2,
+"which": [
+"2",
+"4"
+]
+},
+"prominent": {
+"tests": 2,
+"n": 2,
+"which": [
+"2",
+"Set 13-2"
+]
+},
+"boast": {
+"tests": 1,
+"n": 2,
+"which": [
+"2"
+]
+},
+"solely": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"venue": {
+"tests": 2,
+"n": 3,
+"which": [
+"1",
+"Set 13-1"
+]
+},
+"induce": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"behalf": {
+"tests": 2,
+"n": 2,
+"which": [
+"3",
+"Set 13-1"
+]
+},
+"compliance": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"counterpart": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"distribution": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"circuit": {
+"tests": 1,
+"n": 1,
+"which": [
+"7"
+]
+},
+"nasty": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"continent": {
+"tests": 2,
+"n": 2,
+"which": [
+"3",
+"10"
+]
+},
+"consensus": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"restoration": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"haul": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"disposal": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"coastal": {
+"tests": 2,
+"n": 3,
+"which": [
+"2",
+"5"
+]
+},
+"aboard": {
+"tests": 2,
+"n": 2,
+"which": [
+"5",
+"9"
+]
+},
+"cargo": {
+"tests": 1,
+"n": 2,
+"which": [
+"6"
+]
+},
+"tray": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"cab": {
+"tests": 1,
+"n": 3,
+"which": [
+"5"
+]
+},
+"instantly": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"headache": {
+"tests": 2,
+"n": 2,
+"which": [
+"1",
+"5"
+]
+},
+"sore": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"antibiotic": {
+"tests": 2,
+"n": 9,
+"which": [
+"Set 12-1",
+"Set 13-1"
+]
+},
+"specimen": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"incidence": {
+"tests": 2,
+"n": 2,
+"which": [
+"3",
+"Set 12-1"
+]
+},
+"prevalence": {
+"tests": 2,
+"n": 2,
+"which": [
+"2",
+"Set 12-1"
+]
+},
+"epidemic": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"appall": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"dreadful": {
+"tests": 1,
+"n": 1,
+"which": [
+"7"
+]
+},
+"grim": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"archive": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"receipt": {
+"tests": 4,
+"n": 8,
+"which": [
+"4",
+"8",
+"10",
+"Set 12-2"
+]
+},
+"invoice": {
+"tests": 3,
+"n": 4,
+"which": [
+"4",
+"Set 12-2",
+"Set 13-1"
+]
+},
+"memo": {
+"tests": 2,
+"n": 2,
+"which": [
+"6",
+"7"
+]
+},
+"allegedly": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"analogy": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"dense": {
+"tests": 2,
+"n": 2,
+"which": [
+"5",
+"Set 13-1"
+]
+},
+"diameter": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"mammal": {
+"tests": 1,
+"n": 2,
+"which": [
+"10"
+]
+},
+"rhetoric": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"propaganda": {
+"tests": 2,
+"n": 2,
+"which": [
+"1",
+"10"
+]
+},
+"petition": {
+"tests": 4,
+"n": 6,
+"which": [
+"1",
+"4",
+"6",
+"7"
+]
+},
+"parade": {
+"tests": 1,
+"n": 14,
+"which": [
+"Set 13-1"
+]
+},
+"arena": {
+"tests": 4,
+"n": 5,
+"which": [
+"4",
+"8",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"knit": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"sentiment": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"parental": {
+"tests": 3,
+"n": 3,
+"which": [
+"2",
+"8",
+"10"
+]
+},
+"restraint": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"feather": {
+"tests": 1,
+"n": 1,
+"which": [
+"4"
+]
+},
+"scent": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"tribal": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"utter": {
+"tests": 1,
+"n": 1,
+"which": [
+"4"
+]
+},
+"doctrine": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"canal": {
+"tests": 2,
+"n": 21,
+"which": [
+"5",
+"6"
+]
+},
+"entail": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"incur": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"divert": {
+"tests": 1,
+"n": 1,
+"which": [
+"8"
+]
+},
+"cord": {
+"tests": 2,
+"n": 3,
+"which": [
+"8",
+"9"
+]
+},
+"rod": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"lid": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"stagger": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"dash": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"adverse": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"instrumental": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"mandatory": {
+"tests": 2,
+"n": 2,
+"which": [
+"1",
+"9"
+]
+},
+"abolish": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"enact": {
+"tests": 1,
+"n": 1,
+"which": [
+"2"
+]
+},
+"inclusion": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"hierarchy": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"prince": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 12-2"
+]
+},
+"exile": {
+"tests": 1,
+"n": 1,
+"which": [
+"4"
+]
+},
+"lodge": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"lounge": {
+"tests": 1,
+"n": 1,
+"which": [
+"7"
+]
+},
+"compliment": {
+"tests": 2,
+"n": 2,
+"which": [
+"3",
+"10"
+]
+},
+"exaggerate": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 12-2"
+]
+},
+"appraisal": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"inhabit": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"specialty": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"supervise": {
+"tests": 2,
+"n": 2,
+"which": [
+"6",
+"Set 12-2"
+]
+},
+"supervision": {
+"tests": 2,
+"n": 3,
+"which": [
+"Set 12-2",
+"Set 13-1"
+]
+},
+"elevate": {
+"tests": 1,
+"n": 1,
+"which": [
+"7"
+]
+},
+"subscription": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 13-2"
+]
+},
+"lengthy": {
+"tests": 1,
+"n": 1,
+"which": [
+"5"
+]
+},
+"albeit": {
+"tests": 1,
+"n": 1,
+"which": [
+"3"
+]
+},
+"indirect": {
+"tests": 2,
+"n": 2,
+"which": [
+"1",
+"7"
+]
+},
+"constrain": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"thorough": {
+"tests": 1,
+"n": 2,
+"which": [
+"5"
+]
+},
+"recipient": {
+"tests": 2,
+"n": 2,
+"which": [
+"4",
+"6"
+]
+},
+"collaboration": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-1"
+]
+},
+"prosperity": {
+"tests": 1,
+"n": 2,
+"which": [
+"2"
+]
+},
+"vet": {
+"tests": 1,
+"n": 3,
+"which": [
+"3"
+]
+},
+"wed": {
+"tests": 2,
+"n": 15,
+"which": [
+"5",
+"6"
+]
+},
+"portrait": {
+"tests": 2,
+"n": 5,
+"which": [
+"1",
+"6"
+]
+},
+"shot": {
+"tests": 1,
+"n": 2,
+"which": [
+"8"
+]
+},
+"assessment": {
+"tests": 2,
+"n": 3,
+"which": [
+"2",
+"3"
+]
+},
+"component": {
+"tests": 3,
+"n": 5,
+"which": [
+"4",
+"5",
+"Set 12-1"
+]
+},
+"affair": {
+"tests": 1,
+"n": 1,
+"which": [
+"7"
+]
+},
+"religious": {
+"tests": 1,
+"n": 1,
+"which": [
+"1"
+]
+},
+"vary": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"bond": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"procedure": {
+"tests": 6,
+"n": 8,
+"which": [
+"2",
+"3",
+"5",
+"7",
+"10",
+"Set 12-2"
+]
+},
+"adapt": {
+"tests": 2,
+"n": 2,
+"which": [
+"Set 12-2",
+"Set 13-1"
+]
+},
+"deficit": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"expenditure": {
+"tests": 1,
+"n": 1,
+"which": [
+"6"
+]
+},
+"pension": {
+"tests": 4,
+"n": 18,
+"which": [
+"2",
+"7",
+"9",
+"Set 13-2"
+]
+},
+"venture": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"practical": {
+"tests": 5,
+"n": 7,
+"which": [
+"1",
+"2",
+"Set 12-1",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"instruction": {
+"tests": 4,
+"n": 10,
+"which": [
+"3",
+"6",
+"8",
+"9"
+]
+},
+"compete": {
+"tests": 4,
+"n": 5,
+"which": [
+"3",
+"8",
+"Set 12-1",
+"Set 12-2"
+]
+},
+"reduction": {
+"tests": 3,
+"n": 3,
+"which": [
+"4",
+"8",
+"Set 13-1"
+]
+},
+"invent": {
+"tests": 3,
+"n": 7,
+"which": [
+"4",
+"Set 12-1",
+"Set 13-1"
+]
+},
+"participant": {
+"tests": 3,
+"n": 3,
+"which": [
+"1",
+"Set 12-2",
+"Set 13-1"
+]
+},
+"capable": {
+"tests": 1,
+"n": 1,
+"which": [
+"10"
+]
+},
+"initiative": {
+"tests": 5,
+"n": 7,
+"which": [
+"1",
+"4",
+"8",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"contest": {
+"tests": 2,
+"n": 2,
+"which": [
+"1",
+"6"
+]
+},
+"crop": {
+"tests": 1,
+"n": 6,
+"which": [
+"4"
+]
+},
+"extension": {
+"tests": 2,
+"n": 4,
+"which": [
+"4",
+"Set 12-2"
+]
+},
+"mount": {
+"tests": 1,
+"n": 2,
+"which": [
+"5"
+]
+},
+"numerous": {
+"tests": 4,
+"n": 4,
+"which": [
+"6",
+"8",
+"Set 13-1",
+"Set 13-2"
+]
+},
+"diversity": {
+"tests": 1,
+"n": 2,
+"which": [
+"Set 13-1"
+]
+},
+"rid": {
+"tests": 3,
+"n": 7,
+"which": [
+"3",
+"7",
+"Set 13-1"
+]
+},
+"intense": {
+"tests": 3,
+"n": 5,
+"which": [
+"6",
+"8",
+"10"
+]
+},
+"contemporary": {
+"tests": 1,
+"n": 1,
+"which": [
+"9"
+]
+},
+"attractive": {
+"tests": 4,
+"n": 6,
+"which": [
+"3",
+"7",
+"9",
+"Set 12-2"
+]
+},
+"attraction": {
+"tests": 5,
+"n": 8,
+"which": [
+"2",
+"5",
+"9",
+"Set 12-2",
+"Set 13-2"
+]
+},
+"convert": {
+"tests": 3,
+"n": 3,
+"which": [
+"4",
+"8",
+"9"
+]
+},
+"expansion": {
+"tests": 2,
+"n": 2,
+"which": [
+"5",
+"7"
+]
+},
+"depress": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 13-2"
+]
+},
+"substitute": {
+"tests": 3,
+"n": 5,
+"which": [
+"1",
+"5",
+"Set 13-1"
+]
+},
+"hunt": {
+"tests": 2,
+"n": 2,
+"which": [
+"2",
+"7"
+]
+},
+"parallel": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-2"
+]
+},
+"intention": {
+"tests": 3,
+"n": 5,
+"which": [
+"1",
+"3",
+"4"
+]
+},
+"controversial": {
+"tests": 2,
+"n": 2,
+"which": [
+"8",
+"10"
+]
+},
+"presumably": {
+"tests": 3,
+"n": 3,
+"which": [
+"4",
+"7",
+"Set 13-2"
+]
+},
+"expose": {
+"tests": 2,
+"n": 3,
+"which": [
+"1",
+"3"
+]
+},
+"minor": {
+"tests": 3,
+"n": 11,
+"which": [
+"4",
+"8",
+"Set 13-1"
+]
+},
+"legislation": {
+"tests": 1,
+"n": 1,
+"which": [
+"Set 12-1"
+]
+},
+"restriction": {
+"tests": 3,
+"n": 12,
+"which": [
+"2",
+"3",
+"Set 12-2"
+]
+},
+"consult": {
+"tests": 6,
+"n": 6,
+"which": [
+"1",
+"5",
+"6",
+"9",
+"10",
+"Set 12-2"
+]
+},
+"obligation": {
+"tests": 2,
+"n": 4,
+"which": [
+"3",
+"6"
+]
+}
+}

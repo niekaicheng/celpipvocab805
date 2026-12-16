@@ -1,478 +1,662 @@
 // CELPIP CLB 7 每日词汇 · Day 17 内容数据（由 src/day17.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 17,
+  "uid": 11,
   "level": "B2",
-  "theme": "交通、城市设施与公共场所 B2（1/2）",
-  "themeEn": "Transportation, City & Public Facilities (1/2)",
-  "subtitle": "第一层 · 场景 6：交通、城市设施与公共场所 B2（1/2） 全 12 词"
+  "theme": "工作、职业与商业管理 B2（2/2）",
+  "themeEn": "Work, Employment & Business (2/2)",
+  "subtitle": "第一层 · 场景 2：工作、职业与商业管理 B2（2/2） 全 16 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "venue",
+    "word": "endorsement",
     "pos": "n.",
-    "ipa": "/ˈvenjuː/",
-    "zh": "场地、会场",
-    "en": "The place where an event such as a concert, meeting or sports game happens.",
+    "ipa": "/ɪnˈdɔːrsmənt/",
+    "zh": "支持、认可；代言",
+    "en": "Public support or approval; also a famous person's paid promotion of a product.",
     "collocations": [
-      "wedding venue",
-      "change of venue",
-      "concert venue"
+      "celebrity endorsement",
+      "receive an endorsement",
+      "strong endorsement"
     ],
-    "example": "Because of the rain, the venue for the concert moved from the park to the school gym.",
-    "exampleZh": "因为下雨，音乐会的场地从公园改到了学校体育馆。",
-    "related": [],
+    "example": "The new recycling plan received the endorsement of every school in the district.",
+    "exampleZh": "新的回收计划得到了区内每一所学校的支持。",
+    "related": [
+      "endorse (v.)"
+    ],
     "stems": [
-      "venue",
-      "venues",
-      "venuees",
-      "venueed",
-      "venued",
-      "venueing",
-      "venuely",
-      "venuing"
+      "endorsement",
+      "endorsements",
+      "endorsementes",
+      "endorsemented",
+      "endorsementd",
+      "endorsementing",
+      "endorsemently"
     ],
-    "celpipNote": "活动通知必备：The venue has changed to Room 204（场地改到 204 室）。"
+    "celpipNote": "选举新闻：The candidate received the endorsement of the union（获得工会支持）。",
+    "freq": null
   },
   {
     "id": 2,
-    "word": "junction",
-    "pos": "n.",
-    "ipa": "/ˈdʒʌŋkʃn/",
-    "zh": "交叉路口；枢纽",
-    "en": "A place where roads or railway lines meet.",
+    "word": "endorse",
+    "pos": "v.",
+    "ipa": "/ɪnˈdɔːrs/",
+    "zh": "支持、赞同；为……代言；在（支票）背面签名",
+    "en": "To say publicly that you support someone or something; to sign the back of a cheque.",
     "collocations": [
-      "road junction",
-      "at the junction",
-      "busy junction"
+      "endorse a candidate",
+      "endorse a product",
+      "endorse a cheque"
     ],
-    "example": "There was a long traffic jam at the junction of Highway 401 and Highway 400.",
-    "exampleZh": "401 号和 400 号高速公路的交汇处堵了很长的车。",
+    "example": "Several local doctors endorsed the plan to build more bike lanes.",
+    "exampleZh": "几位本地医生公开支持修建更多自行车道的计划。",
     "related": [
-      "join (v.)"
+      "endorsement (n.)"
     ],
     "stems": [
-      "junction",
-      "junctions",
-      "junctiones",
-      "junctioned",
-      "junctiond",
-      "junctioning",
-      "junctionly"
+      "endorse",
+      "endorses",
+      "endorsees",
+      "endorseed",
+      "endorsed",
+      "endorseing",
+      "endorsely",
+      "endorsing"
     ],
-    "celpipNote": "北美日常多说 intersection；junction 多见于铁路、高速和英式英语。"
+    "celpipNote": "银行存支票时，柜员会让你 endorse the cheque（在背面签名）。",
+    "freq": null
   },
   {
     "id": 3,
-    "word": "canal",
+    "word": "donor",
     "pos": "n.",
-    "ipa": "/kəˈnæl/",
-    "zh": "运河",
-    "en": "A long channel of water built for boats or for carrying water to fields.",
+    "ipa": "/ˈdoʊnər/",
+    "zh": "捐赠者；（血、器官）捐献者",
+    "en": "A person who gives money, blood or an organ to help others.",
     "collocations": [
-      "Rideau Canal",
-      "along the canal",
-      "canal boat"
+      "blood donor",
+      "organ donor",
+      "anonymous donor"
     ],
-    "example": "In winter, people skate to work on the Rideau Canal in Ottawa.",
-    "exampleZh": "冬天，渥太华的人们在里多运河上溜冰去上班。",
-    "related": [],
+    "example": "An anonymous donor paid for new computers at the public library.",
+    "exampleZh": "一位匿名捐赠者为公共图书馆购买了新电脑。",
+    "related": [
+      "donate (v.)",
+      "donation (n.)"
+    ],
     "stems": [
-      "canal",
-      "canals",
-      "canales",
-      "canaled",
-      "canald",
-      "canaling",
-      "canally"
+      "donor",
+      "donors",
+      "donores",
+      "donored",
+      "donord",
+      "donoring",
+      "donorly",
+      "donorred",
+      "donorring"
     ],
-    "celpipNote": "渥太华的 Rideau Canal 冬天会变成世界最长的溜冰道之一。"
+    "celpipNote": "加拿大驾照/健康卡续期时会问你是否愿意 register as an organ donor。",
+    "freq": null
   },
   {
     "id": 4,
-    "word": "coastal",
-    "pos": "adj.",
-    "ipa": "/ˈkoʊstl/",
-    "zh": "沿海的、海岸的",
-    "en": "On or near a coast.",
+    "word": "trustee",
+    "pos": "n.",
+    "ipa": "/trʌˈstiː/",
+    "zh": "受托人；（学校）校董",
+    "en": "A person who manages money or property for others; in Canada, an elected member of a school board.",
     "collocations": [
-      "coastal town",
-      "coastal areas",
-      "coastal flooding"
+      "school trustee",
+      "board of trustees",
+      "trustee of the fund"
     ],
-    "example": "Many coastal towns in Nova Scotia depend on fishing and tourism.",
-    "exampleZh": "新斯科舍省的许多沿海小镇依靠渔业和旅游业。",
+    "example": "Parents met with their school trustee to discuss crowded classrooms.",
+    "exampleZh": "家长们和学区委员见面，讨论教室拥挤的问题。",
     "related": [
-      "coast (n.)"
+      "trust (n./v.)"
     ],
     "stems": [
-      "coastal",
-      "coastals",
-      "coastales",
-      "coastaled",
-      "coastald",
-      "coastaling",
-      "coastally"
+      "trustee",
+      "trustees",
+      "trusteees",
+      "trusteeed",
+      "trusteed",
+      "trusteeing",
+      "trusteely",
+      "trusteing"
     ],
-    "celpipNote": "coastal flooding（沿海洪水）是气候话题高频词。"
+    "celpipNote": "加拿大市政选举会同时选 school trustee（教育局委员）。",
+    "freq": null
   },
   {
     "id": 5,
-    "word": "municipal",
-    "pos": "adj.",
-    "ipa": "/mjuːˈnɪsɪpl/",
-    "zh": "市政的、市的",
-    "en": "Related to a city or town and its local government.",
+    "word": "purchaser",
+    "pos": "n.",
+    "ipa": "/ˈpɜːrtʃəsər/",
+    "zh": "购买者、买方",
+    "en": "A person or company that buys something.",
     "collocations": [
-      "municipal election",
-      "municipal services",
-      "municipal pool"
+      "first-time purchaser",
+      "the purchaser must",
+      "home purchaser"
     ],
-    "example": "The municipal pool offers free swimming lessons for children in the summer.",
-    "exampleZh": "市立游泳池夏天为孩子提供免费游泳课。",
+    "example": "The purchaser must show a receipt to return any item.",
+    "exampleZh": "买方退货时必须出示收据。",
     "related": [
-      "municipality (n.)"
+      "purchase (v./n.)"
     ],
     "stems": [
-      "municipal",
-      "municipals",
-      "municipales",
-      "municipaled",
-      "municipald",
-      "municipaling",
-      "municipally"
+      "purchaser",
+      "purchasers",
+      "purchaseres",
+      "purchasered",
+      "purchaserd",
+      "purchasering",
+      "purchaserly",
+      "purchaserred",
+      "purchaserring"
     ],
-    "celpipNote": "加拿大地方选举叫 municipal election；垃圾清运、公共泳池都是 municipal services。"
+    "celpipNote": "合同和购物条款里用 purchaser，日常说 buyer。",
+    "freq": null
   },
   {
     "id": 6,
-    "word": "shuttle",
-    "pos": "n. / v.",
-    "ipa": "/ˈʃʌtl/",
-    "zh": "班车、穿梭车；往返运送",
-    "en": "A bus, train or plane that travels regularly between two places; to move people back and forth.",
+    "word": "aggregate",
+    "pos": "n. / adj.",
+    "ipa": "/ˈæɡrɪɡət/",
+    "zh": "总计、合计；总的",
+    "en": "A total formed by adding several amounts together.",
     "collocations": [
-      "shuttle bus",
-      "airport shuttle",
-      "free shuttle"
+      "in aggregate",
+      "aggregate data",
+      "aggregate score"
     ],
-    "example": "The hotel offers a free shuttle to the airport every hour.",
-    "exampleZh": "酒店每小时提供一班去机场的免费接驳车。",
-    "related": [],
+    "example": "The report shows only aggregate data, so no single employee can be identified.",
+    "exampleZh": "报告只显示汇总数据，所以无法识别出任何一位员工。",
+    "related": [
+      "aggregation (n.)"
+    ],
     "stems": [
-      "shuttle",
-      "shuttles",
-      "shuttlees",
-      "shuttleed",
-      "shuttled",
-      "shuttleing",
-      "shuttlely",
-      "shuttling"
+      "aggregate",
+      "aggregates",
+      "aggregatees",
+      "aggregateed",
+      "aggregated",
+      "aggregateing",
+      "aggregately",
+      "aggregating"
     ],
-    "celpipNote": "酒店和大型活动常有 free shuttle（免费接驳车）。"
+    "celpipNote": "报告常写 aggregate results（汇总结果），只看总体，不看个人数据。",
+    "freq": null
   },
   {
     "id": 7,
-    "word": "frontier",
+    "word": "memo",
     "pos": "n.",
-    "ipa": "/frʌnˈtɪr/",
-    "zh": "边境；前沿、未开发领域",
-    "en": "The border between two countries; the limit of what is known or developed.",
+    "ipa": "/ˈmemoʊ/",
+    "zh": "备忘录、内部通知",
+    "en": "A short written message sent from one person or department to another inside an organization.",
     "collocations": [
-      "the frontier of science",
-      "new frontier",
-      "frontier town"
+      "send a memo",
+      "internal memo",
+      "according to the memo"
     ],
-    "example": "Artificial intelligence is the new frontier for many tech companies.",
-    "exampleZh": "人工智能是许多科技公司的新前沿。",
-    "related": [],
+    "example": "A memo from the manager reminded everyone to lock the back door.",
+    "exampleZh": "经理发来的一份内部通知提醒大家锁好后门。",
+    "related": [
+      "memorandum (n.)"
+    ],
     "stems": [
-      "frontier",
-      "frontiers",
-      "frontieres",
-      "frontiered",
-      "frontierd",
-      "frontiering",
-      "frontierly"
+      "memo",
+      "memos",
+      "memoes",
+      "memoed",
+      "memod",
+      "memoing",
+      "memoly"
     ],
-    "celpipNote": "比喻义常见：Space is the final frontier；the frontiers of medicine（医学前沿）。"
+    "celpipNote": "口语里也说 Didn't you get the memo?（你没听说吗？）",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "6",
+        "7"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "reservoir",
-    "pos": "n.",
-    "ipa": "/ˈrezərvwɑːr/",
-    "zh": "水库、蓄水池；储备",
-    "en": "A natural or artificial lake used to store water for a city; a large supply of something.",
+    "word": "compile",
+    "pos": "v.",
+    "ipa": "/kəmˈpaɪl/",
+    "zh": "汇编、整理（资料）",
+    "en": "To collect information from different places and arrange it in a list or book.",
     "collocations": [
-      "water reservoir",
-      "reservoir levels",
-      "a reservoir of talent"
+      "compile a list",
+      "compile a report",
+      "compile data"
     ],
-    "example": "After a dry summer, the city asked people to save water because the reservoir was low.",
-    "exampleZh": "一个干旱的夏天过后，因为水库水位低，市政府要求大家节约用水。",
+    "example": "Please compile a list of all the equipment that needs to be repaired.",
+    "exampleZh": "请把所有需要维修的设备整理成一份清单。",
     "related": [
-      "reserve (v./n.)"
+      "compilation (n.)"
     ],
     "stems": [
-      "reservoir",
-      "reservoirs",
-      "reservoires",
-      "reservoired",
-      "reservoird",
-      "reservoiring",
-      "reservoirly"
+      "compile",
+      "compiles",
+      "compilees",
+      "compileed",
+      "compiled",
+      "compileing",
+      "compilely",
+      "compiling"
     ],
-    "celpipNote": "干旱新闻：Reservoir levels are low（水库水位很低）。"
+    "celpipNote": "程序员的“编译”也是 compile。",
+    "freq": null
   },
   {
     "id": 9,
-    "word": "cargo",
-    "pos": "n.",
-    "ipa": "/ˈkɑːrɡoʊ/",
-    "zh": "货物",
-    "en": "Goods carried by a ship, plane or truck.",
+    "word": "supervise",
+    "pos": "v.",
+    "ipa": "/ˈsuːpərvaɪz/",
+    "zh": "监督、管理",
+    "en": "To watch a person or activity to make sure things are done correctly and safely.",
     "collocations": [
-      "cargo ship",
-      "cargo plane",
-      "unload the cargo"
+      "supervise staff",
+      "supervise children",
+      "closely supervised"
     ],
-    "example": "Huge cargo ships bring goods from Asia to the Port of Vancouver.",
-    "exampleZh": "巨大的货轮把亚洲的货物运到温哥华港。",
-    "related": [],
+    "example": "Lifeguards supervise the pool whenever it is open to the public.",
+    "exampleZh": "泳池对外开放时，一直有救生员看管。",
+    "related": [
+      "supervisor (n.)",
+      "supervision (n.)"
+    ],
     "stems": [
-      "cargo",
-      "cargos",
-      "cargoes",
-      "cargoed",
-      "cargod",
-      "cargoing",
-      "cargoly"
+      "supervise",
+      "supervises",
+      "supervisees",
+      "superviseed",
+      "supervised",
+      "superviseing",
+      "supervisely",
+      "supervising"
     ],
-    "celpipNote": "物流行业：cargo ship（货轮）、cargo bike（载货自行车）。"
+    "celpipNote": "工作经历描述常用：I supervised a team of five.",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "6",
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "lorry",
+    "word": "supervision",
     "pos": "n.",
-    "ipa": "/ˈlɔːri/",
-    "zh": "卡车、货车（英式）",
-    "en": "A large vehicle for carrying goods; the British word for truck.",
+    "ipa": "/ˌsuːpərˈvɪʒn/",
+    "zh": "监督、管理",
+    "en": "The act of watching over someone or something to make sure it is done properly.",
     "collocations": [
-      "lorry driver",
-      "delivery lorry",
-      "a heavy lorry"
+      "under supervision",
+      "without supervision",
+      "adult supervision"
     ],
-    "example": "In London, our tour guide called every truck a \"lorry\".",
-    "exampleZh": "在伦敦，我们的导游把每辆卡车都叫 “lorry”。",
+    "example": "New workers may use the machines only under the supervision of a manager.",
+    "exampleZh": "新员工只能在经理的监督下使用这些机器。",
     "related": [
-      "truck (美/加)"
+      "supervise (v.)",
+      "supervisor (n.)"
     ],
     "stems": [
-      "lorry",
-      "lorrys",
-      "lorryes",
-      "lorryed",
-      "lorryd",
-      "lorrying",
-      "lorryly",
-      "lorries",
-      "lorried",
-      "lorrily"
+      "supervision",
+      "supervisions",
+      "supervisiones",
+      "supervisioned",
+      "supervisiond",
+      "supervisioning",
+      "supervisionly"
     ],
-    "celpipNote": "英式用词，加拿大日常说 truck；考试里听到英国口音时要能听懂。"
+    "celpipNote": "Children under 12 must have adult supervision（12 岁以下儿童须有成人陪同）。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "Set 12-2",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "cab",
-    "pos": "n.",
-    "ipa": "/kæb/",
-    "zh": "出租车；（卡车）驾驶室",
-    "en": "A taxi; also the part of a truck or train where the driver sits.",
+    "word": "instruct",
+    "pos": "v.",
+    "ipa": "/ɪnˈstrʌkt/",
+    "zh": "指示、吩咐；教授",
+    "en": "To tell someone officially to do something; to teach a skill.",
     "collocations": [
-      "take a cab",
-      "call a cab",
-      "cab driver"
+      "instruct someone to",
+      "be instructed to",
+      "instruct a class"
     ],
-    "example": "It was raining so hard that we decided to take a cab home.",
-    "exampleZh": "雨下得太大，我们决定打车回家。",
+    "example": "The flight attendant instructed passengers to fasten their seat belts.",
+    "exampleZh": "空乘人员指示乘客系好安全带。",
     "related": [
-      "taxi (n.)"
+      "instruction (n.)",
+      "instructor (n.)"
     ],
     "stems": [
-      "cab",
-      "cabs",
-      "cabes",
-      "cabed",
-      "cabd",
-      "cabing",
-      "cably",
-      "cabbed",
-      "cabbing"
+      "instruct",
+      "instructs",
+      "instructes",
+      "instructed",
+      "instructd",
+      "instructing",
+      "instructly"
     ],
-    "celpipNote": "take a cab = take a taxi；Let's grab a cab（我们打个车吧）。"
+    "celpipNote": "Passengers are instructed to remain seated.（广播常用）",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "10",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "aboard",
-    "pos": "adv. / prep.",
-    "ipa": "/əˈbɔːrd/",
-    "zh": "在（船、飞机、火车）上",
-    "en": "On or onto a ship, plane, train or bus.",
+    "word": "terminate",
+    "pos": "v.",
+    "ipa": "/ˈtɜːrmɪneɪt/",
+    "zh": "终止、结束；解雇",
+    "en": "To end something officially; to end someone's job.",
     "collocations": [
-      "all aboard",
-      "welcome aboard",
-      "go aboard"
+      "terminate a contract",
+      "terminate employment",
+      "this train terminates here"
     ],
-    "example": "More than three hundred passengers were aboard the ferry to Victoria.",
-    "exampleZh": "开往维多利亚的渡轮上有三百多名乘客。",
+    "example": "Either side may terminate the contract with thirty days' notice.",
+    "exampleZh": "任何一方提前三十天通知即可终止合同。",
     "related": [
-      "board (v.)"
+      "termination (n.)",
+      "terminal (n./adj.)"
     ],
     "stems": [
-      "aboard",
-      "aboards",
-      "aboardes",
-      "aboarded",
-      "aboardd",
-      "aboarding",
-      "aboardly"
+      "terminate",
+      "terminates",
+      "terminatees",
+      "terminateed",
+      "terminated",
+      "terminateing",
+      "terminately",
+      "terminating"
     ],
-    "celpipNote": "广播常见：Welcome aboard Flight 312；新同事入职也可以说 Welcome aboard!"
+    "celpipNote": "地铁广播：This train terminates at Union Station（本车终点站 Union）。",
+    "freq": null
+  },
+  {
+    "id": 13,
+    "word": "commence",
+    "pos": "v.",
+    "ipa": "/kəˈmens/",
+    "zh": "开始（正式）",
+    "en": "To begin, used in formal situations.",
+    "collocations": [
+      "commence work",
+      "commence on",
+      "the ceremony will commence"
+    ],
+    "example": "Construction will commence on Monday and finish before the end of May.",
+    "exampleZh": "施工将于周一开始，并在五月底前完成。",
+    "related": [
+      "commencement (n.)"
+    ],
+    "stems": [
+      "commence",
+      "commences",
+      "commencees",
+      "commenceed",
+      "commenced",
+      "commenceing",
+      "commencely",
+      "commencing"
+    ],
+    "celpipNote": "commence = begin 的正式版；北美毕业典礼叫 commencement。",
+    "freq": null
+  },
+  {
+    "id": 14,
+    "word": "defer",
+    "pos": "v.",
+    "ipa": "/dɪˈfɜːr/",
+    "zh": "推迟、延期；听从",
+    "en": "To delay something until later; to accept someone else's decision because you respect them.",
+    "collocations": [
+      "defer payment",
+      "defer a decision",
+      "defer to someone"
+    ],
+    "example": "She asked the university to defer her admission for one year.",
+    "exampleZh": "她请求大学把她的入学推迟一年。",
+    "related": [
+      "deferral (n.)"
+    ],
+    "stems": [
+      "defer",
+      "defers",
+      "deferes",
+      "defered",
+      "deferd",
+      "defering",
+      "deferly",
+      "deferred",
+      "deferring"
+    ],
+    "celpipNote": "学业：defer admission（推迟入学）；付款：defer payment（延期付款）。",
+    "freq": null
+  },
+  {
+    "id": 15,
+    "word": "subordinate",
+    "pos": "n. / adj.",
+    "ipa": "/səˈbɔːrdɪnət/",
+    "zh": "下属；次要的",
+    "en": "A person with a lower position at work; less important than something else.",
+    "collocations": [
+      "manage subordinates",
+      "subordinate role",
+      "subordinate to"
+    ],
+    "example": "A good manager listens to subordinates instead of just giving orders.",
+    "exampleZh": "好的经理会听取下属的意见，而不只是下命令。",
+    "related": [
+      "subordination (n.)"
+    ],
+    "stems": [
+      "subordinate",
+      "subordinates",
+      "subordinatees",
+      "subordinateed",
+      "subordinated",
+      "subordinateing",
+      "subordinately",
+      "subordinating"
+    ],
+    "celpipNote": "正式书面用词，口语一般说 the people on my team。",
+    "freq": null
+  },
+  {
+    "id": 16,
+    "word": "contingent",
+    "pos": "adj. / n.",
+    "ipa": "/kənˈtɪndʒənt/",
+    "zh": "取决于……的；（一群）代表团、小分队",
+    "en": "Depending on something else happening; a group of people representing a country or organization.",
+    "collocations": [
+      "contingent on",
+      "a contingent of",
+      "contingent upon approval"
+    ],
+    "example": "The job offer is contingent on a successful reference check.",
+    "exampleZh": "这份录用通知要以推荐人核查通过为前提。",
+    "related": [
+      "contingency (n.)"
+    ],
+    "stems": [
+      "contingent",
+      "contingents",
+      "contingentes",
+      "contingented",
+      "contingentd",
+      "contingenting",
+      "contingently"
+    ],
+    "celpipNote": "The offer is contingent on a background check（录用取决于背景调查）。",
+    "freq": null
   }
 ];
-const PASSAGE_TITLE = "Planning the Harbour Festival";
-const PASSAGE_TITLE_ZH = "筹备港口节";
+const PASSAGE_TITLE = "A Memo from the Food Bank";
+const PASSAGE_TITLE_ZH = "食物银行的一份内部通知";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Every August, our small coastal town holds a harbour festival, and this year I joined the planning team.",
-    "zh": "每年八月，我们这个沿海小镇都会举办港口节，今年我加入了筹备组。",
+    "en": "Last week, the board of trustees at the Eastside Food Bank sent a memo to all staff and volunteers.",
+    "zh": "上周，东区食物银行的理事会给全体员工和志愿者发了一份内部通知。",
     "words": [
-      "coastal"
+      "trustee",
+      "memo"
     ]
   },
   {
     "id": 2,
-    "en": "Our first problem was the venue: the old fish market was being repaired.",
-    "zh": "我们的第一个问题是场地：老鱼市正在维修。",
+    "en": "It explained that a large donor had offered to fund a new warehouse, but the gift was contingent on a full safety review.",
+    "zh": "通知说明，一位大捐赠者愿意资助一座新仓库，但这笔捐款要以一次全面的安全审查为前提。",
     "words": [
-      "venue"
+      "donor",
+      "contingent"
     ]
   },
   {
     "id": 3,
-    "en": "The municipal office offered us the parking lot beside the canal, which turned out to be perfect.",
-    "zh": "市政办公室把运河边的停车场给了我们，结果再合适不过。",
+    "en": "Our coordinator, Mei, was instructed to compile a list of every safety problem in the old building.",
+    "zh": "我们的协调员 Mei 被吩咐把旧楼里的每个安全问题都整理成清单。",
     "words": [
-      "canal",
-      "municipal"
+      "compile",
+      "instruct"
     ]
   },
   {
     "id": 4,
-    "en": "To reduce traffic, we arranged a free shuttle from the train station every twenty minutes.",
-    "zh": "为了减少交通压力，我们安排了从火车站出发、每二十分钟一班的免费接驳车。",
+    "en": "She asked her subordinates to check fire exits, while she supervised the youth volunteers in the kitchen.",
+    "zh": "她让下属检查消防出口，自己则在厨房里带青少年志愿者。",
     "words": [
-      "shuttle"
+      "supervise",
+      "subordinate"
     ]
   },
   {
     "id": 5,
-    "en": "The police warned us that the junction near the bridge would be crowded, so volunteers helped direct cars.",
-    "zh": "警方提醒我们桥边的路口会很拥挤，于是志愿者们帮忙指挥车辆。",
+    "en": "Students under sixteen can only work under adult supervision, so the review took longer than planned.",
+    "zh": "十六岁以下的学生只能在成人监督下工作，所以审查花的时间比计划长。",
     "words": [
-      "junction"
+      "supervision"
     ]
   },
   {
     "id": 6,
-    "en": "A cargo ship company lent us shipping containers to use as food stands.",
-    "zh": "一家货运船公司借给我们一些集装箱当小吃摊。",
+    "en": "The board decided to defer the decision until the aggregate results were ready.",
+    "zh": "理事会决定等汇总结果出来后再做决定。",
     "words": [
-      "cargo"
+      "aggregate",
+      "defer"
     ]
   },
   {
     "id": 7,
-    "en": "A visitor from England laughed when a delivery lorry, as he called it, blocked the main gate for an hour.",
-    "zh": "一位来自英国的游客笑了起来，因为一辆送货的 “lorry”（他这么叫）把大门堵了一个小时。",
+    "en": "When the review finally commenced, the city's fire inspector found only two small problems.",
+    "zh": "审查终于开始后，市消防检查员只发现了两个小问题。",
     "words": [
-      "lorry"
+      "commence"
     ]
   },
   {
     "id": 8,
-    "en": "Because of a dry summer, the reservoir was low, so we used refillable water stations instead of bottles.",
-    "zh": "由于夏天干旱、水库水位低，我们用可续水的饮水站代替了瓶装水。",
+    "en": "With the inspector's endorsement, the donor agreed to move forward.",
+    "zh": "有了检查员的认可，捐赠者同意继续推进。",
     "words": [
-      "reservoir"
+      "endorsement",
+      "donor"
     ]
   },
   {
     "id": 9,
-    "en": "The highlight was a historic sailing ship, and hundreds of children went aboard to meet the crew.",
-    "zh": "最精彩的是一艘历史帆船，几百个孩子登船去见船员。",
+    "en": "The food bank will be the purchaser of a former furniture store, and the old lease will be terminated in June.",
+    "zh": "食物银行将买下一家旧家具店，旧租约将在六月终止。",
     "words": [
-      "aboard"
+      "purchaser",
+      "terminate"
     ]
   },
   {
     "id": 10,
-    "en": "One sailor told stories about life on the old frontier, when the town was only a few houses by the sea.",
-    "zh": "一位水手讲述了早年边疆生活的故事，那时小镇只是海边的几栋房子。",
+    "en": "Several local businesses have publicly endorsed the project and offered free help with the move.",
+    "zh": "几家本地企业公开支持这个项目，并提供免费的搬迁帮助。",
     "words": [
-      "frontier"
+      "endorse"
     ]
   },
   {
     "id": 11,
-    "en": "At midnight, when the shuttle stopped, people shared cabs back to their hotels.",
-    "zh": "午夜接驳车停运后，人们合乘出租车回酒店。",
-    "words": [
-      "shuttle",
-      "cab"
-    ]
+    "en": "Mei says the new space will double the number of families we can serve each week.",
+    "zh": "Mei 说，新场地能让我们每周服务的家庭数量翻一番。",
+    "words": []
   },
   {
     "id": 12,
-    "en": "Tired but happy, our team agreed that this was the best festival in years.",
-    "zh": "我们团队虽然很累，但都很开心，一致认为这是多年来最好的一届。",
-    "words": []
+    "en": "The memo ended with a simple line: \"Thank you for everything you do.\"",
+    "zh": "通知最后只有一句简单的话：“感谢你们所做的一切。”",
+    "words": [
+      "memo"
+    ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. Why did the festival need a new venue?",
+    "question": "1. What condition did the donor attach to the gift?",
     "options": [
-      "The canal was too dangerous",
-      "The fish market was under repair",
-      "The town had no parking lot",
-      "The municipal office was closed"
+      "The food bank had to hire more staff",
+      "A full safety review had to be done first",
+      "The new warehouse had to be named after the donor",
+      "Youth volunteers could no longer work in the kitchen"
     ],
     "answer": 1,
-    "explanation": "第 2 句：the old fish market was being repaired。"
+    "explanation": "第 2 句：the gift was contingent on a full safety review。"
   },
   {
-    "question": "2. Why were water stations used instead of bottled water?",
+    "question": "2. Why did the review take longer than planned?",
     "options": [
-      "Bottles were too expensive",
-      "The cargo company did not deliver bottles",
-      "The dry summer had left the reservoir low",
-      "Visitors from England asked for them"
+      "Young volunteers needed adult supervision",
+      "The fire inspector was on holiday",
+      "The board could not find a new building",
+      "Mei resigned during the review"
+    ],
+    "answer": 0,
+    "explanation": "第 5 句：Students under sixteen can only work under adult supervision, so the review took longer…"
+  },
+  {
+    "question": "3. What will happen to the old lease?",
+    "options": [
+      "It will be renewed for another year",
+      "It will be given to a furniture store",
+      "It will end in June",
+      "It will be sold to the donor"
     ],
     "answer": 2,
-    "explanation": "第 8 句：the reservoir was low, so we used refillable water stations…"
-  },
-  {
-    "question": "3. How did many people get back to their hotels late at night?",
-    "options": [
-      "By shuttle bus",
-      "By sharing taxis",
-      "By sailing ship",
-      "By walking along the canal"
-    ],
-    "answer": 1,
-    "explanation": "第 11 句：people shared cabs back to their hotels。"
+    "explanation": "第 9 句：the old lease will be terminated in June。"
   }
 ];

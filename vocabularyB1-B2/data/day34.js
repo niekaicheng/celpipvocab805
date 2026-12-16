@@ -1,659 +1,591 @@
 // CELPIP CLB 7 每日词汇 · Day 34 内容数据（由 src/day34.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 34,
+  "uid": 9,
   "level": "B2",
-  "theme": "B2 补充：社会、工作与表达 B2（1/2）",
-  "themeEn": "B2 Extra: Society, Work & Expression (1/2)",
-  "subtitle": "第一层：B2 补充：社会、工作与表达 B2（1/2） 全 17 词"
+  "theme": "政府、法律、政策与公共管理 B2（3/3）",
+  "themeEn": "Government, Law & Public Policy (3/3)",
+  "subtitle": "第一层 · 场景 1：政府、法律、政策与公共管理 B2（3/3） 全 14 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "behalf",
+    "word": "hostage",
     "pos": "n.",
-    "ipa": "/bɪˈhæf/",
-    "zh": "代表（on behalf of）",
-    "en": "Used in \"on behalf of\": for, or instead of, someone.",
+    "ipa": "/ˈhɑːstɪdʒ/",
+    "zh": "人质",
+    "en": "A person who is kept as a prisoner until certain demands are met.",
     "collocations": [
-      "on behalf of",
-      "on my behalf",
-      "on behalf of the team"
+      "take someone hostage",
+      "hold hostage",
+      "hostage crisis"
     ],
-    "example": "I am writing on behalf of all the parents in Room 12.",
-    "exampleZh": "我代表 12 班所有家长写这封信。",
+    "example": "Some drivers feel held hostage by rising insurance prices.",
+    "exampleZh": "一些司机觉得自己被不断上涨的保险费“绑架”了。",
     "related": [],
     "stems": [
-      "behalf",
-      "behalfs",
-      "behalfes",
-      "behalfed",
-      "behalfd",
-      "behalfing",
-      "behalfly"
+      "hostage",
+      "hostages",
+      "hostagees",
+      "hostageed",
+      "hostaged",
+      "hostageing",
+      "hostagely",
+      "hostaging"
     ],
-    "celpipNote": "正式邮件开头：I am writing on behalf of the tenants' association（我代表租户协会写信）。"
+    "celpipNote": "比喻义常见：Customers are being held hostage by high prices（顾客被高价“绑架”）。",
+    "freq": null
   },
   {
     "id": 2,
-    "word": "prominent",
-    "pos": "adj.",
-    "ipa": "/ˈprɑːmɪnənt/",
-    "zh": "著名的、重要的；显眼的",
-    "en": "Important and well known; easy to see.",
+    "word": "raid",
+    "pos": "n. / v.",
+    "ipa": "/reɪd/",
+    "zh": "突击搜查；突袭",
+    "en": "A surprise visit by police to search a place; a sudden attack.",
     "collocations": [
-      "a prominent role",
-      "prominent figure",
-      "in a prominent place"
+      "police raid",
+      "carry out a raid",
+      "raid the fridge"
     ],
-    "example": "A prominent local chef agreed to cook at the charity dinner.",
-    "exampleZh": "一位本地知名厨师答应在慈善晚宴上掌勺。",
+    "example": "Police carried out a raid on a warehouse that was selling fake medicine.",
+    "exampleZh": "警方突击搜查了一个出售假药的仓库。",
     "related": [
-      "prominence (n.)",
-      "prominently (adv.)"
+      "raider (n.)"
     ],
     "stems": [
-      "prominent",
-      "prominents",
-      "prominentes",
-      "prominented",
-      "prominentd",
-      "prominenting",
-      "prominently"
+      "raid",
+      "raids",
+      "raides",
+      "raided",
+      "raidd",
+      "raiding",
+      "raidly"
     ],
-    "celpipNote": "play a prominent role in…（在……中扮演重要角色）。"
+    "celpipNote": "口语幽默用法：raid the fridge（翻冰箱找吃的）。",
+    "freq": null
   },
   {
     "id": 3,
-    "word": "nominate",
+    "word": "prosecute",
     "pos": "v.",
-    "ipa": "/ˈnɑːmɪneɪt/",
-    "zh": "提名、推荐；任命",
-    "en": "To officially suggest someone for a job, prize or position.",
+    "ipa": "/ˈprɑːsɪkjuːt/",
+    "zh": "起诉、检控",
+    "en": "To officially accuse someone of a crime in a court of law.",
     "collocations": [
-      "nominate someone for",
-      "be nominated as",
-      "nominate a candidate"
+      "be prosecuted for",
+      "prosecute a case",
+      "decide not to prosecute"
     ],
-    "example": "Our team nominated Maria for the Employee of the Month award.",
-    "exampleZh": "我们团队提名 Maria 为月度最佳员工。",
+    "example": "The company was prosecuted for dumping chemicals into the river.",
+    "exampleZh": "这家公司因向河里倾倒化学品而被起诉。",
     "related": [
-      "nomination (n.)",
-      "nominee (n.)"
+      "prosecution (n.)",
+      "prosecutor (n.)"
     ],
     "stems": [
-      "nominate",
-      "nominates",
-      "nominatees",
-      "nominateed",
-      "nominated",
-      "nominateing",
-      "nominately",
-      "nominating"
+      "prosecute",
+      "prosecutes",
+      "prosecutees",
+      "prosecuteed",
+      "prosecuted",
+      "prosecuteing",
+      "prosecutely",
+      "prosecuting"
     ],
-    "celpipNote": "I would like to nominate… 是推荐信、提名表的开头句。"
+    "celpipNote": "Trespassers will be prosecuted（擅闯者将被起诉）是常见告示牌。",
+    "freq": null
   },
   {
     "id": 4,
-    "word": "electoral",
+    "word": "liable",
     "pos": "adj.",
-    "ipa": "/ɪˈlektərəl/",
-    "zh": "选举的",
-    "en": "Related to elections.",
+    "ipa": "/ˈlaɪəbl/",
+    "zh": "负有法律责任的；容易……的",
+    "en": "Legally responsible for something; likely to do or suffer something.",
     "collocations": [
-      "electoral district",
-      "electoral system",
-      "electoral reform"
+      "be liable for damages",
+      "held liable",
+      "liable to change"
     ],
-    "example": "The new electoral map gives our town its own representative.",
-    "exampleZh": "新的选区地图让我们镇有了自己的代表。",
+    "example": "If your dog bites someone, you may be liable for their medical costs.",
+    "exampleZh": "如果你的狗咬了人，你可能要承担对方的医疗费。",
     "related": [
-      "election (n.)",
-      "elect (v.)"
+      "liability (n.)"
     ],
     "stems": [
-      "electoral",
-      "electorals",
-      "electorales",
-      "electoraled",
-      "electorald",
-      "electoraling",
-      "electorally"
+      "liable",
+      "liables",
+      "liablees",
+      "liableed",
+      "liabled",
+      "liableing",
+      "liablely",
+      "liabling"
     ],
-    "celpipNote": "加拿大联邦选区正式叫 electoral district（俗称 riding）。"
+    "celpipNote": "Prices are liable to change（价格可能变动）；You are liable for any damage（损坏由你负责）。",
+    "freq": null
   },
   {
     "id": 5,
-    "word": "bureaucracy",
-    "pos": "n.",
-    "ipa": "/bjʊˈrɑːkrəsi/",
-    "zh": "官僚作风；繁琐手续；官僚机构",
-    "en": "A system with many complicated rules and slow processes; the officials who run a government.",
+    "word": "allegedly",
+    "pos": "adv.",
+    "ipa": "/əˈledʒɪdli/",
+    "zh": "据称",
+    "en": "Used to report something that people say is true but has not been proved.",
     "collocations": [
-      "cut through the bureaucracy",
-      "too much bureaucracy",
-      "government bureaucracy"
+      "allegedly stole",
+      "allegedly involved",
+      "allegedly caused"
     ],
-    "example": "Getting a simple building permit involved a surprising amount of bureaucracy.",
-    "exampleZh": "办一张简单的建筑许可证，竟然要走那么多繁琐手续。",
+    "example": "The man allegedly broke into three cars on the same street.",
+    "exampleZh": "据称，这名男子在同一条街上撬了三辆车。",
     "related": [
-      "bureaucrat (n.)",
-      "bureaucratic (adj.)"
+      "allege (v.)",
+      "alleged (adj.)",
+      "allegation (n.)"
     ],
     "stems": [
-      "bureaucracy",
-      "bureaucracys",
-      "bureaucracyes",
-      "bureaucracyed",
-      "bureaucracyd",
-      "bureaucracying",
-      "bureaucracyly",
-      "bureaucracies",
-      "bureaucracied",
-      "bureaucracily"
+      "allegedly",
+      "allegedlys",
+      "allegedlyes",
+      "allegedlyed",
+      "allegedlyd",
+      "allegedlying",
+      "allegedlyly",
+      "allegedlies",
+      "allegedlied",
+      "allegedlily"
     ],
-    "celpipNote": "抱怨手续繁琐：There is too much bureaucracy（手续太多）。"
+    "celpipNote": "新闻必备词：用 allegedly 表示“还没证实”，避免直接指控。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "6"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "mandatory",
-    "pos": "adj.",
-    "ipa": "/ˈmændətɔːri/",
-    "zh": "强制的、必须的",
-    "en": "Required by a law or rule.",
+    "word": "allegation",
+    "pos": "n.",
+    "ipa": "/ˌæləˈɡeɪʃn/",
+    "zh": "指控、说法（未证实）",
+    "en": "A statement that someone has done something wrong, made without proof.",
     "collocations": [
-      "mandatory training",
-      "mandatory for all",
-      "mandatory retirement"
+      "deny the allegation",
+      "serious allegations",
+      "investigate allegations"
     ],
-    "example": "Safety training is mandatory for all new employees.",
-    "exampleZh": "所有新员工都必须参加安全培训。",
+    "example": "The manager denied the allegation that staff were not paid for overtime.",
+    "exampleZh": "经理否认了员工加班没有报酬的指控。",
     "related": [
-      "mandate (n./v.)"
+      "allege (v.)",
+      "allegedly (adv.)"
     ],
     "stems": [
-      "mandatory",
-      "mandatorys",
-      "mandatoryes",
-      "mandatoryed",
-      "mandatoryd",
-      "mandatorying",
-      "mandatoryly",
-      "mandatories",
-      "mandatoried",
-      "mandatorily"
+      "allegation",
+      "allegations",
+      "allegationes",
+      "allegationed",
+      "allegationd",
+      "allegationing",
+      "allegationly"
     ],
-    "celpipNote": "职场：Safety training is mandatory for all staff（全员必须参加）。"
+    "celpipNote": "deny the allegations（否认指控）是新闻固定搭配。",
+    "freq": null
   },
   {
     "id": 7,
-    "word": "advisory",
-    "pos": "adj. / n.",
-    "ipa": "/ədˈvaɪzəri/",
-    "zh": "咨询的、顾问的；（官方）警告、通告",
-    "en": "Giving advice; an official warning.",
+    "word": "conspiracy",
+    "pos": "n.",
+    "ipa": "/kənˈspɪrəsi/",
+    "zh": "阴谋、共谋",
+    "en": "A secret plan by a group to do something harmful or illegal.",
     "collocations": [
-      "advisory committee",
-      "weather advisory",
-      "travel advisory"
+      "conspiracy theory",
+      "be charged with conspiracy",
+      "a conspiracy to"
     ],
-    "example": "Environment Canada issued a fog advisory for the morning commute.",
-    "exampleZh": "加拿大环境部针对早高峰发布了大雾预警。",
+    "example": "My uncle believes in every conspiracy theory he reads online.",
+    "exampleZh": "我叔叔网上看到什么阴谋论都信。",
     "related": [
-      "advise (v.)",
-      "adviser (n.)"
+      "conspire (v.)"
     ],
     "stems": [
-      "advisory",
-      "advisorys",
-      "advisoryes",
-      "advisoryed",
-      "advisoryd",
-      "advisorying",
-      "advisoryly",
-      "advisories",
-      "advisoried",
-      "advisorily"
+      "conspiracy",
+      "conspiracys",
+      "conspiracyes",
+      "conspiracyed",
+      "conspiracyd",
+      "conspiracying",
+      "conspiracyly",
+      "conspiracies",
+      "conspiracied",
+      "conspiracily"
     ],
-    "celpipNote": "加拿大天气通告：a special weather statement / weather advisory。"
+    "celpipNote": "conspiracy theory（阴谋论）在讨论网络信息时非常常用。",
+    "freq": null
   },
   {
     "id": 8,
-    "word": "submission",
+    "word": "faction",
     "pos": "n.",
-    "ipa": "/səbˈmɪʃn/",
-    "zh": "提交（物）；屈服",
-    "en": "The act of giving a document for judgment; something submitted; accepting someone else's power.",
+    "ipa": "/ˈfækʃn/",
+    "zh": "派系、小集团",
+    "en": "A small group within a larger group that disagrees with the others.",
     "collocations": [
-      "submission deadline",
-      "online submission",
-      "in submission"
+      "rival factions",
+      "a small faction",
+      "faction within the party"
     ],
-    "example": "The deadline for all scholarship submissions is March 31.",
-    "exampleZh": "所有奖学金申请材料的提交截止日期是 3 月 31 日。",
+    "example": "The parents' committee split into two factions over the school uniform question.",
+    "exampleZh": "家长委员会因为校服问题分成了两派。",
     "related": [
-      "submit (v.)"
+      "factional (adj.)"
     ],
     "stems": [
-      "submission",
-      "submissions",
-      "submissiones",
-      "submissioned",
-      "submissiond",
-      "submissioning",
-      "submissionly"
+      "faction",
+      "factions",
+      "factiones",
+      "factioned",
+      "factiond",
+      "factioning",
+      "factionly"
     ],
-    "celpipNote": "申请材料：The deadline for submissions is Friday（截止日周五）。"
+    "celpipNote": "社团、工会、政党内部的“派系”都可用 faction。",
+    "freq": null
   },
   {
     "id": 9,
-    "word": "commentator",
+    "word": "coup",
     "pos": "n.",
-    "ipa": "/ˈkɑːmənteɪtər/",
-    "zh": "评论员；解说员",
-    "en": "A person who discusses news or describes a sports event on TV or radio.",
+    "ipa": "/kuː/",
+    "zh": "政变；（意外的）成功",
+    "en": "A sudden, often violent, takeover of a government; also a surprising success.",
     "collocations": [
-      "sports commentator",
-      "political commentator",
-      "TV commentator"
+      "military coup",
+      "attempted coup",
+      "a major coup"
     ],
-    "example": "The hockey commentator spoke so fast that I missed half the words.",
-    "exampleZh": "冰球解说员说得太快，我漏听了一半的词。",
+    "example": "Getting the famous chef to open a restaurant in our small town was a real coup.",
+    "exampleZh": "能请到那位名厨在我们小镇开餐厅，真是一大成功。",
     "related": [
-      "commentary (n.)",
-      "comment (v./n.)"
+      "coup d'état"
     ],
     "stems": [
-      "commentator",
-      "commentators",
-      "commentatores",
-      "commentatored",
-      "commentatord",
-      "commentatoring",
-      "commentatorly",
-      "commentatorred",
-      "commentatorring"
+      "coup",
+      "coups",
+      "coupes",
+      "couped",
+      "coupd",
+      "couping",
+      "couply"
     ],
-    "celpipNote": "冰球赛解说员 hockey commentator 语速极快，是练听力的好材料。"
+    "celpipNote": "发音是 /kuː/，p 不发音。比喻义：Hiring her was a real coup（请到她真是一大成功）。",
+    "freq": null
   },
   {
     "id": 10,
-    "word": "vocal",
-    "pos": "adj.",
-    "ipa": "/ˈvoʊkl/",
-    "zh": "直言的、大声表达意见的；声音的",
-    "en": "Expressing opinions loudly and often; related to the voice.",
+    "word": "surveillance",
+    "pos": "n.",
+    "ipa": "/sərˈveɪləns/",
+    "zh": "监视、监控",
+    "en": "Careful watching of a person or place, often by police or cameras.",
     "collocations": [
-      "a vocal critic",
-      "be vocal about",
-      "vocal cords"
+      "surveillance camera",
+      "under surveillance",
+      "video surveillance"
     ],
-    "example": "Several residents were very vocal about the noise from the new bar.",
-    "exampleZh": "几位居民对新酒吧的噪音直言不讳地表达不满。",
+    "example": "The building installed surveillance cameras after several parcels were stolen.",
+    "exampleZh": "在几次包裹被偷之后，这栋楼装了监控摄像头。",
     "related": [
-      "voice (n.)",
-      "vocalist (n.)"
+      "survey (v.)"
     ],
     "stems": [
-      "vocal",
-      "vocals",
-      "vocales",
-      "vocaled",
-      "vocald",
-      "vocaling",
-      "vocally"
+      "surveillance",
+      "surveillances",
+      "surveillancees",
+      "surveillanceed",
+      "surveillanced",
+      "surveillanceing",
+      "surveillancely",
+      "surveillancing"
     ],
-    "celpipNote": "She is very vocal about…（她对……直言不讳）。"
+    "celpipNote": "surveillance camera = security camera（监控摄像头），隐私话题常考。",
+    "freq": null
   },
   {
     "id": 11,
-    "word": "tribute",
-    "pos": "n.",
-    "ipa": "/ˈtrɪbjuːt/",
-    "zh": "致敬、颂词；贡品",
-    "en": "Something said or done to show respect or admiration.",
+    "word": "petition",
+    "pos": "n. / v.",
+    "ipa": "/pəˈtɪʃn/",
+    "zh": "请愿（书）；正式申请",
+    "en": "A written request signed by many people asking for something to be done.",
     "collocations": [
-      "pay tribute to",
-      "a tribute concert",
-      "a fitting tribute"
+      "sign a petition",
+      "start a petition",
+      "online petition"
     ],
-    "example": "The school held a concert as a tribute to its retiring music teacher.",
-    "exampleZh": "学校举办了一场音乐会，向即将退休的音乐老师致敬。",
-    "related": [],
+    "example": "More than two thousand residents signed a petition to keep the pool open.",
+    "exampleZh": "两千多名居民签署请愿书，要求游泳池继续开放。",
+    "related": [
+      "petitioner (n.)"
+    ],
     "stems": [
-      "tribute",
-      "tributes",
-      "tributees",
-      "tributeed",
-      "tributed",
-      "tributeing",
-      "tributely",
-      "tributing"
+      "petition",
+      "petitions",
+      "petitiones",
+      "petitioned",
+      "petitiond",
+      "petitioning",
+      "petitionly"
     ],
-    "celpipNote": "pay tribute to someone（向某人致敬）是写人物、纪念活动的常用说法。"
+    "celpipNote": "社区题高频：start an online petition to save the park（发起线上请愿保护公园）。",
+    "freq": {
+      "tests": 4,
+      "n": 6,
+      "which": [
+        "1",
+        "4",
+        "6",
+        "7"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "momentum",
+    "word": "disclosure",
     "pos": "n.",
-    "ipa": "/moʊˈmentəm/",
-    "zh": "势头、动力",
-    "en": "The force or energy that keeps something moving or developing.",
+    "ipa": "/dɪsˈkloʊʒər/",
+    "zh": "披露、公开",
+    "en": "The act of making known information that was secret.",
     "collocations": [
-      "gain momentum",
-      "lose momentum",
-      "keep the momentum going"
+      "public disclosure",
+      "full disclosure",
+      "disclosure of information"
     ],
-    "example": "The campaign for a new park gained momentum after the newspaper story.",
-    "exampleZh": "报纸报道后，建新公园的呼声越来越高。",
-    "related": [],
+    "example": "The new law requires full disclosure of any known problems before a house is sold.",
+    "exampleZh": "新法律要求房子出售前完全披露所有已知问题。",
+    "related": [
+      "disclose (v.)"
+    ],
     "stems": [
-      "momentum",
-      "momentums",
-      "momentumes",
-      "momentumed",
-      "momentumd",
-      "momentuming",
-      "momentumly",
-      "momentummed",
-      "momentumming"
+      "disclosure",
+      "disclosures",
+      "disclosurees",
+      "disclosureed",
+      "disclosured",
+      "disclosureing",
+      "disclosurely",
+      "disclosuring"
     ],
-    "celpipNote": "The campaign is gaining momentum（活动势头越来越强）。"
+    "celpipNote": "full disclosure 常在口语里说：先声明一下，我和这家公司有关系。",
+    "freq": null
   },
   {
     "id": 13,
-    "word": "optimism",
-    "pos": "n.",
-    "ipa": "/ˈɑːptɪmɪzəm/",
-    "zh": "乐观",
-    "en": "The feeling that good things will happen.",
+    "word": "anonymous",
+    "pos": "adj.",
+    "ipa": "/əˈnɑːnɪməs/",
+    "zh": "匿名的",
+    "en": "Done or given by someone whose name is not known or not made public.",
     "collocations": [
-      "cautious optimism",
-      "a sense of optimism",
-      "full of optimism"
+      "remain anonymous",
+      "anonymous donor",
+      "anonymous survey"
     ],
-    "example": "There is cautious optimism that the new clinic will shorten wait times.",
-    "exampleZh": "人们谨慎乐观地认为，新诊所能缩短等待时间。",
+    "example": "The employee survey is anonymous, so please be honest.",
+    "exampleZh": "员工问卷是匿名的，所以请如实回答。",
     "related": [
-      "optimistic (adj.)",
-      "pessimism (n.) 悲观"
+      "anonymously (adv.)",
+      "anonymity (n.)"
     ],
     "stems": [
-      "optimism",
-      "optimisms",
-      "optimismes",
-      "optimismed",
-      "optimismd",
-      "optimisming",
-      "optimismly"
+      "anonymous",
+      "anonymouss",
+      "anonymouses",
+      "anonymoused",
+      "anonymousd",
+      "anonymousing",
+      "anonymously"
     ],
-    "celpipNote": "cautious optimism（谨慎乐观）是新闻和讨论题里很地道的表达。"
+    "celpipNote": "The survey is anonymous（问卷是匿名的）：职场调查常见。",
+    "freq": null
   },
   {
     "id": 14,
-    "word": "creator",
-    "pos": "n.",
-    "ipa": "/kriˈeɪtər/",
-    "zh": "创造者、创作者",
-    "en": "A person who makes something new.",
+    "word": "solely",
+    "pos": "adv.",
+    "ipa": "/ˈsoʊlli/",
+    "zh": "仅仅、唯一地",
+    "en": "Only; not involving anyone or anything else.",
     "collocations": [
-      "content creator",
-      "the creator of",
-      "game creator"
+      "solely responsible",
+      "solely for",
+      "based solely on"
     ],
-    "example": "My nephew wants to become a full-time content creator.",
-    "exampleZh": "我侄子想成为全职内容创作者。",
+    "example": "The decision was based solely on the results of the inspection.",
+    "exampleZh": "这个决定完全基于检查结果。",
     "related": [
-      "create (v.)",
-      "creative (adj.)"
+      "sole (adj.)"
     ],
     "stems": [
-      "creator",
-      "creators",
-      "creatores",
-      "creatored",
-      "creatord",
-      "creatoring",
-      "creatorly",
-      "creatorred",
-      "creatorring"
+      "solely",
+      "solelys",
+      "solelyes",
+      "solelyed",
+      "solelyd",
+      "solelying",
+      "solelyly",
+      "solelies",
+      "solelied",
+      "solelily"
     ],
-    "celpipNote": "content creator（内容创作者）是当下常见职业。"
-  },
-  {
-    "id": 15,
-    "word": "specialty",
-    "pos": "n.",
-    "ipa": "/ˈspeʃəlti/",
-    "zh": "专长；特色菜、特产",
-    "en": "A skill or subject someone knows a lot about; a food a place is famous for.",
-    "collocations": [
-      "house specialty",
-      "local specialty",
-      "medical specialty"
-    ],
-    "example": "Butter tarts are a specialty of this small Ontario bakery.",
-    "exampleZh": "黄油挞是这家安大略小面包店的招牌。",
-    "related": [
-      "speciality (英式)",
-      "specialist (n.)"
-    ],
-    "stems": [
-      "specialty",
-      "specialtys",
-      "specialtyes",
-      "specialtyed",
-      "specialtyd",
-      "specialtying",
-      "specialtyly",
-      "specialties",
-      "specialtied",
-      "specialtily",
-      "speciality"
-    ],
-    "celpipNote": "餐厅：What is the house specialty?（招牌菜是什么？）"
-  },
-  {
-    "id": 16,
-    "word": "instrumental",
-    "pos": "adj.",
-    "ipa": "/ˌɪnstrəˈmentl/",
-    "zh": "起重要作用的；（音乐）器乐的",
-    "en": "Very important in making something happen; (of music) played by instruments only.",
-    "collocations": [
-      "be instrumental in",
-      "instrumental music",
-      "an instrumental role"
-    ],
-    "example": "Our coach was instrumental in getting funding for the new field.",
-    "exampleZh": "我们教练在争取新球场资金这件事上起了关键作用。",
-    "related": [
-      "instrument (n.)"
-    ],
-    "stems": [
-      "instrumental",
-      "instrumentals",
-      "instrumentales",
-      "instrumentaled",
-      "instrumentald",
-      "instrumentaling",
-      "instrumentally"
-    ],
-    "celpipNote": "She was instrumental in…（她在……中起了关键作用）写推荐信超好用。"
-  },
-  {
-    "id": 17,
-    "word": "exaggerate",
-    "pos": "v.",
-    "ipa": "/ɪɡˈzædʒəreɪt/",
-    "zh": "夸大、夸张",
-    "en": "To make something seem larger, better or worse than it really is.",
-    "collocations": [
-      "greatly exaggerated",
-      "don't exaggerate",
-      "exaggerate the problem"
-    ],
-    "example": "He tends to exaggerate how long his commute is.",
-    "exampleZh": "他总爱夸大自己的通勤时间。",
-    "related": [
-      "exaggeration (n.)"
-    ],
-    "stems": [
-      "exaggerate",
-      "exaggerates",
-      "exaggeratees",
-      "exaggerateed",
-      "exaggerated",
-      "exaggerateing",
-      "exaggerately",
-      "exaggerating"
-    ],
-    "celpipNote": "注意拼写：双 g。I'm not exaggerating!（我没夸张！）"
+    "celpipNote": "You are solely responsible for…（由你全权负责）是合同和规定里的常见句。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-2"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "A Letter to the Town Council";
-const PASSAGE_TITLE_ZH = "致镇议会的一封信";
+const PASSAGE_TITLE = "The Case of the Fake Parking Company";
+const PASSAGE_TITLE_ZH = "假停车公司案";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Dear Councillors, I am writing on behalf of the Riverside Parents' Association about the plan for a new playground.",
-    "zh": "尊敬的议员们：我代表河畔家长协会，就新游乐场的计划写信给各位。",
-    "words": [
-      "behalf"
-    ]
+    "en": "Last spring, drivers in our neighbourhood began receiving parking tickets from a company nobody had heard of.",
+    "zh": "去年春天，我们社区的司机开始收到一家谁都没听说过的公司开的停车罚单。",
+    "words": []
   },
   {
     "id": 2,
-    "en": "Our campaign has gained real momentum, and more than six hundred families have signed our petition.",
-    "zh": "我们的倡议势头强劲，已有六百多个家庭在请愿书上签名。",
+    "en": "The tickets said that drivers were liable for a fine of ninety dollars, payable within seven days.",
+    "zh": "罚单上说，司机须承担九十元罚款，七天内付清。",
     "words": [
-      "momentum"
+      "liable"
     ]
   },
   {
     "id": 3,
-    "en": "A prominent local architect, the creator of the award-winning library garden, has offered to design it for free.",
-    "zh": "一位知名本地建筑师——那座获奖图书馆花园的设计者——主动提出免费设计。",
+    "en": "Some people paid quickly; they felt held hostage by the threat of higher fees.",
+    "zh": "有些人很快就付了；他们觉得被更高罚款的威胁“绑架”了。",
     "words": [
-      "prominent",
-      "creator"
+      "hostage"
     ]
   },
   {
     "id": 4,
-    "en": "Her specialty is play spaces for children with disabilities.",
-    "zh": "她的专长是为残障儿童设计游乐空间。",
+    "en": "A local teacher was suspicious and started an online petition asking the city to investigate.",
+    "zh": "一位本地老师起了疑心，发起了一份线上请愿，要求市政府调查。",
     "words": [
-      "specialty"
+      "petition"
     ]
   },
   {
     "id": 5,
-    "en": "We are aware that a safety review is mandatory, and our submission includes all the required documents.",
-    "zh": "我们知道安全审查是必须的，我们提交的材料包含了所有必需文件。",
+    "en": "Within a week, an anonymous caller told the local newspaper that the company had no licence at all.",
+    "zh": "一周之内，一个匿名来电者告诉本地报纸，这家公司根本没有执照。",
     "words": [
-      "mandatory",
-      "submission"
+      "anonymous"
     ]
   },
   {
     "id": 6,
-    "en": "However, we are worried that bureaucracy could delay the project for another year.",
-    "zh": "不过，我们担心繁琐手续会让项目再拖一年。",
+    "en": "Police placed the company's office under surveillance, and two weeks later they carried out a raid.",
+    "zh": "警方对这家公司的办公室进行了监视，两周后实施了突击搜查。",
     "words": [
-      "bureaucracy"
+      "raid",
+      "surveillance"
     ]
   },
   {
     "id": 7,
-    "en": "The parks advisory committee has already supported the plan.",
-    "zh": "公园咨询委员会已经支持了这个计划。",
+    "en": "The owner allegedly printed the tickets at home and collected more than forty thousand dollars.",
+    "zh": "据称，老板在家里打印罚单，收了四万多元。",
     "words": [
-      "advisory"
+      "allegedly"
     ]
   },
   {
     "id": 8,
-    "en": "Some residents have been vocal critics, but we believe they exaggerate the risk of noise.",
-    "zh": "一些居民一直直言反对，但我们认为他们夸大了噪音的风险。",
+    "en": "He denied every allegation and said the idea came solely from his business partner.",
+    "zh": "他否认了所有指控，说这个主意完全是他的生意伙伴出的。",
     "words": [
-      "vocal",
-      "exaggerate"
+      "allegation",
+      "solely"
     ]
   },
   {
     "id": 9,
-    "en": "A local radio commentator even called the playground \"the best idea this town has had in years\".",
-    "zh": "本地一位电台评论员甚至称这个游乐场是“小镇多年来最好的主意”。",
+    "en": "Investigators, however, found emails that suggested a conspiracy between the two men.",
+    "zh": "然而，调查人员找到的电子邮件显示两人是共谋。",
     "words": [
-      "commentator"
+      "conspiracy"
     ]
   },
   {
     "id": 10,
-    "en": "Our former school principal was instrumental in starting this project before she passed away.",
-    "zh": "我们已故的老校长生前在发起这个项目上起了关键作用。",
+    "en": "The prosecutor's office decided to prosecute both of them for fraud.",
+    "zh": "检察官办公室决定以欺诈罪起诉两人。",
     "words": [
-      "instrumental"
+      "prosecute"
     ]
   },
   {
     "id": 11,
-    "en": "We would like the playground to be named after her, as a tribute to her years of service.",
-    "zh": "我们希望用她的名字为游乐场命名，以纪念她多年的付出。",
+    "en": "At the next council meeting, one faction demanded stronger rules, while another worried about too much paperwork.",
+    "zh": "在接下来的议会会议上，一派要求更严格的规定，另一派则担心手续太多。",
     "words": [
-      "tribute"
+      "faction"
     ]
   },
   {
     "id": 12,
-    "en": "With the next election coming, we hope every councillor will see that this is good for the whole electoral district.",
-    "zh": "下一次选举即将到来，我们希望每位议员都能看到这对整个选区都有好处。",
+    "en": "In the end, the council passed a rule requiring public disclosure of every licensed parking company, which the newspaper called a small coup for ordinary drivers.",
+    "zh": "最后，议会通过一项规定，要求公开所有持牌停车公司的信息，报纸称这是普通司机的一次小胜利。",
     "words": [
-      "electoral"
-    ]
-  },
-  {
-    "id": 13,
-    "en": "We remain full of optimism and would be glad to nominate two parents to join the planning team.",
-    "zh": "我们依然充满乐观，并乐意推荐两位家长加入规划小组。",
-    "words": [
-      "nominate",
-      "optimism"
+      "coup",
+      "disclosure"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. Who is the writer representing?",
+    "question": "1. How did the newspaper learn that the company had no licence?",
     "options": [
-      "The town council",
-      "A local architect",
-      "A parents' association",
-      "A radio station"
-    ],
-    "answer": 2,
-    "explanation": "第 1 句：on behalf of the Riverside Parents' Association。"
-  },
-  {
-    "question": "2. What is the writer worried about?",
-    "options": [
-      "The cost of the design",
-      "Slow official procedures delaying the project",
-      "The architect leaving town",
-      "Too few families signing"
+      "From the police raid",
+      "From an unnamed caller",
+      "From the business partner",
+      "From the city council"
     ],
     "answer": 1,
-    "explanation": "第 6 句：bureaucracy could delay the project for another year。"
+    "explanation": "第 5 句：an anonymous caller told the local newspaper…"
   },
   {
-    "question": "3. Why do the parents want the playground named after the former principal?",
+    "question": "2. What did the owner claim?",
     "options": [
-      "She paid for it",
-      "She designed it",
-      "To honour her role and years of service",
-      "She lived next to the park"
+      "That he had a valid licence",
+      "That the tickets were printed by the city",
+      "That his partner was the only one responsible for the idea",
+      "That he had never collected any money"
     ],
     "answer": 2,
-    "explanation": "第 10–11 句：instrumental in starting this project… as a tribute to her years of service。"
+    "explanation": "第 8 句：the idea came solely from his business partner。"
+  },
+  {
+    "question": "3. What new rule did the council pass?",
+    "options": [
+      "All parking fines must be paid within seven days",
+      "Information about licensed parking companies must be made public",
+      "Surveillance cameras must be installed in every parking lot",
+      "Online petitions are no longer allowed"
+    ],
+    "answer": 1,
+    "explanation": "最后一句：public disclosure of every licensed parking company。"
   }
 ];

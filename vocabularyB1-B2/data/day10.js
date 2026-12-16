@@ -1,642 +1,874 @@
 // CELPIP CLB 7 每日词汇 · Day 10 内容数据（由 src/day10.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 10,
+  "uid": 45,
   "level": "B2",
-  "theme": "工作、职业与商业管理 B2（1/2）",
-  "themeEn": "Work, Employment & Business (1/2)",
-  "subtitle": "第一层 · 场景 2：工作、职业与商业管理 B2（1/2） 全 17 词"
+  "theme": "考试缺口词：法律、权利与公共决策 B2",
+  "themeEn": "Test Gap Words: Law, Rights & Public Decisions",
+  "subtitle": "第一层：考试缺口词：法律、权利与公共决策 B2 全 20 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "tender",
-    "pos": "n. / v. / adj.",
-    "ipa": "/ˈtendər/",
-    "zh": "投标；投标竞争；温柔的、（肉）嫩的",
-    "en": "A formal offer to do work or supply goods at a stated price; as an adjective, gentle and kind, or soft and easy to cut.",
+    "word": "lawsuit",
+    "pos": "n.",
+    "ipa": "/ˈlɔːsuːt/",
+    "zh": "诉讼，官司",
+    "en": "A case that one person or group brings against another in a court of law.",
     "collocations": [
-      "submit a tender",
-      "put out to tender",
-      "tender loving care"
+      "file a lawsuit",
+      "settle a lawsuit",
+      "class-action lawsuit"
     ],
-    "example": "Three companies submitted a tender to build the new community centre.",
-    "exampleZh": "有三家公司为新社区中心的建设项目投了标。",
+    "example": "The tenants filed a lawsuit against the landlord for not fixing the heating.",
+    "exampleZh": "租户们起诉了房东，因为他不修暖气。",
     "related": [
-      "tenderly (adv.)",
-      "tenderness (n.)"
+      "sue (v.)"
     ],
     "stems": [
-      "tender",
-      "tenders",
-      "tenderes",
-      "tendered",
-      "tenderd",
-      "tendering",
-      "tenderly",
-      "tenderred",
-      "tenderring"
+      "lawsuit",
+      "lawsuits",
+      "lawsuites",
+      "lawsuited",
+      "lawsuitd",
+      "lawsuiting",
+      "lawsuitly"
     ],
-    "celpipNote": "商务义：The city put the contract out to tender（公开招标）；形容词义：tender meat（嫩肉）。"
+    "celpipNote": "file a lawsuit against = sue；class-action lawsuit 集体诉讼。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "5",
+        "8"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "turnover",
+    "word": "trial",
     "pos": "n.",
-    "ipa": "/ˈtɜːrnoʊvər/",
-    "zh": "人员流动率；营业额",
-    "en": "The rate at which workers leave and are replaced; the total amount of business a company does.",
+    "ipa": "/ˈtraɪəl/",
+    "zh": "审判；试用、试验",
+    "en": "A process in a court to decide if someone is guilty; a short time of testing something.",
     "collocations": [
-      "staff turnover",
-      "high turnover",
-      "annual turnover"
+      "go on trial",
+      "free trial",
+      "trial period",
+      "clinical trial"
     ],
-    "example": "The coffee shop has high staff turnover because the pay is low.",
-    "exampleZh": "这家咖啡店员工流动率很高，因为工资低。",
+    "example": "The app offers a free thirty-day trial before you have to pay.",
+    "exampleZh": "这个应用在付费前提供三十天免费试用。",
     "related": [
-      "turn over (v.)"
+      "try (v.)"
     ],
     "stems": [
-      "turnover",
-      "turnovers",
-      "turnoveres",
-      "turnovered",
-      "turnoverd",
-      "turnovering",
-      "turnoverly",
-      "turnoverred",
-      "turnoverring"
+      "trial",
+      "trials",
+      "triales",
+      "trialed",
+      "triald",
+      "trialing",
+      "trially"
     ],
-    "celpipNote": "high staff turnover（员工流失率高）是职场话题高频说法。"
+    "celpipNote": "两个常考义：法庭审判；free 30-day trial（免费试用）、trial period（试用期）。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "2",
+        "7"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "portfolio",
-    "pos": "n.",
-    "ipa": "/pɔːrtˈfoʊlioʊ/",
-    "zh": "作品集；投资组合；（部长）职务",
-    "en": "A collection of someone's work; a set of investments; the area a government minister is responsible for.",
+    "word": "fraudulent",
+    "pos": "adj.",
+    "ipa": "/ˈfrɔːdʒələnt/",
+    "zh": "欺诈的，骗人的",
+    "en": "Done to trick people, often to get money illegally.",
     "collocations": [
-      "design portfolio",
-      "investment portfolio",
-      "build a portfolio"
+      "fraudulent charges",
+      "a fraudulent email",
+      "fraudulent activity"
     ],
-    "example": "The design firm asked her to send her portfolio along with her résumé.",
-    "exampleZh": "那家设计公司让她把作品集和简历一起寄过去。",
-    "related": [],
+    "example": "The bank cancelled my card after it found several fraudulent charges.",
+    "exampleZh": "银行发现几笔盗刷后，注销了我的卡。",
+    "related": [
+      "fraud (n.)"
+    ],
     "stems": [
-      "portfolio",
-      "portfolios",
-      "portfolioes",
-      "portfolioed",
-      "portfoliod",
-      "portfolioing",
-      "portfolioly"
+      "fraudulent",
+      "fraudulents",
+      "fraudulentes",
+      "fraudulented",
+      "fraudulentd",
+      "fraudulenting",
+      "fraudulently",
+      "fraud"
     ],
-    "celpipNote": "求职设计、摄影、写作类工作常被要求 send your portfolio。"
+    "celpipNote": "信用卡被盗刷：I noticed fraudulent charges on my credit card.",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "8"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "inventory",
-    "pos": "n.",
-    "ipa": "/ˈɪnvəntɔːri/",
-    "zh": "库存；清单",
-    "en": "All the goods a shop has in stock; a complete list of items.",
+    "word": "penalize",
+    "pos": "v.",
+    "ipa": "/ˈpiːnəlaɪz/",
+    "zh": "处罚",
+    "en": "To punish someone for breaking a rule, often with a fine or lower marks.",
     "collocations": [
-      "take inventory",
-      "inventory count",
-      "low inventory"
+      "be penalized for",
+      "penalize late payments"
     ],
-    "example": "Every January, the hardware store closes for a day to take inventory.",
-    "exampleZh": "每年一月，五金店都会关门一天盘点库存。",
-    "related": [],
+    "example": "Students who submit assignments late will be penalized ten percent per day.",
+    "exampleZh": "迟交作业的学生每天扣百分之十的分。",
+    "related": [
+      "penalty (n.)"
+    ],
     "stems": [
-      "inventory",
-      "inventorys",
-      "inventoryes",
-      "inventoryed",
-      "inventoryd",
-      "inventorying",
-      "inventoryly",
-      "inventories",
-      "inventoried",
-      "inventorily"
+      "penalize",
+      "penalizes",
+      "penalizees",
+      "penalizeed",
+      "penalized",
+      "penalizeing",
+      "penalizely",
+      "penalizing",
+      "penalise",
+      "penalised",
+      "penalty"
     ],
-    "celpipNote": "零售工作里 take inventory / do an inventory count（盘点）很常见。"
+    "celpipNote": "也可拼作 penalise；late payment penalty 滞纳金。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "2"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "commodity",
-    "pos": "n.",
-    "ipa": "/kəˈmɑːdəti/",
-    "zh": "商品；大宗商品",
-    "en": "A product that can be bought and sold, especially raw materials like oil or wheat; something useful or valuable.",
+    "word": "entitle",
+    "pos": "v.",
+    "ipa": "/ɪnˈtaɪtl/",
+    "zh": "使有权（得到或做某事）",
+    "en": "To give someone the right to have or do something.",
     "collocations": [
-      "commodity prices",
-      "a valuable commodity",
-      "basic commodities"
+      "be entitled to",
+      "entitle you to"
     ],
-    "example": "Canada's economy depends heavily on commodity prices such as oil and lumber.",
-    "exampleZh": "加拿大经济很大程度上依赖石油和木材等大宗商品的价格。",
-    "related": [],
+    "example": "Full-time employees are entitled to two weeks of paid vacation.",
+    "exampleZh": "全职员工有权享受两周带薪假期。",
+    "related": [
+      "entitlement (n.)"
+    ],
     "stems": [
-      "commodity",
-      "commoditys",
-      "commodityes",
-      "commodityed",
-      "commodityd",
-      "commoditying",
-      "commodityly",
-      "commodities",
-      "commoditied",
-      "commoditily"
+      "entitle",
+      "entitles",
+      "entitlees",
+      "entitleed",
+      "entitled",
+      "entitleing",
+      "entitlely",
+      "entitling",
+      "entitlement"
     ],
-    "celpipNote": "比喻用法：Time is a precious commodity（时间是宝贵的东西）。"
+    "celpipNote": "常用被动：You are entitled to a refund（你有权退款）。",
+    "freq": {
+      "tests": 2,
+      "n": 4,
+      "which": [
+        "2",
+        "9"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "counterpart",
-    "pos": "n.",
-    "ipa": "/ˈkaʊntərpɑːrt/",
-    "zh": "对应的人或物、职位相当的人",
-    "en": "A person or thing that has the same job or function as another in a different place.",
+    "word": "abuse",
+    "pos": "n. / v.",
+    "ipa": "/əˈbjuːs/ (n.)  /əˈbjuːz/ (v.)",
+    "zh": "滥用；虐待；辱骂",
+    "en": "Using something in a wrong or harmful way; cruel or rude treatment of a person.",
     "collocations": [
-      "his counterpart in",
-      "foreign counterparts",
-      "meet one's counterpart"
+      "abuse of power",
+      "verbal abuse",
+      "drug abuse"
     ],
-    "example": "Our sales manager flew to Calgary to meet her counterpart at the partner company.",
-    "exampleZh": "我们的销售经理飞到卡尔加里，去见合作公司里和她职位相当的人。",
-    "related": [],
+    "example": "The store has a sign saying that abuse of staff will not be tolerated.",
+    "exampleZh": "店里有块牌子写着：辱骂员工的行为绝不容忍。",
+    "related": [
+      "abusive (adj.)"
+    ],
     "stems": [
-      "counterpart",
-      "counterparts",
-      "counterpartes",
-      "counterparted",
-      "counterpartd",
-      "counterparting",
-      "counterpartly"
+      "abuse",
+      "abuses",
+      "abusees",
+      "abuseed",
+      "abused",
+      "abuseing",
+      "abusely",
+      "abusing",
+      "abusive"
     ],
-    "celpipNote": "跨部门、跨国合作时常说 my counterpart in the Vancouver office（温哥华办公室和我同职位的人）。"
+    "celpipNote": "名词尾音 /s/，动词尾音 /z/；商店海报：Abuse of staff will not be tolerated.",
+    "freq": {
+      "tests": 2,
+      "n": 4,
+      "which": [
+        "4",
+        "10"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "practitioner",
+    "word": "nuisance",
     "pos": "n.",
-    "ipa": "/prækˈtɪʃənər/",
-    "zh": "从业者（尤指医生、律师等）",
-    "en": "Someone who works in a profession, especially medicine or law.",
+    "ipa": "/ˈnuːsns/",
+    "zh": "讨厌的人或事；妨害",
+    "en": "Something or someone that annoys you or causes problems.",
     "collocations": [
-      "general practitioner",
-      "nurse practitioner",
-      "health practitioner"
+      "a real nuisance",
+      "public nuisance",
+      "noise nuisance"
     ],
-    "example": "If you cannot find a family doctor, a nurse practitioner can also write prescriptions.",
-    "exampleZh": "如果找不到家庭医生，执业护士也可以开处方。",
-    "related": [
-      "practise (v.)",
-      "practice (n.)"
-    ],
+    "example": "The neighbour's barking dog has become a real nuisance at night.",
+    "exampleZh": "邻居家的狗晚上乱叫，真让人烦。",
+    "related": [],
     "stems": [
-      "practitioner",
-      "practitioners",
-      "practitioneres",
-      "practitionered",
-      "practitionerd",
-      "practitionering",
-      "practitionerly",
-      "practitionerred",
-      "practitionerring"
+      "nuisance",
+      "nuisances",
+      "nuisancees",
+      "nuisanceed",
+      "nuisanced",
+      "nuisanceing",
+      "nuisancely",
+      "nuisancing"
     ],
-    "celpipNote": "加拿大医疗：nurse practitioner（执业护士，可开药）、general practitioner（GP，家庭医生）。"
+    "celpipNote": "邻里投诉常用：The barking dog is a real nuisance.",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "3",
+        "7"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "trainee",
-    "pos": "n.",
-    "ipa": "/ˌtreɪˈniː/",
-    "zh": "实习生、受训人员",
-    "en": "A person who is being taught the skills for a particular job.",
+    "word": "protest",
+    "pos": "n. / v.",
+    "ipa": "/ˈproʊtest/ (n.)  /prəˈtest/ (v.)",
+    "zh": "抗议",
+    "en": "To say or show strongly, often in public, that you disagree with something.",
     "collocations": [
-      "management trainee",
-      "trainee program",
-      "new trainees"
+      "protest against",
+      "hold a protest",
+      "in protest"
     ],
-    "example": "Each trainee is paired with an experienced worker for the first month.",
-    "exampleZh": "每个新学员在第一个月都会和一位有经验的员工结对。",
+    "example": "Hundreds of parents protested against the plan to close the school.",
+    "exampleZh": "数百名家长抗议关闭这所学校的计划。",
     "related": [
-      "train (v.)",
-      "trainer (n.)"
+      "protester (n.)"
     ],
     "stems": [
-      "trainee",
-      "trainees",
-      "traineees",
-      "traineeed",
-      "traineed",
-      "traineeing",
-      "traineely",
-      "traineing"
+      "protest",
+      "protests",
+      "protestes",
+      "protested",
+      "protestd",
+      "protesting",
+      "protestly",
+      "protesters",
+      "protester"
     ],
-    "celpipNote": "-ee 表示“被……的人”：trainee 被培训者，trainer 培训者。"
+    "celpipNote": "名词重音在前，动词重音在后；加拿大英语也常说 protest the decision（不加 against）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "5"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "recipient",
-    "pos": "n.",
-    "ipa": "/rɪˈsɪpiənt/",
-    "zh": "接收者、领取者",
-    "en": "A person who receives something.",
+    "word": "liberal",
+    "pos": "adj.",
+    "ipa": "/ˈlɪbərəl/",
+    "zh": "开明的，自由派的；大量的",
+    "en": "Open to new ideas and different ways of living; given in large amounts.",
     "collocations": [
-      "award recipient",
-      "email recipient",
-      "recipient of a scholarship"
+      "liberal views",
+      "a liberal amount of",
+      "the Liberal Party"
     ],
-    "example": "This year's scholarship recipient will receive five thousand dollars.",
-    "exampleZh": "今年的奖学金获得者将得到五千元。",
+    "example": "She has liberal views on most social issues.",
+    "exampleZh": "她在大多数社会问题上观点开明。",
     "related": [
-      "receive (v.)"
+      "liberty (n.)"
     ],
     "stems": [
-      "recipient",
-      "recipients",
-      "recipientes",
-      "recipiented",
-      "recipientd",
-      "recipienting",
-      "recipiently"
+      "liberal",
+      "liberals",
+      "liberales",
+      "liberaled",
+      "liberald",
+      "liberaling",
+      "liberally"
     ],
-    "celpipNote": "写邮件时 Check the recipient before you click send（发送前检查收件人）。"
+    "celpipNote": "大写 Liberal 指加拿大自由党；小写有“开明、宽松”或“用量多”的意思。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "2"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "respondent",
-    "pos": "n.",
-    "ipa": "/rɪˈspɑːndənt/",
-    "zh": "受访者；（法律）被告方",
-    "en": "A person who answers a survey or questions; in law, the person a case is brought against.",
+    "word": "unanimous",
+    "pos": "adj.",
+    "ipa": "/juˈnænɪməs/",
+    "zh": "一致同意的",
+    "en": "Agreed by everyone in a group.",
     "collocations": [
-      "survey respondents",
-      "most respondents",
-      "one in three respondents"
+      "a unanimous decision",
+      "a unanimous vote"
     ],
-    "example": "More than half of the respondents said they would prefer to work from home.",
-    "exampleZh": "一半以上的受访者表示更愿意在家工作。",
+    "example": "The decision to build a new library was unanimous.",
+    "exampleZh": "新建图书馆的决定得到了一致同意。",
     "related": [
-      "respond (v.)",
-      "response (n.)"
+      "unanimously (adv.)"
     ],
     "stems": [
-      "respondent",
-      "respondents",
-      "respondentes",
-      "respondented",
-      "respondentd",
-      "respondenting",
-      "respondently"
+      "unanimous",
+      "unanimouss",
+      "unanimouses",
+      "unanimoused",
+      "unanimousd",
+      "unanimousing",
+      "unanimously"
     ],
-    "celpipNote": "阅读图表题常见：60% of respondents said…（60% 的受访者说……）。"
+    "celpipNote": "The council voted unanimously = 全票通过。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "1"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "resignation",
+    "word": "status quo",
     "pos": "n.",
-    "ipa": "/ˌrezɪɡˈneɪʃn/",
-    "zh": "辞职（信）；顺从、无奈",
-    "en": "The act of leaving a job officially; also accepting something unpleasant without complaining.",
+    "ipa": "/ˌsteɪtəs ˈkwoʊ/",
+    "zh": "现状",
+    "en": "The way things are now.",
     "collocations": [
-      "letter of resignation",
-      "hand in one's resignation",
-      "accept a resignation"
+      "maintain the status quo",
+      "challenge the status quo"
     ],
-    "example": "She handed in her resignation after accepting a job closer to home.",
-    "exampleZh": "接受了一份离家更近的工作后，她递交了辞职信。",
-    "related": [
-      "resign (v.)"
-    ],
+    "example": "Some people want change, but others are happy with the status quo.",
+    "exampleZh": "有些人希望改变，另一些人则满足于现状。",
+    "related": [],
     "stems": [
-      "resignation",
-      "resignations",
-      "resignationes",
-      "resignationed",
-      "resignationd",
-      "resignationing",
-      "resignationly"
+      "status quo"
     ],
-    "celpipNote": "hand in / submit a letter of resignation（递交辞职信），CELPIP 写作邮件题可能考。"
+    "celpipNote": "拉丁语短语，固定写法 the status quo；写作里用来说“维持现状 / 打破现状”。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "10",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "collaboration",
-    "pos": "n.",
-    "ipa": "/kəˌlæbəˈreɪʃn/",
-    "zh": "合作、协作",
-    "en": "The act of working together with others to produce something.",
+    "word": "justify",
+    "pos": "v.",
+    "ipa": "/ˈdʒʌstɪfaɪ/",
+    "zh": "证明……合理，为……辩护",
+    "en": "To give a good reason for a decision or an action.",
     "collocations": [
-      "in collaboration with",
-      "close collaboration",
-      "team collaboration"
+      "justify the cost",
+      "justify a decision",
+      "hard to justify"
     ],
-    "example": "The festival was organized in collaboration with local schools.",
-    "exampleZh": "这个节日是和本地学校合作举办的。",
+    "example": "It is hard to justify spending so much on a new sign when the roads need repairs.",
+    "exampleZh": "马路都需要维修了，还花这么多钱做新招牌，很难说得过去。",
     "related": [
-      "collaborate (v.)",
-      "collaborative (adj.)"
+      "justification (n.)",
+      "justified (adj.)"
     ],
     "stems": [
-      "collaboration",
-      "collaborations",
-      "collaborationes",
-      "collaborationed",
-      "collaborationd",
-      "collaborationing",
-      "collaborationly"
+      "justify",
+      "justifys",
+      "justifyes",
+      "justifyed",
+      "justifyd",
+      "justifying",
+      "justifyly",
+      "justifies",
+      "justified",
+      "justifily",
+      "justification"
     ],
-    "celpipNote": "in collaboration with… 是活动海报和新闻稿的固定说法。"
+    "celpipNote": "写作 Task 2：It is hard to justify spending so much on…",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "6",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 13,
-    "word": "affiliate",
+    "word": "merit",
     "pos": "n. / v.",
-    "ipa": "n. /əˈfɪliət/  v. /əˈfɪlieɪt/",
-    "zh": "附属机构、分支；使隶属",
-    "en": "A company or organization connected to a larger one; to connect with a larger group.",
+    "ipa": "/ˈmerɪt/",
+    "zh": "优点，价值；值得",
+    "en": "A good quality; (verb) to deserve something.",
     "collocations": [
-      "local affiliate",
-      "be affiliated with",
-      "affiliate program"
+      "the merits of",
+      "on merit",
+      "merit attention"
     ],
-    "example": "The clinic is affiliated with the University of Toronto.",
-    "exampleZh": "这家诊所隶属于多伦多大学。",
-    "related": [
-      "affiliation (n.)",
-      "affiliated (adj.)"
-    ],
+    "example": "The committee weighed the merits of both plans before voting.",
+    "exampleZh": "委员会在投票前权衡了两个方案的优点。",
+    "related": [],
     "stems": [
-      "affiliate",
-      "affiliates",
-      "affiliatees",
-      "affiliateed",
-      "affiliated",
-      "affiliateing",
-      "affiliately",
-      "affiliating"
+      "merit",
+      "merits",
+      "merites",
+      "merited",
+      "meritd",
+      "meriting",
+      "meritly",
+      "meritted",
+      "meritting"
     ],
-    "celpipNote": "be affiliated with（与……有关联/隶属于）常出现在医院、大学介绍里。"
+    "celpipNote": "阅读出现过 weighing its merits（权衡利弊）；weigh the merits of A against B。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "4"
+      ]
+    }
   },
   {
     "id": 14,
-    "word": "subsidiary",
-    "pos": "n. / adj.",
-    "ipa": "/səbˈsɪdieri/",
-    "zh": "子公司；附属的、次要的",
-    "en": "A company controlled by a larger company; less important than something else.",
+    "word": "objectively",
+    "pos": "adv.",
+    "ipa": "/əbˈdʒektɪvli/",
+    "zh": "客观地",
+    "en": "In a way based on facts, not on your feelings.",
     "collocations": [
-      "wholly owned subsidiary",
-      "subsidiary company",
-      "subsidiary role"
+      "look at it objectively",
+      "objectively speaking"
     ],
-    "example": "The grocery chain is a subsidiary of a much larger American company.",
-    "exampleZh": "这家连锁超市是一家大得多的美国公司的子公司。",
+    "example": "Try to look at the problem objectively, not just from your own point of view.",
+    "exampleZh": "试着客观地看待这个问题，不要只从自己的角度出发。",
     "related": [
-      "subsidize (v.)"
+      "objective (adj. / n.)",
+      "objectivity (n.)"
     ],
     "stems": [
-      "subsidiary",
-      "subsidiarys",
-      "subsidiaryes",
-      "subsidiaryed",
-      "subsidiaryd",
-      "subsidiarying",
-      "subsidiaryly",
-      "subsidiaries",
-      "subsidiaried",
-      "subsidiarily"
+      "objectively",
+      "objectivelys",
+      "objectivelyes",
+      "objectivelyed",
+      "objectivelyd",
+      "objectivelying",
+      "objectivelyly",
+      "objectivelies",
+      "objectivelied",
+      "objectivelily",
+      "objective"
     ],
-    "celpipNote": "注意区分 subsidiary（子公司）和 subsidy（补贴）。"
+    "celpipNote": "反义 subjectively（主观地）；写作中可用 Objectively speaking, …",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "1"
+      ]
+    }
   },
   {
     "id": 15,
-    "word": "franchise",
-    "pos": "n. / v.",
-    "ipa": "/ˈfræntʃaɪz/",
-    "zh": "特许经营（权）；加盟店",
-    "en": "The right to sell a company's products using its name; a business run in this way.",
+    "word": "undermine",
+    "pos": "v.",
+    "ipa": "/ˌʌndərˈmaɪn/",
+    "zh": "削弱，暗中破坏",
+    "en": "To make something weaker, often slowly or secretly.",
     "collocations": [
-      "buy a franchise",
-      "franchise owner",
-      "fast-food franchise"
+      "undermine trust",
+      "undermine confidence",
+      "undermine efforts"
     ],
-    "example": "My cousin bought a coffee franchise instead of starting his own brand.",
-    "exampleZh": "我表哥买了一家咖啡加盟店，而没有自己创立品牌。",
-    "related": [
-      "franchisee (n.)",
-      "franchisor (n.)"
-    ],
+    "example": "Constant criticism can undermine a child's confidence.",
+    "exampleZh": "不停的批评会削弱孩子的自信。",
+    "related": [],
     "stems": [
-      "franchise",
-      "franchises",
-      "franchisees",
-      "franchiseed",
-      "franchised",
-      "franchiseing",
-      "franchisely",
-      "franchising"
+      "undermine",
+      "undermines",
+      "underminees",
+      "undermineed",
+      "undermined",
+      "undermineing",
+      "underminely",
+      "undermining"
     ],
-    "celpipNote": "加拿大很多 Tim Hortons 都是 franchise（加盟店），老板叫 franchise owner。"
+    "celpipNote": "常和 trust / confidence / authority 搭配。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "3"
+      ]
+    }
   },
   {
     "id": 16,
-    "word": "benchmark",
+    "word": "institution",
     "pos": "n.",
-    "ipa": "/ˈbentʃmɑːrk/",
-    "zh": "基准、标准",
-    "en": "A standard used for comparing other things.",
+    "ipa": "/ˌɪnstɪˈtuːʃn/",
+    "zh": "机构；制度",
+    "en": "A large organization such as a bank, a university or a hospital; an old custom.",
     "collocations": [
-      "set a benchmark",
-      "industry benchmark",
-      "Canadian Language Benchmarks"
+      "financial institution",
+      "educational institution",
+      "public institutions"
     ],
-    "example": "The Canadian Language Benchmarks are used as a benchmark for many immigration programs.",
-    "exampleZh": "加拿大语言基准被许多移民项目当作衡量标准。",
-    "related": [],
+    "example": "You can open a savings account at any major financial institution.",
+    "exampleZh": "你可以在任何一家大型金融机构开储蓄账户。",
+    "related": [
+      "institutional (adj.)",
+      "institute (n.)"
+    ],
     "stems": [
-      "benchmark",
-      "benchmarks",
-      "benchmarkes",
-      "benchmarked",
-      "benchmarkd",
-      "benchmarking",
-      "benchmarkly"
+      "institution",
+      "institutions",
+      "institutiones",
+      "institutioned",
+      "institutiond",
+      "institutioning",
+      "institutionly",
+      "institutional"
     ],
-    "celpipNote": "CLB 就是 Canadian Language Benchmarks（加拿大语言基准）！"
+    "celpipNote": "financial institution = 银行等金融机构，表格里常见。",
+    "freq": {
+      "tests": 2,
+      "n": 5,
+      "which": [
+        "3",
+        "10"
+      ]
+    }
   },
   {
     "id": 17,
-    "word": "appraisal",
+    "word": "clergy",
     "pos": "n.",
-    "ipa": "/əˈpreɪzl/",
-    "zh": "评估、鉴定；（员工）考核",
-    "en": "A judgment of the value, performance or nature of someone or something.",
+    "ipa": "/ˈklɜːrdʒi/",
+    "zh": "（统称）神职人员",
+    "en": "Priests, ministers and other religious leaders as a group.",
     "collocations": [
-      "performance appraisal",
-      "home appraisal",
-      "annual appraisal"
+      "members of the clergy",
+      "local clergy"
     ],
-    "example": "Her annual appraisal praised her teamwork and her reliable attendance.",
-    "exampleZh": "她的年度考核表扬了她的团队合作和稳定的出勤。",
+    "example": "Hospital patients can ask to speak with a member of the clergy.",
+    "exampleZh": "住院病人可以要求和神职人员谈话。",
     "related": [
-      "appraise (v.)",
-      "appraiser (n.)"
+      "priest (n.)",
+      "minister (n.)"
     ],
     "stems": [
-      "appraisal",
-      "appraisals",
-      "appraisales",
-      "appraisaled",
-      "appraisald",
-      "appraisaling",
-      "appraisally"
+      "clergy",
+      "clergys",
+      "clergyes",
+      "clergyed",
+      "clergyd",
+      "clergying",
+      "clergyly",
+      "clergies",
+      "clergied",
+      "clergily"
     ],
-    "celpipNote": "职场：performance appraisal（绩效考核）；买房：home appraisal（房屋估价）。"
+    "celpipNote": "集合名词；阅读出现过：communicate with relatives, clergy, and other professionals。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "2"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "word": "assembly",
+    "pos": "n.",
+    "ipa": "/əˈsembli/",
+    "zh": "集会；组装；议会",
+    "en": "A meeting of many people; putting the parts of something together; a group that makes laws.",
+    "collocations": [
+      "school assembly",
+      "assembly required",
+      "Legislative Assembly"
+    ],
+    "example": "The new desk comes in a box, and some assembly is required.",
+    "exampleZh": "新书桌是装在箱子里的，需要自己组装一下。",
+    "related": [
+      "assemble (v.)"
+    ],
+    "stems": [
+      "assembly",
+      "assemblys",
+      "assemblyes",
+      "assemblyed",
+      "assemblyd",
+      "assemblying",
+      "assemblyly",
+      "assemblies",
+      "assemblied",
+      "assemblily",
+      "assemble"
+    ],
+    "celpipNote": "买家具 Some assembly required（需自行组装）；安省议会叫 Legislative Assembly。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "3",
+        "Set 12-2"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "word": "verbal",
+    "pos": "adj.",
+    "ipa": "/ˈvɜːrbl/",
+    "zh": "口头的；言语的",
+    "en": "Spoken, not written; using words.",
+    "collocations": [
+      "verbal agreement",
+      "verbal warning",
+      "verbal abuse"
+    ],
+    "example": "His manager gave him a verbal warning before writing anything down.",
+    "exampleZh": "经理先给了他一次口头警告，还没有写进书面记录。",
+    "related": [
+      "verbally (adv.)"
+    ],
+    "stems": [
+      "verbal",
+      "verbals",
+      "verbales",
+      "verbaled",
+      "verbald",
+      "verbaling",
+      "verbally"
+    ],
+    "celpipNote": "verbal warning 口头警告，written warning 书面警告。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "word": "premier",
+    "pos": "n. / adj.",
+    "ipa": "/prɪˈmɪr/",
+    "zh": "（加拿大）省长；首要的",
+    "en": "The leader of a Canadian province's government; (adj.) best or most important.",
+    "collocations": [
+      "the Premier of Ontario",
+      "a premier destination"
+    ],
+    "example": "The Premier announced new funding for hospitals across the province.",
+    "exampleZh": "省长宣布为全省医院追加拨款。",
+    "related": [
+      "prime minister (n.)"
+    ],
+    "stems": [
+      "premier",
+      "premiers",
+      "premieres",
+      "premiered",
+      "premierd",
+      "premiering",
+      "premierly"
+    ],
+    "celpipNote": "加拿大：联邦总理 Prime Minister，各省省长 Premier；形容词 premier = 最好的、首要的。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "2"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "From Trainee to Franchise Owner";
-const PASSAGE_TITLE_ZH = "从学员到加盟店老板";
+const PASSAGE_TITLE = "The Bar on Main Street";
+const PASSAGE_TITLE_ZH = "主街上的酒吧";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Ten years ago, Amir arrived in Winnipeg and joined a bakery chain as a management trainee.",
-    "zh": "十年前，Amir 来到温尼伯，以管理培训生的身份加入一家连锁面包店。",
+    "en": "For months, a new bar on Main Street was a nuisance to the families who lived above it.",
+    "zh": "几个月来，主街上新开的一家酒吧让住在楼上的几户人家不胜其扰。",
     "words": [
-      "trainee"
+      "nuisance"
     ]
   },
   {
     "id": 2,
-    "en": "The chain was a subsidiary of a large food company and was affiliated with a national cooking school.",
-    "zh": "这家连锁店是一家大型食品公司的子公司，并且和一所全国性的烹饪学校有合作关系。",
+    "en": "Residents said the loud music kept their children awake, and several of them protested outside the building.",
+    "zh": "居民们说吵闹的音乐让孩子睡不着，有几个人还在楼外抗议。",
     "words": [
-      "affiliate",
-      "subsidiary"
+      "protest"
     ]
   },
   {
     "id": 3,
-    "en": "His first job was simple but tiring: he took inventory every Sunday night.",
-    "zh": "他的第一份工作简单却累人：每周日晚上盘点库存。",
+    "en": "The owner argued that the bar was entitled to stay open until 2 a.m. because it had a valid licence.",
+    "zh": "店主辩称，酒吧有合法执照，有权营业到凌晨两点。",
     "words": [
-      "inventory"
+      "entitle"
     ]
   },
   {
     "id": 4,
-    "en": "Staff turnover was high, so Amir quickly became one of the most experienced people in the store.",
-    "zh": "员工流动率很高，所以 Amir 很快就成了店里最有经验的人之一。",
+    "en": "When one resident complained to the staff, he received verbal abuse instead of an apology.",
+    "zh": "一位居民向店员投诉时，得到的不是道歉，而是一顿辱骂。",
     "words": [
-      "turnover"
+      "abuse",
+      "verbal"
     ]
   },
   {
     "id": 5,
-    "en": "In his first appraisal, his manager said his work was well above the company benchmark.",
-    "zh": "在第一次考核中，经理说他的表现远高于公司的标准。",
+    "en": "The neighbours then filed a lawsuit, and a trial date was set for the spring.",
+    "zh": "邻居们随后提起诉讼，开庭日期定在春天。",
     "words": [
-      "benchmark",
-      "appraisal"
+      "lawsuit",
+      "trial"
     ]
   },
   {
     "id": 6,
-    "en": "He also built a portfolio of new recipes and shared it with his counterpart in the Regina store.",
-    "zh": "他还积累了一套新食谱，并和里贾纳门店里职位相当的同事分享。",
+    "en": "Before the trial, the town held a public assembly in the school gym, and a member of the local clergy offered to lead the discussion.",
+    "zh": "开庭前，镇上在学校体育馆召开了公众集会，当地一位神职人员主动主持讨论。",
     "words": [
-      "portfolio",
-      "counterpart"
+      "trial",
+      "clergy",
+      "assembly"
     ]
   },
   {
     "id": 7,
-    "en": "Their collaboration produced a maple bread that became the chain's best seller.",
-    "zh": "两人合作做出的一款枫糖面包成了连锁店最畅销的产品。",
+    "en": "He asked everyone to look at the problem objectively and to weigh the merits of each side.",
+    "zh": "他请大家客观地看待问题，权衡双方的道理。",
     "words": [
-      "collaboration"
+      "merit",
+      "objectively"
     ]
   },
   {
     "id": 8,
-    "en": "Because flour is a commodity, its price changed often, and Amir learned to plan carefully.",
-    "zh": "因为面粉是大宗商品，价格经常变动，Amir 学会了精打细算。",
+    "en": "Some councillors with liberal views wanted to protect the new business, while others preferred the status quo of a quiet street.",
+    "zh": "一些观点开明的市议员想保护这家新店，另一些则更想维持街道安静的现状。",
     "words": [
-      "commodity"
+      "liberal",
+      "status quo"
     ]
   },
   {
     "id": 9,
-    "en": "A customer survey later showed that eight out of ten respondents loved the new bread.",
-    "zh": "后来的一项顾客调查显示，十位受访者中有八位喜欢这款新面包。",
+    "en": "Then it emerged that the owner had used a fraudulent address on his licence application, which undermined his case.",
+    "zh": "后来发现，店主在执照申请上填了虚假地址，这让他的立场站不住了。",
     "words": [
-      "respondent"
+      "fraudulent",
+      "undermine"
     ]
   },
   {
     "id": 10,
-    "en": "Amir was the recipient of the company's Employee of the Year award, and a local health practitioner even recommended the bread's whole-grain version.",
-    "zh": "Amir 获得了公司的年度员工奖，当地一位健康从业者甚至推荐了这款面包的全麦版本。",
+    "en": "The council voted to penalize the bar with a heavy fine, and the decision was unanimous.",
+    "zh": "市议会投票决定对酒吧处以重罚，而且是全票通过。",
     "words": [
-      "practitioner",
-      "recipient"
+      "penalize",
+      "unanimous"
     ]
   },
   {
     "id": 11,
-    "en": "Last year, he handed in his resignation, but not to leave the company: he bought a franchise of his own.",
-    "zh": "去年，他递交了辞职信，但不是为了离开公司：他自己买下了一家加盟店。",
+    "en": "Later, the Premier said the case showed that public institutions need clear rules, so towns do not have to go to court to justify simple decisions.",
+    "zh": "后来省长说，这件事说明公共机构需要明确的规定，免得各镇为简单的决定也要上法庭讨说法。",
     "words": [
-      "resignation",
-      "franchise"
-    ]
-  },
-  {
-    "id": 12,
-    "en": "When the city put a contract for school lunches out to tender, Amir's small bakery won it.",
-    "zh": "市政府为学校午餐合同公开招标时，Amir 的小面包店中标了。",
-    "words": [
-      "tender"
+      "justify",
+      "institution",
+      "premier"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. Why did Amir quickly become one of the most experienced people in the store?",
+    "question": "1. Why did the residents complain about the bar?",
     "options": [
-      "He had worked in bakeries before arriving in Canada",
-      "Many other workers did not stay long",
-      "He trained at the national cooking school",
-      "He worked longer hours than his manager"
+      "It was too expensive",
+      "Its loud music kept their children awake",
+      "It had no licence at all",
+      "It blocked their parking"
     ],
     "answer": 1,
-    "explanation": "第 4 句：Staff turnover was high…"
+    "explanation": "第 2 句：the loud music kept their children awake。"
   },
   {
-    "question": "2. What was the result of working with the Regina store?",
+    "question": "2. What weakened the owner's position?",
     "options": [
-      "A new bestselling bread",
-      "A higher salary for Amir",
-      "A new subsidiary company",
-      "A lower price for flour"
+      "A neighbour's verbal warning",
+      "A fraudulent address on his licence application",
+      "A protest by the clergy",
+      "A new law from the Premier"
     ],
-    "answer": 0,
-    "explanation": "第 7 句：Their collaboration produced a maple bread that became the chain's best seller."
+    "answer": 1,
+    "explanation": "第 9 句：the owner had used a fraudulent address… which undermined his case。"
   },
   {
-    "question": "3. Why did Amir resign last year?",
+    "question": "3. How did the council decide?",
     "options": [
-      "He was unhappy with his appraisal",
-      "He wanted to start working at a school",
-      "He became the owner of a franchise in the same chain",
-      "He moved back to his home country"
+      "It closed the bar for good",
+      "It postponed the decision",
+      "It voted unanimously to fine the bar",
+      "It voted to keep the status quo"
     ],
     "answer": 2,
-    "explanation": "第 11 句：not to leave the company: he bought a franchise of his own。"
+    "explanation": "第 10 句：voted to penalize the bar with a heavy fine, and the decision was unanimous。"
   }
 ];

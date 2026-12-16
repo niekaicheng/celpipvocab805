@@ -1,508 +1,600 @@
 // CELPIP CLB 7 每日词汇 · Day 27 内容数据（由 src/day27.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 27,
+  "uid": 31,
   "level": "B2",
-  "theme": "健康、医学与身体 B2（1/2）",
-  "themeEn": "Health, Medicine & Human Body (1/2)",
-  "subtitle": "第一层 · 场景 10：健康、医学与身体 B2（1/2） 全 13 词"
+  "theme": "物品、建筑、工具与日常事物 B2（1/3）",
+  "themeEn": "Objects, Buildings & Everyday Items (1/3)",
+  "subtitle": "第一层 · 场景 12：物品、建筑、工具与日常事物 B2（1/3） 全 15 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "embryo",
-    "pos": "n.",
-    "ipa": "/ˈembrioʊ/",
-    "zh": "胚胎；（事物的）雏形",
-    "en": "A baby or animal in the very early stage of development before birth; an idea at a very early stage.",
+    "word": "clip",
+    "pos": "n. / v.",
+    "ipa": "/klɪp/",
+    "zh": "夹子；（视频）片段；修剪；夹住",
+    "en": "A small object for holding things together; a short part of a video; to cut or fasten.",
     "collocations": [
-      "human embryo",
-      "in embryo",
-      "embryo stage"
+      "paper clip",
+      "video clip",
+      "clip coupons"
     ],
-    "example": "Under the microscope, the students could see a chicken embryo inside the egg.",
-    "exampleZh": "在显微镜下，学生们能看到蛋里的鸡胚胎。",
+    "example": "She sent me a short video clip of her son's first hockey goal.",
+    "exampleZh": "她给我发了一小段她儿子第一次冰球进球的视频。",
     "related": [
-      "embryonic (adj.)"
+      "clipboard (n.)"
     ],
     "stems": [
-      "embryo",
-      "embryos",
-      "embryoes",
-      "embryoed",
-      "embryod",
-      "embryoing",
-      "embryoly"
+      "clip",
+      "clips",
+      "clipes",
+      "cliped",
+      "clipd",
+      "cliping",
+      "cliply",
+      "clipped",
+      "clipping"
     ],
-    "celpipNote": "比喻：The plan is still in embryo（计划还在萌芽阶段）。"
+    "celpipNote": "clip coupons（剪优惠券）；a short clip（一小段视频）。",
+    "freq": null
   },
   {
     "id": 2,
-    "word": "tumor",
+    "word": "suite",
     "pos": "n.",
-    "ipa": "/ˈtuːmər/",
-    "zh": "肿瘤",
-    "en": "A mass of cells growing in the body that should not be there.",
+    "ipa": "/swiːt/",
+    "zh": "套房；一套（家具、软件）",
+    "en": "A set of connected rooms; a set of matching furniture or software.",
     "collocations": [
-      "brain tumor",
-      "benign tumor",
-      "remove a tumor"
+      "hotel suite",
+      "basement suite",
+      "office suite"
     ],
-    "example": "The doctors removed the small tumor, and it was not cancer.",
-    "exampleZh": "医生切除了那个小肿瘤，不是癌。",
-    "related": [
-      "tumour (英/加拼写)"
-    ],
+    "example": "We rent a basement suite with its own entrance.",
+    "exampleZh": "我们租了一个有独立入口的地下室套间。",
+    "related": [],
     "stems": [
-      "tumor",
-      "tumors",
-      "tumores",
-      "tumored",
-      "tumord",
-      "tumoring",
-      "tumorly",
-      "tumorred",
-      "tumorring",
-      "tumour"
+      "suite",
+      "suites",
+      "suitees",
+      "suiteed",
+      "suited",
+      "suiteing",
+      "suitely",
+      "suiting"
     ],
-    "celpipNote": "加拿大和英国拼作 tumour；benign（良性）vs malignant（恶性）。"
+    "celpipNote": "发音同 sweet。加拿大租房常见 basement suite（地下室套间）。",
+    "freq": {
+      "tests": 2,
+      "n": 6,
+      "which": [
+        "4",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "acute",
-    "pos": "adj.",
-    "ipa": "/əˈkjuːt/",
-    "zh": "急性的；严重的；敏锐的",
-    "en": "Very serious or severe; (of illness) coming on suddenly; very sensitive.",
+    "word": "rack",
+    "pos": "n. / v.",
+    "ipa": "/ræk/",
+    "zh": "架子；折磨（rack one's brain）",
+    "en": "A frame for holding things; to cause great pain or worry.",
     "collocations": [
-      "acute pain",
-      "acute shortage",
-      "an acute sense of smell"
+      "bike rack",
+      "coat rack",
+      "rack your brain"
     ],
-    "example": "There is an acute shortage of family doctors in many rural areas.",
-    "exampleZh": "许多农村地区家庭医生严重短缺。",
-    "related": [
-      "acutely (adv.)"
-    ],
+    "example": "There is a bike rack in front of the library.",
+    "exampleZh": "图书馆门前有一个自行车架。",
+    "related": [],
     "stems": [
-      "acute",
-      "acutes",
-      "acutees",
-      "acuteed",
-      "acuted",
-      "acuteing",
-      "acutely",
-      "acuting"
+      "rack",
+      "racks",
+      "rackes",
+      "racked",
+      "rackd",
+      "racking",
+      "rackly"
     ],
-    "celpipNote": "an acute shortage of nurses（护士严重短缺）是新闻高频搭配。"
+    "celpipNote": "rack my brain（绞尽脑汁）；bike rack（自行车架）。",
+    "freq": null
   },
   {
     "id": 4,
-    "word": "casualty",
-    "pos": "n.",
-    "ipa": "/ˈkæʒuəlti/",
-    "zh": "伤亡人员；受害者",
-    "en": "A person hurt or killed in an accident or war; someone or something harmed by an event.",
+    "word": "prop",
+    "pos": "n. / v.",
+    "ipa": "/prɑːp/",
+    "zh": "道具；支撑物；支撑",
+    "en": "An object used in a play or film; something used to support; to hold something up.",
     "collocations": [
-      "no casualties",
-      "heavy casualties",
-      "a casualty of"
+      "stage prop",
+      "prop up",
+      "prop the door open"
     ],
-    "example": "Luckily, there were no casualties when the old building collapsed.",
-    "exampleZh": "幸运的是，那栋旧楼倒塌时没有人员伤亡。",
+    "example": "He used a chair to prop the door open on the hot afternoon.",
+    "exampleZh": "那个炎热的下午，他用椅子把门撑开。",
     "related": [],
     "stems": [
-      "casualty",
-      "casualtys",
-      "casualtyes",
-      "casualtyed",
-      "casualtyd",
-      "casualtying",
-      "casualtyly",
-      "casualties",
-      "casualtied",
-      "casualtily"
+      "prop",
+      "props",
+      "propes",
+      "proped",
+      "propd",
+      "proping",
+      "proply",
+      "propped",
+      "propping"
     ],
-    "celpipNote": "比喻：Small shops were a casualty of the recession（小店成了衰退的牺牲品）。"
+    "celpipNote": "prop the door open（把门撑开）是日常常用说法。",
+    "freq": null
   },
   {
     "id": 5,
-    "word": "syndrome",
+    "word": "tray",
     "pos": "n.",
-    "ipa": "/ˈsɪndroʊm/",
-    "zh": "综合征",
-    "en": "A group of signs of illness that happen together; a typical pattern of behaviour.",
+    "ipa": "/treɪ/",
+    "zh": "托盘",
+    "en": "A flat object with raised edges for carrying food or drinks.",
     "collocations": [
-      "Down syndrome",
-      "sick building syndrome",
-      "impostor syndrome"
+      "tray table",
+      "ice cube tray",
+      "baking tray"
     ],
-    "example": "Many new employees suffer from impostor syndrome and doubt their own skills.",
-    "exampleZh": "许多新员工有冒名顶替综合征，怀疑自己的能力。",
+    "example": "Please put your tray table up before landing.",
+    "exampleZh": "着陆前请收起小桌板。",
     "related": [],
     "stems": [
-      "syndrome",
-      "syndromes",
-      "syndromees",
-      "syndromeed",
-      "syndromed",
-      "syndromeing",
-      "syndromely",
-      "syndroming"
+      "tray",
+      "trays",
+      "trayes",
+      "trayed",
+      "trayd",
+      "traying",
+      "trayly",
+      "traies",
+      "traied",
+      "traily"
     ],
-    "celpipNote": "impostor syndrome（冒名顶替综合征：总觉得自己不够格）在职场话题里常见。"
+    "celpipNote": "飞机广播：Please return your tray table to the upright position。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "1"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "specimen",
-    "pos": "n.",
-    "ipa": "/ˈspesɪmən/",
-    "zh": "样本、标本",
-    "en": "A small amount of blood, urine, etc. for testing; an example of a plant or animal.",
+    "word": "tile",
+    "pos": "n. / v.",
+    "ipa": "/taɪl/",
+    "zh": "瓷砖、瓦片；铺瓷砖",
+    "en": "A flat square piece of baked clay or stone used to cover floors, walls or roofs.",
     "collocations": [
-      "blood specimen",
-      "urine specimen",
-      "collect a specimen"
+      "floor tiles",
+      "bathroom tile",
+      "roof tiles"
     ],
-    "example": "The lab needs a blood specimen before 10 a.m.",
-    "exampleZh": "化验室需要在上午十点前拿到血样。",
-    "related": [],
+    "example": "The landlord replaced the broken bathroom tiles last week.",
+    "exampleZh": "房东上周换了浴室里碎掉的瓷砖。",
+    "related": [
+      "tiled (adj.)"
+    ],
     "stems": [
-      "specimen",
-      "specimens",
-      "specimenes",
-      "specimened",
-      "specimend",
-      "specimening",
-      "specimenly",
-      "specimenned",
-      "specimenning"
+      "tile",
+      "tiles",
+      "tilees",
+      "tileed",
+      "tiled",
+      "tileing",
+      "tilely",
+      "tiling"
     ],
-    "celpipNote": "去诊所化验：The nurse will collect a specimen（护士会采样）。"
+    "celpipNote": "装修话题：replace the bathroom tiles（换浴室瓷砖）。",
+    "freq": null
   },
   {
     "id": 7,
-    "word": "nucleus",
-    "pos": "n.",
-    "ipa": "/ˈnuːkliəs/",
-    "zh": "细胞核；核心",
-    "en": "The central part of a cell or atom; the most important central part of something.",
+    "word": "strap",
+    "pos": "n. / v.",
+    "ipa": "/stræp/",
+    "zh": "带子；用带子捆住",
+    "en": "A narrow piece of leather or cloth used to hold something; to fasten with a strap.",
     "collocations": [
-      "cell nucleus",
-      "the nucleus of the team"
+      "shoulder strap",
+      "watch strap",
+      "strap in"
     ],
-    "example": "A small group of volunteers formed the nucleus of the new club.",
-    "exampleZh": "一小群志愿者构成了新俱乐部的核心。",
-    "related": [
-      "nuclei (pl.)",
-      "nuclear (adj.)"
-    ],
+    "example": "The strap on my backpack broke on the first day of school.",
+    "exampleZh": "开学第一天，我背包的带子就断了。",
+    "related": [],
     "stems": [
-      "nucleus",
-      "nucleuss",
-      "nucleuses",
-      "nucleused",
-      "nucleusd",
-      "nucleusing",
-      "nucleusly",
-      "nuclei"
+      "strap",
+      "straps",
+      "strapes",
+      "straped",
+      "strapd",
+      "straping",
+      "straply",
+      "strapped",
+      "strapping"
     ],
-    "celpipNote": "比喻：These five players form the nucleus of the team（这五人是球队核心）。"
+    "celpipNote": "strapped for cash（手头拮据）是有趣的口语。",
+    "freq": null
   },
   {
     "id": 8,
-    "word": "membrane",
+    "word": "cord",
     "pos": "n.",
-    "ipa": "/ˈmembreɪn/",
-    "zh": "膜、薄膜",
-    "en": "A thin layer of skin or tissue that covers or connects parts of the body or a cell.",
+    "ipa": "/kɔːrd/",
+    "zh": "绳子；电线",
+    "en": "A piece of thick string; an electric wire with a plastic cover.",
     "collocations": [
-      "cell membrane",
-      "thin membrane",
-      "mucous membrane"
+      "power cord",
+      "extension cord",
+      "cut the cord"
     ],
-    "example": "The cell membrane controls what goes in and out of the cell.",
-    "exampleZh": "细胞膜控制着物质进出细胞。",
+    "example": "Don't leave the extension cord across the hallway; someone could trip.",
+    "exampleZh": "别把延长线横在走廊上，会有人绊倒。",
     "related": [],
     "stems": [
-      "membrane",
-      "membranes",
-      "membranees",
-      "membraneed",
-      "membraned",
-      "membraneing",
-      "membranely",
-      "membraning"
+      "cord",
+      "cords",
+      "cordes",
+      "corded",
+      "cordd",
+      "cording",
+      "cordly"
     ],
-    "celpipNote": "生物课常见词，理解即可。"
+    "celpipNote": "cut the cord（剪掉有线电视、只用流媒体）是北美口语。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "8",
+        "9"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "limb",
+    "word": "lid",
     "pos": "n.",
-    "ipa": "/lɪm/",
-    "zh": "四肢；大树枝",
-    "en": "An arm or leg; a large branch of a tree.",
+    "ipa": "/lɪd/",
+    "zh": "盖子",
+    "en": "A cover for a container that can be lifted or removed.",
     "collocations": [
-      "artificial limb",
-      "out on a limb",
-      "broken limb"
+      "put the lid on",
+      "jar lid",
+      "keep a lid on"
     ],
-    "example": "After the ice storm, a heavy limb fell from the oak onto our car.",
-    "exampleZh": "冰暴过后，橡树上一根粗枝砸在了我们车上。",
+    "example": "Put the lid on the pot so the soup heats faster.",
+    "exampleZh": "把锅盖盖上，汤热得更快。",
     "related": [],
     "stems": [
-      "limb",
-      "limbs",
-      "limbes",
-      "limbed",
-      "limbd",
-      "limbing",
-      "limbly"
+      "lid",
+      "lids",
+      "lides",
+      "lided",
+      "lidd",
+      "liding",
+      "lidly",
+      "lidded",
+      "lidding"
     ],
-    "celpipNote": "b 不发音。go out on a limb（冒险说出/支持少数意见）。"
+    "celpipNote": "keep a lid on costs（控制住成本）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "plasma",
+    "word": "wardrobe",
     "pos": "n.",
-    "ipa": "/ˈplæzmə/",
-    "zh": "血浆；等离子体",
-    "en": "The clear liquid part of blood; a gas with electric charge.",
+    "ipa": "/ˈwɔːrdroʊb/",
+    "zh": "衣柜；（一个人的）全部衣服",
+    "en": "A tall cupboard for hanging clothes; all the clothes a person owns.",
     "collocations": [
-      "donate plasma",
-      "blood plasma",
-      "plasma TV"
+      "winter wardrobe",
+      "built-in wardrobe",
+      "update your wardrobe"
     ],
-    "example": "He donates plasma every month at the Canadian Blood Services centre.",
-    "exampleZh": "他每个月都去加拿大血液服务中心捐血浆。",
+    "example": "Newcomers often need to build a whole winter wardrobe.",
+    "exampleZh": "新移民往往需要置办一整套冬装。",
     "related": [],
     "stems": [
-      "plasma",
-      "plasmas",
-      "plasmaes",
-      "plasmaed",
-      "plasmad",
-      "plasmaing",
-      "plasmaly"
+      "wardrobe",
+      "wardrobes",
+      "wardrobees",
+      "wardrobeed",
+      "wardrobed",
+      "wardrobeing",
+      "wardrobely",
+      "wardrobing"
     ],
-    "celpipNote": "加拿大血液服务中心（Canadian Blood Services）鼓励 donate plasma（捐血浆）。"
+    "celpipNote": "Canadians need a winter wardrobe（一整套冬装）。",
+    "freq": null
   },
   {
     "id": 11,
-    "word": "antibody",
+    "word": "garment",
     "pos": "n.",
-    "ipa": "/ˈæntibɑːdi/",
-    "zh": "抗体",
-    "en": "A substance the body makes to fight germs.",
+    "ipa": "/ˈɡɑːrmənt/",
+    "zh": "衣服、服装（一件）",
+    "en": "A piece of clothing.",
     "collocations": [
-      "produce antibodies",
-      "antibody test",
-      "antibody levels"
+      "garment industry",
+      "outer garment",
+      "garment care label"
     ],
-    "example": "Vaccines help the body produce antibodies against the virus.",
-    "exampleZh": "疫苗帮助身体产生对抗病毒的抗体。",
+    "example": "Check the care label before you wash a wool garment.",
+    "exampleZh": "洗羊毛衣物前先看看洗涤标签。",
     "related": [],
     "stems": [
-      "antibody",
-      "antibodys",
-      "antibodyes",
-      "antibodyed",
-      "antibodyd",
-      "antibodying",
-      "antibodyly",
-      "antibodies",
-      "antibodied",
-      "antibodily"
+      "garment",
+      "garments",
+      "garmentes",
+      "garmented",
+      "garmentd",
+      "garmenting",
+      "garmently"
     ],
-    "celpipNote": "疫苗话题：vaccines help the body produce antibodies。"
+    "celpipNote": "比 clothes 正式，常见于洗涤标签和服装业。",
+    "freq": null
   },
   {
     "id": 12,
-    "word": "enzyme",
-    "pos": "n.",
-    "ipa": "/ˈenzaɪm/",
-    "zh": "酶",
-    "en": "A substance in living things that speeds up chemical reactions, such as digestion.",
+    "word": "rig",
+    "pos": "n. / v.",
+    "ipa": "/rɪɡ/",
+    "zh": "钻井平台；装置；操纵（选举）",
+    "en": "A large structure for drilling oil; equipment for a purpose; to arrange something dishonestly.",
     "collocations": [
-      "digestive enzyme",
-      "enzyme levels"
+      "oil rig",
+      "rig an election",
+      "camera rig"
     ],
-    "example": "Some people lack the enzyme needed to digest milk.",
-    "exampleZh": "有些人缺乏消化牛奶所需的酶。",
-    "related": [],
+    "example": "He worked on an oil rig off the coast of Newfoundland for ten years.",
+    "exampleZh": "他在纽芬兰海岸外的石油钻井平台上工作了十年。",
+    "related": [
+      "rigged (adj.)"
+    ],
     "stems": [
-      "enzyme",
-      "enzymes",
-      "enzymees",
-      "enzymeed",
-      "enzymed",
-      "enzymeing",
-      "enzymely",
-      "enzyming"
+      "rig",
+      "rigs",
+      "riges",
+      "riged",
+      "rigd",
+      "riging",
+      "rigly",
+      "rigged",
+      "rigging"
     ],
-    "celpipNote": "洗衣液、保健品广告里常出现，理解即可。"
+    "celpipNote": "The game was rigged（比赛被操纵了）。",
+    "freq": null
   },
   {
     "id": 13,
-    "word": "chromosome",
-    "pos": "n.",
-    "ipa": "/ˈkroʊməsoʊm/",
-    "zh": "染色体",
-    "en": "A structure in cells that carries genes.",
+    "word": "gauge",
+    "pos": "n. / v.",
+    "ipa": "/ɡeɪdʒ/",
+    "zh": "仪表、量规；估计、判断",
+    "en": "An instrument for measuring; to judge or estimate something.",
     "collocations": [
-      "X chromosome",
-      "extra chromosome"
+      "fuel gauge",
+      "tire pressure gauge",
+      "gauge interest"
     ],
-    "example": "Humans have twenty-three pairs of chromosomes in each cell.",
-    "exampleZh": "人类每个细胞里有二十三对染色体。",
-    "related": [
-      "gene (n.)",
-      "DNA"
-    ],
+    "example": "The fuel gauge showed that the tank was almost empty.",
+    "exampleZh": "油表显示油箱快空了。",
+    "related": [],
     "stems": [
-      "chromosome",
-      "chromosomes",
-      "chromosomees",
-      "chromosomeed",
-      "chromosomed",
-      "chromosomeing",
-      "chromosomely",
-      "chromosoming"
+      "gauge",
+      "gauges",
+      "gaugees",
+      "gaugeed",
+      "gauged",
+      "gaugeing",
+      "gaugely",
+      "gauging"
     ],
-    "celpipNote": "生物课词汇，理解即可；人有 23 对染色体。"
+    "celpipNote": "发音 /ɡeɪdʒ/；gauge public opinion（判断民意）。",
+    "freq": null
+  },
+  {
+    "id": 14,
+    "word": "vest",
+    "pos": "n.",
+    "ipa": "/vest/",
+    "zh": "背心；马甲",
+    "en": "A piece of clothing without sleeves worn over a shirt; (UK) an undershirt.",
+    "collocations": [
+      "safety vest",
+      "life vest",
+      "down vest"
+    ],
+    "example": "All workers must wear a safety vest on the construction site.",
+    "exampleZh": "所有工人在工地上都必须穿反光背心。",
+    "related": [],
+    "stems": [
+      "vest",
+      "vests",
+      "vestes",
+      "vested",
+      "vestd",
+      "vesting",
+      "vestly"
+    ],
+    "celpipNote": "建筑工地必穿 safety vest（反光背心）。",
+    "freq": null
+  },
+  {
+    "id": 15,
+    "word": "valve",
+    "pos": "n.",
+    "ipa": "/vælv/",
+    "zh": "阀门；（心脏）瓣膜",
+    "en": "A device that controls the flow of liquid or gas; a part of the heart.",
+    "collocations": [
+      "water valve",
+      "shut-off valve",
+      "heart valve"
+    ],
+    "example": "If a pipe bursts, turn off the main water valve immediately.",
+    "exampleZh": "如果水管爆裂，立刻关掉总水阀。",
+    "related": [],
+    "stems": [
+      "valve",
+      "valves",
+      "valvees",
+      "valveed",
+      "valved",
+      "valveing",
+      "valvely",
+      "valving"
+    ],
+    "celpipNote": "家里漏水先关 main water shut-off valve（总水阀）。",
+    "freq": null
   }
 ];
-const PASSAGE_TITLE = "A Visit to the Science Centre";
-const PASSAGE_TITLE_ZH = "参观科学中心";
+const PASSAGE_TITLE = "Moving Into Our First Basement Suite";
+const PASSAGE_TITLE_ZH = "搬进我们的第一个地下室套间";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Last Saturday, I took my daughter to the Ontario Science Centre for its \"Inside Your Body\" exhibition.",
-    "zh": "上周六，我带女儿去安大略科学中心看“你的身体里面”展览。",
-    "words": []
+    "en": "When we arrived in Calgary, we rented a small basement suite with its own entrance.",
+    "zh": "刚到卡尔加里时，我们租了一个有独立入口的小地下室套间。",
+    "words": [
+      "suite"
+    ]
   },
   {
     "id": 2,
-    "en": "The first room showed a giant model of a cell, with its nucleus in the middle and a thin membrane around it.",
-    "zh": "第一个展厅里有一个巨大的细胞模型，中间是细胞核，外面包着一层薄膜。",
+    "en": "The landlord showed us where the main water valve and the gas gauge were.",
+    "zh": "房东告诉我们总水阀和燃气表在哪里。",
     "words": [
-      "nucleus",
-      "membrane"
+      "gauge",
+      "valve"
     ]
   },
   {
     "id": 3,
-    "en": "A guide explained that each cell holds forty-six chromosomes, which carry our genes.",
-    "zh": "讲解员说，每个细胞含有四十六条染色体，携带着我们的基因。",
+    "en": "He had worked on an oil rig for years, so he explained everything very carefully.",
+    "zh": "他在石油钻井平台上干了很多年，所以每样东西都解释得很仔细。",
     "words": [
-      "chromosome"
+      "rig"
     ]
   },
   {
     "id": 4,
-    "en": "Next, we watched a video of an embryo growing week by week.",
-    "zh": "接着，我们看了一段胚胎一周周发育的视频。",
+    "en": "The bathroom had new tiles, but the kitchen was old and some pot lids were missing.",
+    "zh": "浴室铺了新瓷砖，但厨房很旧，有些锅盖也不见了。",
     "words": [
-      "embryo"
+      "tile",
+      "lid"
     ]
   },
   {
     "id": 5,
-    "en": "In the \"body defence\" area, children played a game in which antibodies chase germs.",
-    "zh": "在“身体防御”区，孩子们玩了一个抗体追赶病菌的游戏。",
+    "en": "We had no wardrobe, so we bought a cheap clothing rack and hung every garment on it.",
+    "zh": "我们没有衣柜，于是买了一个便宜的挂衣架，把所有衣服都挂上去。",
     "words": [
-      "antibody"
+      "rack",
+      "wardrobe",
+      "garment"
     ]
   },
   {
     "id": 6,
-    "en": "My daughter also learned that enzymes in our stomach help break down food.",
-    "zh": "女儿还了解到，胃里的酶能帮助分解食物。",
+    "en": "My husband used a book to prop the window open because the suite got hot in summer.",
+    "zh": "我丈夫用一本书把窗户撑开，因为夏天套间里很热。",
     "words": [
-      "enzyme"
+      "suite",
+      "prop"
     ]
   },
   {
     "id": 7,
-    "en": "A nurse at the blood donation booth said that plasma can help patients with serious burns.",
-    "zh": "献血摊位的护士说，血浆可以帮助严重烧伤的病人。",
+    "en": "One day, a cord from the heater caught on my bag strap, and I almost tripped.",
+    "zh": "有一天，取暖器的电线勾住了我包的带子，我差点绊倒。",
     "words": [
-      "plasma"
+      "strap",
+      "cord"
     ]
   },
   {
     "id": 8,
-    "en": "She also mentioned an acute shortage of donors, especially in summer.",
-    "zh": "她还提到献血者严重短缺，尤其在夏天。",
+    "en": "After that, we kept all cords along the walls with small clips.",
+    "zh": "从那以后，我们用小夹子把所有电线都沿墙固定。",
     "words": [
-      "acute"
+      "clip",
+      "cord"
     ]
   },
   {
     "id": 9,
-    "en": "One display showed how doctors use a small specimen of tissue to check whether a tumor is dangerous.",
-    "zh": "一个展区展示了医生如何用一小块组织样本判断肿瘤是否危险。",
+    "en": "In winter, my son wore a bright safety vest to walk to school in the dark.",
+    "zh": "冬天，我儿子穿着醒目的反光背心在黑暗中走路上学。",
     "words": [
-      "tumor",
-      "specimen"
+      "vest"
     ]
   },
   {
     "id": 10,
-    "en": "Another explained a rare syndrome that makes children grow very fast.",
-    "zh": "另一个展区介绍了一种让孩子长得特别快的罕见综合征。",
+    "en": "Our landlord's wife often brought us a tray of homemade cookies.",
+    "zh": "房东的妻子常常给我们端来一盘自制饼干。",
     "words": [
-      "syndrome"
+      "tray"
     ]
   },
   {
     "id": 11,
-    "en": "The last room showed modern artificial limbs that help casualties of accidents walk again.",
-    "zh": "最后一个展厅展示了现代假肢，帮助事故伤者重新走路。",
+    "en": "The suite was small, but it was our first home in Canada, and we still miss it.",
+    "zh": "套间很小，但它是我们在加拿大的第一个家，我们至今仍怀念它。",
     "words": [
-      "casualty",
-      "limb"
+      "suite"
     ]
-  },
-  {
-    "id": 12,
-    "en": "On the way home, my daughter said she wants to be a doctor, or at least a science centre guide.",
-    "zh": "回家路上，女儿说她想当医生，至少也要当个科学中心的讲解员。",
-    "words": []
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What did the nurse say about plasma donors?",
+    "question": "1. What did the landlord show the family first?",
     "options": [
-      "There are too many in summer",
-      "There is a serious shortage, especially in summer",
-      "Only children can donate",
-      "Plasma is no longer needed"
-    ],
-    "answer": 1,
-    "explanation": "第 8 句：an acute shortage of donors, especially in summer。"
-  },
-  {
-    "question": "2. Why do doctors use a small specimen of tissue?",
-    "options": [
-      "To grow a new limb",
-      "To check whether a tumor is dangerous",
-      "To make antibodies",
-      "To count chromosomes"
-    ],
-    "answer": 1,
-    "explanation": "第 9 句：to check whether a tumor is dangerous。"
-  },
-  {
-    "question": "3. What did the last room show?",
-    "options": [
-      "Artificial limbs for accident victims",
-      "Giant models of cells",
-      "Videos of embryos",
-      "A game about germs"
+      "Where the valve and gauge were",
+      "How to tile a floor",
+      "Where to buy a wardrobe",
+      "How to fix the heater"
     ],
     "answer": 0,
-    "explanation": "第 11 句：modern artificial limbs that help casualties of accidents walk again。"
+    "explanation": "第 2 句：where the main water valve and the gas gauge were。"
+  },
+  {
+    "question": "2. Why did the family use small clips?",
+    "options": [
+      "To hold photos",
+      "To keep cords away from where people walk",
+      "To close food bags",
+      "To fix the window"
+    ],
+    "answer": 1,
+    "explanation": "第 7–8 句：差点被电线绊倒，所以用夹子把电线沿墙固定。"
+  },
+  {
+    "question": "3. How does the writer feel about the basement suite now?",
+    "options": [
+      "She regrets renting it",
+      "She thinks it was too expensive",
+      "She remembers it fondly",
+      "She wants to buy it"
+    ],
+    "answer": 2,
+    "explanation": "最后一句：we still miss it。"
   }
 ];

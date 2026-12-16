@@ -1,548 +1,461 @@
 // CELPIP CLB 7 每日词汇 · Day 40 内容数据（由 src/day40.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 40,
-  "level": "Story",
-  "theme": "故事阅读词：人物、场景与物品（2/2）",
-  "themeEn": "Story Words: People, Places & Things (2/2)",
-  "subtitle": "第三层 · 场景 17：故事阅读词：人物、场景与物品（2/2） 全 14 词"
+  "uid": 38,
+  "level": "B2+",
+  "theme": "数学、科学与技术 B2+（2/2）",
+  "themeEn": "Science, Mathematics & Technology (2/2)",
+  "subtitle": "第二层 · 场景 14：数学、科学与技术 B2+（2/2） 全 11 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "gust",
-    "pos": "n. / v.",
-    "ipa": "/ɡʌst/",
-    "zh": "一阵（强风）；（风）猛刮",
-    "en": "A sudden strong rush of wind; (of wind) to blow suddenly and strongly.",
+    "word": "locus",
+    "pos": "n.",
+    "ipa": "/ˈloʊkəs/",
+    "zh": "中心、所在地；（基因）位点",
+    "en": "The main place where something happens; the position of a gene.",
     "collocations": [
-      "a gust of wind",
-      "wind gusts",
-      "gusting to 80 km/h"
+      "the locus of power",
+      "locus of control"
     ],
-    "example": "A sudden gust of wind blew my umbrella inside out.",
-    "exampleZh": "一阵突然的强风把我的伞吹翻了。",
+    "example": "For centuries, the old market square was the locus of town life.",
+    "exampleZh": "几百年来，老集市广场一直是小镇生活的中心。",
     "related": [
-      "gusty (adj.)"
+      "loci (pl.)"
     ],
     "stems": [
-      "gust",
-      "gusts",
-      "gustes",
-      "gusted",
-      "gustd",
-      "gusting",
-      "gustly"
+      "locus",
+      "locuss",
+      "locuses",
+      "locused",
+      "locusd",
+      "locusing",
+      "locusly"
     ],
-    "celpipNote": "天气预报：winds gusting to 80 km/h（阵风达每小时 80 公里）。"
+    "celpipNote": "学术词；心理学 locus of control（控制点）。",
+    "freq": null
   },
   {
     "id": 2,
-    "word": "maglev",
+    "word": "induction",
     "pos": "n.",
-    "ipa": "/ˈmæɡlev/",
-    "zh": "磁悬浮列车",
-    "en": "A very fast train that floats above the track using magnets.",
+    "ipa": "/ɪnˈdʌkʃn/",
+    "zh": "入职培训；归纳法；电磁感应",
+    "en": "A formal introduction to a new job; reasoning from examples to a general rule; producing electricity with magnets.",
     "collocations": [
-      "maglev train",
-      "maglev line"
+      "induction day",
+      "induction cooktop",
+      "staff induction"
     ],
-    "example": "In Shanghai, the maglev train reaches the airport in about eight minutes.",
-    "exampleZh": "在上海，磁悬浮列车大约八分钟就能到机场。",
+    "example": "Our new apartment has an induction cooktop instead of a gas stove.",
+    "exampleZh": "我们的新公寓用的是电磁炉，不是燃气灶。",
     "related": [
-      "magnetic levitation"
+      "induce (v.)",
+      "induct (v.)"
     ],
     "stems": [
-      "maglev",
-      "maglevs",
-      "magleves",
-      "magleved",
-      "maglevd",
-      "magleving",
-      "maglevly"
+      "induction",
+      "inductions",
+      "inductiones",
+      "inductioned",
+      "inductiond",
+      "inductioning",
+      "inductionly"
     ],
-    "celpipNote": "maglev = magnetic levitation（磁悬浮）的缩写。"
+    "celpipNote": "生活常见：induction cooktop（电磁炉）；职场：induction training（入职培训）。",
+    "freq": null
   },
   {
     "id": 3,
-    "word": "sunburnt",
-    "pos": "adj.",
-    "ipa": "/ˈsʌnbɜːrnt/",
-    "zh": "晒伤的；晒黑的",
-    "en": "Having red, painful skin from too much sun.",
+    "word": "amplitude",
+    "pos": "n.",
+    "ipa": "/ˈæmplɪtuːd/",
+    "zh": "振幅；幅度",
+    "en": "The size of a wave or vibration; the size of a change.",
     "collocations": [
-      "get sunburnt",
-      "sunburnt nose"
+      "high amplitude",
+      "sound amplitude"
     ],
-    "example": "I forgot my sunscreen and came home badly sunburnt.",
-    "exampleZh": "我忘了涂防晒霜，回家时晒伤得很厉害。",
+    "example": "The louder the sound, the greater the amplitude of the wave.",
+    "exampleZh": "声音越大，声波的振幅就越大。",
     "related": [
-      "sunburn (n.)",
-      "sunburned (美式)"
+      "amplify (v.)"
     ],
     "stems": [
-      "sunburnt",
-      "sunburnts",
-      "sunburntes",
-      "sunburnted",
-      "sunburntd",
-      "sunburnting",
-      "sunburntly",
-      "sunburned",
-      "sunburn"
+      "amplitude",
+      "amplitudes",
+      "amplitudees",
+      "amplitudeed",
+      "amplituded",
+      "amplitudeing",
+      "amplitudely",
+      "amplituding"
     ],
-    "celpipNote": "美式多写 sunburned。"
+    "celpipNote": "物理学术词，理解即可：振幅越大，声音越响。",
+    "freq": null
   },
   {
     "id": 4,
-    "word": "hiss",
-    "pos": "v. / n.",
-    "ipa": "/hɪs/",
-    "zh": "发出嘶嘶声",
-    "en": "To make a long \"s\" sound like a snake or steam; to say something in an angry whisper.",
+    "word": "synthesis",
+    "pos": "n.",
+    "ipa": "/ˈsɪnθəsɪs/",
+    "zh": "综合、结合；合成",
+    "en": "The combination of different ideas or parts into a whole; the making of a substance by chemistry.",
     "collocations": [
-      "the kettle hissed",
-      "hiss at",
-      "a hiss of steam"
+      "a synthesis of",
+      "protein synthesis",
+      "speech synthesis"
     ],
-    "example": "The cat hissed at the dog and ran under the bed.",
-    "exampleZh": "猫冲着狗嘶嘶叫，然后钻到了床底下。",
-    "related": [],
+    "example": "The new library is a synthesis of old stone walls and modern glass.",
+    "exampleZh": "新图书馆融合了古老的石墙和现代玻璃。",
+    "related": [
+      "synthesize (v.)",
+      "synthetic (adj.) 合成的"
+    ],
     "stems": [
-      "hiss",
-      "hisss",
-      "hisses",
-      "hissed",
-      "hissd",
-      "hissing",
-      "hissly"
+      "synthesis",
+      "synthesiss",
+      "synthesises",
+      "synthesised",
+      "synthesisd",
+      "synthesising",
+      "synthesisly"
     ],
-    "celpipNote": "描写声音：The cat hissed at the dog（猫冲狗嘶嘶叫）。"
+    "celpipNote": "a synthesis of old and new（新旧融合）；synthetic fabric（合成面料）。",
+    "freq": null
   },
   {
     "id": 5,
-    "word": "shone",
-    "pos": "v. (shine 的过去式)",
-    "ipa": "/ʃoʊn/",
-    "zh": "照耀、发光（shine 的过去式）",
-    "en": "Past tense of shine: gave out light.",
+    "word": "substitution",
+    "pos": "n.",
+    "ipa": "/ˌsʌbstɪˈtuːʃn/",
+    "zh": "替换、替代",
+    "en": "The act of using one thing or person instead of another.",
     "collocations": [
-      "the sun shone",
-      "shone brightly"
+      "no substitutions",
+      "make a substitution",
+      "substitution of"
     ],
-    "example": "The sun shone all day, and the beach was full of families.",
-    "exampleZh": "太阳照了一整天，海滩上满是一家家的人。",
+    "example": "The menu says \"no substitutions\", but the chef agreed to remove the nuts.",
+    "exampleZh": "菜单上写着“不可替换”，但厨师同意去掉坚果。",
     "related": [
-      "shine (v.)",
-      "shiny (adj.)"
+      "substitute (v./n.)"
     ],
     "stems": [
-      "shone",
-      "shones",
-      "shonees",
-      "shoneed",
-      "shoned",
-      "shoneing",
-      "shonely",
-      "shoning",
-      "shine",
-      "shining"
+      "substitution",
+      "substitutions",
+      "substitutiones",
+      "substitutioned",
+      "substitutiond",
+      "substitutioning",
+      "substitutionly"
     ],
-    "celpipNote": "shine – shone – shone（发光）；表示“擦亮”时用 shined。"
+    "celpipNote": "餐厅菜单：No substitutions（不可换菜）。",
+    "freq": null
   },
   {
     "id": 6,
-    "word": "scone",
+    "word": "computation",
     "pos": "n.",
-    "ipa": "/skoʊn/",
-    "zh": "司康饼",
-    "en": "A small, slightly sweet bread, often eaten with butter, jam or cream.",
+    "ipa": "/ˌkɑːmpjuˈteɪʃn/",
+    "zh": "计算",
+    "en": "The process of calculating, especially with a computer.",
     "collocations": [
-      "blueberry scone",
-      "tea and scones"
+      "complex computation",
+      "computation time"
     ],
-    "example": "The café serves warm blueberry scones every morning.",
-    "exampleZh": "那家咖啡馆每天早上都有热的蓝莓司康饼。",
-    "related": [],
+    "example": "Modern weather forecasts need billions of computations every hour.",
+    "exampleZh": "现代天气预报每小时需要进行数十亿次计算。",
+    "related": [
+      "compute (v.)",
+      "computer (n.)"
+    ],
     "stems": [
-      "scone",
-      "scones",
-      "sconees",
-      "sconeed",
-      "sconed",
-      "sconeing",
-      "sconely",
-      "sconing"
+      "computation",
+      "computations",
+      "computationes",
+      "computationed",
+      "computationd",
+      "computationing",
+      "computationly"
     ],
-    "celpipNote": "发音有 /skoʊn/ 和 /skɑːn/ 两种。"
+    "celpipNote": "学术词，理解即可。",
+    "freq": null
   },
   {
     "id": 7,
-    "word": "broth",
-    "pos": "n.",
-    "ipa": "/brɔːθ/",
-    "zh": "清汤、肉汤",
-    "en": "A thin soup made by boiling meat, fish or vegetables in water.",
+    "word": "finite",
+    "pos": "adj.",
+    "ipa": "/ˈfaɪnaɪt/",
+    "zh": "有限的",
+    "en": "Having a limit or end.",
     "collocations": [
-      "chicken broth",
-      "bone broth",
-      "vegetable broth"
+      "finite resources",
+      "a finite number of"
     ],
-    "example": "When I had the flu, my neighbour brought me a pot of chicken broth.",
-    "exampleZh": "我得流感时，邻居给我送来一锅鸡汤。",
+    "example": "Clean water is a finite resource, so we should not waste it.",
+    "exampleZh": "干净的水是有限的资源，所以我们不应该浪费。",
     "related": [
-      "soup (n.)",
-      "stock (n.)"
+      "infinite (adj.) 无限的"
     ],
     "stems": [
-      "broth",
-      "broths",
-      "brothes",
-      "brothed",
-      "brothd",
-      "brothing",
-      "brothly"
+      "finite",
+      "finites",
+      "finitees",
+      "finiteed",
+      "finited",
+      "finiteing",
+      "finitely",
+      "finiting"
     ],
-    "celpipNote": "chicken broth（鸡汤）是生病时常喝的。"
+    "celpipNote": "环保话题：Fresh water is a finite resource（淡水是有限资源）。",
+    "freq": null
   },
   {
     "id": 8,
-    "word": "excellence",
-    "pos": "n.",
-    "ipa": "/ˈeksələns/",
-    "zh": "卓越、优秀",
-    "en": "The quality of being extremely good.",
+    "word": "syntactic",
+    "pos": "adj.",
+    "ipa": "/sɪnˈtæktɪk/",
+    "zh": "句法的",
+    "en": "Related to the way words are arranged to form sentences.",
     "collocations": [
-      "award for excellence",
-      "academic excellence",
-      "a centre of excellence"
+      "syntactic structure",
+      "syntactic error"
     ],
-    "example": "She received an award for excellence in customer service.",
-    "exampleZh": "她获得了客户服务卓越奖。",
+    "example": "The teacher marked a syntactic error: the verb was in the wrong place.",
+    "exampleZh": "老师标出了一个句法错误：动词放错了位置。",
     "related": [
-      "excellent (adj.)",
-      "excel (v.)"
+      "syntax (n.)"
     ],
     "stems": [
-      "excellence",
-      "excellences",
-      "excellencees",
-      "excellenceed",
-      "excellenced",
-      "excellenceing",
-      "excellencely",
-      "excellencing"
+      "syntactic",
+      "syntactics",
+      "syntactices",
+      "syntacticed",
+      "syntacticd",
+      "syntacticing",
+      "syntacticly"
     ],
-    "celpipNote": "奖项名称常见：Award for Excellence in Teaching。"
+    "celpipNote": "语言学术词；编程里 syntax error（语法错误）很常见。",
+    "freq": null
   },
   {
     "id": 9,
-    "word": "obedience",
+    "word": "prevalence",
     "pos": "n.",
-    "ipa": "/oʊˈbiːdiəns/",
-    "zh": "服从、顺从",
-    "en": "The act of doing what you are told to do.",
+    "ipa": "/ˈprevələns/",
+    "zh": "流行程度、普遍性",
+    "en": "How common something is in a particular place or group.",
     "collocations": [
-      "obedience training",
-      "blind obedience"
+      "the prevalence of",
+      "high prevalence"
     ],
-    "example": "We took our puppy to obedience classes at the pet store.",
-    "exampleZh": "我们带小狗去宠物店上了服从训练课。",
+    "example": "The report looked at the prevalence of smartphone use among young children.",
+    "exampleZh": "这份报告研究了幼儿使用智能手机的普遍程度。",
     "related": [
-      "obey (v.)",
-      "obedient (adj.)"
+      "prevalent (adj.)"
     ],
     "stems": [
-      "obedience",
-      "obediences",
-      "obediencees",
-      "obedienceed",
-      "obedienced",
-      "obedienceing",
-      "obediencely",
-      "obediencing"
+      "prevalence",
+      "prevalences",
+      "prevalencees",
+      "prevalenceed",
+      "prevalenced",
+      "prevalenceing",
+      "prevalencely",
+      "prevalencing"
     ],
-    "celpipNote": "养狗：obedience classes（服从训练课）。"
+    "celpipNote": "报告常写 the prevalence of smartphones among children。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "2",
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "reconciliation",
+    "word": "ion",
     "pos": "n.",
-    "ipa": "/ˌrekənsɪliˈeɪʃn/",
-    "zh": "和解、和好",
-    "en": "The process of becoming friendly again after a disagreement.",
+    "ipa": "/ˈaɪən/",
+    "zh": "离子",
+    "en": "An atom or molecule with an electric charge.",
     "collocations": [
-      "Truth and Reconciliation",
-      "a reconciliation between"
+      "lithium-ion battery",
+      "ion exchange"
     ],
-    "example": "September 30 is the National Day for Truth and Reconciliation in Canada.",
-    "exampleZh": "9 月 30 日是加拿大的全国真相与和解日。",
+    "example": "Electric cars use large lithium-ion batteries.",
+    "exampleZh": "电动车使用大型锂离子电池。",
     "related": [
-      "reconcile (v.)"
+      "ionic (adj.)"
     ],
     "stems": [
-      "reconciliation",
-      "reconciliations",
-      "reconciliationes",
-      "reconciliationed",
-      "reconciliationd",
-      "reconciliationing",
-      "reconciliationly"
+      "ion",
+      "ions",
+      "iones",
+      "ioned",
+      "iond",
+      "ioning",
+      "ionly"
     ],
-    "celpipNote": "加拿大每年 9 月 30 日是 National Day for Truth and Reconciliation（真相与和解日）。"
+    "celpipNote": "最常见：lithium-ion battery（锂离子电池），手机和电动车都用。",
+    "freq": null
   },
   {
     "id": 11,
-    "word": "hoarding",
+    "word": "quadrillion",
     "pos": "n.",
-    "ipa": "/ˈhɔːrdɪŋ/",
-    "zh": "囤积；（英式）广告牌、工地围板",
-    "en": "Collecting and keeping large amounts of something; (UK) a large board for advertisements.",
+    "ipa": "/kwɑːˈdrɪljən/",
+    "zh": "千万亿（10¹⁵）",
+    "en": "The number 1,000,000,000,000,000.",
     "collocations": [
-      "panic hoarding",
-      "hoarding disorder"
+      "a quadrillion operations"
     ],
-    "example": "During the storm warning, some people started hoarding bottled water.",
-    "exampleZh": "暴风雨预警期间，一些人开始囤积瓶装水。",
+    "example": "The fastest computers can do more than a quadrillion calculations per second.",
+    "exampleZh": "最快的计算机每秒能进行一千万亿次以上的运算。",
     "related": [
-      "hoard (v./n.)",
-      "hoarder (n.)"
+      "trillion (n.) 万亿",
+      "billion (n.) 十亿"
     ],
     "stems": [
-      "hoarding",
-      "hoardings",
-      "hoardinges",
-      "hoardinged",
-      "hoardingd",
-      "hoardinging",
-      "hoardingly"
+      "quadrillion",
+      "quadrillions",
+      "quadrilliones",
+      "quadrillioned",
+      "quadrilliond",
+      "quadrillioning",
+      "quadrillionly"
     ],
-    "celpipNote": "疫情时 panic buying and hoarding（恐慌性抢购囤货）。"
-  },
-  {
-    "id": 12,
-    "word": "probation",
-    "pos": "n.",
-    "ipa": "/proʊˈbeɪʃn/",
-    "zh": "试用期；缓刑",
-    "en": "A trial period at a new job; a period when a criminal is not sent to prison but must behave well.",
-    "collocations": [
-      "probation period",
-      "on probation",
-      "three-month probation"
-    ],
-    "example": "New employees are on probation for the first three months.",
-    "exampleZh": "新员工的前三个月是试用期。",
-    "related": [
-      "probationary (adj.)"
-    ],
-    "stems": [
-      "probation",
-      "probations",
-      "probationes",
-      "probationed",
-      "probationd",
-      "probationing",
-      "probationly"
-    ],
-    "celpipNote": "职场高频：a three-month probation period（三个月试用期）。"
-  },
-  {
-    "id": 13,
-    "word": "exempt",
-    "pos": "adj. / v.",
-    "ipa": "/ɪɡˈzempt/",
-    "zh": "被豁免的；免除",
-    "en": "Not required to do or pay something that others must; to free someone from a duty.",
-    "collocations": [
-      "tax-exempt",
-      "exempt from",
-      "be exempted"
-    ],
-    "example": "Basic groceries like bread and milk are exempt from sales tax in Canada.",
-    "exampleZh": "在加拿大，面包和牛奶等基本食品免征销售税。",
-    "related": [
-      "exemption (n.)"
-    ],
-    "stems": [
-      "exempt",
-      "exempts",
-      "exemptes",
-      "exempted",
-      "exemptd",
-      "exempting",
-      "exemptly"
-    ],
-    "celpipNote": "Basic groceries are exempt from sales tax（基本食品免销售税）。"
-  },
-  {
-    "id": 14,
-    "word": "frontal",
-    "pos": "adj.",
-    "ipa": "/ˈfrʌntl/",
-    "zh": "正面的；额叶的",
-    "en": "From or at the front; related to the front part of the brain.",
-    "collocations": [
-      "frontal view",
-      "frontal lobe",
-      "a frontal attack"
-    ],
-    "example": "The frontal lobe of the brain helps us plan and control our actions.",
-    "exampleZh": "大脑额叶帮助我们计划和控制行为。",
-    "related": [
-      "front (n.)"
-    ],
-    "stems": [
-      "frontal",
-      "frontals",
-      "frontales",
-      "frontaled",
-      "frontald",
-      "frontaling",
-      "frontally"
-    ],
-    "celpipNote": "frontal lobe（额叶）负责计划和自控。"
+    "celpipNote": "数量级：million 百万 → billion 十亿 → trillion 万亿 → quadrillion 千万亿。",
+    "freq": null
   }
 ];
-const PASSAGE_TITLE = "Letters from Two Grandmothers";
-const PASSAGE_TITLE_ZH = "两位外婆的来信";
+const PASSAGE_TITLE = "A Tour of the Science Building";
+const PASSAGE_TITLE_ZH = "参观理科楼";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "My two grandmothers write me letters, and they could not be more different.",
-    "zh": "我的奶奶和外婆都给我写信，两人简直截然不同。",
-    "words": []
+    "en": "On my first day at the university, I joined an induction tour of the new science building.",
+    "zh": "上大学第一天，我参加了新理科楼的入学导览。",
+    "words": [
+      "induction"
+    ]
   },
   {
     "id": 2,
-    "en": "Grandma Lin writes from Shanghai about riding the maglev train to the airport in eight minutes.",
-    "zh": "林奶奶从上海写信，说坐磁悬浮去机场只要八分钟。",
+    "en": "The guide called the building the locus of research on campus.",
+    "zh": "导游称这栋楼是校园科研的中心。",
     "words": [
-      "maglev"
+      "locus"
     ]
   },
   {
     "id": 3,
-    "en": "Grandma Ruth writes from a small town in Nova Scotia about scones, chicken broth and her new dog.",
-    "zh": "露丝外婆从新斯科舍的小镇写信，讲司康饼、鸡汤和她的新狗。",
+    "en": "Its design is a synthesis of an old brick library and a modern glass lab.",
+    "zh": "它的设计融合了一座老砖砌图书馆和一间现代玻璃实验室。",
     "words": [
-      "scone",
-      "broth"
+      "synthesis"
     ]
   },
   {
     "id": 4,
-    "en": "The dog failed obedience class twice, and her cat still hisses at him every morning.",
-    "zh": "那只狗的服从训练课挂了两次，她的猫每天早上还是冲它嘶嘶叫。",
+    "en": "In the computer room, a supercomputer can do more than a quadrillion computations per second.",
+    "zh": "在计算机房里，一台超级计算机每秒能完成一千万亿次以上的计算。",
     "words": [
-      "hiss",
-      "obedience"
+      "computation",
+      "quadrillion"
     ]
   },
   {
     "id": 5,
-    "en": "Last summer, Grandma Ruth got sunburnt at the beach because she refused to wear a hat.",
-    "zh": "去年夏天，露丝外婆在海滩晒伤了，因为她不肯戴帽子。",
+    "en": "In the physics lab, students measured the amplitude of sound waves from different instruments.",
+    "zh": "在物理实验室，学生们测量不同乐器发出的声波振幅。",
     "words": [
-      "sunburnt"
+      "amplitude"
     ]
   },
   {
     "id": 6,
-    "en": "In her next letter, a gust of wind had blown her garden chairs into the neighbour's yard.",
-    "zh": "在下一封信里，一阵大风把她的花园椅吹到了邻居院子里。",
+    "en": "In the chemistry lab, a professor showed how ions move inside a battery.",
+    "zh": "在化学实验室，一位教授演示了离子如何在电池里移动。",
     "words": [
-      "gust"
+      "ion"
     ]
   },
   {
     "id": 7,
-    "en": "She also wrote that she had gone to a ceremony for the National Day for Truth and Reconciliation.",
-    "zh": "她还写道，她去参加了全国真相与和解日的仪式。",
+    "en": "She reminded us that the metals used in batteries are finite, so recycling is important.",
+    "zh": "她提醒我们，电池里用的金属是有限的，所以回收很重要。",
     "words": [
-      "reconciliation"
+      "finite"
     ]
   },
   {
     "id": 8,
-    "en": "Grandma Lin, meanwhile, warned me about panic hoarding before a typhoon.",
-    "zh": "与此同时，林奶奶提醒我台风来之前别恐慌囤货。",
+    "en": "In the language lab, a researcher studies syntactic patterns in children's speech.",
+    "zh": "在语言实验室，一位研究员在研究儿童话语中的句法规律。",
     "words": [
-      "hoarding"
+      "syntactic"
     ]
   },
   {
     "id": 9,
-    "en": "When I started my new job, both of them wrote to me about my three-month probation.",
-    "zh": "我开始新工作时，两位都写信跟我聊我的三个月试用期。",
+    "en": "Her team also measures the prevalence of bilingual families in the city.",
+    "zh": "她的团队还在统计这座城市双语家庭的普遍程度。",
     "words": [
-      "probation"
+      "prevalence"
     ]
   },
   {
     "id": 10,
-    "en": "Grandma Lin told me to aim for excellence; Grandma Ruth told me to make friends with the receptionist.",
-    "zh": "林奶奶让我追求卓越；露丝外婆让我和前台交朋友。",
+    "en": "At lunch, the cafeteria offered \"no substitutions\", but the cook happily gave me rice instead of fries.",
+    "zh": "午饭时，食堂写着“不可替换”，但厨师还是很乐意地给我把薯条换成了米饭。",
     "words": [
-      "excellence"
+      "substitution"
     ]
   },
   {
     "id": 11,
-    "en": "Grandma Ruth added that she was finally exempt from paying property tax on her small cottage.",
-    "zh": "露丝外婆还说，她那间小屋终于免交房产税了。",
-    "words": [
-      "exempt"
-    ]
-  },
-  {
-    "id": 12,
-    "en": "I keep their letters in a box, and on sunny days, when the light shone on them, the two handwritings looked almost the same.",
-    "zh": "我把她们的信放在一个盒子里；晴天阳光照在上面时，两种笔迹看起来几乎一模一样。",
-    "words": [
-      "shone"
-    ]
-  },
-  {
-    "id": 13,
-    "en": "A science article once said our frontal lobe stores plans, but I think my grandmothers' letters store my courage.",
-    "zh": "一篇科学文章说，额叶储存着我们的计划；但我觉得外婆们的信储存着我的勇气。",
-    "words": [
-      "frontal"
-    ]
+    "en": "By the end of the tour, I felt both excited and a little overwhelmed.",
+    "zh": "导览结束时，我既兴奋又有点不知所措。",
+    "words": []
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What does Grandma Lin write about?",
+    "question": "1. How did the guide describe the science building?",
     "options": [
-      "Her dog and cat",
-      "Riding the maglev train",
-      "Baking scones",
-      "Her small cottage"
+      "As the oldest building on campus",
+      "As the centre of research at the university",
+      "As a library only",
+      "As a temporary building"
     ],
     "answer": 1,
-    "explanation": "第 2 句：riding the maglev train to the airport in eight minutes。"
+    "explanation": "第 2 句：the locus of research on campus。"
   },
   {
-    "question": "2. Why did Grandma Ruth get sunburnt?",
+    "question": "2. Why did the chemistry professor say recycling is important?",
     "options": [
-      "She fell asleep in the garden",
-      "She refused to wear a hat at the beach",
-      "Her sunscreen was old",
-      "The wind blew her hat away"
+      "Batteries are cheap",
+      "The metals in batteries are limited",
+      "Ions are dangerous",
+      "The university sells batteries"
     ],
     "answer": 1,
-    "explanation": "第 5 句：because she refused to wear a hat。"
+    "explanation": "第 7 句：the metals used in batteries are finite, so recycling is important。"
   },
   {
-    "question": "3. What different advice did the grandmothers give about the new job?",
+    "question": "3. What happened in the cafeteria?",
     "options": [
-      "Both said to quit",
-      "One said aim for excellence, the other said make friends",
-      "Both said to work longer hours",
-      "Neither gave any advice"
+      "The cook refused to change the meal",
+      "The cook swapped fries for rice anyway",
+      "The cafeteria was closed",
+      "The writer paid extra for rice"
     ],
     "answer": 1,
-    "explanation": "第 10 句：aim for excellence… make friends with the receptionist。"
+    "explanation": "第 10 句：the cook happily gave me rice instead of fries。"
   }
 ];

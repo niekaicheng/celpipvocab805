@@ -1,601 +1,564 @@
 // CELPIP CLB 7 每日词汇 · Day 25 内容数据（由 src/day25.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 25,
+  "uid": 28,
   "level": "B2",
-  "theme": "变化、行动、过程与状态 B2（1/2）",
-  "themeEn": "Actions, Processes & Changes (1/2)",
-  "subtitle": "第一层 · 场景 9：变化、行动、过程与状态 B2（1/2） 全 16 词"
+  "theme": "健康、医学与身体 B2（2/2）",
+  "themeEn": "Health, Medicine & Human Body (2/2)",
+  "subtitle": "第一层 · 场景 10：健康、医学与身体 B2（2/2） 全 13 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "induce",
-    "pos": "v.",
-    "ipa": "/ɪnˈduːs/",
-    "zh": "诱使、劝说；引起",
-    "en": "To persuade someone to do something; to cause something to happen.",
+    "word": "mammal",
+    "pos": "n.",
+    "ipa": "/ˈmæml/",
+    "zh": "哺乳动物",
+    "en": "An animal that gives birth to live babies and feeds them with milk.",
     "collocations": [
-      "induce someone to",
-      "induce sleep",
-      "induce labour"
+      "marine mammal",
+      "small mammals"
     ],
-    "example": "Lower prices induced more people to try the new bus service.",
-    "exampleZh": "更低的票价吸引了更多人尝试新的公交服务。",
+    "example": "Whales are mammals, not fish, because they breathe air and feed their young with milk.",
+    "exampleZh": "鲸是哺乳动物，不是鱼，因为它们呼吸空气并用奶喂养幼崽。",
     "related": [
-      "inducement (n.)"
+      "mammalian (adj.)"
     ],
     "stems": [
-      "induce",
-      "induces",
-      "inducees",
-      "induceed",
-      "induced",
-      "induceing",
-      "inducely",
-      "inducing"
+      "mammal",
+      "mammals",
+      "mammales",
+      "mammaled",
+      "mammald",
+      "mammaling",
+      "mammally"
     ],
-    "celpipNote": "Nothing could induce me to…（无论如何我都不会……）"
+    "celpipNote": "鲸、海豹是 marine mammals（海洋哺乳动物）。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "10"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "seize",
-    "pos": "v.",
-    "ipa": "/siːz/",
-    "zh": "抓住；夺取；没收",
-    "en": "To take hold of something suddenly; to take control of something by force or law.",
+    "word": "antibiotic",
+    "pos": "n.",
+    "ipa": "/ˌæntibaɪˈɑːtɪk/",
+    "zh": "抗生素",
+    "en": "A medicine that kills bacteria.",
     "collocations": [
-      "seize the opportunity",
-      "seize control",
-      "seize goods"
+      "take antibiotics",
+      "a course of antibiotics",
+      "antibiotic resistance"
     ],
-    "example": "She seized the opportunity to practise English with her new neighbours.",
-    "exampleZh": "她抓住机会和新邻居练英语。",
-    "related": [
-      "seizure (n.)"
-    ],
+    "example": "Antibiotics do not work against colds, because colds are caused by viruses.",
+    "exampleZh": "抗生素对感冒无效，因为感冒是病毒引起的。",
+    "related": [],
     "stems": [
-      "seize",
-      "seizes",
-      "seizees",
-      "seizeed",
-      "seized",
-      "seizeing",
-      "seizely",
-      "seizing"
+      "antibiotic",
+      "antibiotics",
+      "antibiotices",
+      "antibioticed",
+      "antibioticd",
+      "antibioticing",
+      "antibioticly"
     ],
-    "celpipNote": "seize the opportunity / chance（抓住机会）是口语题常用表达。"
+    "celpipNote": "医嘱：Finish the whole course of antibiotics（把整个疗程的抗生素吃完）。抗生素对病毒性感冒无效。",
+    "freq": {
+      "tests": 2,
+      "n": 9,
+      "which": [
+        "Set 12-1",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "render",
-    "pos": "v.",
-    "ipa": "/ˈrendər/",
-    "zh": "使变得；提供；表达",
-    "en": "To cause someone or something to be in a particular state; to give a service.",
+    "word": "epidemic",
+    "pos": "n. / adj.",
+    "ipa": "/ˌepɪˈdemɪk/",
+    "zh": "流行病；（坏事的）蔓延",
+    "en": "A large number of cases of a disease in one area at the same time; a fast increase in something bad.",
     "collocations": [
-      "render useless",
-      "render a service",
-      "services rendered"
+      "flu epidemic",
+      "an epidemic of",
+      "reach epidemic levels"
     ],
-    "example": "The power outage rendered the elevator useless for six hours.",
-    "exampleZh": "停电让电梯整整六个小时都用不了。",
+    "example": "Some experts talk about an epidemic of loneliness among seniors.",
+    "exampleZh": "一些专家谈到老年人中孤独感的蔓延。",
     "related": [
-      "rendering (n.)"
+      "pandemic (n.) 全球大流行"
     ],
     "stems": [
-      "render",
-      "renders",
-      "renderes",
-      "rendered",
-      "renderd",
-      "rendering",
-      "renderly",
-      "renderred",
-      "renderring"
+      "epidemic",
+      "epidemics",
+      "epidemices",
+      "epidemiced",
+      "epidemicd",
+      "epidemicing",
+      "epidemicly"
     ],
-    "celpipNote": "render + 宾语 + 形容词：The storm rendered the road impassable。"
+    "celpipNote": "比喻：an epidemic of loneliness（孤独感的蔓延）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "9"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "alteration",
+    "word": "outbreak",
     "pos": "n.",
-    "ipa": "/ˌɔːltəˈreɪʃn/",
-    "zh": "改变、修改；（衣服）改动",
-    "en": "A change made to something; changes made to clothes so they fit.",
+    "ipa": "/ˈaʊtbreɪk/",
+    "zh": "（疾病、战争）爆发",
+    "en": "The sudden start of a disease, war or violence.",
     "collocations": [
-      "make alterations",
-      "minor alterations",
-      "clothing alterations"
+      "an outbreak of flu",
+      "measles outbreak",
+      "contain the outbreak"
     ],
-    "example": "The tailor made a few alterations so the suit would fit perfectly.",
-    "exampleZh": "裁缝做了几处修改，让西装完全合身。",
+    "example": "The care home closed to visitors because of a flu outbreak.",
+    "exampleZh": "因为流感爆发，养老院暂停了探视。",
     "related": [
-      "alter (v.)"
+      "break out (v.)"
     ],
     "stems": [
-      "alteration",
-      "alterations",
-      "alterationes",
-      "alterationed",
-      "alterationd",
-      "alterationing",
-      "alterationly"
+      "outbreak",
+      "outbreaks",
+      "outbreakes",
+      "outbreaked",
+      "outbreakd",
+      "outbreaking",
+      "outbreakly"
     ],
-    "celpipNote": "裁缝店招牌常见 Alterations（改衣服）。"
+    "celpipNote": "学校、养老院通知：There is a flu outbreak on the third floor。",
+    "freq": null
   },
   {
     "id": 5,
-    "word": "adaptation",
-    "pos": "n.",
-    "ipa": "/ˌædæpˈteɪʃn/",
-    "zh": "适应；改编（作品）",
-    "en": "The process of changing to suit a new situation; a film or play made from a book.",
+    "word": "psychiatric",
+    "pos": "adj.",
+    "ipa": "/ˌsaɪkiˈætrɪk/",
+    "zh": "精神病学的、精神科的",
+    "en": "Related to the treatment of mental illness.",
     "collocations": [
-      "adaptation to",
-      "film adaptation",
-      "climate adaptation"
+      "psychiatric care",
+      "psychiatric hospital",
+      "psychiatric nurse"
     ],
-    "example": "Adaptation to a new country takes time, patience and a sense of humour.",
-    "exampleZh": "适应一个新国家需要时间、耐心和幽默感。",
+    "example": "Wait times for psychiatric care are very long in some provinces.",
+    "exampleZh": "在一些省份，等待精神科治疗的时间非常长。",
     "related": [
-      "adapt (v.)",
-      "adaptable (adj.)"
+      "psychiatrist (n.)",
+      "psychiatry (n.)"
     ],
     "stems": [
-      "adaptation",
-      "adaptations",
-      "adaptationes",
-      "adaptationed",
-      "adaptationd",
-      "adaptationing",
-      "adaptationly"
+      "psychiatric",
+      "psychiatrics",
+      "psychiatrices",
+      "psychiatriced",
+      "psychiatricd",
+      "psychiatricing",
+      "psychiatricly"
     ],
-    "celpipNote": "移民话题：adaptation to a new culture（适应新文化）。"
+    "celpipNote": "p 不发音；psychiatrist（精神科医生，可开药）≠ psychologist（心理学家）。",
+    "freq": null
   },
   {
     "id": 6,
-    "word": "restoration",
-    "pos": "n.",
-    "ipa": "/ˌrestəˈreɪʃn/",
-    "zh": "修复、恢复",
-    "en": "The act of returning something to its earlier good condition.",
+    "word": "juvenile",
+    "pos": "adj. / n.",
+    "ipa": "/ˈdʒuːvənl/",
+    "zh": "青少年的；幼稚的；少年",
+    "en": "Related to young people; childish; a young person in law.",
     "collocations": [
-      "restoration work",
-      "restoration of power",
-      "under restoration"
+      "juvenile court",
+      "juvenile crime",
+      "juvenile behaviour"
     ],
-    "example": "The restoration of the old train station took three years.",
-    "exampleZh": "修复那座老火车站花了三年。",
-    "related": [
-      "restore (v.)"
-    ],
+    "example": "The city started a sports program to reduce juvenile crime.",
+    "exampleZh": "市政府开展了一个体育项目，以减少青少年犯罪。",
+    "related": [],
     "stems": [
-      "restoration",
-      "restorations",
-      "restorationes",
-      "restorationed",
-      "restorationd",
-      "restorationing",
-      "restorationly"
+      "juvenile",
+      "juveniles",
+      "juvenilees",
+      "juvenileed",
+      "juveniled",
+      "juvenileing",
+      "juvenilely",
+      "juveniling"
     ],
-    "celpipNote": "停电新闻：the restoration of power（恢复供电）。"
+    "celpipNote": "法律：juvenile court（少年法庭）；批评：juvenile behaviour（幼稚的行为）。",
+    "freq": null
   },
   {
     "id": 7,
-    "word": "dispose",
-    "pos": "v.",
-    "ipa": "/dɪˈspoʊz/",
-    "zh": "处理、丢弃（dispose of）",
-    "en": "To get rid of something, usually with \"of\".",
+    "word": "sore",
+    "pos": "adj. / n.",
+    "ipa": "/sɔːr/",
+    "zh": "疼痛的、酸痛的；伤处",
+    "en": "Painful, especially from injury or too much use; a painful place on the body.",
     "collocations": [
-      "dispose of waste",
-      "dispose of safely",
-      "properly disposed of"
+      "sore throat",
+      "sore muscles",
+      "a sore point"
     ],
-    "example": "Please dispose of old medicine at a pharmacy, not in the garbage.",
-    "exampleZh": "过期药请交到药店处理，不要扔进垃圾桶。",
+    "example": "I have a sore throat, so I will call in sick today.",
+    "exampleZh": "我嗓子疼，今天打电话请病假。",
     "related": [
-      "disposal (n.)",
-      "disposable (adj.)"
+      "soreness (n.)"
     ],
     "stems": [
-      "dispose",
-      "disposes",
-      "disposees",
-      "disposeed",
-      "disposed",
-      "disposeing",
-      "disposely",
-      "disposing"
+      "sore",
+      "sores",
+      "sorees",
+      "soreed",
+      "sored",
+      "soreing",
+      "sorely",
+      "soring"
     ],
-    "celpipNote": "必须和 of 连用：dispose of old batteries safely。"
+    "celpipNote": "看病高频：I have a sore throat（我嗓子疼）。a sore point（敏感话题）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "8"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "discard",
-    "pos": "v.",
-    "ipa": "/dɪˈskɑːrd/",
-    "zh": "丢弃、抛弃",
-    "en": "To throw something away because you no longer want it.",
+    "word": "fatal",
+    "pos": "adj.",
+    "ipa": "/ˈfeɪtl/",
+    "zh": "致命的；灾难性的",
+    "en": "Causing death; causing failure.",
     "collocations": [
-      "discard old clothes",
-      "discard the packaging",
-      "discarded items"
+      "fatal accident",
+      "fatal mistake",
+      "prove fatal"
     ],
-    "example": "Many people discard clothes that could easily be repaired.",
-    "exampleZh": "许多人把本可以轻松修补的衣服扔掉了。",
-    "related": [],
+    "example": "Police are investigating a fatal crash on Highway 401.",
+    "exampleZh": "警方正在调查 401 号高速上的一起致命车祸。",
+    "related": [
+      "fatality (n.)",
+      "fatally (adv.)"
+    ],
     "stems": [
-      "discard",
-      "discards",
-      "discardes",
-      "discarded",
-      "discardd",
-      "discarding",
-      "discardly"
+      "fatal",
+      "fatals",
+      "fatales",
+      "fataled",
+      "fatald",
+      "fataling",
+      "fatally"
     ],
-    "celpipNote": "比 throw away 更正式，常见于说明书：Discard after use。"
+    "celpipNote": "比喻：a fatal mistake（致命错误）。",
+    "freq": null
   },
   {
     "id": 9,
-    "word": "divert",
-    "pos": "v.",
-    "ipa": "/daɪˈvɜːrt/",
-    "zh": "转移、改道；分散（注意力）",
-    "en": "To change the direction or use of something; to take attention away.",
+    "word": "incidence",
+    "pos": "n.",
+    "ipa": "/ˈɪnsɪdəns/",
+    "zh": "发生率、发病率",
+    "en": "How often something happens, especially a disease.",
     "collocations": [
-      "divert traffic",
-      "divert attention",
-      "divert funds"
+      "high incidence",
+      "the incidence of",
+      "reduce the incidence"
     ],
-    "example": "Police diverted traffic away from the bridge after the accident.",
-    "exampleZh": "事故发生后，警察把车流从桥上引开。",
+    "example": "The incidence of skin cancer is rising among young adults.",
+    "exampleZh": "年轻成年人中皮肤癌的发病率正在上升。",
     "related": [
-      "diversion (n.)"
+      "incident (n.)"
     ],
     "stems": [
-      "divert",
-      "diverts",
-      "divertes",
-      "diverted",
-      "divertd",
-      "diverting",
-      "divertly"
+      "incidence",
+      "incidences",
+      "incidencees",
+      "incidenceed",
+      "incidenced",
+      "incidenceing",
+      "incidencely",
+      "incidencing"
     ],
-    "celpipNote": "交通广播：Traffic is being diverted to Main Street（车辆改道走 Main Street）。"
+    "celpipNote": "注意 incidence（发生率）≠ incident（事件）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "3",
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "elevate",
-    "pos": "v.",
-    "ipa": "/ˈelɪveɪt/",
-    "zh": "抬高、提升",
-    "en": "To raise something to a higher position or level.",
+    "word": "onset",
+    "pos": "n.",
+    "ipa": "/ˈɑːnset/",
+    "zh": "（坏事的）开始、发作",
+    "en": "The beginning of something, especially something unpleasant.",
     "collocations": [
-      "elevate your legs",
-      "elevate the standard",
-      "elevated risk"
+      "the onset of winter",
+      "sudden onset",
+      "onset of symptoms"
     ],
-    "example": "The nurse told him to keep his injured ankle elevated.",
-    "exampleZh": "护士让他把受伤的脚踝垫高。",
-    "related": [
-      "elevator (n.)",
-      "elevation (n.)"
-    ],
+    "example": "With the onset of winter, many people feel tired and less active.",
+    "exampleZh": "冬天一到，许多人感到疲倦，也不爱动了。",
+    "related": [],
     "stems": [
-      "elevate",
-      "elevates",
-      "elevatees",
-      "elevateed",
-      "elevated",
-      "elevateing",
-      "elevately",
-      "elevating"
+      "onset",
+      "onsets",
+      "onsetes",
+      "onseted",
+      "onsetd",
+      "onseting",
+      "onsetly",
+      "onsetted",
+      "onsetting"
     ],
-    "celpipNote": "医嘱常见：Keep your foot elevated（把脚垫高）。"
+    "celpipNote": "the onset of winter（冬天的到来）也很常用。",
+    "freq": null
   },
   {
     "id": 11,
-    "word": "align",
-    "pos": "v.",
-    "ipa": "/əˈlaɪn/",
-    "zh": "使对齐；使一致",
-    "en": "To put things in a straight line; to make plans or ideas agree with each other.",
+    "word": "peripheral",
+    "pos": "adj.",
+    "ipa": "/pəˈrɪfərəl/",
+    "zh": "外围的、次要的；周边设备",
+    "en": "Not central or main; at the edge; (computing) a device connected to a computer.",
     "collocations": [
-      "align with",
-      "align the goals",
-      "well aligned"
+      "peripheral vision",
+      "peripheral issue",
+      "computer peripherals"
     ],
-    "example": "The new training program is aligned with the company's goals.",
-    "exampleZh": "新的培训项目和公司的目标一致。",
+    "example": "Older drivers sometimes lose some of their peripheral vision.",
+    "exampleZh": "年长的司机有时会失去部分周边视觉。",
     "related": [
-      "alignment (n.)"
+      "periphery (n.)"
     ],
     "stems": [
-      "align",
-      "aligns",
-      "alignes",
-      "aligned",
-      "alignd",
-      "aligning",
-      "alignly"
+      "peripheral",
+      "peripherals",
+      "peripherales",
+      "peripheraled",
+      "peripherald",
+      "peripheraling",
+      "peripherally"
     ],
-    "celpipNote": "职场：Our goals are aligned（我们的目标一致）。"
+    "celpipNote": "peripheral vision（余光、周边视觉），开车话题常见。",
+    "freq": null
   },
   {
     "id": 12,
-    "word": "unify",
-    "pos": "v.",
-    "ipa": "/ˈjuːnɪfaɪ/",
-    "zh": "统一、使团结",
-    "en": "To join things or people together so they act as one.",
+    "word": "vet",
+    "pos": "n. / v.",
+    "ipa": "/vet/",
+    "zh": "兽医；退伍军人；审查",
+    "en": "An animal doctor (veterinarian); a veteran; to check someone or something carefully.",
     "collocations": [
-      "unify the team",
-      "unified system",
-      "unify the country"
+      "take the dog to the vet",
+      "vet bills",
+      "carefully vetted"
     ],
-    "example": "The flood helped unify the neighbourhood as everyone worked together.",
-    "exampleZh": "大家一起抗洪，让整个社区团结了起来。",
+    "example": "Our dog has a sore paw, so we are taking him to the vet.",
+    "exampleZh": "我们的狗爪子疼，所以要带它去看兽医。",
     "related": [
-      "unity (n.)",
-      "unification (n.)"
+      "veterinarian (n.)"
     ],
     "stems": [
-      "unify",
-      "unifys",
-      "unifyes",
-      "unifyed",
-      "unifyd",
-      "unifying",
-      "unifyly",
-      "unifies",
-      "unified",
-      "unifily"
+      "vet",
+      "vets",
+      "vetes",
+      "veted",
+      "vetd",
+      "veting",
+      "vetly",
+      "vetted",
+      "vetting"
     ],
-    "celpipNote": "a unified approach（统一的做法）。"
+    "celpipNote": "两个 vet：兽医（veterinarian）和退伍军人（veteran）；动词：vet candidates（审查候选人）。",
+    "freq": {
+      "tests": 1,
+      "n": 3,
+      "which": [
+        "3"
+      ]
+    }
   },
   {
     "id": 13,
-    "word": "circulate",
-    "pos": "v.",
-    "ipa": "/ˈsɜːrkjəleɪt/",
-    "zh": "流通、传播；循环",
-    "en": "To move around freely; to pass information from person to person.",
+    "word": "athletic",
+    "pos": "adj.",
+    "ipa": "/æθˈletɪk/",
+    "zh": "运动的；健壮的",
+    "en": "Related to sports; physically strong and fit.",
     "collocations": [
-      "circulate a memo",
-      "rumours circulate",
-      "blood circulates"
+      "athletic ability",
+      "athletic build",
+      "athletic shoes"
     ],
-    "example": "The manager asked me to circulate the new schedule to all staff.",
-    "exampleZh": "经理让我把新排班表发给全体员工。",
+    "example": "She was very athletic in high school and played three sports.",
+    "exampleZh": "她高中时很擅长运动，参加了三项体育项目。",
     "related": [
-      "circulation (n.)"
+      "athlete (n.)",
+      "athletics (n.)"
     ],
     "stems": [
-      "circulate",
-      "circulates",
-      "circulatees",
-      "circulateed",
-      "circulated",
-      "circulateing",
-      "circulately",
-      "circulating"
+      "athletic",
+      "athletics",
+      "athletices",
+      "athleticed",
+      "athleticd",
+      "athleticing",
+      "athleticly"
     ],
-    "celpipNote": "Please circulate this email to your team（请把邮件转发给团队）。"
-  },
-  {
-    "id": 14,
-    "word": "fetch",
-    "pos": "v.",
-    "ipa": "/fetʃ/",
-    "zh": "去取来；卖得（价钱）",
-    "en": "To go and get something and bring it back; to be sold for a price.",
-    "collocations": [
-      "fetch water",
-      "fetch a high price",
-      "play fetch"
-    ],
-    "example": "Could you fetch my coat from the car?",
-    "exampleZh": "你能去车里帮我把外套拿来吗？",
-    "related": [],
-    "stems": [
-      "fetch",
-      "fetchs",
-      "fetches",
-      "fetched",
-      "fetchd",
-      "fetching",
-      "fetchly"
-    ],
-    "celpipNote": "和狗玩捡球游戏叫 play fetch；The house fetched $900,000（房子卖了九十万）。"
-  },
-  {
-    "id": 15,
-    "word": "inspect",
-    "pos": "v.",
-    "ipa": "/ɪnˈspekt/",
-    "zh": "检查、视察",
-    "en": "To look at something carefully to check its condition or quality.",
-    "collocations": [
-      "inspect the house",
-      "be inspected",
-      "inspect for damage"
-    ],
-    "example": "Always have a used car inspected before you buy it.",
-    "exampleZh": "买二手车前一定要请人检查。",
-    "related": [
-      "inspection (n.)",
-      "inspector (n.)"
-    ],
-    "stems": [
-      "inspect",
-      "inspects",
-      "inspectes",
-      "inspected",
-      "inspectd",
-      "inspecting",
-      "inspectly"
-    ],
-    "celpipNote": "买房前要 have the house inspected（请人验房）。"
-  },
-  {
-    "id": 16,
-    "word": "embark",
-    "pos": "v.",
-    "ipa": "/ɪmˈbɑːrk/",
-    "zh": "开始（新事业）；登船",
-    "en": "To start something new or important; to get onto a ship or plane.",
-    "collocations": [
-      "embark on a career",
-      "embark on a journey",
-      "embark at"
-    ],
-    "example": "At forty, she embarked on a new career as a nurse.",
-    "exampleZh": "四十岁时，她开始了护士这一新职业。",
-    "related": [
-      "embarkation (n.)"
-    ],
-    "stems": [
-      "embark",
-      "embarks",
-      "embarkes",
-      "embarked",
-      "embarkd",
-      "embarking",
-      "embarkly"
-    ],
-    "celpipNote": "embark on + 新事业/旅程，写个人经历很好用。"
+    "celpipNote": "athletic shoes（运动鞋）；He is very athletic（他很擅长运动）。",
+    "freq": null
   }
 ];
-const PASSAGE_TITLE = "Saving the Old Station";
-const PASSAGE_TITLE_ZH = "拯救老车站";
+const PASSAGE_TITLE = "Notes from a Walk-in Clinic";
+const PASSAGE_TITLE_ZH = "无预约诊所笔记";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "For years, the old train station in our town sat empty, and many people wanted to discard it like an old shoe.",
-    "zh": "多年来，镇上的老火车站一直空着，很多人想像扔旧鞋一样把它拆掉。",
-    "words": [
-      "discard"
-    ]
+    "en": "On a cold Monday in January, the walk-in clinic near my home was full by eight o'clock.",
+    "zh": "一月的一个寒冷周一，我家附近的无预约诊所八点就满了。",
+    "words": []
   },
   {
     "id": 2,
-    "en": "Then a group of volunteers seized the opportunity when the province offered heritage grants.",
-    "zh": "后来省里提供文化遗产补助时，一群志愿者抓住了这个机会。",
+    "en": "With the onset of winter, there had been an outbreak of flu at two local schools.",
+    "zh": "入冬以后，本地两所学校爆发了流感。",
     "words": [
-      "seize"
+      "outbreak",
+      "onset"
     ]
   },
   {
     "id": 3,
-    "en": "They embarked on a long project to turn the station into a community centre.",
-    "zh": "他们开始了一个长期项目，要把车站改造成社区中心。",
+    "en": "The doctor told a man with a sore throat that antibiotics would not help a virus.",
+    "zh": "医生告诉一个嗓子疼的男人，抗生素对病毒没用。",
     "words": [
-      "embark"
+      "antibiotic",
+      "sore"
     ]
   },
   {
     "id": 4,
-    "en": "First, engineers inspected the building and found that water damage had rendered the roof unsafe.",
-    "zh": "首先，工程师检查了大楼，发现水渍已经让屋顶变得不安全。",
+    "en": "A young athletic woman came in with a knee injury from hockey practice.",
+    "zh": "一位年轻、擅长运动的女士因为冰球训练伤了膝盖来看病。",
     "words": [
-      "render",
-      "inspect"
+      "athletic"
     ]
   },
   {
     "id": 5,
-    "en": "The restoration plan included a few alterations, such as a ramp and an elevator.",
-    "zh": "修复方案包括一些改动，比如加一条坡道和一部电梯。",
+    "en": "A nurse explained that the incidence of sports injuries rises every January.",
+    "zh": "一位护士解释说，每年一月运动损伤的发生率都会上升。",
     "words": [
-      "alteration",
-      "restoration"
+      "incidence"
     ]
   },
   {
     "id": 6,
-    "en": "The ramp was elevated slightly so it would align with the old platform.",
-    "zh": "坡道稍微垫高了一点，好和旧站台对齐。",
+    "en": "An older patient said his doctor had found a problem with his peripheral vision and told him to stop driving at night.",
+    "zh": "一位年长的病人说，医生发现他的周边视觉有问题，叫他晚上别开车了。",
     "words": [
-      "elevate",
-      "align"
+      "peripheral"
     ]
   },
   {
     "id": 7,
-    "en": "Workers had to dispose of old asbestos safely, which was slow and expensive.",
-    "zh": "工人们必须安全处理旧石棉，这既慢又贵。",
+    "en": "He was upset, but the doctor reminded him that a night crash could be fatal.",
+    "zh": "他很不高兴，但医生提醒他，夜间撞车可能是致命的。",
     "words": [
-      "dispose"
+      "fatal"
     ]
   },
   {
     "id": 8,
-    "en": "When money ran short, the town council diverted some funds from a road project.",
-    "zh": "钱不够时，镇议会从一个道路项目里挪了一部分资金。",
+    "en": "A social worker at the clinic also helped a teenager find psychiatric care.",
+    "zh": "诊所的一位社工还帮一个十几岁的孩子找到了精神科治疗。",
     "words": [
-      "divert"
+      "psychiatric"
     ]
   },
   {
     "id": 9,
-    "en": "Volunteers circulated a petition, and the old photos they collected induced many people to donate.",
-    "zh": "志愿者们传阅请愿书，他们收集的老照片打动了很多人捐款。",
+    "en": "She said that early help can keep young people out of the juvenile justice system.",
+    "zh": "她说，早期帮助能让年轻人远离少年司法系统。",
     "words": [
-      "induce",
-      "circulate"
+      "juvenile"
     ]
   },
   {
     "id": 10,
-    "en": "Some old benches fetched high prices at a fundraising auction.",
-    "zh": "一些旧长椅在筹款拍卖会上卖出了高价。",
+    "en": "In the waiting room, a boy read a book about sea mammals and talked loudly about whales.",
+    "zh": "候诊室里，一个男孩在读一本关于海洋哺乳动物的书，大声谈论鲸鱼。",
     "words": [
-      "fetch"
+      "mammal"
     ]
   },
   {
     "id": 11,
-    "en": "The project helped unify the town, and its adaptation from station to community centre won a provincial award.",
-    "zh": "这个项目让小镇团结起来，车站改社区中心的改造还获得了省级奖项。",
+    "en": "His mother laughed and said he wants to be a vet, not a doctor.",
+    "zh": "他妈妈笑着说，他想当兽医，不想当医生。",
     "words": [
-      "adaptation",
-      "unify"
+      "vet"
+    ]
+  },
+  {
+    "id": 12,
+    "en": "The doctor joked that during a flu epidemic, every job looks easier than hers.",
+    "zh": "医生开玩笑说，流感流行期间，哪份工作看起来都比她的轻松。",
+    "words": [
+      "epidemic"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What did the engineers discover?",
+    "question": "1. Why was the clinic so busy?",
     "options": [
-      "The roof was no longer safe",
-      "The platform was too long",
-      "The building had no water",
-      "The elevator was broken"
+      "Many schools had a flu outbreak",
+      "The hospital was closed",
+      "It was offering free vaccines",
+      "Doctors were on strike"
     ],
     "answer": 0,
-    "explanation": "第 4 句：water damage had rendered the roof unsafe。"
+    "explanation": "第 2 句：there had been an outbreak of flu at two local schools。"
   },
   {
-    "question": "2. How did the town council help when money ran short?",
+    "question": "2. What did the doctor tell the man with a sore throat?",
     "options": [
-      "It sold the station",
-      "It moved some money from a road project",
-      "It raised property taxes",
-      "It held an auction"
+      "He needed antibiotics",
+      "Antibiotics would not cure a viral illness",
+      "He should go to a vet",
+      "He had a fatal disease"
     ],
     "answer": 1,
-    "explanation": "第 8 句：the town council diverted some funds from a road project。"
+    "explanation": "第 3 句：antibiotics would not help a virus。"
   },
   {
-    "question": "3. What encouraged many people to donate?",
+    "question": "3. Why was the older patient told to stop driving at night?",
     "options": [
-      "A provincial award",
-      "Old photos collected by volunteers",
-      "A new elevator",
-      "A free train ride"
+      "He had a knee injury",
+      "He had lost part of his side vision",
+      "He had a sore throat",
+      "He was too tired"
     ],
     "answer": 1,
-    "explanation": "第 9 句：the old photos they collected induced many people to donate。"
+    "explanation": "第 6 句：a problem with his peripheral vision。"
   }
 ];

@@ -1,592 +1,594 @@
 // CELPIP CLB 7 每日词汇 · Day 26 内容数据（由 src/day26.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 26,
+  "uid": 19,
   "level": "B2",
-  "theme": "变化、行动、过程与状态 B2（2/2）",
-  "themeEn": "Actions, Processes & Changes (2/2)",
-  "subtitle": "第一层 · 场景 9：变化、行动、过程与状态 B2（2/2） 全 16 词"
+  "theme": "人际关系、情感与个人行为 B2（1/3）",
+  "themeEn": "Relationships, Emotions & Behaviour (1/3)",
+  "subtitle": "第一层 · 场景 7：人际关系、情感与个人行为 B2（1/3） 全 14 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "exert",
-    "pos": "v.",
-    "ipa": "/ɪɡˈzɜːrt/",
-    "zh": "施加（影响、压力）；努力",
-    "en": "To use power, influence or effort to make something happen.",
+    "word": "consent",
+    "pos": "n. / v.",
+    "ipa": "/kənˈsent/",
+    "zh": "同意、准许",
+    "en": "Permission for something to happen; to agree to something.",
     "collocations": [
-      "exert pressure",
-      "exert influence",
-      "exert yourself"
+      "give consent",
+      "without consent",
+      "parental consent",
+      "consent form"
     ],
-    "example": "Parents exerted pressure on the city to install a crosswalk near the school.",
-    "exampleZh": "家长们向市政府施压，要求在学校附近设人行横道。",
+    "example": "Students need a signed consent form from a parent before the field trip.",
+    "exampleZh": "学生参加实地考察前，需要一份家长签字的同意书。",
     "related": [
-      "exertion (n.)"
+      "consensual (adj.)"
     ],
     "stems": [
-      "exert",
-      "exerts",
-      "exertes",
-      "exerted",
-      "exertd",
-      "exerting",
-      "exertly"
+      "consent",
+      "consents",
+      "consentes",
+      "consented",
+      "consentd",
+      "consenting",
+      "consently"
     ],
-    "celpipNote": "exert pressure on someone（对某人施压）。"
+    "celpipNote": "学校活动常要 parental consent form（家长同意书）。",
+    "freq": null
   },
   {
     "id": 2,
-    "word": "constrain",
-    "pos": "v.",
-    "ipa": "/kənˈstreɪn/",
-    "zh": "限制、约束",
-    "en": "To limit or control what someone or something can do.",
+    "word": "sympathy",
+    "pos": "n.",
+    "ipa": "/ˈsɪmpəθi/",
+    "zh": "同情；慰问；赞同",
+    "en": "Understanding of and care for someone who is suffering; support for an idea.",
     "collocations": [
-      "be constrained by",
-      "budget constraints",
-      "time constraints"
+      "have sympathy for",
+      "express sympathy",
+      "sympathy card"
     ],
-    "example": "The small budget constrained what the club could do this year.",
-    "exampleZh": "有限的预算限制了俱乐部今年能做的事。",
+    "example": "We sent a sympathy card to our neighbour after her husband passed away.",
+    "exampleZh": "邻居的丈夫去世后，我们给她寄了一张慰问卡。",
     "related": [
-      "constraint (n.)"
+      "sympathetic (adj.)",
+      "sympathize (v.)"
     ],
     "stems": [
-      "constrain",
-      "constrains",
-      "constraines",
-      "constrained",
-      "constraind",
-      "constraining",
-      "constrainly"
+      "sympathy",
+      "sympathys",
+      "sympathyes",
+      "sympathyed",
+      "sympathyd",
+      "sympathying",
+      "sympathyly",
+      "sympathies",
+      "sympathied",
+      "sympathily"
     ],
-    "celpipNote": "We are constrained by time and money（受限于时间和金钱）。"
+    "celpipNote": "注意 sympathetic 是“同情的、支持的”，不是“有同感的”。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "3",
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "accustom",
-    "pos": "v.",
-    "ipa": "/əˈkʌstəm/",
-    "zh": "使习惯（be/get accustomed to）",
-    "en": "To make yourself or someone used to something.",
+    "word": "sentiment",
+    "pos": "n.",
+    "ipa": "/ˈsentɪmənt/",
+    "zh": "情绪、看法；情感",
+    "en": "A feeling or opinion, especially one shared by many people; gentle feelings like love or sadness.",
     "collocations": [
-      "be accustomed to",
-      "get accustomed to",
-      "accustom yourself to"
+      "public sentiment",
+      "share the sentiment",
+      "a kind sentiment"
     ],
-    "example": "It took me a year to get accustomed to the cold winters.",
-    "exampleZh": "我花了一年时间才适应寒冷的冬天。",
+    "example": "Public sentiment turned against the plan after the trees were cut down.",
+    "exampleZh": "树被砍掉之后，公众情绪转为反对这个计划。",
     "related": [
-      "custom (n.)"
+      "sentimental (adj.)"
     ],
     "stems": [
-      "accustom",
-      "accustoms",
-      "accustomes",
-      "accustomed",
-      "accustomd",
-      "accustoming",
-      "accustomly",
-      "accustommed",
-      "accustomming"
+      "sentiment",
+      "sentiments",
+      "sentimentes",
+      "sentimented",
+      "sentimentd",
+      "sentimenting",
+      "sentimently"
     ],
-    "celpipNote": "常用 be/get accustomed to + doing/名词 = get used to。"
+    "celpipNote": "I share your sentiment（我和你感受相同）；sentimental value（情感价值）也常用。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "haul",
-    "pos": "v. / n.",
-    "ipa": "/hɔːl/",
-    "zh": "拖、拉、运；（一次的）收获",
-    "en": "To pull or carry something heavy with effort; an amount caught or collected.",
+    "word": "intimate",
+    "pos": "adj.",
+    "ipa": "/ˈɪntɪmət/",
+    "zh": "亲密的；私密的；（地方）温馨小巧的",
+    "en": "Having a very close relationship; private and personal; small and cosy.",
     "collocations": [
-      "haul away",
-      "long haul",
-      "a big haul"
+      "intimate friends",
+      "an intimate setting",
+      "intimate knowledge"
     ],
-    "example": "We hauled the old sofa down three flights of stairs.",
-    "exampleZh": "我们把旧沙发从三层楼梯拖了下去。",
+    "example": "They chose a small, intimate restaurant for their anniversary dinner.",
+    "exampleZh": "他们为周年纪念晚餐选了一家小而温馨的餐厅。",
     "related": [
-      "hauler (n.)"
+      "intimacy (n.)"
     ],
     "stems": [
-      "haul",
-      "hauls",
-      "haules",
-      "hauled",
-      "hauld",
-      "hauling",
-      "haully"
+      "intimate",
+      "intimates",
+      "intimatees",
+      "intimateed",
+      "intimated",
+      "intimateing",
+      "intimately",
+      "intimating"
     ],
-    "celpipNote": "long-haul flight（长途航班）；for the long haul（长期坚持）。"
+    "celpipNote": "形容场所：an intimate restaurant（小而温馨的餐厅），婚宴、聚会常用。",
+    "freq": null
   },
   {
     "id": 5,
-    "word": "batter",
-    "pos": "v. / n.",
-    "ipa": "/ˈbætər/",
-    "zh": "连续猛击；（做煎饼的）面糊；击球手",
-    "en": "To hit something many times with great force; a mixture of flour, eggs and milk for cooking.",
+    "word": "dilemma",
+    "pos": "n.",
+    "ipa": "/dɪˈlemə/",
+    "zh": "两难、困境",
+    "en": "A situation in which you have to choose between two difficult options.",
     "collocations": [
-      "battered by the storm",
-      "pancake batter",
-      "battered car"
+      "face a dilemma",
+      "a moral dilemma",
+      "be in a dilemma"
     ],
-    "example": "High winds battered the coast all night.",
-    "exampleZh": "强风整夜猛烈地吹打着海岸。",
-    "related": [
-      "battered (adj.)"
-    ],
+    "example": "She faced a dilemma: take the higher-paying job or stay near her parents.",
+    "exampleZh": "她面临两难：接受薪水更高的工作，还是留在父母身边。",
+    "related": [],
     "stems": [
-      "batter",
-      "batters",
-      "batteres",
-      "battered",
-      "batterd",
-      "battering",
-      "batterly",
-      "batterred",
-      "batterring"
+      "dilemma",
+      "dilemmas",
+      "dilemmaes",
+      "dilemmaed",
+      "dilemmad",
+      "dilemmaing",
+      "dilemmaly"
     ],
-    "celpipNote": "天气新闻：The coast was battered by strong winds；厨房：pancake batter。"
+    "celpipNote": "口语题常考两难选择：I faced a real dilemma: …",
+    "freq": null
   },
   {
     "id": 6,
-    "word": "clutch",
-    "pos": "v. / n.",
-    "ipa": "/klʌtʃ/",
-    "zh": "紧抓；离合器",
-    "en": "To hold something tightly, often because you are afraid; the pedal in a car used to change gears.",
+    "word": "dignity",
+    "pos": "n.",
+    "ipa": "/ˈdɪɡnəti/",
+    "zh": "尊严",
+    "en": "The quality of being respected; calm and serious behaviour that earns respect.",
     "collocations": [
-      "clutch a bag",
-      "clutch the railing",
-      "press the clutch"
+      "treat with dignity",
+      "with dignity",
+      "human dignity"
     ],
-    "example": "The little boy clutched his mother's hand on the busy street.",
-    "exampleZh": "在繁忙的街上，小男孩紧紧抓着妈妈的手。",
-    "related": [],
+    "example": "Good care homes treat every resident with dignity and respect.",
+    "exampleZh": "好的养老院会有尊严、有礼貌地对待每一位住户。",
+    "related": [
+      "dignified (adj.)"
+    ],
     "stems": [
-      "clutch",
-      "clutchs",
-      "clutches",
-      "clutched",
-      "clutchd",
-      "clutching",
-      "clutchly"
+      "dignity",
+      "dignitys",
+      "dignityes",
+      "dignityed",
+      "dignityd",
+      "dignitying",
+      "dignityly",
+      "dignities",
+      "dignitied",
+      "dignitily"
     ],
-    "celpipNote": "开手动挡车要踩 clutch（离合器）。"
+    "celpipNote": "养老、医疗话题：treat seniors with dignity（有尊严地对待老人）。",
+    "freq": null
   },
   {
     "id": 7,
-    "word": "tuck",
-    "pos": "v.",
-    "ipa": "/tʌk/",
-    "zh": "塞进、掖好",
-    "en": "To push the edge of something into a place to make it neat or safe.",
+    "word": "courtesy",
+    "pos": "n.",
+    "ipa": "/ˈkɜːrtəsi/",
+    "zh": "礼貌；好意、提供的方便",
+    "en": "Polite behaviour that shows respect; something provided free as a kind service.",
     "collocations": [
-      "tuck in",
-      "tuck away",
-      "tuck your shirt in"
+      "common courtesy",
+      "courtesy call",
+      "courtesy of"
     ],
-    "example": "She tucked the note into her pocket and left.",
-    "exampleZh": "她把纸条塞进口袋就走了。",
-    "related": [],
+    "example": "It is a common courtesy to hold the door for the person behind you.",
+    "exampleZh": "为后面的人扶门是基本礼貌。",
+    "related": [
+      "courteous (adj.)"
+    ],
     "stems": [
-      "tuck",
-      "tucks",
-      "tuckes",
-      "tucked",
-      "tuckd",
-      "tucking",
-      "tuckly"
+      "courtesy",
+      "courtesys",
+      "courtesyes",
+      "courtesyed",
+      "courtesyd",
+      "courtesying",
+      "courtesyly",
+      "courtesies",
+      "courtesied",
+      "courtesily"
     ],
-    "celpipNote": "tuck the kids in（给孩子掖好被子）是睡前常用语。"
+    "celpipNote": "常用：a courtesy shuttle（免费接驳车）、photo courtesy of…（照片由……提供）。",
+    "freq": null
   },
   {
     "id": 8,
-    "word": "sew",
-    "pos": "v.",
-    "ipa": "/soʊ/",
-    "zh": "缝、缝纫",
-    "en": "To join pieces of cloth with a needle and thread.",
+    "word": "boast",
+    "pos": "v. / n.",
+    "ipa": "/boʊst/",
+    "zh": "吹嘘、自夸；（地方）拥有（值得骄傲的东西）",
+    "en": "To talk too proudly about yourself; to have something good that others admire.",
     "collocations": [
-      "sew a button",
-      "sewing machine",
-      "sew on"
+      "boast about",
+      "the city boasts",
+      "an empty boast"
     ],
-    "example": "My grandmother taught me how to sew a button back on.",
-    "exampleZh": "外婆教会了我怎么把扣子缝回去。",
+    "example": "He likes to boast about his new car to anyone who will listen.",
+    "exampleZh": "他喜欢向任何愿意听的人炫耀他的新车。",
     "related": [
-      "sewing (n.)"
+      "boastful (adj.)"
     ],
     "stems": [
-      "sew",
-      "sews",
-      "sewes",
-      "sewed",
-      "sewd",
-      "sewing",
-      "sewly",
-      "sewn"
+      "boast",
+      "boasts",
+      "boastes",
+      "boasted",
+      "boastd",
+      "boasting",
+      "boastly"
     ],
-    "celpipNote": "发音 /soʊ/ 同 so；过去分词 sewn。"
+    "celpipNote": "旅游介绍里的褒义用法：The town boasts three beautiful beaches（拥有三处美丽海滩）。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "2"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "knit",
-    "pos": "v.",
-    "ipa": "/nɪt/",
-    "zh": "编织；紧密联结",
-    "en": "To make clothes from wool using two long needles; to join closely together.",
+    "word": "gossip",
+    "pos": "n. / v.",
+    "ipa": "/ˈɡɑːsɪp/",
+    "zh": "流言蜚语；闲聊、说闲话",
+    "en": "Talk about other people's private lives, often unkind or untrue; to talk in this way.",
     "collocations": [
-      "knit a scarf",
-      "close-knit",
-      "knitting group"
+      "office gossip",
+      "spread gossip",
+      "gossip about"
     ],
-    "example": "We live in a close-knit community where everyone helps each other.",
-    "exampleZh": "我们住在一个关系紧密、互相帮助的社区。",
-    "related": [
-      "knitting (n.)"
-    ],
+    "example": "Office gossip spread quickly after the manager suddenly left.",
+    "exampleZh": "经理突然离职后，办公室里的八卦很快传开了。",
+    "related": [],
     "stems": [
-      "knit",
-      "knits",
-      "knites",
-      "knited",
-      "knitd",
-      "kniting",
-      "knitly",
-      "knitted",
-      "knitting"
+      "gossip",
+      "gossips",
+      "gossipes",
+      "gossiped",
+      "gossipd",
+      "gossiping",
+      "gossiply",
+      "gossipped",
+      "gossipping"
     ],
-    "celpipNote": "a close-knit community（关系紧密的社区）是社区话题好词。"
+    "celpipNote": "职场题：I avoid office gossip（我不参与办公室八卦）。",
+    "freq": null
   },
   {
     "id": 10,
-    "word": "hatch",
-    "pos": "v. / n.",
-    "ipa": "/hætʃ/",
-    "zh": "孵化；策划（计划）；舱口",
-    "en": "To come out of an egg; to make a secret plan; a small door in a floor, ship or plane.",
+    "word": "compliment",
+    "pos": "n. / v.",
+    "ipa": "n. /ˈkɑːmplɪmənt/  v. /ˈkɑːmplɪment/",
+    "zh": "赞美、恭维；称赞",
+    "en": "Something nice you say to praise someone; to praise someone.",
     "collocations": [
-      "hatch a plan",
-      "eggs hatch",
-      "escape hatch"
+      "pay a compliment",
+      "take it as a compliment",
+      "compliment someone on"
     ],
-    "example": "The children hatched a plan to surprise their teacher on her birthday.",
-    "exampleZh": "孩子们策划了一个计划，要在老师生日那天给她惊喜。",
-    "related": [],
+    "example": "My manager complimented me on the way I handled the angry customer.",
+    "exampleZh": "经理称赞我处理那位愤怒顾客的方式。",
+    "related": [
+      "complimentary (adj.) 免费的；赞美的"
+    ],
     "stems": [
-      "hatch",
-      "hatchs",
-      "hatches",
-      "hatched",
-      "hatchd",
-      "hatching",
-      "hatchly"
+      "compliment",
+      "compliments",
+      "complimentes",
+      "complimented",
+      "complimentd",
+      "complimenting",
+      "complimently"
     ],
-    "celpipNote": "hatch a plan（暗中策划一个计划）。"
+    "celpipNote": "别和 complement（补充）混淆。complimentary 还表示“免费赠送的”：complimentary breakfast。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "3",
+        "10"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "dash",
-    "pos": "v. / n.",
-    "ipa": "/dæʃ/",
-    "zh": "猛冲；少量；破折号",
-    "en": "To go somewhere very quickly; a small amount of something; the punctuation mark (—).",
+    "word": "admiration",
+    "pos": "n.",
+    "ipa": "/ˌædməˈreɪʃn/",
+    "zh": "钦佩、赞赏",
+    "en": "A feeling of respect and approval for someone or something.",
     "collocations": [
-      "make a dash for",
-      "a dash of salt",
-      "dash off"
+      "great admiration",
+      "admiration for",
+      "in admiration"
     ],
-    "example": "We made a dash for the bus when it started to rain.",
-    "exampleZh": "开始下雨时，我们冲去赶公交。",
+    "example": "I have great admiration for nurses who work night shifts.",
+    "exampleZh": "我非常钦佩上夜班的护士们。",
     "related": [
-      "dashboard (n.)"
+      "admire (v.)",
+      "admirable (adj.)"
     ],
     "stems": [
-      "dash",
-      "dashs",
-      "dashes",
-      "dashed",
-      "dashd",
-      "dashing",
-      "dashly"
+      "admiration",
+      "admirations",
+      "admirationes",
+      "admirationed",
+      "admirationd",
+      "admirationing",
+      "admirationly"
     ],
-    "celpipNote": "a dash of salt（一点点盐）；make a dash for the bus（冲去赶公交）。"
+    "celpipNote": "I have great admiration for… 是口语题描述榜样人物的好开头。",
+    "freq": null
   },
   {
     "id": 12,
-    "word": "transplant",
-    "pos": "n. / v.",
-    "ipa": "n. /ˈtrænsplænt/  v. /trænsˈplænt/",
-    "zh": "移植（器官、植物）",
-    "en": "A medical operation to move an organ from one person to another; to move a plant to another place.",
+    "word": "obsession",
+    "pos": "n.",
+    "ipa": "/əbˈseʃn/",
+    "zh": "痴迷、执念",
+    "en": "An idea or interest that fills someone's mind all the time.",
     "collocations": [
-      "kidney transplant",
-      "transplant seedlings",
-      "transplant surgery"
+      "an obsession with",
+      "become an obsession",
+      "national obsession"
     ],
-    "example": "In May, we transplant the tomato seedlings into the garden.",
-    "exampleZh": "五月，我们把番茄苗移栽到菜园里。",
-    "related": [],
+    "example": "His obsession with his phone made family dinners very quiet.",
+    "exampleZh": "他对手机的痴迷让家庭晚餐变得很安静。",
+    "related": [
+      "obsess (v.)",
+      "obsessive (adj.)"
+    ],
     "stems": [
-      "transplant",
-      "transplants",
-      "transplantes",
-      "transplanted",
-      "transplantd",
-      "transplanting",
-      "transplantly"
+      "obsession",
+      "obsessions",
+      "obsessiones",
+      "obsessioned",
+      "obsessiond",
+      "obsessioning",
+      "obsessionly"
     ],
-    "celpipNote": "园艺：transplant tomato seedlings（移栽番茄苗）。"
+    "celpipNote": "加拿大人常开玩笑说 Hockey is a national obsession。",
+    "freq": null
   },
   {
     "id": 13,
-    "word": "stab",
-    "pos": "v. / n.",
-    "ipa": "/stæb/",
-    "zh": "刺、戳；尝试",
-    "en": "To push a sharp object into something; (informal) an attempt.",
+    "word": "impulse",
+    "pos": "n.",
+    "ipa": "/ˈɪmpʌls/",
+    "zh": "冲动",
+    "en": "A sudden strong wish to do something without thinking first.",
     "collocations": [
-      "stab with a fork",
-      "have a stab at",
-      "a stab of pain"
+      "impulse buy",
+      "on impulse",
+      "resist the impulse"
     ],
-    "example": "I had never painted a wall before, but I had a stab at it.",
-    "exampleZh": "我以前从没刷过墙，不过我还是试了一下。",
-    "related": [],
+    "example": "The chocolate bars near the checkout are designed for impulse buying.",
+    "exampleZh": "收银台旁边的巧克力就是为冲动消费设计的。",
+    "related": [
+      "impulsive (adj.)"
+    ],
     "stems": [
-      "stab",
-      "stabs",
-      "stabes",
-      "stabed",
-      "stabd",
-      "stabing",
-      "stably",
-      "stabbed",
-      "stabbing"
+      "impulse",
+      "impulses",
+      "impulsees",
+      "impulseed",
+      "impulsed",
+      "impulseing",
+      "impulsely",
+      "impulsing"
     ],
-    "celpipNote": "have a stab at something = try（试一试），口语常用。"
+    "celpipNote": "impulse buying（冲动消费）是理财话题高频词。",
+    "freq": null
   },
   {
     "id": 14,
-    "word": "fluctuation",
-    "pos": "n.",
-    "ipa": "/ˌflʌktʃuˈeɪʃn/",
-    "zh": "波动、起伏",
-    "en": "A frequent change in amount, level or value.",
+    "word": "bizarre",
+    "pos": "adj.",
+    "ipa": "/bɪˈzɑːr/",
+    "zh": "古怪的、离奇的",
+    "en": "Very strange and unusual.",
     "collocations": [
-      "price fluctuations",
-      "temperature fluctuations",
-      "seasonal fluctuation"
+      "a bizarre story",
+      "bizarre behaviour",
+      "it seems bizarre"
     ],
-    "example": "Gas prices show big fluctuations from week to week.",
-    "exampleZh": "汽油价格每周都有很大波动。",
+    "example": "It was bizarre to see snow falling in the middle of May.",
+    "exampleZh": "五月中旬下雪，真是怪事。",
     "related": [
-      "fluctuate (v.)"
+      "bizarrely (adv.)"
     ],
     "stems": [
-      "fluctuation",
-      "fluctuations",
-      "fluctuationes",
-      "fluctuationed",
-      "fluctuationd",
-      "fluctuationing",
-      "fluctuationly"
+      "bizarre",
+      "bizarres",
+      "bizarrees",
+      "bizarreed",
+      "bizarred",
+      "bizarreing",
+      "bizarrely",
+      "bizarring"
     ],
-    "celpipNote": "读图表题：sharp fluctuations in prices（价格剧烈波动）。"
-  },
-  {
-    "id": 15,
-    "word": "sway",
-    "pos": "v. / n.",
-    "ipa": "/sweɪ/",
-    "zh": "摇摆；影响、说服",
-    "en": "To move slowly from side to side; to influence someone's opinion.",
-    "collocations": [
-      "sway in the wind",
-      "sway voters",
-      "be swayed by"
-    ],
-    "example": "The tall trees swayed in the wind as the storm arrived.",
-    "exampleZh": "暴风雨来临时，高大的树在风中摇摆。",
-    "related": [],
-    "stems": [
-      "sway",
-      "sways",
-      "swayes",
-      "swayed",
-      "swayd",
-      "swaying",
-      "swayly",
-      "swaies",
-      "swaied",
-      "swaily"
-    ],
-    "celpipNote": "两义都常见：trees sway（树摇曳）；sway someone's opinion（左右某人看法）。"
-  },
-  {
-    "id": 16,
-    "word": "cling",
-    "pos": "v.",
-    "ipa": "/klɪŋ/",
-    "zh": "紧紧抓住；坚持（想法）",
-    "en": "To hold on tightly; to refuse to give up a belief or hope.",
-    "collocations": [
-      "cling to",
-      "cling to hope",
-      "cling film"
-    ],
-    "example": "The cat clung to the branch until the firefighters arrived.",
-    "exampleZh": "那只猫紧紧抓着树枝，直到消防员赶来。",
-    "related": [
-      "clingy (adj.)"
-    ],
-    "stems": [
-      "cling",
-      "clings",
-      "clinges",
-      "clinged",
-      "clingd",
-      "clinging",
-      "clingly",
-      "clung"
-    ],
-    "celpipNote": "不规则：cling – clung – clung。cling to hope（抱着希望不放）。"
+    "celpipNote": "语气比 strange 更强；口语里常说 That's so bizarre!",
+    "freq": null
   }
 ];
-const PASSAGE_TITLE = "The Night of the Windstorm";
-const PASSAGE_TITLE_ZH = "风暴之夜";
+const PASSAGE_TITLE = "The Neighbour Who Knew Everything";
+const PASSAGE_TITLE_ZH = "什么都知道的邻居";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "When we moved from Mexico to Halifax, it took us a long time to get accustomed to the Atlantic weather.",
-    "zh": "我们从墨西哥搬到哈利法克斯时，花了很长时间才适应大西洋的天气。",
+    "en": "When we moved into our building, an older neighbour named Gloria welcomed us with cookies and a lot of gossip.",
+    "zh": "我们搬进这栋楼时，一位名叫 Gloria 的老邻居送来饼干，还带来了一大堆八卦。",
     "words": [
-      "accustom"
+      "gossip"
     ]
   },
   {
     "id": 2,
-    "en": "One October night, strong winds battered the coast, and the trees outside our window swayed wildly.",
-    "zh": "十月的一个夜晚，强风猛烈吹打海岸，窗外的树剧烈摇摆。",
+    "en": "Within ten minutes, she told us which tenants were fighting and which couple had a bizarre habit of singing at midnight.",
+    "zh": "不到十分钟，她就告诉我们哪些租户在吵架，哪对夫妻有半夜唱歌的怪癖。",
     "words": [
-      "batter",
-      "sway"
+      "bizarre"
     ]
   },
   {
     "id": 3,
-    "en": "My son clutched his blanket while I tucked him into bed and told him everything was fine.",
-    "zh": "儿子紧紧抓着毯子，我给他掖好被子，告诉他一切都好。",
+    "en": "My wife and I faced a small dilemma: we liked her kindness, but we did not want to be part of her stories.",
+    "zh": "我和妻子有点两难：我们喜欢她的热心，却不想成为她故事里的人。",
     "words": [
-      "clutch",
-      "tuck"
+      "dilemma"
     ]
   },
   {
     "id": 4,
-    "en": "Then the power went out, and our neighbour made a dash across the yard with two flashlights.",
-    "zh": "接着停电了，邻居拿着两只手电筒冲过院子跑来。",
+    "en": "Gloria loved to boast about her grandson, and she complimented my wife on her cooking every time they met.",
+    "zh": "Gloria 喜欢夸她的孙子，每次见到我妻子都称赞她的厨艺。",
     "words": [
-      "dash"
+      "boast",
+      "compliment"
     ]
   },
   {
     "id": 5,
-    "en": "She lives alone, but she is part of a close-knit street where people check on each other.",
-    "zh": "她一个人住，但我们这条街的人关系很紧密，大家会互相照应。",
+    "en": "Her real obsession, however, was the building's garden.",
+    "zh": "不过，她真正痴迷的是楼里的花园。",
     "words": [
-      "knit"
+      "obsession"
     ]
   },
   {
     "id": 6,
-    "en": "In the morning, a cat was clinging to a high branch, and the firefighters had to bring it down.",
-    "zh": "第二天早上，一只猫紧紧抓着高处的树枝，消防员只好把它弄下来。",
+    "en": "One morning, on an impulse, she pulled out the tomatoes that another tenant had planted, without his consent.",
+    "zh": "一天早上，她一时冲动，在没经过同意的情况下，把另一位租户种的番茄拔了。",
     "words": [
-      "cling"
+      "consent",
+      "impulse"
     ]
   },
   {
     "id": 7,
-    "en": "Our tiny budget constrained what we could repair, but the neighbours exerted their own effort to help.",
-    "zh": "我们微薄的预算限制了能修的东西，但邻居们自己出力帮忙。",
+    "en": "Public sentiment in the building turned against her, and people stopped saying hello.",
+    "zh": "楼里的人对她的态度一下子变了，大家不再和她打招呼。",
     "words": [
-      "exert",
-      "constrain"
+      "sentiment"
     ]
   },
   {
     "id": 8,
-    "en": "Two men hauled fallen branches to the curb, and an older woman sewed our torn curtains.",
-    "zh": "两个男人把倒下的树枝拖到路边，一位老太太帮我们缝好了撕破的窗帘。",
+    "en": "I had some sympathy for her; she was lonely, and the garden was her whole world.",
+    "zh": "我有点同情她：她很孤独，那个花园就是她的全部。",
     "words": [
-      "haul",
-      "sew"
+      "sympathy"
     ]
   },
   {
     "id": 9,
-    "en": "The kids hatched a plan to replant the garden, so we transplanted the surviving flowers into pots.",
-    "zh": "孩子们想出了一个重新种花园的计划，于是我们把幸存的花移栽到盆里。",
+    "en": "At a small, intimate meeting in our living room, she apologized to the tenant and offered to plant new tomatoes.",
+    "zh": "在我们家客厅里一个小小的私下聚会上，她向那位租户道了歉，并提出重新种上番茄。",
     "words": [
-      "hatch",
-      "transplant"
+      "intimate"
     ]
   },
   {
     "id": 10,
-    "en": "I had never cooked for so many people, but I had a stab at pancakes and mixed a huge bowl of batter.",
-    "zh": "我从没给这么多人做过饭，但还是试着做煎饼，调了一大盆面糊。",
+    "en": "She handled the situation with real dignity, even though her voice was shaking.",
+    "zh": "尽管声音在发抖，她还是很有尊严地处理了这件事。",
     "words": [
-      "batter",
-      "stab"
+      "dignity"
     ]
   },
   {
     "id": 11,
-    "en": "After that night, the fluctuations of Atlantic weather no longer scared me; the neighbours had become our family.",
-    "zh": "那一夜之后，大西洋天气的变幻不再让我害怕；邻居们已经成了我们的家人。",
+    "en": "The tenant accepted, and as a courtesy, he invited her to share the garden with him.",
+    "zh": "那位租户接受了，并出于礼貌邀请她和他一起打理花园。",
     "words": [
-      "fluctuation"
+      "courtesy"
+    ]
+  },
+  {
+    "id": 12,
+    "en": "Now they grow vegetables together, and I watch them with quiet admiration.",
+    "zh": "现在他们一起种菜，我在一旁默默地佩服。",
+    "words": [
+      "admiration"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What did the neighbour do when the power went out?",
+    "question": "1. What dilemma did the writer and his wife face?",
     "options": [
-      "She called the fire department",
-      "She ran over with flashlights",
-      "She drove to a hotel",
-      "She stayed inside her house"
+      "Whether to move to another building",
+      "Whether to stay friendly with Gloria without joining her gossip",
+      "Whether to start a garden",
+      "Whether to complain to the landlord"
     ],
     "answer": 1,
-    "explanation": "第 4 句：our neighbour made a dash across the yard with two flashlights。"
+    "explanation": "第 3 句：we liked her kindness, but we did not want to be part of her stories。"
   },
   {
-    "question": "2. What limited the repairs the family could make?",
+    "question": "2. Why did people in the building stop greeting Gloria?",
     "options": [
-      "The cold weather",
-      "Their small budget",
-      "The firefighters",
-      "A lack of tools"
+      "She sang loudly at midnight",
+      "She removed another tenant's plants without asking",
+      "She boasted too much about her grandson",
+      "She refused to share her cookies"
     ],
     "answer": 1,
-    "explanation": "第 7 句：Our tiny budget constrained what we could repair。"
+    "explanation": "第 6–7 句：she pulled out the tomatoes… without his consent。"
   },
   {
-    "question": "3. How did the writer feel about Atlantic weather after that night?",
+    "question": "3. How did the situation end?",
     "options": [
-      "More afraid than before",
-      "Ready to move back to Mexico",
-      "No longer frightened by its changes",
-      "Angry at the city"
+      "Gloria moved out",
+      "The tenant called the police",
+      "Gloria and the tenant now garden together",
+      "The garden was closed"
     ],
     "answer": 2,
-    "explanation": "最后一句：the fluctuations of Atlantic weather no longer scared me。"
+    "explanation": "最后一句：Now they grow vegetables together。"
   }
 ];

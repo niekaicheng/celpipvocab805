@@ -1,38 +1,278 @@
 window.DAY_DATA = {
-  day: 29, level: 'B2', theme: '自然、地理、农业与环境（1/2）', themeEn: 'Nature, Geography & Environment (1/2)',
-  words: [
-    { word: 'continent', pos: 'n.', ipa: '/ˈkɑːntɪnənt/', zh: '大洲、大陆', def: 'One of the seven large areas of land on Earth, such as Asia or North America.', col: ['across the continent', 'on every continent', 'the North American continent'], rel: ['continental (adj.)'], tip: 'continental breakfast（欧陆式早餐，面包咖啡为主）是酒店常见词。', ex: 'The train trip across the continent from Toronto to Vancouver takes four days.', exZh: '从多伦多到温哥华横跨大陆的火车之旅要四天。' },
-    { word: 'oak', pos: 'n.', ipa: '/oʊk/', zh: '橡树；橡木', def: 'A large tree with hard wood; the wood of this tree.', col: ['oak tree', 'oak table', 'oak leaves'], rel: ['acorn (n.) 橡子'], tip: 'solid oak furniture（实木橡木家具）常见于家具广告。', ex: 'A huge oak tree shades the playground in the summer.', exZh: '一棵巨大的橡树在夏天为操场遮阴。' },
-    { word: 'timber', pos: 'n.', ipa: '/ˈtɪmbər/', zh: '木材、木料', def: 'Wood used for building or making things.', col: ['timber industry', 'timber frame', 'timber house'], rel: ['lumber (北美常用)'], tip: '北美日常更多说 lumber；timber 多用于行业和英式英语。', ex: 'British Columbia\'s economy has long depended on timber.', exZh: '不列颠哥伦比亚省的经济长期依赖木材业。' },
-    { word: 'feather', pos: 'n.', ipa: '/ˈfeðər/', zh: '羽毛', def: 'One of the soft, light parts that cover a bird\'s body.', col: ['light as a feather', 'feather pillow', 'birds of a feather'], rel: ['feathered (adj.)'], tip: 'Birds of a feather flock together（物以类聚）。', ex: 'The child found a blue feather and kept it in her notebook.', exZh: '那个孩子捡到一根蓝色羽毛，夹在了笔记本里。', forms: ['feathers'] },
-    { word: 'herd', pos: 'n. / v.', ipa: '/hɜːrd/', zh: '（牛等）兽群；驱赶', def: 'A large group of animals of one kind; to move people or animals together as a group.', col: ['a herd of cattle', 'herd of bison', 'herd immunity'], rel: ['herder (n.)'], tip: 'herd immunity（群体免疫）；herd the kids onto the bus（把孩子们赶上车）。', ex: 'We stopped the car to watch a herd of bison cross the road.', exZh: '我们停下车，看一群野牛过马路。' },
-    { word: 'scent', pos: 'n.', ipa: '/sent/', zh: '气味、香味', def: 'A pleasant smell; the smell an animal leaves behind.', col: ['the scent of pine', 'scented candle', 'pick up the scent'], rel: ['scented (adj.)'], tip: '发音同 cent；比 smell 更偏“香味”。', ex: 'The scent of pine trees filled the air on the hiking trail.', exZh: '徒步小径上弥漫着松树的香味。' },
-    { word: 'tribal', pos: 'adj.', ipa: '/ˈtraɪbl/', zh: '部落的', def: 'Related to a tribe, a group of people with the same culture and leaders.', col: ['tribal lands', 'tribal council', 'tribal traditions'], rel: ['tribe (n.)'], tip: '加拿大更常说 First Nations band / Nation；tribal 在阅读中会出现。', ex: 'The tribal council asked the government to protect the river.', exZh: '部落议会请求政府保护这条河。' },
-    { word: 'burial', pos: 'n.', ipa: '/ˈberiəl/', zh: '埋葬、葬礼', def: 'The act of putting a dead body into the ground.', col: ['burial ground', 'burial site', 'burial service'], rel: ['bury (v.)'], tip: '注意发音 /ˈberiəl/，和 bury 一样读 /ber/。', ex: 'Workers stopped digging when they found an old burial ground.', exZh: '工人们发现一处古老墓地后停止了挖掘。' },
-    { word: 'scenery', pos: 'n.', ipa: '/ˈsiːnəri/', zh: '风景、景色；舞台布景', def: 'The natural features of an area, such as mountains and forests; the painted background on a stage.', col: ['beautiful scenery', 'change of scenery', 'mountain scenery'], rel: ['scene (n.)', 'scenic (adj.)'], tip: '不可数名词，不说 sceneries。a change of scenery（换个环境）。', ex: 'The scenery along the Cabot Trail is breathtaking in October.', exZh: '十月卡伯特小径沿途的风景美得令人屏息。' },
-    { word: 'plow', pos: 'n. / v.', ipa: '/plaʊ/', zh: '犁；铲雪车；耕地、铲雪', def: 'A tool for turning soil; a vehicle for clearing snow; to do either of these.', col: ['snow plow', 'plow the field', 'plow through'], rel: ['plough (英式拼写)'], tip: '加拿大冬天必备：snow plow（铲雪车）。英式拼写 plough。', ex: 'The snow plow did not come to our street until noon.', exZh: '铲雪车直到中午才来到我们这条街。', forms: ['plough', 'plowed', 'plows'] },
-    { word: 'naval', pos: 'adj.', ipa: '/ˈneɪvl/', zh: '海军的', def: 'Related to a navy.', col: ['naval base', 'naval officer', 'naval museum'], rel: ['navy (n.)'], tip: '哈利法克斯有加拿大最大的 naval base（海军基地）。', ex: 'Halifax has been an important naval base for more than two hundred years.', exZh: '两百多年来，哈利法克斯一直是重要的海军基地。' },
-    { word: 'axis', pos: 'n.', ipa: '/ˈæksɪs/', zh: '轴、轴线；坐标轴', def: 'An imaginary line through the middle of something that turns; a line on a graph.', col: ['the x-axis', 'the Earth\'s axis', 'vertical axis'], rel: ['axes (pl.)'], tip: '读图表题：The vertical axis shows the price（纵轴表示价格）。', ex: 'On this graph, the vertical axis shows the average temperature.', exZh: '在这张图上，纵轴表示平均气温。' },
-    { word: 'velocity', pos: 'n.', ipa: '/vəˈlɑːsəti/', zh: '速度、速率', def: 'The speed of something moving in a particular direction.', col: ['wind velocity', 'high velocity', 'at a velocity of'], rel: [], tip: '比 speed 更科学正式；天气预报里 wind velocity（风速）。', ex: 'The wind velocity reached ninety kilometres an hour during the storm.', exZh: '暴风雨期间，风速达到每小时九十公里。' },
-    { word: 'equilibrium', pos: 'n.', ipa: '/ˌiːkwɪˈlɪbriəm/', zh: '平衡、均衡', def: 'A state of balance between different forces or influences.', col: ['reach equilibrium', 'ecological equilibrium', 'emotional equilibrium'], rel: [], tip: '可比喻心理平衡：regain my equilibrium（恢复平静）。', ex: 'Wolves help keep the forest in equilibrium by controlling the number of deer.', exZh: '狼通过控制鹿的数量，帮助森林保持平衡。' }
-  ],
-  passage: { title: 'A Road Trip Across the Prairies', titleZh: '穿越草原的公路旅行', sentences: [
-    { en: 'Last summer, my family drove across half the continent, from Ontario to Alberta.', zh: '去年夏天，我们一家开车横穿了半个大陆，从安大略到阿尔伯塔。' },
-    { en: 'After the forests of the north, the flat scenery of the Prairies felt strange at first.', zh: '看过北部的森林后，草原的平坦景色一开始让人觉得有点陌生。' },
-    { en: 'Farmers were busy with their plows, and the scent of cut hay came through the open windows.', zh: '农民们忙着犁地，割下的干草香味从开着的车窗飘进来。' },
-    { en: 'In Saskatchewan, we stopped at a park where a herd of bison lives freely.', zh: '在萨斯喀彻温，我们在一个公园停下，那里有一群野牛自由生活。' },
-    { en: 'A guide told us that the bison help keep the grassland in equilibrium.', zh: '向导告诉我们，野牛有助于保持草原的平衡。' },
-    { en: 'She also showed us an old burial site that is sacred to the local First Nation and protected by the tribal council.', zh: '她还给我们看了一处古老的墓地，那对当地原住民族来说是神圣的，由部落议会保护。' },
-    { en: 'My son picked up a hawk feather, but the guide asked him gently to leave it where it was.', zh: '我儿子捡起一根鹰的羽毛，但向导温和地请他放回原处。' },
-    { en: 'In Alberta, the wind was so strong that my daughter wanted to measure its velocity with an app.', zh: '在阿尔伯塔，风大得我女儿想用手机应用测风速。' },
-    { en: 'She made a small chart, with time on one axis and wind speed on the other.', zh: '她做了一个小图表，一条轴是时间，另一条是风速。' },
-    { en: 'On the way back, we visited a naval museum on a lake, which surprised everyone because the Prairies have no sea.', zh: '回程时我们参观了湖边的一座海军博物馆，大家都很惊讶，因为草原上没有海。' },
-    { en: 'We also stayed in a cabin made of oak timber, built by the owner\'s grandfather.', zh: '我们还住了一间用橡木建成的小木屋，是主人的祖父盖的。' },
-    { en: 'It was not a fancy trip, but it was the best change of scenery we have ever had.', zh: '这不是一次豪华旅行，却是我们换环境换得最好的一次。' }
-  ]},
-  questions: [
-    { q: 'Why did the guide say the bison are important?', options: ['They attract tourists', 'They help keep the grassland balanced', 'They are used by farmers', 'They are part of a museum'], answer: 1, explain: '第 5 句：the bison help keep the grassland in equilibrium。' },
-    { q: 'What did the guide ask the writer\'s son to do?', options: ['Take a photo of the feather', 'Leave the feather where he found it', 'Give the feather to the council', 'Buy a feather from the shop'], answer: 1, explain: '第 7 句：asked him gently to leave it where it was。' },
-    { q: 'Why was the naval museum surprising?', options: ['It was free', 'It was built of oak', 'It was far from any sea', 'It was closed'], answer: 2, explain: '第 10 句：because the Prairies have no sea。' }
+ "day": 29,
+ "level": "B1",
+ "theme": "B1 补齐：教育、思维、行动、健康与农业",
+ "themeEn": "B1 Wrap-up: Learning, Thinking, Action, Health & Farming",
+ "words": [
+  {
+   "word": "assessment",
+   "pos": "n.",
+   "ipa": "/əˈsesmənt/",
+   "zh": "评估、评定",
+   "def": "The act of judging the quality, value or level of something or someone.",
+   "col": [
+    "language assessment",
+    "risk assessment",
+    "carry out an assessment"
+   ],
+   "rel": [
+    "assess (v.)",
+    "assessor (n.)"
+   ],
+   "tip": "加拿大移民、学校、职场都离不开 assessment：语言评估、学历评估（credential assessment）、风险评估。",
+   "ex": "Before starting the course, every newcomer must complete a short English assessment.",
+   "exZh": "开课之前，每位新移民都要完成一次简短的英语评估。"
+  },
+  {
+   "word": "mature",
+   "pos": "adj. / v.",
+   "ipa": "/məˈtʃʊr/",
+   "zh": "成熟的；成熟、长大",
+   "def": "Fully grown or developed; behaving in a sensible, adult way. As a verb: to become fully developed.",
+   "col": [
+    "mature student",
+    "emotionally mature",
+    "mature decision"
+   ],
+   "rel": [
+    "maturity (n.)",
+    "immature (adj.)"
+   ],
+   "tip": "mature student 指年纪较大才回校读书的学生，加拿大大学和学院很常见。",
+   "ex": "As a mature student, Daniel balanced his evening classes with a full-time job.",
+   "exZh": "作为一名成人学生，Daniel 要兼顾晚间课程和全职工作。"
+  },
+  {
+   "word": "parallel",
+   "pos": "adj. / n.",
+   "ipa": "/ˈpærəlel/",
+   "zh": "平行的；相似的事物",
+   "def": "Running side by side at the same distance; very similar to something else.",
+   "col": [
+    "parallel to",
+    "draw a parallel",
+    "in parallel"
+   ],
+   "rel": [
+    "unparalleled (adj.)"
+   ],
+   "tip": "draw a parallel between A and B（把 A 和 B 作类比）在议论文里很好用。",
+   "ex": "The bike lane runs parallel to the main road, so cyclists are safer.",
+   "exZh": "自行车道和主路平行，这样骑车的人更安全。"
+  },
+  {
+   "word": "vary",
+   "pos": "v.",
+   "ipa": "/ˈveri/",
+   "zh": "变化、各不相同",
+   "def": "To be different in different situations; to change.",
+   "col": [
+    "vary from … to …",
+    "vary widely",
+    "prices vary"
+   ],
+   "rel": [
+    "variety (n.)",
+    "various (adj.)",
+    "variation (n.)"
+   ],
+   "tip": "Prices vary from store to store. 这个句型在阅读和写作里都很高频。",
+   "ex": "Rents vary a lot from one neighbourhood to another.",
+   "exZh": "不同社区的房租差别很大。",
+   "forms": [
+    "varies",
+    "varied",
+    "varying"
+   ]
+  },
+  {
+   "word": "crop",
+   "pos": "n. / v.",
+   "ipa": "/krɑːp/",
+   "zh": "农作物、收成；剪短",
+   "def": "A plant grown in large amounts, such as wheat or corn; the amount harvested. As a verb: to cut something short.",
+   "col": [
+    "crop failure",
+    "a good crop",
+    "crop a photo"
+   ],
+   "rel": [
+    "crops (n.)",
+    "cropped (adj.)"
+   ],
+   "tip": "电脑里 crop a photo 是“裁剪照片”，也是常见用法。",
+   "ex": "A dry summer damaged the wheat crop across the Prairies.",
+   "exZh": "干旱的夏天毁坏了整个草原三省的小麦收成。",
+   "forms": [
+    "cropped",
+    "cropping"
+   ]
+  },
+  {
+   "word": "shot",
+   "pos": "n.",
+   "ipa": "/ʃɑːt/",
+   "zh": "尝试；射击；照片；针剂",
+   "def": "An attempt to do something; the act of firing a gun; a photograph; an injection.",
+   "col": [
+    "give it a shot",
+    "flu shot",
+    "a long shot"
+   ],
+   "rel": [
+    "shoot (v.)"
+   ],
+   "tip": "口语高频：give it a shot（试一试）、a long shot（希望渺茫）、flu shot（流感疫苗）。",
+   "ex": "I had never cooked a turkey before, but I decided to give it a shot.",
+   "exZh": "我以前从没烤过火鸡，但我决定试一试。",
+   "forms": [
+    "shots"
+   ]
+  },
+  {
+   "word": "contest",
+   "pos": "n. / v.",
+   "ipa": "n. /ˈkɑːntest/  v. /kənˈtest/",
+   "zh": "比赛、竞争；争夺、对……提出异议",
+   "def": "A competition; as a verb, to compete for something or to say formally that a decision is wrong.",
+   "col": [
+    "enter a contest",
+    "photo contest",
+    "contest a decision"
+   ],
+   "rel": [
+    "contestant (n.)",
+    "contested (adj.)"
+   ],
+   "tip": "名词和动词重音不同。contest a parking ticket（对罚单提出异议）是加拿大生活常用说法。",
+   "ex": "She decided to contest the parking ticket because the sign was covered by snow.",
+   "exZh": "她决定对那张停车罚单提出异议，因为标志被雪盖住了。"
+  },
+  {
+   "word": "abortion",
+   "pos": "n.",
+   "ipa": "/əˈbɔːrʃn/",
+   "zh": "堕胎、人工流产",
+   "def": "A medical procedure to end a pregnancy.",
+   "col": [
+    "abortion rights",
+    "abortion law",
+    "the abortion debate"
+   ],
+   "rel": [
+    "abort (v.)"
+   ],
+   "tip": "属于敏感话题，阅读和新闻里会见到；做口语、写作题时一般避开这类话题。",
+   "ex": "The debate club agreed not to choose abortion as a topic because it was too personal for some members.",
+   "exZh": "辩论社一致同意不选堕胎作为辩题，因为对一些成员来说这太私人了。"
+  },
+  {
+   "word": "segment",
+   "pos": "n. / v.",
+   "ipa": "/ˈseɡmənt/",
+   "zh": "部分、片段；（市场）细分",
+   "def": "One part of something that has been divided; a section of a radio or TV show; to divide into parts.",
+   "col": [
+    "a segment of the population",
+    "news segment",
+    "market segment"
+   ],
+   "rel": [
+    "segmentation (n.)"
+   ],
+   "tip": "新闻广播里 a short segment（一个小板块）；图表题 a large segment of the population（很大一部分人口）。",
+   "ex": "The morning radio show has a short segment about local job fairs.",
+   "exZh": "早间电台节目有一个介绍本地招聘会的小板块。",
+   "forms": [
+    "segments"
+   ]
+  }
+ ,{
+  "word": "compete", "pos": "v.", "ipa": "/kəmˈpiːt/", "zh": "竞争、比赛", "def": "To try to win something or be more successful than others.",
+  "col": ["compete for", "compete with", "compete in a race"], "rel": ["competition (n.)", "competitive (adj.)", "competitor (n.)"],
+  "tip": "compete for jobs（争夺工作）、compete with big stores（和大商店竞争）都是高频搭配。",
+  "ex": "Small farms find it hard to compete with large companies on price.", "exZh": "小农场很难在价格上和大公司竞争。", "forms": ["competed", "competing"]
+ }
+ ],
+ "passage": {
+  "title": "A Radio Story About a Late Starter",
+  "titleZh": "一则关于“大器晚成者”的电台故事",
+  "sentences": [
+   {
+    "en": "Last week, a local radio show ran a short segment about Helen, a fifty-year-old farmer who went back to college.",
+    "zh": "上周，本地一档电台节目播出了一个小板块，讲的是 50 岁的农民 Helen 重返学院的故事。"
+   },
+   {
+    "en": "After a bad year when frost destroyed her apple crop, she decided to give a new career a shot.",
+    "zh": "一场霜冻毁掉了她的苹果收成，在那个糟糕的年份之后，她决定试试新的职业。"
+   },
+   {
+    "en": "The college asked her to complete a skills assessment, and she was placed in an advanced class.",
+    "zh": "学院要求她完成一次技能评估，结果她被分到了高级班。"
+   },
+   {
+    "en": "As a mature student, she worried that she would feel out of place among teenagers.",
+    "zh": "作为一名成人学生，她担心自己在一群十几岁的孩子中间会格格不入。"
+   },
+   {
+    "en": "In fact, the ages of the students varied from eighteen to sixty-two.",
+    "zh": "事实上，学生们的年龄从十八岁到六十二岁不等。"
+   },
+   {
+    "en": "Helen drew a parallel between farming and studying: both need patience and early mornings.",
+    "zh": "Helen 把种地和读书作了类比：两者都需要耐心，也都要早起。"
+   },
+   {
+    "en": "In spring, her class entered a provincial business contest, where twenty colleges would compete with a plan of their own; hers was a farm-to-school lunch program.",
+    "zh": "春天，她的班级参加了一场省级商业大赛，二十所学院各带方案同台竞争；她们的方案是“农场直供学校午餐”。"
+   },
+   {
+    "en": "During the debate round, the judges gave each team a topic, and teams could refuse sensitive ones like abortion.",
+    "zh": "辩论环节中，评委给每个队一个题目，各队可以拒绝像堕胎这样的敏感话题。"
+   },
+   {
+    "en": "Helen's team chose food prices instead and won second place.",
+    "zh": "Helen 的队伍选择了食品价格这个题目，获得了第二名。"
+   },
+   {
+    "en": "The radio host ended the segment by saying it is never too late to try something new.",
+    "zh": "电台主持人在这个板块的结尾说：尝试新事物永远不嫌晚。"
+   }
   ]
+ },
+ "questions": [
+  {
+   "q": "Why did Helen decide to start a new career?",
+   "options": [
+    "She sold her farm for a lot of money",
+    "Frost had ruined her apple harvest",
+    "The radio show offered her a job",
+    "Her children asked her to study"
+   ],
+   "answer": 1,
+   "explain": "第 2 句：frost destroyed her apple crop, she decided to give a new career a shot。"
+  },
+  {
+   "q": "What did Helen find out about her classmates?",
+   "options": [
+    "They were all teenagers",
+    "They were all farmers",
+    "They were of many different ages",
+    "They did not want to work in groups"
+   ],
+   "answer": 2,
+   "explain": "第 5 句：the ages of the students varied from eighteen to sixty-two。"
+  },
+  {
+   "q": "What was the result of the contest?",
+   "options": [
+    "Helen's team came second",
+    "Helen's team was disqualified",
+    "Helen's team won first prize",
+    "The contest was cancelled"
+   ],
+   "answer": 0,
+   "explain": "第 9 句：won second place。"
+  }
+ ]
 };

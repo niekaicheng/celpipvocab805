@@ -1,0 +1,23 @@
+t29|31|insert|||close-up of the cut end of a fresh pale wooden beam with a row of dark numbers burned into the wood, sawdust around it, no eyes, no faces
+t29|44|mwide|||wooden scaffolding with ladders built around a half-finished two-storey wooden house on a harbour street, workers in yellow raincoats in the rain
+t30|52|insert|||a newspaper lying on a desk, its front page showing a large photo of a young man standing on scaffolding, no readable text
+t31|20|medium|t_sea|M|the tall old man leaning over the side of a small boat, pulling a young man in his late teens with a shaved head out of the waves by his jacket, both soaked
+t32|39|insert|||an old open sea atlas pinned to a stone wall above a wooden bench, small children's fingers pointing at the coastline on the map, no readable text
+t32|49|medium||R,n|the small doctor gently piercing a young girl's earlobe with a small medical tool, the girl holding her breath, a bright simple clinic corner
+t33|25|insert|||a laptop screen on a desk showing a colourful cross-section diagram of rain soaking into layers of soil and old brick walls, no readable text
+t33|34|wide|||a small exhibition inside an old library: framed old photographs of factory women on the walls, glass display cases with old matchboxes, visitors looking
+t33|37|medium|||a woman in a smart camel coat bending to look into a glass display case of antique matches in a library exhibition
+t33|58|medium||V|the smooth man with neat grey hair standing alone in front of a large framed old sepia photograph of young factory girls with folded arms, quiet
+t33|59|medium||B,V|the quiet older woman in a green cardigan and the grey-haired radio man in a blazer sitting together and talking softly in an empty library
+t34|13|mwide|||a small fruit delivery truck lying on its side on the grass beside a narrow harbour street, green apples spilling out of it
+t34|14|wide|||hundreds of green apples rolling down a sloping cobbled harbour street, laughing children running after them
+t35|10|insert|||a hand with a red pen drawing a new road line across a paper street map on a desk, no readable text
+t35|23|medium||Y|the woman in the sports wheelchair half hidden behind a stone pillar, listening carefully, while in the background a polished man in a dark suit talks to another man
+t35|56|wide|||an indoor curling rink, players with brooms sweeping in front of a sliding round granite curling stone, spectators behind the glass, no skaters
+c17|10|wide|||at night, a huge white cloth screen stretched between the masts of two fishing boats on a calm bay, showing a bright cartoon film, children sitting on the beach watching
+c17|17|medium|||a boy of about nine holding up a pen and a cap to a tall old man with close-cropped white hair and a neatly trimmed white beard in a navy peacoat, the old man smiling, sunny seaside town street
+c18|3|insert|||an elegant cream invitation card with gold lettering lying on a wooden kitchen table beside a teacup, no readable text
+c18|23|medium||b|the confident woman in a white blazer at an open door taking back a business card from a young man with glasses seen from behind, surprised but polite
+c18|41|insert|||a newspaper page pinned to a kitchen wall showing a photo of an old woman with her mouth open and her hat crooked, no readable text
+c18|51|insert|||a huge plastic-wrapped pack of baby diapers on a wooden kitchen table next to a pile of old notebooks
+c18|66|insert|||two glowing green stones lying on a wooden table in warm firelight, close-up

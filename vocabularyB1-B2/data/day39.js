@@ -1,529 +1,431 @@
 // CELPIP CLB 7 每日词汇 · Day 39 内容数据（由 src/day39.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 39,
-  "level": "Story",
-  "theme": "故事阅读词：人物、场景与物品（1/2）",
-  "themeEn": "Story Words: People, Places & Things (1/2)",
-  "subtitle": "第三层 · 场景 17：故事阅读词：人物、场景与物品（1/2） 全 14 词"
+  "uid": 36,
+  "level": "B2",
+  "theme": "政治文化、冲突安全与组织统计 B2",
+  "themeEn": "Politics & Culture, Safety, Organisation & Statistics",
+  "subtitle": "第二层 · 场景 13：政治文化、冲突安全与组织统计 B2 全 10 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "burly",
-    "pos": "adj.",
-    "ipa": "/ˈbɜːrli/",
-    "zh": "魁梧的、粗壮的",
-    "en": "(Of a man) big, strong and heavy.",
+    "word": "priest",
+    "pos": "n.",
+    "ipa": "/priːst/",
+    "zh": "牧师、神父；祭司",
+    "en": "A person who leads religious services, especially in the Catholic Church.",
     "collocations": [
-      "a burly man",
-      "burly security guard"
+      "parish priest",
+      "Catholic priest"
     ],
-    "example": "A burly man helped us lift the piano up the stairs.",
-    "exampleZh": "一个魁梧的男人帮我们把钢琴抬上了楼梯。",
-    "related": [],
+    "example": "The parish priest also runs a free breakfast program for seniors.",
+    "exampleZh": "教区神父还为老人开办了免费早餐项目。",
+    "related": [
+      "priesthood (n.)"
+    ],
     "stems": [
-      "burly",
-      "burlys",
-      "burlyes",
-      "burlyed",
-      "burlyd",
-      "burlying",
-      "burlyly",
-      "burlies",
-      "burlied",
-      "burlily"
+      "priest",
+      "priests",
+      "priestes",
+      "priested",
+      "priestd",
+      "priesting",
+      "priestly"
     ],
-    "celpipNote": "小说描写人物常用，多形容男人。"
+    "celpipNote": "天主教 priest（神父）；新教常说 minister / pastor。",
+    "freq": null
   },
   {
     "id": 2,
-    "word": "frail",
+    "word": "secular",
     "pos": "adj.",
-    "ipa": "/freɪl/",
-    "zh": "虚弱的、脆弱的",
-    "en": "Weak and thin, especially because of old age or illness.",
+    "ipa": "/ˈsekjələr/",
+    "zh": "世俗的、非宗教的",
+    "en": "Not connected with religion.",
     "collocations": [
-      "frail and elderly",
-      "a frail voice"
+      "secular society",
+      "secular school",
+      "secular holiday"
     ],
-    "example": "My grandmother was frail, but her mind was still sharp.",
-    "exampleZh": "我外婆身体虚弱，但头脑仍然很清楚。",
+    "example": "Public schools in Canada are secular, but many celebrate different cultural holidays.",
+    "exampleZh": "加拿大的公立学校是非宗教的，但很多学校会庆祝不同的文化节日。",
     "related": [
-      "frailty (n.)"
+      "secularism (n.)"
     ],
     "stems": [
-      "frail",
-      "frails",
-      "frailes",
-      "frailed",
-      "fraild",
-      "frailing",
-      "frailly"
+      "secular",
+      "seculars",
+      "seculares",
+      "seculared",
+      "seculard",
+      "secularing",
+      "secularly",
+      "secularred",
+      "secularring"
     ],
-    "celpipNote": "描写老人：a frail old woman。"
+    "celpipNote": "魁北克的公共机构强调 secularism（政教分离）。",
+    "freq": null
   },
   {
     "id": 3,
-    "word": "stubborn",
-    "pos": "adj.",
-    "ipa": "/ˈstʌbərn/",
-    "zh": "固执的、倔强的；难以去除的",
-    "en": "Refusing to change your mind; difficult to remove or deal with.",
+    "word": "missionary",
+    "pos": "n. / adj.",
+    "ipa": "/ˈmɪʃəneri/",
+    "zh": "传教士；传教的",
+    "en": "A person sent to another country to spread a religion, often also teaching or giving medical help.",
     "collocations": [
-      "as stubborn as a mule",
-      "stubborn stain",
-      "stubborn cough"
+      "missionary school",
+      "missionary work"
     ],
-    "example": "My father is too stubborn to ask for directions.",
-    "exampleZh": "我父亲太倔，不肯问路。",
+    "example": "The old hospital in the town was started by missionaries in 1890.",
+    "exampleZh": "镇上那家老医院是 1890 年由传教士创办的。",
     "related": [
-      "stubbornness (n.)"
+      "mission (n.)"
     ],
     "stems": [
-      "stubborn",
-      "stubborns",
-      "stubbornes",
-      "stubborned",
-      "stubbornd",
-      "stubborning",
-      "stubbornly"
+      "missionary",
+      "missionarys",
+      "missionaryes",
+      "missionaryed",
+      "missionaryd",
+      "missionarying",
+      "missionaryly",
+      "missionaries",
+      "missionaried",
+      "missionarily"
     ],
-    "celpipNote": "口语题谈性格：I can be a bit stubborn。也可形容污渍 stubborn stains。"
+    "celpipNote": "历史阅读里常见；也比喻热心推广某事的人：with missionary zeal。",
+    "freq": null
   },
   {
     "id": 4,
-    "word": "boyhood",
+    "word": "propaganda",
     "pos": "n.",
-    "ipa": "/ˈbɔɪhʊd/",
-    "zh": "（男子的）童年、少年时期",
-    "en": "The time when a man was a boy.",
+    "ipa": "/ˌprɑːpəˈɡændə/",
+    "zh": "（政治）宣传",
+    "en": "Information, often false or one-sided, used to influence people's opinions.",
     "collocations": [
-      "boyhood home",
-      "boyhood friend",
-      "boyhood dream"
+      "political propaganda",
+      "war propaganda",
+      "pure propaganda"
     ],
-    "example": "He drove past his boyhood home in Winnipeg and felt a little sad.",
-    "exampleZh": "他开车经过温尼伯少年时代的家，心里有点难过。",
-    "related": [
-      "childhood (n.)"
-    ],
+    "example": "The history class compared war propaganda posters from different countries.",
+    "exampleZh": "历史课上比较了不同国家的战时宣传海报。",
+    "related": [],
     "stems": [
-      "boyhood",
-      "boyhoods",
-      "boyhoodes",
-      "boyhooded",
-      "boyhoodd",
-      "boyhooding",
-      "boyhoodly"
+      "propaganda",
+      "propagandas",
+      "propagandaes",
+      "propagandaed",
+      "propagandad",
+      "propagandaing",
+      "propagandaly"
     ],
-    "celpipNote": "his boyhood home（他少年时代的家）。"
+    "celpipNote": "带贬义，比 advertising / promotion 更负面。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "10"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "knelt",
-    "pos": "v. (kneel 的过去式)",
-    "ipa": "/nelt/",
-    "zh": "跪下（kneel 的过去式/过去分词）",
-    "en": "Past tense of kneel: to go down on your knees.",
+    "word": "orchestra",
+    "pos": "n.",
+    "ipa": "/ˈɔːrkɪstrə/",
+    "zh": "管弦乐团",
+    "en": "A large group of musicians who play classical music together.",
     "collocations": [
-      "knelt down",
-      "knelt beside"
+      "symphony orchestra",
+      "school orchestra",
+      "play in an orchestra"
     ],
-    "example": "She knelt beside the little boy to tie his shoe.",
-    "exampleZh": "她跪在小男孩身边帮他系鞋带。",
+    "example": "The Toronto Symphony Orchestra offers cheap tickets for students.",
+    "exampleZh": "多伦多交响乐团为学生提供廉价门票。",
     "related": [
-      "kneel (v.)",
-      "knee (n.)"
+      "orchestral (adj.)"
     ],
     "stems": [
-      "knelt",
-      "knelts",
-      "kneltes",
-      "knelted",
-      "kneltd",
-      "knelting",
-      "kneltly",
-      "kneel",
-      "kneeling",
-      "kneels",
-      "kneeled"
+      "orchestra",
+      "orchestras",
+      "orchestraes",
+      "orchestraed",
+      "orchestrad",
+      "orchestraing",
+      "orchestraly"
     ],
-    "celpipNote": "kneel – knelt – knelt（也可用 kneeled）。k 不发音。"
+    "celpipNote": "Toronto Symphony Orchestra 有学生特价票。",
+    "freq": null
   },
   {
     "id": 6,
-    "word": "clung",
-    "pos": "v. (cling 的过去式)",
-    "ipa": "/klʌŋ/",
-    "zh": "紧紧抓住（cling 的过去式）",
-    "en": "Past tense of cling: held on tightly.",
+    "word": "legendary",
+    "pos": "adj.",
+    "ipa": "/ˈledʒənderi/",
+    "zh": "传奇的、极其著名的",
+    "en": "Very famous and admired; described in old stories.",
     "collocations": [
-      "clung to",
-      "clung on"
+      "a legendary player",
+      "legendary status",
+      "legendary hospitality"
     ],
-    "example": "The child clung to her father's leg on the first day of school.",
-    "exampleZh": "开学第一天，那个孩子紧紧抱着爸爸的腿。",
+    "example": "Wayne Gretzky is a legendary hockey player in Canada.",
+    "exampleZh": "韦恩·格雷茨基是加拿大的传奇冰球运动员。",
     "related": [
-      "cling (v.)"
+      "legend (n.)"
     ],
     "stems": [
-      "clung",
-      "clungs",
-      "clunges",
-      "clunged",
-      "clungd",
-      "clunging",
-      "clungly",
-      "cling",
-      "clinging"
+      "legendary",
+      "legendarys",
+      "legendaryes",
+      "legendaryed",
+      "legendaryd",
+      "legendarying",
+      "legendaryly",
+      "legendaries",
+      "legendaried",
+      "legendarily"
     ],
-    "celpipNote": "cling – clung – clung。"
+    "celpipNote": "口语夸张：Her cooking is legendary（她的厨艺是出了名的好）。",
+    "freq": null
   },
   {
     "id": 7,
-    "word": "spat",
-    "pos": "v. / n.",
-    "ipa": "/spæt/",
-    "zh": "吐（spit 的过去式）；小争吵",
-    "en": "Past tense of spit; (n.) a small, unimportant argument.",
+    "word": "explosive",
+    "pos": "adj. / n.",
+    "ipa": "/ɪkˈsploʊsɪv/",
+    "zh": "爆炸性的；易激化的；炸药",
+    "en": "Able to explode; likely to cause strong anger or argument; a substance that explodes.",
     "collocations": [
-      "spat out",
-      "a lovers' spat"
+      "explosive device",
+      "an explosive issue",
+      "explosive growth"
     ],
-    "example": "The baby tasted the lemon and spat it out immediately.",
-    "exampleZh": "宝宝尝了一口柠檬，马上吐了出来。",
+    "example": "Housing prices became an explosive issue at the town meeting.",
+    "exampleZh": "房价成了镇民大会上一个一点就着的话题。",
     "related": [
-      "spit (v.)"
+      "explode (v.)",
+      "explosion (n.)"
     ],
     "stems": [
-      "spat",
-      "spats",
-      "spates",
-      "spated",
-      "spatd",
-      "spating",
-      "spatly",
-      "spatted",
-      "spatting",
-      "spit",
-      "spitting"
+      "explosive",
+      "explosives",
+      "explosivees",
+      "explosiveed",
+      "explosived",
+      "explosiveing",
+      "explosively",
+      "explosiving"
     ],
-    "celpipNote": "spit – spat – spat；名词 a spat = 小口角。"
+    "celpipNote": "比喻：an explosive topic（容易引起争吵的话题）；explosive growth（爆发式增长）。",
+    "freq": null
   },
   {
     "id": 8,
-    "word": "forearm",
-    "pos": "n.",
-    "ipa": "/ˈfɔːrɑːrm/",
-    "zh": "前臂",
-    "en": "The part of your arm between the elbow and the wrist.",
+    "word": "interim",
+    "pos": "adj. / n.",
+    "ipa": "/ˈɪntərɪm/",
+    "zh": "临时的、过渡期的",
+    "en": "Temporary, for the time until something permanent is done.",
     "collocations": [
-      "strong forearms",
-      "a tattoo on his forearm"
+      "interim manager",
+      "in the interim",
+      "interim report"
     ],
-    "example": "The fisherman had a tattoo of an anchor on his forearm.",
-    "exampleZh": "那个渔夫的前臂上有一个锚的纹身。",
+    "example": "An interim principal will lead the school until a new one is hired.",
+    "exampleZh": "在新校长到任前，将由一位临时校长管理学校。",
     "related": [],
     "stems": [
-      "forearm",
-      "forearms",
-      "forearmes",
-      "forearmed",
-      "forearmd",
-      "forearming",
-      "forearmly"
+      "interim",
+      "interims",
+      "interimes",
+      "interimed",
+      "interimd",
+      "interiming",
+      "interimly",
+      "interimmed",
+      "interimming"
     ],
-    "celpipNote": "身体部位：upper arm（上臂）、forearm（前臂）。"
+    "celpipNote": "interim CEO（临时首席执行官）；in the interim（在此期间）。",
+    "freq": null
   },
   {
     "id": 9,
-    "word": "crest",
+    "word": "conjunction",
     "pos": "n.",
-    "ipa": "/krest/",
-    "zh": "顶部（山顶、浪尖）；徽章、纹章",
-    "en": "The top of a hill or wave; a design used as a symbol of a family or organization.",
+    "ipa": "/kənˈdʒʌŋkʃn/",
+    "zh": "连词；结合",
+    "en": "A word like \"and\" or \"but\" that joins parts of a sentence; the state of being joined.",
     "collocations": [
-      "the crest of a hill",
-      "family crest",
-      "school crest"
+      "in conjunction with",
+      "use conjunctions"
     ],
-    "example": "From the crest of the hill, we could see the whole town.",
-    "exampleZh": "从山顶上，我们能看到整个小镇。",
-    "related": [],
+    "example": "The festival is organized in conjunction with the public library.",
+    "exampleZh": "这个节日是与公共图书馆联合举办的。",
+    "related": [
+      "conjunctive (adj.)"
+    ],
     "stems": [
-      "crest",
-      "crests",
-      "crestes",
-      "crested",
-      "crestd",
-      "cresting",
-      "crestly"
+      "conjunction",
+      "conjunctions",
+      "conjunctiones",
+      "conjunctioned",
+      "conjunctiond",
+      "conjunctioning",
+      "conjunctionly"
     ],
-    "celpipNote": "on the crest of a wave（处于巅峰）。"
+    "celpipNote": "in conjunction with（与……一起）是活动通知常用语。写作中用好连词能提高连贯性分数。",
+    "freq": null
   },
   {
     "id": 10,
-    "word": "quartet",
-    "pos": "n.",
-    "ipa": "/kwɔːrˈtet/",
-    "zh": "四重奏；四人组",
-    "en": "A group of four musicians or singers; any group of four.",
+    "word": "consecutive",
+    "pos": "adj.",
+    "ipa": "/kənˈsekjətɪv/",
+    "zh": "连续的",
+    "en": "Following one after another without a break.",
     "collocations": [
-      "string quartet",
-      "jazz quartet"
+      "three consecutive days",
+      "consecutive wins",
+      "for the fifth consecutive year"
     ],
-    "example": "A string quartet played at the wedding.",
-    "exampleZh": "一支弦乐四重奏在婚礼上演奏。",
+    "example": "It has snowed for four consecutive days.",
+    "exampleZh": "已经连续下了四天雪。",
     "related": [
-      "trio (三人组)",
-      "duet (二重唱)"
+      "consecutively (adv.)"
     ],
     "stems": [
-      "quartet",
-      "quartets",
-      "quartetes",
-      "quarteted",
-      "quartetd",
-      "quarteting",
-      "quartetly",
-      "quartetted",
-      "quartetting"
+      "consecutive",
+      "consecutives",
+      "consecutivees",
+      "consecutiveed",
+      "consecutived",
+      "consecutiveing",
+      "consecutively",
+      "consecutiving"
     ],
-    "celpipNote": "duet 2 人、trio 3 人、quartet 4 人。"
-  },
-  {
-    "id": 11,
-    "word": "cellar",
-    "pos": "n.",
-    "ipa": "/ˈselər/",
-    "zh": "地窖、地下储藏室",
-    "en": "A room under a house, used for storing things.",
-    "collocations": [
-      "wine cellar",
-      "root cellar"
-    ],
-    "example": "The old farmhouse has a root cellar for storing potatoes in winter.",
-    "exampleZh": "那座老农舍有一个冬天储存土豆的地窖。",
-    "related": [
-      "basement (n.)"
-    ],
-    "stems": [
-      "cellar",
-      "cellars",
-      "cellares",
-      "cellared",
-      "cellard",
-      "cellaring",
-      "cellarly",
-      "cellarred",
-      "cellarring"
-    ],
-    "celpipNote": "root cellar（储存土豆等的地窖）在老农舍很常见。"
-  },
-  {
-    "id": 12,
-    "word": "sludge",
-    "pos": "n.",
-    "ipa": "/slʌdʒ/",
-    "zh": "烂泥、淤泥；污泥",
-    "en": "Thick, soft, wet mud or a similar substance.",
-    "collocations": [
-      "oily sludge",
-      "sewage sludge"
-    ],
-    "example": "After the flood, the basement was covered in a thick layer of sludge.",
-    "exampleZh": "洪水过后，地下室覆盖着一层厚厚的淤泥。",
-    "related": [
-      "slush (n.) 雪泥"
-    ],
-    "stems": [
-      "sludge",
-      "sludges",
-      "sludgees",
-      "sludgeed",
-      "sludged",
-      "sludgeing",
-      "sludgely",
-      "sludging"
-    ],
-    "celpipNote": "冬天路边脏雪叫 slush，比 sludge 更常用。"
-  },
-  {
-    "id": 13,
-    "word": "murk",
-    "pos": "n.",
-    "ipa": "/mɜːrk/",
-    "zh": "昏暗、阴暗",
-    "en": "Darkness or thick, dirty air or water that is hard to see through.",
-    "collocations": [
-      "through the murk",
-      "the murk of the lake"
-    ],
-    "example": "We could hardly see the boat through the murk of the evening fog.",
-    "exampleZh": "傍晚雾气昏暗，我们几乎看不清那条船。",
-    "related": [
-      "murky (adj.)"
-    ],
-    "stems": [
-      "murk",
-      "murks",
-      "murkes",
-      "murked",
-      "murkd",
-      "murking",
-      "murkly",
-      "murky"
-    ],
-    "celpipNote": "形容词 murky 更常用：murky water（浑水）。"
-  },
-  {
-    "id": 14,
-    "word": "dusk",
-    "pos": "n.",
-    "ipa": "/dʌsk/",
-    "zh": "黄昏、薄暮",
-    "en": "The time of evening when it is almost dark.",
-    "collocations": [
-      "at dusk",
-      "from dawn to dusk"
-    ],
-    "example": "The park closes at dusk, so we need to leave soon.",
-    "exampleZh": "公园黄昏时关门，所以我们得快点走了。",
-    "related": [
-      "dawn (n.) 黎明"
-    ],
-    "stems": [
-      "dusk",
-      "dusks",
-      "duskes",
-      "dusked",
-      "duskd",
-      "dusking",
-      "duskly"
-    ],
-    "celpipNote": "from dawn to dusk（从早到晚）。"
+    "celpipNote": "for the third consecutive year（连续第三年）在新闻和图表题中很常见。",
+    "freq": null
   }
 ];
-const PASSAGE_TITLE = "The Old Fisherman";
-const PASSAGE_TITLE_ZH = "老渔夫";
+const PASSAGE_TITLE = "A Winter Concert for the Food Bank";
+const PASSAGE_TITLE_ZH = "为食物银行举办的冬季音乐会";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Every summer of my boyhood, I visited my grandfather in a small fishing village in Newfoundland.",
-    "zh": "我少年时代的每个夏天，都会去纽芬兰的一个小渔村看爷爷。",
+    "en": "For the third consecutive year, our town held a winter concert to raise money for the food bank.",
+    "zh": "我们镇连续第三年举办冬季音乐会，为食物银行筹款。",
     "words": [
-      "boyhood"
+      "consecutive"
     ]
   },
   {
     "id": 2,
-    "en": "He was a burly man with strong forearms and a laugh you could hear from the harbour.",
-    "zh": "他是个魁梧的人，前臂结实，笑声在港口都能听见。",
+    "en": "It was organized in conjunction with the old stone church downtown, which was built by missionaries in the 1800s.",
+    "zh": "音乐会是和市中心的老石头教堂联合举办的，那座教堂是 1800 年代由传教士修建的。",
     "words": [
-      "burly",
-      "forearm"
+      "missionary",
+      "conjunction"
     ]
   },
   {
     "id": 3,
-    "en": "He was also stubborn: he refused to buy a modern boat and kept fixing his old one.",
-    "zh": "他也很倔：不肯买新船，一直修他的旧船。",
+    "en": "Some residents worried that a church concert would not feel welcoming in a secular town.",
+    "zh": "一些居民担心，在一个世俗的小镇里，在教堂办音乐会会让人觉得不够包容。",
     "words": [
-      "stubborn"
+      "secular"
     ]
   },
   {
     "id": 4,
-    "en": "At dusk, we would walk to the crest of the hill and watch the boats come home.",
-    "zh": "黄昏时，我们会走到山顶，看渔船归来。",
+    "en": "The priest answered that the doors were open to everyone, whatever their beliefs.",
+    "zh": "神父回应说，教堂的门向所有人敞开，无论信仰如何。",
     "words": [
-      "crest",
-      "dusk"
+      "priest"
     ]
   },
   {
     "id": 5,
-    "en": "In the cellar he kept potatoes, old nets and a radio that played music by a string quartet.",
-    "zh": "他在地窖里放着土豆、旧渔网，还有一台播放弦乐四重奏的收音机。",
+    "en": "The town's interim mayor, who had been in office for only two months, gave a short speech.",
+    "zh": "上任才两个月的临时镇长做了简短讲话。",
     "words": [
-      "quartet",
-      "cellar"
+      "interim"
     ]
   },
   {
     "id": 6,
-    "en": "One stormy night, the harbour filled with sludge, and we could hardly see through the murk.",
-    "zh": "一个暴风雨夜，港口里满是淤泥，昏暗中我们几乎什么都看不清。",
+    "en": "She avoided explosive topics like taxes and talked only about neighbours helping neighbours.",
+    "zh": "她避开了税收这样一点就着的话题，只谈邻里互助。",
     "words": [
-      "sludge",
-      "murk"
+      "explosive"
     ]
   },
   {
     "id": 7,
-    "en": "A neighbour's small boat broke loose, and a young fisherman clung to the dock.",
-    "zh": "邻居的小船挣脱了缆绳，一个年轻渔夫紧紧抓着码头。",
+    "en": "The local youth orchestra played, and a legendary jazz singer from Halifax surprised everyone by joining them.",
+    "zh": "本地青少年管弦乐团演出，一位来自哈利法克斯的传奇爵士歌手意外加入，让所有人惊喜。",
     "words": [
-      "clung"
+      "orchestra",
+      "legendary"
     ]
   },
   {
     "id": 8,
-    "en": "My grandfather knelt on the wet boards, grabbed the man's arm and pulled him up.",
-    "zh": "爷爷跪在湿漉漉的木板上，抓住那人的胳膊，把他拉了上来。",
+    "en": "Between songs, a history teacher showed old wartime propaganda posters that asked people to \"save food\".",
+    "zh": "歌曲间隙，一位历史老师展示了旧时战争宣传海报，上面号召人们“节约粮食”。",
     "words": [
-      "knelt"
+      "propaganda"
     ]
   },
   {
     "id": 9,
-    "en": "The young man coughed and spat out salt water, then laughed with relief.",
-    "zh": "年轻人咳嗽着吐出海水，然后如释重负地笑了。",
-    "words": [
-      "spat"
-    ]
+    "en": "He said the message was the same today, but now we share food instead of saving it for soldiers.",
+    "zh": "他说，今天的信息还是一样，只是现在我们分享食物，而不是为士兵节省。",
+    "words": []
   },
   {
     "id": 10,
-    "en": "Years later, when my grandfather was old and frail, that same man visited him every Sunday.",
-    "zh": "多年后，爷爷年老体弱时，那个人每个星期天都来看他。",
-    "words": [
-      "frail"
-    ]
+    "en": "By the end of the evening, the concert had raised more than twelve thousand dollars.",
+    "zh": "到晚上结束时，音乐会筹到了一万两千多元。",
+    "words": []
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. How does the writer describe the grandfather's personality?",
+    "question": "1. Why were some residents worried about the concert?",
     "options": [
-      "Shy and quiet",
-      "Stubborn but strong and cheerful",
-      "Weak and nervous",
-      "Lazy and rude"
+      "Tickets were too expensive",
+      "It was held in a church in a non-religious town",
+      "The orchestra was too young",
+      "The mayor was new"
     ],
     "answer": 1,
-    "explanation": "第 2–3 句：burly… a laugh you could hear… He was also stubborn。"
+    "explanation": "第 3 句：a church concert would not feel welcoming in a secular town。"
   },
   {
-    "question": "2. What happened on the stormy night?",
+    "question": "2. What did the interim mayor talk about?",
     "options": [
-      "The grandfather's boat sank",
-      "The grandfather rescued a young fisherman",
-      "The writer fell into the water",
-      "The cellar flooded"
+      "Taxes",
+      "Neighbours helping each other",
+      "The history of the church",
+      "Wartime posters"
     ],
     "answer": 1,
-    "explanation": "第 7–8 句：knelt… grabbed the man's arm and pulled him up。"
+    "explanation": "第 6 句：talked only about neighbours helping neighbours。"
   },
   {
-    "question": "3. How did the young man show his thanks later?",
+    "question": "3. What was surprising about the concert?",
     "options": [
-      "He bought the grandfather a new boat",
-      "He visited him every Sunday when he was old",
-      "He moved away",
-      "He gave him money"
+      "A famous jazz singer joined the performers",
+      "The priest played the piano",
+      "No one came",
+      "It was cancelled because of snow"
     ],
-    "answer": 1,
-    "explanation": "最后一句：that same man visited him every Sunday。"
+    "answer": 0,
+    "explanation": "第 7 句：a legendary jazz singer… surprised everyone by joining them。"
   }
 ];

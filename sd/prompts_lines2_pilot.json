@@ -1,0 +1,1340 @@
+[
+ {
+  "file": "_cand/story_t1_s1__a.jpg",
+  "target": "story_t1_s1.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "枫港是一座改到一半的城市：山上是工地，盖了一半的塔楼裹着塑料布，老码头边是灰雾。",
+  "en": "Maple Harbour was a city halfway through a change: building sites on the hill, half-built towers wrapped in plastic, and grey fog along the old docks.",
+  "scene": "a coastal city halfway through a change: building cranes on the hill, half-built glass towers wrapped in white plastic, grey fog along the old docks",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), a coastal city halfway through a change: building cranes on the hill, half-built glass towers wrapped in white plastic, grey fog along the old docks, (background: wide view of Maple Harbour at dusk from the bay: Crestview hill on the left crowned by glowing glass towers with one tallest tower topped by a round glass room and a scarlet light, a street of old white villas halfway up, Lower Harbour below in grey fog with old brick warehouses and wooden piers:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1122821476,
+  "place": "city_overview",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s1__b.jpg",
+  "target": "story_t1_s1.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "枫港是一座改到一半的城市：山上是工地，盖了一半的塔楼裹着塑料布，老码头边是灰雾。",
+  "en": "Maple Harbour was a city halfway through a change: building sites on the hill, half-built towers wrapped in plastic, and grey fog along the old docks.",
+  "scene": "a coastal city halfway through a change: building cranes on the hill, half-built glass towers wrapped in white plastic, grey fog along the old docks",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), a coastal city halfway through a change: building cranes on the hill, half-built glass towers wrapped in white plastic, grey fog along the old docks, (background: wide view of Maple Harbour at dusk from the bay: Crestview hill on the left crowned by glowing glass towers with one tallest tower topped by a round glass room and a scarlet light, a street of old white villas halfway up, Lower Harbour below in grey fog with old brick warehouses and wooden piers:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1353979337,
+  "place": "city_overview",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s1__c.jpg",
+  "target": "story_t1_s1.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "枫港是一座改到一半的城市：山上是工地，盖了一半的塔楼裹着塑料布，老码头边是灰雾。",
+  "en": "Maple Harbour was a city halfway through a change: building sites on the hill, half-built towers wrapped in plastic, and grey fog along the old docks.",
+  "scene": "a coastal city halfway through a change: building cranes on the hill, half-built glass towers wrapped in white plastic, grey fog along the old docks",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), a coastal city halfway through a change: building cranes on the hill, half-built glass towers wrapped in white plastic, grey fog along the old docks, (background: wide view of Maple Harbour at dusk from the bay: Crestview hill on the left crowned by glowing glass towers with one tallest tower topped by a round glass room and a scarlet light, a street of old white villas halfway up, Lower Harbour below in grey fog with old brick warehouses and wooden piers:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 282374003,
+  "place": "city_overview",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s2__a.jpg",
+  "target": "story_t1_s2.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "一位名叫 Eleanor 的寡妇拿着一个纸包在电车站接我，我拖着一只巨大的行李箱，行李多得不像一个人的。",
+  "en": "A widow named Eleanor met me at the tram stop with a paper parcel, while I dragged a massive suitcase and far too much luggage for one person.",
+  "scene": "a small old woman with a paper parcel meeting a young man with a huge suitcase at a tram stop in the fog",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 2 people:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, a small old woman with a paper parcel meeting a young man with a huge suitcase at a tram stop in the fog, (background: a wet harbour street in Lower Harbour, a row of boarded-up smokehouses, a pawn shop window glowing soft blue:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1766472539,
+  "place": "pier_road",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s2__b.jpg",
+  "target": "story_t1_s2.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "一位名叫 Eleanor 的寡妇拿着一个纸包在电车站接我，我拖着一只巨大的行李箱，行李多得不像一个人的。",
+  "en": "A widow named Eleanor met me at the tram stop with a paper parcel, while I dragged a massive suitcase and far too much luggage for one person.",
+  "scene": "a small old woman with a paper parcel meeting a young man with a huge suitcase at a tram stop in the fog",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 2 people:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, a small old woman with a paper parcel meeting a young man with a huge suitcase at a tram stop in the fog, (background: a wet harbour street in Lower Harbour, a row of boarded-up smokehouses, a pawn shop window glowing soft blue:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1928321898,
+  "place": "pier_road",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s2__c.jpg",
+  "target": "story_t1_s2.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "一位名叫 Eleanor 的寡妇拿着一个纸包在电车站接我，我拖着一只巨大的行李箱，行李多得不像一个人的。",
+  "en": "A widow named Eleanor met me at the tram stop with a paper parcel, while I dragged a massive suitcase and far too much luggage for one person.",
+  "scene": "a small old woman with a paper parcel meeting a young man with a huge suitcase at a tram stop in the fog",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 2 people:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, a small old woman with a paper parcel meeting a young man with a huge suitcase at a tram stop in the fog, (background: a wet harbour street in Lower Harbour, a row of boarded-up smokehouses, a pawn shop window glowing soft blue:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 422386557,
+  "place": "pier_road",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s5__a.jpg",
+  "target": "story_t1_s5.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "她的房子在一条老住宅街上，市里想“改善”这条街，每家门口都贴着一张市政通知。",
+  "en": "Her house stood on an old residential street that the city wanted to \"improve\", and a municipal notice was taped to every gate.",
+  "scene": "an old residential street of wooden houses by the sea, a municipal notice taped to every gate, half-built towers on the hill behind",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), an old residential street of wooden houses by the sea, a municipal notice taped to every gate, half-built towers on the hill behind, (background: an old white seaside villa with green shutters on a quiet hill street above the sea, a fig tree in the yard:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 719692160,
+  "place": "villa",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s5__b.jpg",
+  "target": "story_t1_s5.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "她的房子在一条老住宅街上，市里想“改善”这条街，每家门口都贴着一张市政通知。",
+  "en": "Her house stood on an old residential street that the city wanted to \"improve\", and a municipal notice was taped to every gate.",
+  "scene": "an old residential street of wooden houses by the sea, a municipal notice taped to every gate, half-built towers on the hill behind",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), an old residential street of wooden houses by the sea, a municipal notice taped to every gate, half-built towers on the hill behind, (background: an old white seaside villa with green shutters on a quiet hill street above the sea, a fig tree in the yard:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 21744974,
+  "place": "villa",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s5__c.jpg",
+  "target": "story_t1_s5.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "她的房子在一条老住宅街上，市里想“改善”这条街，每家门口都贴着一张市政通知。",
+  "en": "Her house stood on an old residential street that the city wanted to \"improve\", and a municipal notice was taped to every gate.",
+  "scene": "an old residential street of wooden houses by the sea, a municipal notice taped to every gate, half-built towers on the hill behind",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), an old residential street of wooden houses by the sea, a municipal notice taped to every gate, half-built towers on the hill behind, (background: an old white seaside villa with green shutters on a quiet hill street above the sea, a fig tree in the yard:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1215962273,
+  "place": "villa",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s8__a.jpg",
+  "target": "story_t1_s8.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "每月一号交租，十点以后尽量别出声，阁楼的窗户得一直开着，因为有个角落长了霉。",
+  "en": "Rent was due on the first, noise had to be minimal after ten, and the attic window had to stay open, because there was mold in one corner.",
+  "scene": "the young man in a small attic room with an open window, a patch of mould in one corner, his suitcase on the floor",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the young man in a small attic room with an open window, a patch of mould in one corner, his suitcase on the floor, (background: interior of a small sloped-ceiling attic bedroom in an old villa, one round window looking out to the sea, narrow bed:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1355495634,
+  "place": "villa_attic",
+  "char": true,
+  "shot": "keep",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s8__b.jpg",
+  "target": "story_t1_s8.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "每月一号交租，十点以后尽量别出声，阁楼的窗户得一直开着，因为有个角落长了霉。",
+  "en": "Rent was due on the first, noise had to be minimal after ten, and the attic window had to stay open, because there was mold in one corner.",
+  "scene": "the young man in a small attic room with an open window, a patch of mould in one corner, his suitcase on the floor",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the young man in a small attic room with an open window, a patch of mould in one corner, his suitcase on the floor, (background: interior of a small sloped-ceiling attic bedroom in an old villa, one round window looking out to the sea, narrow bed:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 201257541,
+  "place": "villa_attic",
+  "char": true,
+  "shot": "keep",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s8__c.jpg",
+  "target": "story_t1_s8.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "每月一号交租，十点以后尽量别出声，阁楼的窗户得一直开着，因为有个角落长了霉。",
+  "en": "Rent was due on the first, noise had to be minimal after ten, and the attic window had to stay open, because there was mold in one corner.",
+  "scene": "the young man in a small attic room with an open window, a patch of mould in one corner, his suitcase on the floor",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the young man in a small attic room with an open window, a patch of mould in one corner, his suitcase on the floor, (background: interior of a small sloped-ceiling attic bedroom in an old villa, one round window looking out to the sea, narrow bed:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 772414352,
+  "place": "villa_attic",
+  "char": true,
+  "shot": "keep",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s10__a.jpg",
+  "target": "story_t1_s10.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "接着她带我看了布局：楼下一个窄窄的厨房，一个关不上的橱柜，还有一个阳台，看海的景色好极了。",
+  "en": "Then she showed me the layout: a narrow kitchen downstairs, a cupboard that would not close, and a balcony with a superb view of the sea.",
+  "scene": "the old woman showing the young man a balcony with a superb view of the grey sea",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 2 people:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the old woman showing the young man a balcony with a superb view of the grey sea, (background: a deep wooden villa porch close-up, white painted railings and posts, two worn wicker chairs and a small table:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1724466009,
+  "place": "villa_porch",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s10__b.jpg",
+  "target": "story_t1_s10.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "接着她带我看了布局：楼下一个窄窄的厨房，一个关不上的橱柜，还有一个阳台，看海的景色好极了。",
+  "en": "Then she showed me the layout: a narrow kitchen downstairs, a cupboard that would not close, and a balcony with a superb view of the sea.",
+  "scene": "the old woman showing the young man a balcony with a superb view of the grey sea",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 2 people:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the old woman showing the young man a balcony with a superb view of the grey sea, (background: a deep wooden villa porch close-up, white painted railings and posts, two worn wicker chairs and a small table:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1379140036,
+  "place": "villa_porch",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s10__c.jpg",
+  "target": "story_t1_s10.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "接着她带我看了布局：楼下一个窄窄的厨房，一个关不上的橱柜，还有一个阳台，看海的景色好极了。",
+  "en": "Then she showed me the layout: a narrow kitchen downstairs, a cupboard that would not close, and a balcony with a superb view of the sea.",
+  "scene": "the old woman showing the young man a balcony with a superb view of the grey sea",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 2 people:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the old woman showing the young man a balcony with a superb view of the grey sea, (background: a deep wooden villa porch close-up, white painted railings and posts, two worn wicker chairs and a small table:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 223411353,
+  "place": "villa_porch",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s11__a.jpg",
+  "target": "story_t1_s11.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "楼下院子里有一棵 Frank 种的无花果树，叶子又宽又深。",
+  "en": "In the yard below stood a fig tree that Frank had planted, its leaves wide and dark.",
+  "scene": "a small back yard with a big old fig tree with wide dark leaves below the balcony",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), a small back yard with a big old fig tree with wide dark leaves below the balcony, (background: an old white seaside villa with green shutters on a quiet hill street above the sea, a fig tree in the yard:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 110825515,
+  "place": "villa",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s11__b.jpg",
+  "target": "story_t1_s11.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "楼下院子里有一棵 Frank 种的无花果树，叶子又宽又深。",
+  "en": "In the yard below stood a fig tree that Frank had planted, its leaves wide and dark.",
+  "scene": "a small back yard with a big old fig tree with wide dark leaves below the balcony",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), a small back yard with a big old fig tree with wide dark leaves below the balcony, (background: an old white seaside villa with green shutters on a quiet hill street above the sea, a fig tree in the yard:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1512207917,
+  "place": "villa",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s11__c.jpg",
+  "target": "story_t1_s11.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "楼下院子里有一棵 Frank 种的无花果树，叶子又宽又深。",
+  "en": "In the yard below stood a fig tree that Frank had planted, its leaves wide and dark.",
+  "scene": "a small back yard with a big old fig tree with wide dark leaves below the balcony",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), a small back yard with a big old fig tree with wide dark leaves below the balcony, (background: an old white seaside villa with green shutters on a quiet hill street above the sea, a fig tree in the yard:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 522990679,
+  "place": "villa",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s15__a.jpg",
+  "target": "story_t1_s15.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "傍晚，邻居过来了，个子很高，头发全白：Martin Brooks，一位退休的海军军官，如今用写信跟市议会斗。",
+  "en": "In the evening our neighbour came over, tall, with white hair: Martin Brooks, a retired navy officer who now fought the city council with letters.",
+  "scene": "a tall white-haired retired navy officer in a navy coat arriving in a narrow old kitchen in the evening, shaking the young man's hand",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 3 people:1.2), (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, a tall white-haired retired navy officer in a navy coat arriving in a narrow old kitchen in the evening, shaking the young man's hand, (background: interior of a cosy old seaside villa kitchen and hallway, worn wooden table with a checked cloth, old tiled stove:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 237914682,
+  "place": "villa_kitchen",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s15__b.jpg",
+  "target": "story_t1_s15.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "傍晚，邻居过来了，个子很高，头发全白：Martin Brooks，一位退休的海军军官，如今用写信跟市议会斗。",
+  "en": "In the evening our neighbour came over, tall, with white hair: Martin Brooks, a retired navy officer who now fought the city council with letters.",
+  "scene": "a tall white-haired retired navy officer in a navy coat arriving in a narrow old kitchen in the evening, shaking the young man's hand",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 3 people:1.2), (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, a tall white-haired retired navy officer in a navy coat arriving in a narrow old kitchen in the evening, shaking the young man's hand, (background: interior of a cosy old seaside villa kitchen and hallway, worn wooden table with a checked cloth, old tiled stove:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1208221174,
+  "place": "villa_kitchen",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s15__c.jpg",
+  "target": "story_t1_s15.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "傍晚，邻居过来了，个子很高，头发全白：Martin Brooks，一位退休的海军军官，如今用写信跟市议会斗。",
+  "en": "In the evening our neighbour came over, tall, with white hair: Martin Brooks, a retired navy officer who now fought the city council with letters.",
+  "scene": "a tall white-haired retired navy officer in a navy coat arriving in a narrow old kitchen in the evening, shaking the young man's hand",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 3 people:1.2), (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, a tall white-haired retired navy officer in a navy coat arriving in a narrow old kitchen in the evening, shaking the young man's hand, (background: interior of a cosy old seaside villa kitchen and hallway, worn wooden table with a checked cloth, old tiled stove:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 46918729,
+  "place": "villa_kitchen",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s20__a.jpg",
+  "target": "story_t1_s20.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "他手里转着两颗绿色的石头骰子；潮水涨上来的那一刻，我觉得它们亮了一下。",
+  "en": "In his hand he turned two green stone dice, and for a moment, as the tide came in, I thought they shone.",
+  "scene": "two green stone dice in an old man's fingers, faintly shining as the tide comes in",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (extreme close-up insert shot, macro detail, only objects or hands visible, shallow depth of field, softly blurred background:1.35), two green stone dice in an old man's fingers, faintly shining as the tide comes in, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, face, full body, wide shot, crowd",
+  "seed": 529450541,
+  "place": null,
+  "char": false,
+  "shot": "insert"
+ },
+ {
+  "file": "_cand/story_t1_s20__b.jpg",
+  "target": "story_t1_s20.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "他手里转着两颗绿色的石头骰子；潮水涨上来的那一刻，我觉得它们亮了一下。",
+  "en": "In his hand he turned two green stone dice, and for a moment, as the tide came in, I thought they shone.",
+  "scene": "two green stone dice in an old man's fingers, faintly shining as the tide comes in",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (extreme close-up insert shot, macro detail, only objects or hands visible, shallow depth of field, softly blurred background:1.35), two green stone dice in an old man's fingers, faintly shining as the tide comes in, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, face, full body, wide shot, crowd",
+  "seed": 911718567,
+  "place": null,
+  "char": false,
+  "shot": "insert"
+ },
+ {
+  "file": "_cand/story_t1_s20__c.jpg",
+  "target": "story_t1_s20.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "他手里转着两颗绿色的石头骰子；潮水涨上来的那一刻，我觉得它们亮了一下。",
+  "en": "In his hand he turned two green stone dice, and for a moment, as the tide came in, I thought they shone.",
+  "scene": "two green stone dice in an old man's fingers, faintly shining as the tide comes in",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (extreme close-up insert shot, macro detail, only objects or hands visible, shallow depth of field, softly blurred background:1.35), two green stone dice in an old man's fingers, faintly shining as the tide comes in, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, face, full body, wide shot, crowd",
+  "seed": 312412975,
+  "place": null,
+  "char": false,
+  "shot": "insert"
+ },
+ {
+  "file": "_cand/story_t1_s21__a.jpg",
+  "target": "story_t1_s21.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "Eleanor 碰了碰他的胳膊，声音忽然变得很温柔：“留下来吃晚饭吧，Martin。”",
+  "en": "When Eleanor touched his arm, her voice was suddenly tender: \"Stay for supper, Martin.\"",
+  "scene": "the old woman touching the tall old man's arm tenderly, asking him to stay for supper",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (exactly 2 people:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, the old woman touching the tall old man's arm tenderly, asking him to stay for supper, (background: interior of a cosy old seaside villa kitchen and hallway, worn wooden table with a checked cloth, old tiled stove:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1548279434,
+  "place": "villa_kitchen",
+  "char": true,
+  "shot": "medium",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s21__b.jpg",
+  "target": "story_t1_s21.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "Eleanor 碰了碰他的胳膊，声音忽然变得很温柔：“留下来吃晚饭吧，Martin。”",
+  "en": "When Eleanor touched his arm, her voice was suddenly tender: \"Stay for supper, Martin.\"",
+  "scene": "the old woman touching the tall old man's arm tenderly, asking him to stay for supper",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (exactly 2 people:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, the old woman touching the tall old man's arm tenderly, asking him to stay for supper, (background: interior of a cosy old seaside villa kitchen and hallway, worn wooden table with a checked cloth, old tiled stove:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 897335440,
+  "place": "villa_kitchen",
+  "char": true,
+  "shot": "medium",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s21__c.jpg",
+  "target": "story_t1_s21.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "Eleanor 碰了碰他的胳膊，声音忽然变得很温柔：“留下来吃晚饭吧，Martin。”",
+  "en": "When Eleanor touched his arm, her voice was suddenly tender: \"Stay for supper, Martin.\"",
+  "scene": "the old woman touching the tall old man's arm tenderly, asking him to stay for supper",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (exactly 2 people:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, the old woman touching the tall old man's arm tenderly, asking him to stay for supper, (background: interior of a cosy old seaside villa kitchen and hallway, worn wooden table with a checked cloth, old tiled stove:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 137753457,
+  "place": "villa_kitchen",
+  "char": true,
+  "shot": "medium",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s22__a.jpg",
+  "target": "story_t1_s22.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "可他排满了跟愤怒的邻居们开的会，转身走进了雾里。",
+  "en": "But he had a full timetable of meetings with angry neighbours, and he went off into the fog.",
+  "scene": "the tall old man walking away alone into the harbour fog under street lamps",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, the tall old man walking away alone into the harbour fog under street lamps, (background: a wet harbour street in Lower Harbour, a row of boarded-up smokehouses, a pawn shop window glowing soft blue:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 572922900,
+  "place": "pier_road",
+  "char": true,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s22__b.jpg",
+  "target": "story_t1_s22.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "可他排满了跟愤怒的邻居们开的会，转身走进了雾里。",
+  "en": "But he had a full timetable of meetings with angry neighbours, and he went off into the fog.",
+  "scene": "the tall old man walking away alone into the harbour fog under street lamps",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, the tall old man walking away alone into the harbour fog under street lamps, (background: a wet harbour street in Lower Harbour, a row of boarded-up smokehouses, a pawn shop window glowing soft blue:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1316422608,
+  "place": "pier_road",
+  "char": true,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s22__c.jpg",
+  "target": "story_t1_s22.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "可他排满了跟愤怒的邻居们开的会，转身走进了雾里。",
+  "en": "But he had a full timetable of meetings with angry neighbours, and he went off into the fog.",
+  "scene": "the tall old man walking away alone into the harbour fog under street lamps",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, the tall old man walking away alone into the harbour fog under street lamps, (background: a wet harbour street in Lower Harbour, a row of boarded-up smokehouses, a pawn shop window glowing soft blue:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 587187667,
+  "place": "pier_road",
+  "char": true,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s25__a.jpg",
+  "target": "story_t1_s25.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "那天夜里，我躺在两扇窗之间：一扇窗外是工地，另一扇窗外是雾。",
+  "en": "That night I lay between two windows: building sites in one, fog in the other.",
+  "scene": "the young man lying awake in the attic between two windows: building sites in one, fog in the other",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the young man lying awake in the attic between two windows: building sites in one, fog in the other, (background: interior of a small sloped-ceiling attic bedroom in an old villa, one round window looking out to the sea, narrow bed:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 523955732,
+  "place": "villa_attic",
+  "char": true,
+  "shot": "keep",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s25__b.jpg",
+  "target": "story_t1_s25.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "那天夜里，我躺在两扇窗之间：一扇窗外是工地，另一扇窗外是雾。",
+  "en": "That night I lay between two windows: building sites in one, fog in the other.",
+  "scene": "the young man lying awake in the attic between two windows: building sites in one, fog in the other",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the young man lying awake in the attic between two windows: building sites in one, fog in the other, (background: interior of a small sloped-ceiling attic bedroom in an old villa, one round window looking out to the sea, narrow bed:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1854411270,
+  "place": "villa_attic",
+  "char": true,
+  "shot": "keep",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s25__c.jpg",
+  "target": "story_t1_s25.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "那天夜里，我躺在两扇窗之间：一扇窗外是工地，另一扇窗外是雾。",
+  "en": "That night I lay between two windows: building sites in one, fog in the other.",
+  "scene": "the young man lying awake in the attic between two windows: building sites in one, fog in the other",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the young man lying awake in the attic between two windows: building sites in one, fog in the other, (background: interior of a small sloped-ceiling attic bedroom in an old villa, one round window looking out to the sea, narrow bed:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 219844887,
+  "place": "villa_attic",
+  "char": true,
+  "shot": "keep",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s26__a.jpg",
+  "target": "story_t1_s26.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "有一秒钟，那些盖了一半的塔楼映着最后一点晚霞，看上去像是建成了，亮满了光，像一个这座城还没兑现的承诺。",
+  "en": "For a second the half-built towers caught the last of the evening light and looked finished, full of light, like a promise the city had not kept yet.",
+  "scene": "for one second the half-built towers on the hill catch the last evening light and look finished, glowing, like a promise",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), for one second the half-built towers on the hill catch the last evening light and look finished, glowing, like a promise, (background: wide view of Maple Harbour at dusk from the bay: Crestview hill on the left crowned by glowing glass towers with one tallest tower topped by a round glass room and a scarlet light, a street of old white villas halfway up, Lower Harbour below in grey fog with old brick warehouses and wooden piers:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 585867274,
+  "place": "city_overview",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s26__b.jpg",
+  "target": "story_t1_s26.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "有一秒钟，那些盖了一半的塔楼映着最后一点晚霞，看上去像是建成了，亮满了光，像一个这座城还没兑现的承诺。",
+  "en": "For a second the half-built towers caught the last of the evening light and looked finished, full of light, like a promise the city had not kept yet.",
+  "scene": "for one second the half-built towers on the hill catch the last evening light and look finished, glowing, like a promise",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), for one second the half-built towers on the hill catch the last evening light and look finished, glowing, like a promise, (background: wide view of Maple Harbour at dusk from the bay: Crestview hill on the left crowned by glowing glass towers with one tallest tower topped by a round glass room and a scarlet light, a street of old white villas halfway up, Lower Harbour below in grey fog with old brick warehouses and wooden piers:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 119826462,
+  "place": "city_overview",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_t1_s26__c.jpg",
+  "target": "story_t1_s26.jpg",
+  "chapter": "第 1 章 · 两座城之间的阁楼",
+  "note": "有一秒钟，那些盖了一半的塔楼映着最后一点晚霞，看上去像是建成了，亮满了光，像一个这座城还没兑现的承诺。",
+  "en": "For a second the half-built towers caught the last of the evening light and looked finished, full of light, like a promise the city had not kept yet.",
+  "scene": "for one second the half-built towers on the hill catch the last evening light and look finished, glowing, like a promise",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), for one second the half-built towers on the hill catch the last evening light and look finished, glowing, like a promise, (background: wide view of Maple Harbour at dusk from the bay: Crestview hill on the left crowned by glowing glass towers with one tallest tower topped by a round glass room and a scarlet light, a street of old white villas halfway up, Lower Harbour below in grey fog with old brick warehouses and wooden piers:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces",
+  "seed": 1387406529,
+  "place": "city_overview",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s1__a.jpg",
+  "target": "story_c1_s1.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "枫港比我想的还小：一条大街，几家小店，山上一座老城堡，天空晴得刺眼。",
+  "en": "Maple Harbour was smaller than I expected: one main street, a few shops, an old castle on the hill, and a sky so clear that it hurt my eyes.",
+  "scene": "a small quiet seaside town under a very clear blue sky: one main street, a few small shops, fishing boats, an old stone castle on the green hill above",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), a small quiet seaside town under a very clear blue sky: one main street, a few small shops, fishing boats, an old stone castle on the green hill above, (background: the small main street of a quiet Canadian seaside fishing town, painted wooden shops, a bus stop, fishing boats in a little harbour, an old stone castle on a green hill above, a small white wooden church on a hill road, very clear blue sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1065627597,
+  "place": "c_town",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s1__b.jpg",
+  "target": "story_c1_s1.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "枫港比我想的还小：一条大街，几家小店，山上一座老城堡，天空晴得刺眼。",
+  "en": "Maple Harbour was smaller than I expected: one main street, a few shops, an old castle on the hill, and a sky so clear that it hurt my eyes.",
+  "scene": "a small quiet seaside town under a very clear blue sky: one main street, a few small shops, fishing boats, an old stone castle on the green hill above",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), a small quiet seaside town under a very clear blue sky: one main street, a few small shops, fishing boats, an old stone castle on the green hill above, (background: the small main street of a quiet Canadian seaside fishing town, painted wooden shops, a bus stop, fishing boats in a little harbour, an old stone castle on a green hill above, a small white wooden church on a hill road, very clear blue sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 620622266,
+  "place": "c_town",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s1__c.jpg",
+  "target": "story_c1_s1.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "枫港比我想的还小：一条大街，几家小店，山上一座老城堡，天空晴得刺眼。",
+  "en": "Maple Harbour was smaller than I expected: one main street, a few shops, an old castle on the hill, and a sky so clear that it hurt my eyes.",
+  "scene": "a small quiet seaside town under a very clear blue sky: one main street, a few small shops, fishing boats, an old stone castle on the green hill above",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), a small quiet seaside town under a very clear blue sky: one main street, a few small shops, fishing boats, an old stone castle on the green hill above, (background: the small main street of a quiet Canadian seaside fishing town, painted wooden shops, a bus stop, fishing boats in a little harbour, an old stone castle on a green hill above, a small white wooden church on a hill road, very clear blue sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1310127479,
+  "place": "c_town",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s4__a.jpg",
+  "target": "story_c1_s4.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "Frank 开着一辆农用卡车、带着一条大狗来车站接我，他扛起我那只巨大的包，就像它是空的一样。",
+  "en": "Frank met me at the bus with a farm truck and a large dog, and he carried my massive bag as if it were empty.",
+  "scene": "at a small bus stop an old farmer with a big dog beside an old farm truck, lifting a huge travel bag as if it were empty, the young man watching",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 2 people:1.2), (old farmer nearly 80, tall and bony, wild white hair, big brown hands, weathered face:1.3), checked flannel shirt and a worn cap, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, at a small bus stop an old farmer with a big dog beside an old farm truck, lifting a huge travel bag as if it were empty, the young man watching, (background: the small main street of a quiet Canadian seaside fishing town, painted wooden shops, a bus stop, fishing boats in a little harbour, an old stone castle on a green hill above, a small white wooden church on a hill road, very clear blue sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 378833285,
+  "place": "c_town",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s4__b.jpg",
+  "target": "story_c1_s4.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "Frank 开着一辆农用卡车、带着一条大狗来车站接我，他扛起我那只巨大的包，就像它是空的一样。",
+  "en": "Frank met me at the bus with a farm truck and a large dog, and he carried my massive bag as if it were empty.",
+  "scene": "at a small bus stop an old farmer with a big dog beside an old farm truck, lifting a huge travel bag as if it were empty, the young man watching",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 2 people:1.2), (old farmer nearly 80, tall and bony, wild white hair, big brown hands, weathered face:1.3), checked flannel shirt and a worn cap, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, at a small bus stop an old farmer with a big dog beside an old farm truck, lifting a huge travel bag as if it were empty, the young man watching, (background: the small main street of a quiet Canadian seaside fishing town, painted wooden shops, a bus stop, fishing boats in a little harbour, an old stone castle on a green hill above, a small white wooden church on a hill road, very clear blue sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1847230696,
+  "place": "c_town",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s4__c.jpg",
+  "target": "story_c1_s4.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "Frank 开着一辆农用卡车、带着一条大狗来车站接我，他扛起我那只巨大的包，就像它是空的一样。",
+  "en": "Frank met me at the bus with a farm truck and a large dog, and he carried my massive bag as if it were empty.",
+  "scene": "at a small bus stop an old farmer with a big dog beside an old farm truck, lifting a huge travel bag as if it were empty, the young man watching",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 2 people:1.2), (old farmer nearly 80, tall and bony, wild white hair, big brown hands, weathered face:1.3), checked flannel shirt and a worn cap, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, at a small bus stop an old farmer with a big dog beside an old farm truck, lifting a huge travel bag as if it were empty, the young man watching, (background: the small main street of a quiet Canadian seaside fishing town, painted wooden shops, a bus stop, fishing boats in a little harbour, an old stone castle on a green hill above, a small white wooden church on a hill road, very clear blue sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1448588595,
+  "place": "c_town",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s6__a.jpg",
+  "target": "story_c1_s6.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "“Eleanor 和我五十年前就在那座教堂结的婚，”他指着一栋白色的小房子说，“从那以后，我们几乎没离开过这条路。”",
+  "en": "\"Eleanor and I were wed in that church fifty years ago,\" he said, pointing at a small white building, \"and we've hardly left this road since.\"",
+  "scene": "the old farmer pointing at a small white wooden church on a hill road, smiling with memories",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (old farmer nearly 80, tall and bony, wild white hair, big brown hands, weathered face:1.3), checked flannel shirt and a worn cap, the old farmer pointing at a small white wooden church on a hill road, smiling with memories, (background: the small main street of a quiet Canadian seaside fishing town, painted wooden shops, a bus stop, fishing boats in a little harbour, an old stone castle on a green hill above, a small white wooden church on a hill road, very clear blue sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 590371195,
+  "place": "c_town",
+  "char": true,
+  "shot": "medium",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s6__b.jpg",
+  "target": "story_c1_s6.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "“Eleanor 和我五十年前就在那座教堂结的婚，”他指着一栋白色的小房子说，“从那以后，我们几乎没离开过这条路。”",
+  "en": "\"Eleanor and I were wed in that church fifty years ago,\" he said, pointing at a small white building, \"and we've hardly left this road since.\"",
+  "scene": "the old farmer pointing at a small white wooden church on a hill road, smiling with memories",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (old farmer nearly 80, tall and bony, wild white hair, big brown hands, weathered face:1.3), checked flannel shirt and a worn cap, the old farmer pointing at a small white wooden church on a hill road, smiling with memories, (background: the small main street of a quiet Canadian seaside fishing town, painted wooden shops, a bus stop, fishing boats in a little harbour, an old stone castle on a green hill above, a small white wooden church on a hill road, very clear blue sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1663967692,
+  "place": "c_town",
+  "char": true,
+  "shot": "medium",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s6__c.jpg",
+  "target": "story_c1_s6.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "“Eleanor 和我五十年前就在那座教堂结的婚，”他指着一栋白色的小房子说，“从那以后，我们几乎没离开过这条路。”",
+  "en": "\"Eleanor and I were wed in that church fifty years ago,\" he said, pointing at a small white building, \"and we've hardly left this road since.\"",
+  "scene": "the old farmer pointing at a small white wooden church on a hill road, smiling with memories",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (old farmer nearly 80, tall and bony, wild white hair, big brown hands, weathered face:1.3), checked flannel shirt and a worn cap, the old farmer pointing at a small white wooden church on a hill road, smiling with memories, (background: the small main street of a quiet Canadian seaside fishing town, painted wooden shops, a bus stop, fishing boats in a little harbour, an old stone castle on a green hill above, a small white wooden church on a hill road, very clear blue sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 397905297,
+  "place": "c_town",
+  "char": true,
+  "shot": "medium",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s7__a.jpg",
+  "target": "story_c1_s7.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "他们的房子在一大片盐沼的边上，盐沼一直延伸到海边。",
+  "en": "Their house stood at the edge of a wide marsh that stretched all the way to the sea.",
+  "scene": "a small old farmhouse at the edge of a wide green salt marsh that stretches to the sea, late afternoon",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), a small old farmhouse at the edge of a wide green salt marsh that stretches to the sea, late afternoon, (background: a small old white farmhouse with a porch and front steps at the edge of a wide green salt marsh that stretches to the sea, a vegetable garden, a farm truck, clear evening sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1197274389,
+  "place": "c_farm_ext",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s7__b.jpg",
+  "target": "story_c1_s7.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "他们的房子在一大片盐沼的边上，盐沼一直延伸到海边。",
+  "en": "Their house stood at the edge of a wide marsh that stretched all the way to the sea.",
+  "scene": "a small old farmhouse at the edge of a wide green salt marsh that stretches to the sea, late afternoon",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), a small old farmhouse at the edge of a wide green salt marsh that stretches to the sea, late afternoon, (background: a small old white farmhouse with a porch and front steps at the edge of a wide green salt marsh that stretches to the sea, a vegetable garden, a farm truck, clear evening sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1574869914,
+  "place": "c_farm_ext",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s7__c.jpg",
+  "target": "story_c1_s7.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "他们的房子在一大片盐沼的边上，盐沼一直延伸到海边。",
+  "en": "Their house stood at the edge of a wide marsh that stretched all the way to the sea.",
+  "scene": "a small old farmhouse at the edge of a wide green salt marsh that stretches to the sea, late afternoon",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), a small old farmhouse at the edge of a wide green salt marsh that stretches to the sea, late afternoon, (background: a small old white farmhouse with a porch and front steps at the edge of a wide green salt marsh that stretches to the sea, a vegetable garden, a farm truck, clear evening sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 291223873,
+  "place": "c_farm_ext",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s8__a.jpg",
+  "target": "story_c1_s8.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "屋里很暖和，满是居家的声响：收音机、一只猫、碗碟杯子，还有 Eleanor 在厨房里唱歌。",
+  "en": "Inside it was warm and full of domestic noise: a radio, a cat, plates and cups, and Eleanor singing in the kitchen.",
+  "scene": "a warm busy farmhouse kitchen, the old woman singing at the stove, a cat on a chair, a radio, plates and cups",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, a warm busy farmhouse kitchen, the old woman singing at the stove, a cat on a chair, a radio, plates and cups, (background: interior of a warm cluttered farmhouse kitchen, a worn wooden table, a wood stove, a radio on a shelf, plates and cups, a cat on a chair, a window over the marsh, an odd bright painted portrait of a young sailor on the wall:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 187574696,
+  "place": "c_kitchen",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s8__b.jpg",
+  "target": "story_c1_s8.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "屋里很暖和，满是居家的声响：收音机、一只猫、碗碟杯子，还有 Eleanor 在厨房里唱歌。",
+  "en": "Inside it was warm and full of domestic noise: a radio, a cat, plates and cups, and Eleanor singing in the kitchen.",
+  "scene": "a warm busy farmhouse kitchen, the old woman singing at the stove, a cat on a chair, a radio, plates and cups",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, a warm busy farmhouse kitchen, the old woman singing at the stove, a cat on a chair, a radio, plates and cups, (background: interior of a warm cluttered farmhouse kitchen, a worn wooden table, a wood stove, a radio on a shelf, plates and cups, a cat on a chair, a window over the marsh, an odd bright painted portrait of a young sailor on the wall:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 534430631,
+  "place": "c_kitchen",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s8__c.jpg",
+  "target": "story_c1_s8.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "屋里很暖和，满是居家的声响：收音机、一只猫、碗碟杯子，还有 Eleanor 在厨房里唱歌。",
+  "en": "Inside it was warm and full of domestic noise: a radio, a cat, plates and cups, and Eleanor singing in the kitchen.",
+  "scene": "a warm busy farmhouse kitchen, the old woman singing at the stove, a cat on a chair, a radio, plates and cups",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, a warm busy farmhouse kitchen, the old woman singing at the stove, a cat on a chair, a radio, plates and cups, (background: interior of a warm cluttered farmhouse kitchen, a worn wooden table, a wood stove, a radio on a shelf, plates and cups, a cat on a chair, a window over the marsh, an odd bright painted portrait of a young sailor on the wall:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 301862784,
+  "place": "c_kitchen",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s9__a.jpg",
+  "target": "story_c1_s9.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "墙上挂着一幅年轻人的肖像，他穿着水手外套，画法古怪又鲜亮，蓝色用得太多了。",
+  "en": "On the wall hung a portrait of a young man in a sailor's coat, painted in an odd, bright manner, with too much blue.",
+  "scene": "a bright odd painted portrait on a kitchen wall: a handsome young man in a blue sailor's coat, painted with far too much blue",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (extreme close-up insert shot, macro detail, only objects or hands visible, shallow depth of field, softly blurred background:1.35), a bright odd painted portrait on a kitchen wall: a handsome young man in a blue sailor's coat, painted with far too much blue, (background: interior of a warm cluttered farmhouse kitchen, a worn wooden table, a wood stove, a radio on a shelf, plates and cups, a cat on a chair, a window over the marsh, an odd bright painted portrait of a young sailor on the wall:0.6), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, face, full body, wide shot, crowd, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1193708740,
+  "place": "c_kitchen",
+  "char": false,
+  "shot": "insert",
+  "denoise": 0.9,
+  "zoom": [
+   0.3,
+   0.45
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s9__b.jpg",
+  "target": "story_c1_s9.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "墙上挂着一幅年轻人的肖像，他穿着水手外套，画法古怪又鲜亮，蓝色用得太多了。",
+  "en": "On the wall hung a portrait of a young man in a sailor's coat, painted in an odd, bright manner, with too much blue.",
+  "scene": "a bright odd painted portrait on a kitchen wall: a handsome young man in a blue sailor's coat, painted with far too much blue",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (extreme close-up insert shot, macro detail, only objects or hands visible, shallow depth of field, softly blurred background:1.35), a bright odd painted portrait on a kitchen wall: a handsome young man in a blue sailor's coat, painted with far too much blue, (background: interior of a warm cluttered farmhouse kitchen, a worn wooden table, a wood stove, a radio on a shelf, plates and cups, a cat on a chair, a window over the marsh, an odd bright painted portrait of a young sailor on the wall:0.6), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, face, full body, wide shot, crowd, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1800031702,
+  "place": "c_kitchen",
+  "char": false,
+  "shot": "insert",
+  "denoise": 0.9,
+  "zoom": [
+   0.3,
+   0.45
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s9__c.jpg",
+  "target": "story_c1_s9.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "墙上挂着一幅年轻人的肖像，他穿着水手外套，画法古怪又鲜亮，蓝色用得太多了。",
+  "en": "On the wall hung a portrait of a young man in a sailor's coat, painted in an odd, bright manner, with too much blue.",
+  "scene": "a bright odd painted portrait on a kitchen wall: a handsome young man in a blue sailor's coat, painted with far too much blue",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (extreme close-up insert shot, macro detail, only objects or hands visible, shallow depth of field, softly blurred background:1.35), a bright odd painted portrait on a kitchen wall: a handsome young man in a blue sailor's coat, painted with far too much blue, (background: interior of a warm cluttered farmhouse kitchen, a worn wooden table, a wood stove, a radio on a shelf, plates and cups, a cat on a chair, a window over the marsh, an odd bright painted portrait of a young sailor on the wall:0.6), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, face, full body, wide shot, crowd, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1526282806,
+  "place": "c_kitchen",
+  "char": false,
+  "shot": "insert",
+  "denoise": 0.9,
+  "zoom": [
+   0.3,
+   0.45
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s11__a.jpg",
+  "target": "story_c1_s11.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "我的房间在阁楼上，很小，但很舒服：一张软床，一床暖和的被子，还有一扇对着盐沼的窗。",
+  "en": "My room was in the attic, small but full of comfort: a soft bed, a warm cover and a window over the marsh.",
+  "scene": "the young man putting his bag down in a small cosy attic room, soft bed, warm quilt, a window over the marsh",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the young man putting his bag down in a small cosy attic room, soft bed, warm quilt, a window over the marsh, (background: interior of a small cosy attic room under a sloping roof, a soft bed with a warm quilt, a small table with a lamp, a window looking over a marsh and a bay:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 249146960,
+  "place": "c_attic",
+  "char": true,
+  "shot": "keep",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s11__b.jpg",
+  "target": "story_c1_s11.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "我的房间在阁楼上，很小，但很舒服：一张软床，一床暖和的被子，还有一扇对着盐沼的窗。",
+  "en": "My room was in the attic, small but full of comfort: a soft bed, a warm cover and a window over the marsh.",
+  "scene": "the young man putting his bag down in a small cosy attic room, soft bed, warm quilt, a window over the marsh",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the young man putting his bag down in a small cosy attic room, soft bed, warm quilt, a window over the marsh, (background: interior of a small cosy attic room under a sloping roof, a soft bed with a warm quilt, a small table with a lamp, a window looking over a marsh and a bay:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 383800413,
+  "place": "c_attic",
+  "char": true,
+  "shot": "keep",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s11__c.jpg",
+  "target": "story_c1_s11.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "我的房间在阁楼上，很小，但很舒服：一张软床，一床暖和的被子，还有一扇对着盐沼的窗。",
+  "en": "My room was in the attic, small but full of comfort: a soft bed, a warm cover and a window over the marsh.",
+  "scene": "the young man putting his bag down in a small cosy attic room, soft bed, warm quilt, a window over the marsh",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the young man putting his bag down in a small cosy attic room, soft bed, warm quilt, a window over the marsh, (background: interior of a small cosy attic room under a sloping roof, a soft bed with a warm quilt, a small table with a lamp, a window looking over a marsh and a bay:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1615657387,
+  "place": "c_attic",
+  "char": true,
+  "shot": "keep",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s12__a.jpg",
+  "target": "story_c1_s12.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "那天晚上 Martin 来吃饭，他是个高个子的老水手，现在每周有三天在医院帮忙。",
+  "en": "That evening Martin came for dinner, a tall old sailor who now helped at the hospital three days a week.",
+  "scene": "dinner at the farmhouse table: the old woman, the old farmer and the tall old man in a navy coat welcoming the young man",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 4 people:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (old farmer nearly 80, tall and bony, wild white hair, big brown hands, weathered face:1.3), checked flannel shirt and a worn cap, (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, dinner at the farmhouse table: the old woman, the old farmer and the tall old man in a navy coat welcoming the young man, (background: interior of a warm cluttered farmhouse kitchen, a worn wooden table, a wood stove, a radio on a shelf, plates and cups, a cat on a chair, a window over the marsh, an odd bright painted portrait of a young sailor on the wall:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 558219767,
+  "place": "c_kitchen",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s12__b.jpg",
+  "target": "story_c1_s12.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "那天晚上 Martin 来吃饭，他是个高个子的老水手，现在每周有三天在医院帮忙。",
+  "en": "That evening Martin came for dinner, a tall old sailor who now helped at the hospital three days a week.",
+  "scene": "dinner at the farmhouse table: the old woman, the old farmer and the tall old man in a navy coat welcoming the young man",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 4 people:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (old farmer nearly 80, tall and bony, wild white hair, big brown hands, weathered face:1.3), checked flannel shirt and a worn cap, (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, dinner at the farmhouse table: the old woman, the old farmer and the tall old man in a navy coat welcoming the young man, (background: interior of a warm cluttered farmhouse kitchen, a worn wooden table, a wood stove, a radio on a shelf, plates and cups, a cat on a chair, a window over the marsh, an odd bright painted portrait of a young sailor on the wall:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1509174822,
+  "place": "c_kitchen",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s12__c.jpg",
+  "target": "story_c1_s12.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "那天晚上 Martin 来吃饭，他是个高个子的老水手，现在每周有三天在医院帮忙。",
+  "en": "That evening Martin came for dinner, a tall old sailor who now helped at the hospital three days a week.",
+  "scene": "dinner at the farmhouse table: the old woman, the old farmer and the tall old man in a navy coat welcoming the young man",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium-wide shot, a group of people in the setting, full figures:1.2), (exactly 4 people:1.2), (sturdy Canadian woman around 70, short silver hair, sun-weathered face, laugh lines:1.3), faded denim shirt under a cream cardigan, (old farmer nearly 80, tall and bony, wild white hair, big brown hands, weathered face:1.3), checked flannel shirt and a worn cap, (tall upright man around 75, close-cropped white hair, neatly trimmed white beard:1.3), navy wool peacoat, (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, dinner at the farmhouse table: the old woman, the old farmer and the tall old man in a navy coat welcoming the young man, (background: interior of a warm cluttered farmhouse kitchen, a worn wooden table, a wood stove, a radio on a shelf, plates and cups, a cat on a chair, a window over the marsh, an odd bright painted portrait of a young sailor on the wall:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 148710665,
+  "place": "c_kitchen",
+  "char": true,
+  "shot": "mwide",
+  "denoise": 0.8,
+  "zoom": [
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s15__a.jpg",
+  "target": "story_c1_s15.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "太阳落下后，海湾里的水开始发光，蓝的、绿的、银的，好像星星都在水底下。",
+  "en": "When the sun went down, the water in the bay began to glow, blue and green and silver, as if the stars were under it.",
+  "scene": "the bay at dusk beginning to glow blue, green and silver under the water, as if the stars were under the sea, small figures on the shore",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), the bay at dusk beginning to glow blue, green and silver under the water, as if the stars were under the sea, small figures on the shore, (background: a calm bay at night glowing softly from under the water in blue, green and silver, a small fishing town and an old castle on a dark hill, a clear starry sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1251298720,
+  "place": "c_bay_night",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s15__b.jpg",
+  "target": "story_c1_s15.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "太阳落下后，海湾里的水开始发光，蓝的、绿的、银的，好像星星都在水底下。",
+  "en": "When the sun went down, the water in the bay began to glow, blue and green and silver, as if the stars were under it.",
+  "scene": "the bay at dusk beginning to glow blue, green and silver under the water, as if the stars were under the sea, small figures on the shore",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), the bay at dusk beginning to glow blue, green and silver under the water, as if the stars were under the sea, small figures on the shore, (background: a calm bay at night glowing softly from under the water in blue, green and silver, a small fishing town and an old castle on a dark hill, a clear starry sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 657746762,
+  "place": "c_bay_night",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s15__c.jpg",
+  "target": "story_c1_s15.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "太阳落下后，海湾里的水开始发光，蓝的、绿的、银的，好像星星都在水底下。",
+  "en": "When the sun went down, the water in the bay began to glow, blue and green and silver, as if the stars were under it.",
+  "scene": "the bay at dusk beginning to glow blue, green and silver under the water, as if the stars were under the sea, small figures on the shore",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), the bay at dusk beginning to glow blue, green and silver under the water, as if the stars were under the sea, small figures on the shore, (background: a calm bay at night glowing softly from under the water in blue, green and silver, a small fishing town and an old castle on a dark hill, a clear starry sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 687668493,
+  "place": "c_bay_night",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s18__a.jpg",
+  "target": "story_c1_s18.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "水面上方高高的地方，巨大的银色影子慢慢游过天空，像空气之海里的鱼。",
+  "en": "High above the water, huge silver shapes moved slowly across the sky, like fish in a sea of air.",
+  "scene": "huge slow silver sky creatures like great fish swimming across a clear night sky above the glowing bay and the dark hill",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), huge slow silver sky creatures like great fish swimming across a clear night sky above the glowing bay and the dark hill, (background: a calm bay at night glowing softly from under the water in blue, green and silver, a small fishing town and an old castle on a dark hill, a clear starry sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1246062221,
+  "place": "c_bay_night",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s18__b.jpg",
+  "target": "story_c1_s18.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "水面上方高高的地方，巨大的银色影子慢慢游过天空，像空气之海里的鱼。",
+  "en": "High above the water, huge silver shapes moved slowly across the sky, like fish in a sea of air.",
+  "scene": "huge slow silver sky creatures like great fish swimming across a clear night sky above the glowing bay and the dark hill",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), huge slow silver sky creatures like great fish swimming across a clear night sky above the glowing bay and the dark hill, (background: a calm bay at night glowing softly from under the water in blue, green and silver, a small fishing town and an old castle on a dark hill, a clear starry sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1482494457,
+  "place": "c_bay_night",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s18__c.jpg",
+  "target": "story_c1_s18.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "水面上方高高的地方，巨大的银色影子慢慢游过天空，像空气之海里的鱼。",
+  "en": "High above the water, huge silver shapes moved slowly across the sky, like fish in a sea of air.",
+  "scene": "huge slow silver sky creatures like great fish swimming across a clear night sky above the glowing bay and the dark hill",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (wide establishing shot, the whole setting visible, people small within the scene:1.25), huge slow silver sky creatures like great fish swimming across a clear night sky above the glowing bay and the dark hill, (background: a calm bay at night glowing softly from under the water in blue, green and silver, a small fishing town and an old castle on a dark hill, a clear starry sky:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1564523084,
+  "place": "c_bay_night",
+  "char": false,
+  "shot": "wide",
+  "denoise": 0.66,
+  "zoom": [
+   0.88,
+   1.0
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s21__a.jpg",
+  "target": "story_c1_s21.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "Martin 从口袋里掏出两块绿色的石头，那是两颗小骰子，亮得像海湾一样，他在指间转着它们。",
+  "en": "Martin took two green stones out of his pocket, small dice that shone like the bay, and turned them in his fingers.",
+  "scene": "two small green dice glowing like the bay, turning in an old man's weathered fingers",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (extreme close-up insert shot, macro detail, only objects or hands visible, shallow depth of field, softly blurred background:1.35), two small green dice glowing like the bay, turning in an old man's weathered fingers, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, face, full body, wide shot, crowd, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 54290829,
+  "place": null,
+  "char": false,
+  "shot": "insert"
+ },
+ {
+  "file": "_cand/story_c1_s21__b.jpg",
+  "target": "story_c1_s21.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "Martin 从口袋里掏出两块绿色的石头，那是两颗小骰子，亮得像海湾一样，他在指间转着它们。",
+  "en": "Martin took two green stones out of his pocket, small dice that shone like the bay, and turned them in his fingers.",
+  "scene": "two small green dice glowing like the bay, turning in an old man's weathered fingers",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (extreme close-up insert shot, macro detail, only objects or hands visible, shallow depth of field, softly blurred background:1.35), two small green dice glowing like the bay, turning in an old man's weathered fingers, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, face, full body, wide shot, crowd, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1402118229,
+  "place": null,
+  "char": false,
+  "shot": "insert"
+ },
+ {
+  "file": "_cand/story_c1_s21__c.jpg",
+  "target": "story_c1_s21.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "Martin 从口袋里掏出两块绿色的石头，那是两颗小骰子，亮得像海湾一样，他在指间转着它们。",
+  "en": "Martin took two green stones out of his pocket, small dice that shone like the bay, and turned them in his fingers.",
+  "scene": "two small green dice glowing like the bay, turning in an old man's weathered fingers",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (extreme close-up insert shot, macro detail, only objects or hands visible, shallow depth of field, softly blurred background:1.35), two small green dice glowing like the bay, turning in an old man's weathered fingers, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, face, full body, wide shot, crowd, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 517621439,
+  "place": null,
+  "char": false,
+  "shot": "insert"
+ },
+ {
+  "file": "_cand/story_c1_s24__a.jpg",
+  "target": "story_c1_s24.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "有一秒钟，发生了一件不可思议的事，画面清楚得我到现在还能画出来：整个海湾一下子全亮了，好像有人打开了大海的开关。",
+  "en": "For one second something extraordinary happened, so clear and visual that I can still draw it: the whole bay lit up at once, as if someone had switched on the sea.",
+  "scene": "the young man at the attic window at night, the whole bay below suddenly lit up at once, brilliant light on his face",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the young man at the attic window at night, the whole bay below suddenly lit up at once, brilliant light on his face, (background: interior of a small cosy attic room under a sloping roof, a soft bed with a warm quilt, a small table with a lamp, a window looking over a marsh and a bay:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 213249128,
+  "place": "c_attic",
+  "char": true,
+  "shot": "keep",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s24__b.jpg",
+  "target": "story_c1_s24.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "有一秒钟，发生了一件不可思议的事，画面清楚得我到现在还能画出来：整个海湾一下子全亮了，好像有人打开了大海的开关。",
+  "en": "For one second something extraordinary happened, so clear and visual that I can still draw it: the whole bay lit up at once, as if someone had switched on the sea.",
+  "scene": "the young man at the attic window at night, the whole bay below suddenly lit up at once, brilliant light on his face",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the young man at the attic window at night, the whole bay below suddenly lit up at once, brilliant light on his face, (background: interior of a small cosy attic room under a sloping roof, a soft bed with a warm quilt, a small table with a lamp, a window looking over a marsh and a bay:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 188043242,
+  "place": "c_attic",
+  "char": true,
+  "shot": "keep",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "file": "_cand/story_c1_s24__c.jpg",
+  "target": "story_c1_s24.jpg",
+  "chapter": "第 1 章 · 晴港",
+  "note": "有一秒钟，发生了一件不可思议的事，画面清楚得我到现在还能画出来：整个海湾一下子全亮了，好像有人打开了大海的开关。",
+  "en": "For one second something extraordinary happened, so clear and visual that I can still draw it: the whole bay lit up at once, as if someone had switched on the sea.",
+  "scene": "the young man at the attic window at night, the whole bay below suddenly lit up at once, brilliant light on his face",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), contemporary clothing, (medium shot, characters large in the foreground, waist-up, filling most of the frame, expressive faces:1.3), (a single person:1.2), (young East Asian man, 27 years old, slim, short black hair, black rectangular glasses:1.3), navy waterproof jacket over a grey sweater, the young man at the attic window at night, the whole bay below suddenly lit up at once, brilliant light on his face, (background: interior of a small cosy attic room under a sloping roof, a soft bed with a warm quilt, a small table with a lamp, a window looking over a marsh and a bay:0.8), painterly concept art illustration, thick visible brushstrokes, hand-painted textures, (beautifully detailed faces, refined facial features, clear expressive eyes, well-drawn hands:1.2), cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling",
+  "negative": "text, letters, words, caption, watermark, logo, signature, photo, photorealistic, 3d render, lowres, blurry, cartoon, anime, flat colours, comic, chibi, thick outlines, ugly, deformed face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, bad anatomy, cropped head, nsfw, twins, duplicate person, clone, identical faces, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1022893081,
+  "place": "c_attic",
+  "char": true,
+  "shot": "keep",
+  "denoise": 0.84,
+  "zoom": [
+   0.5,
+   0.7
+  ]
+ }
+]

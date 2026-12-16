@@ -423,7 +423,7 @@ He wanted to fill half the marsh and build a harbour for rich people's boats, wi
 "Saltgrass Boat Harbour," he called it, and he started a **campaign** at once, with big pictures on every wall, free dinners and messages on everyone's phone.  
 他管它叫“咸草游艇港”，并且马上展开了宣传：满墙的大幅宣传画、免费晚餐，还有发到每个人手机上的消息。
 
-His **objective** was simple: to get the town council to sell him the marsh.  
+His **objective** was simple: to get the town **council** to sell him the marsh.  
 他的目标很简单：让镇议会把盐沼卖给他。
 
 To many people his plan was **convincing**, because the town was poor and the **prospect** of jobs was hard to **resist**.  
@@ -510,7 +510,7 @@ Frank 说，他们对盐沼有一份承诺，就像他们对星期天划船的�
 
 **新词：** substantial（adj. 大量的；实质性的），radical（激进的，危险的），campaign（行动，运动），objective（目标），convincing（adj. 令人信服的），prospect（前景，展望），recruit（招募，招聘），incentive（n. 激励；动机），candidate（n. 候选人；申请者），supporter（支持者），appeal（吸引力；呼吁），vary（v. 变化，各不相同），significantly（adv. 显著地；明显地），prompt（激发，促使），insist（坚持，坚称），assure（向……保证，使确信），transition（n./v. 过渡；转变），expectation（n. 期望；预期），impose（强加，征收），estate（庄园，校区地产）
 
-**复习：** drive, resist, capture, scheme, trick, revenue, claim, rival, minister, blow, vice, invest, commission, incident, bid, dismiss, affair, suspect, rowing, moral, commitment
+**复习：** drive, council, resist, capture, scheme, trick, revenue, claim, rival, minister, blow, vice, invest, commission, incident, bid, dismiss, affair, suspect, rowing, moral, commitment
 
 ---
 
@@ -650,7 +650,7 @@ In April the whole town met in the school hall to decide about Hale's boat harbo
 It was a very **democratic** evening: anyone could speak, and almost everyone did.  
 那是一个非常民主的夜晚：谁都可以发言，而且几乎人人都发了言。
 
-At the front sat a **panel** of five: the three members of the harbour **commission** and two people from the town council.  
+At the front sat a **panel** of five: the three members of the harbour **commission** and two people from the town **council**.  
 前面坐着一个五人小组：港务委员会的三名委员，加上镇议会的两个人。
 
 By old **convention**, the oldest member opened the meeting, and that was Frank.  
@@ -767,7 +767,7 @@ But on the way home Eleanor was quiet.
 
 **新词：** democratic（民主的），panel（评审小组，专家组），convention（大会，会议），procedure（n. 程序，步骤），resolution（决议，解决方案），compromise（妥协，折中），revise（修改，修订 (review 复习)），dispute（争议，争端），critic（批评家，爱挑剔的人），advocate（提倡，拥护），demonstration（示威游行；示范），consistent（持续的，一贯的），relevant（adj. 相关的；切题的），implication（含义，启示，牵连），conventional（adj. 传统的；常规的），counsel（n. 建议；律师 v. 劝告），jury（n. 陪审团），proceed（继续前进，推进），dominate（主导，支配），amendment（修正案，修订），intervention（n. 干预；介入）
 
-**复习：** commission, prospect, incentive, expectation, campaign, supporter, recruit, convincing, appeal, radical, impose, assure, insist, transition, prompt, estate, vary, significantly, candidate, substantial, minister, objective
+**复习：** commission, council, prospect, incentive, expectation, campaign, supporter, recruit, convincing, appeal, radical, impose, assure, insist, transition, prompt, estate, vary, significantly, candidate, substantial, minister, objective
 
 ---
 
@@ -935,7 +935,7 @@ There was a small **dispute** about money for next year, but Elena found a **com
 Leo did his water **demonstration** again for visitors, and the results were as **consistent** as ever.  
 Leo 又给游客们做了一遍他的水实验，结果还是和以前一样。
 
-After the town meeting, the council had made the **amendment** part of its official **procedure**: any **resolution** to sell the marsh needed a vote of the whole town.  
+After the town meeting, the **council** had made the **amendment** part of its official **procedure**: any **resolution** to sell the marsh needed a vote of the whole town.  
 镇民大会之后，议会把那项修正写进了正式程序：任何出售盐沼的决议，都必须经过全镇投票。
 
 
@@ -1000,7 +1000,7 @@ That night I drew the marsh again for the town map, and Eleanor said my drawing 
 
 **新词：** voluntary（自愿的，主动的），champion（n. 冠军；拥护者 v. 捍卫），league（联盟，协会），exception（n. 例外），tackle（处理，解决），drive（v. 驾驶；推动 n. 动力），recognition（认可，赞誉），preference（偏好，倾向），appropriate（恰当的，合适的），moderate（适度的），reckon（认为，料想），provision（n. 供应；（复数）食物，给养；条款），respectively（各自地，分别地），spin（（公关）包装，巧妙解释），definitely（adv. 明确地；绝对地），constant（持续不断的），anticipate（预料，预期），importance（n. 重要性），composition（n. 作文；构图；成分）
 
-**复习：** democratic, panel, rival, dominate, wild, convention, proceed, jury, critic, supporter, advocate, dispute, compromise, demonstration, consistent, amendment, procedure, resolution, counsel, implication, relevant, revise, conventional, intervention
+**复习：** democratic, panel, rival, dominate, wild, convention, proceed, jury, critic, supporter, advocate, dispute, compromise, demonstration, consistent, council, amendment, procedure, resolution, counsel, implication, relevant, revise, conventional, intervention
 
 ---
 
@@ -1069,7 +1069,7 @@ He put them in a small box in Eleanor's kitchen, next to the knives and the old 
 In January Hale's black car **drove** away from the town, and it did not come back.  
 一月，Hale 的黑色轿车开出了镇子，再也没有回来。
 
-The town council gave Leo and Elena official **recognition** for their marsh plan, and the **implementation** began in spring.  
+The town **council** gave Leo and Elena official **recognition** for their marsh plan, and the **implementation** began in spring.  
 镇议会正式表彰了 Leo 和 Elena 的盐沼计划，春天开始实施。
 
 The plan **incorporated** everything we had learned: the marsh, the old wall and my numbers, all **integrated** into one map.  
@@ -1129,7 +1129,7 @@ I waved, and they waved back, and then I went inside, where it was warm.
 我向他们挥手，他们也向我挥手，然后我走进屋里，屋里很暖和。
 
 
-**复习：** anticipate, voluntary, cooperation, provision, preference, moderate, spin, equation, intellectual, exception, definitely, reckon, permanent, drive, recognition, implementation, incorporate, integrate, comprise, basis, derive, underlie, evolve, adapt, tackle, league, champion, importance, overcome, composition, portrait, respectively, constant, rowing, associate, interaction, appropriate, accord
+**复习：** anticipate, voluntary, cooperation, provision, preference, moderate, spin, equation, intellectual, exception, definitely, reckon, permanent, drive, council, recognition, implementation, incorporate, integrate, comprise, basis, derive, underlie, evolve, adapt, tackle, league, champion, importance, overcome, composition, portrait, respectively, constant, rowing, associate, interaction, appropriate, accord
 
 ---
 
@@ -1138,7 +1138,7 @@ I waved, and they waved back, and then I went inside, where it was warm.
 After the storm, the town was still standing, and it was still poor.  
 风暴过后，镇子还立着，也还是穷。
 
-In February the town council met and looked at the numbers, and the numbers were not good.  
+In February the town **council** met and looked at the numbers, and the numbers were not good.  
 二月，镇议会开会看了账，账不好看。
 
 The town had a **deficit** for the third year in a row: its **expenditure** on the old wall, the school and the roads was higher than the money that came in.  
@@ -1263,7 +1263,7 @@ The plan was a **compound** of small things: the club, the smoke house, three ro
 None of it was **ideal**, Eleanor said, but ideal things are not built by poor towns; useful things are.  
 Eleanor 说，没有一样是理想的，可穷镇子盖不出理想的东西，只盖得出有用的东西。
 
-The town council voted to give the club the old boat house for one dollar a year.  
+The town **council** voted to give the club the old boat house for one dollar a year.  
 镇议会投票决定，以每年一块钱的价格把旧船坞租给合作社。
 
 It was a small act of **mutual** trust: the town trusted the club with its building, and the club trusted the town with its future.  
@@ -1284,6 +1284,8 @@ That night the bay glowed more brightly than usual, and Maya said the creatures 
 
 
 **新词：** deficit（n. 赤字，亏空），expenditure（n. 开支，支出），exceed（v. 超过），association（n. 协会，社团；联系），veteran（n. 老手；老兵），pension（n. 养老金，退休金），venture（n. 冒险生意，风险投资），shareholder（n. 股东），practical（adj. 实际的，实用的），instruction（n. 说明，指示），compete（v. 竞争），reduction（n. 减少，降低），invent（v. 发明），innovation（n. 创新，革新），segment（n. 部分，段），participant（n. 参与者），proportion（n. 比例），capable（adj. 有能力的），initiative（n. 主动性；新举措），compound（n. 混合物；v. 使加剧），ideal（adj. 理想的），mutual（adj. 相互的，共同的）
+
+**复习：** council
 
 ---
 
@@ -1466,7 +1468,7 @@ I asked Leo whether he would **invent** anything else, and he said that one good
 
 ## Ch. 13 · The Election｜第 13 章 · 选举（October）
 
-In October the **county** held an election for its council, and Julian Hale came back to the town with large printed signs.  
+In October the **county** held an election for its **council**, and Julian Hale came back to the town with large printed signs.  
 十月，县里要选县议会，Julian Hale 带着印好的大幅宣传牌回到了镇上。
 
 His signs were large and **attractive**, with his face in front of the glowing bay, and they looked more like a **presidential** **campaign** than a **county** one.  
@@ -1510,7 +1512,7 @@ Many of them had never been asked that, and some of them talked for an hour.
 She went up to the hills too, to the Santos farm, where the vegetable **crops** were just **mature** and the whole family was in the fields.  
 她还上山去了 Santos 家的农场；那里的蔬菜作物刚刚成熟，全家人都在地里。
 
-Mrs Santos said that **numerous** new families in the **county** were like her own family, a **minority** that nobody running for council had ever visited.  
+Mrs Santos said that **numerous** new families in the **county** were like her own family, a **minority** that nobody running for **council** had ever visited.  
 Santos 太太说，县里有很多新来的家庭跟她家一样，是少数群体，从没有哪个竞选议员的人来看过他们。
 
 She said the **racial** words on her gate in the first year had been the only message she had ever had from the **county**, and that she was glad to be **rid** of that memory at last.  
@@ -1547,7 +1549,7 @@ Hale 讲得很好；他谈工作、谈钱、谈年轻人回家，人群听得聚
 Eleanor spoke less well, but she spoke plainly, and she had Frank's notebook on the table in front of her.  
 Eleanor 讲得没那么好，可她讲得朴实，面前的桌上放着 Frank 的笔记本。
 
-When a man from the next town asked the two of them where they stood on **abortion**, Eleanor said that was a question for Ottawa, not for a **county** council, and that she would not use it to get votes.  
+When a man from the next town asked the two of them where they stood on **abortion**, Eleanor said that was a question for Ottawa, not for a **county** **council**, and that she would not use it to get votes.  
 邻镇来的一个人问他们俩对堕胎问题持什么立场，Eleanor 说那是渥太华该回答的问题，不是县议会的，她不会拿它来拉票。
 
 Hale agreed with her, which surprised everyone, and for a moment the hall was almost friendly.  
@@ -1627,7 +1629,7 @@ Eleanor 以三十一票之差落选了。
 Hale won, but he won with fewer votes than any **county** councillor in fifty years, and he had to give up his plan for the shore road before his first meeting.  
 Hale 赢了，可他的得票比五十年来任何一位县议员都少；他还没开第一次会，就不得不放弃海边路的计划。
 
-The **county** council, worried about the report, passed new **legislation** that same month: a **restriction** on building of any kind within five hundred metres of the marsh.  
+The **county** **council**, worried about the report, passed new **legislation** that same month: a **restriction** on building of any kind within five hundred metres of the marsh.  
 县议会担心那份报告，同一个月就通过了新的法规：盐沼五百米以内禁止任何建设，这是一项限制。
 
 They had to **consult** the town before changing it, which meant, in practice, never.  
@@ -1643,7 +1645,7 @@ Eleanor 看上去并不难过。
 She said that she had wanted to win, but that she had mostly wanted the marsh to stay, and the marsh had stayed.  
 她说她是想赢，可她最想要的是盐沼留下来，而盐沼留下来了。
 
-"A town is not **constituted** by its council," she said, "but by the people who turn up when the council gets it wrong."  
+"A town is not **constituted** by its **council**," she said, "but by the people who turn up when the council gets it wrong."  
 “一个镇子不是由它的议会构成的，”她说，“而是由议会做错事时站出来的那些人构成的。”
 
 Cho said that was the best line of the whole election, and that it should be written over the door of every **institutional** building in the **county**, **whilst** nobody was looking.  
@@ -1655,7 +1657,7 @@ That night Eleanor and Frank sat on the front steps until late, and Frank wrote 
 
 **新词：** presidential（adj. 总统的），acquisition（n. 收购，获得），parallel（adj. 平行的；相似的），intention（n. 打算，意图），conservative（adj./n. 保守的（人）），premise（n. 前提），abortion（n. 堕胎），allege（v. 声称，指控），sanction（v./n. 处罚，制裁），controversial（adj. 有争议的），presumably（adv. 大概，想必），expose（v. 揭露，曝光），minor（adj. 次要的，小的），justice（n. 公正，公道；司法），civilian（n. 平民），legislation（n. 法规，立法），restriction（n. 限制），consult（v. 征求意见，咨询），obligation（n. 义务，责任），constitute（v. 构成，组成），institutional（adj. 机构的，制度的），whilst（conj. 同时，当……时（英式））
 
-**复习：** county, attractive, campaign, attraction, damn, crop, mature, numerous, minority, racial, rid, diversity, contest, distinction, mount, extension, contemporary, expansion, depress, substitute, hunt, convert, intense, instruction
+**复习：** county, council, attractive, campaign, attraction, damn, crop, mature, numerous, minority, racial, rid, diversity, contest, distinction, mount, extension, contemporary, expansion, depress, substitute, hunt, convert, intense, instruction
 
 ---
 
@@ -1784,5 +1786,750 @@ The town was still poor, but it was poor in a way it had chosen, and Frank said 
 
 
 **复习：** county, legislation, restriction, consult, presumably, acquisition, sanction, expose, minor, allege, conservative, intention, justice, abortion, civilian, apparently, parallel, premise, whilst, institutional, controversial, constitute, obligation, presidential
+
+---
+
+## Ch. 15 · Re: The Bay｜第 15 章 · 回复：关于海湾（June）
+
+In June the harbour office got an email with the subject "**Re**: Re: Re: The Bay".  
+六月，港务办公室收到一封邮件，标题是“回复：回复：回复：关于海湾”。
+
+It had gone back and forth so many times that nobody could remember who had started it.  
+这封邮件来来回回转了太多次，谁也记不清是谁先发的。
+
+An hour later the same letter came out of the old **fax** machine in the corner, because Elena had asked for a paper copy.  
+一小时后，同一封信又从角落里那台旧传真机里吐了出来，因为 Elena 要了一份纸质的。
+
+Elena was the only person in the **county** who still used a **fax**, and she said it was the only machine in the office that had never lied to her.  
+Elena 是全县唯一还在用传真的人，她说那是办公室里唯一从没骗过她的机器。
+
+
+The letter was from Carla Benn, a **representative** of the **regional** **council** in the **county** town.  
+信是 Carla Benn 写的，她是县城里地区议会的代表。
+
+The **council** wanted to **promote** the bay as a stop for the big ships that carry people across the ocean every summer.  
+议会想把海湾推广成一个停靠点，给那些每年夏天载着乘客横渡大洋的大船。
+
+She had **enclosed** a small book with photos of the glowing bay, the boats and the marsh, and the words "Come and See" in large gold letters.  
+她随信附上了一本小册子，里面有发光的海湾、渔船和盐沼的照片，还有一行金色的大字：“来看看吧”。
+
+"The **rationale** is simple," she wrote; "your town needs money, and the ships bring money."  
+“理由很简单，”她写道，“你们镇需要钱，而船会带来钱。”
+
+
+Elena read the letter twice, with **caution**, the way she read everything.  
+Elena 把信读了两遍，带着她读一切东西时的那种谨慎。
+
+Then she gave it to me and said: "You're the one who likes numbers; tell me what this really means."  
+然后她把信交给我，说：“你是喜欢数字的那个，告诉我这到底是什么意思。”
+
+I did not know yet what it meant, but I knew what the town would think.  
+我还不知道它是什么意思，但我知道镇上的人会怎么想。
+
+All eight beds in the town were already full for the summer; every **reservation** had been made by April.  
+镇上那八张床整个夏天都已经住满了；每一份预订在四月之前就定好了。
+
+The fish club had more orders than fish, and the smoke house worked every day.  
+渔业社的订单比鱼还多，熏鱼房天天都在开工。
+
+People were happy, and happy people do not like to be careful.  
+大家都很高兴，而高兴的人不喜欢小心。
+
+
+Two weeks later the **regional** **council** held a public **consultation** in the school hall.  
+两周后，地区议会在学校礼堂开了一场公众咨询会。
+
+Carla Benn came in a clean white car, and she smiled at everyone as if she had known them for years.  
+Carla Benn 开着一辆干干净净的白车来了，她对每个人都笑，好像已经认识他们很多年了。
+
+She said the ships would stop outside the bay for one night, and small boats would bring the visitors to the shore.  
+她说，大船会在湾外停一夜，再用小船把客人送上岸。
+
+Each visitor would spend, **supposedly**, about a hundred dollars in the town.  
+每位客人据说会在镇上花大约一百块钱。
+
+Frank, in the second row, said "**supposedly**" quietly to himself, the way some people say a bad word.  
+坐在第二排的 Frank 小声地对自己说了一遍“据说”，就像有些人说脏话那样。
+
+She had brought a **specialist** from the university, Dr Hanna Berg, who studied salt marshes.  
+她带来了一位大学里的专家，Hanna Berg 博士，专门研究盐沼。
+
+Dr Berg was a small woman with a big bag, and she had mud on her boots before the meeting even started.  
+Berg 博士个子小小的，背着一个大包，会议还没开始，她的靴子上就已经沾了泥。
+
+She said that the **council** had asked her to study the marsh and to write a report before any decision was made.  
+她说，议会请她研究这片盐沼，在做任何决定之前先写一份报告。
+
+Leo asked if the children from the nature school could help her, and she said yes at once.  
+Leo 问自然学校的孩子们能不能帮她，她马上就答应了。
+
+"If you want to **engage** people," she said, "give them a job, not a speech."  
+“如果你想让大家参与进来，”她说，“就给他们一份活儿，而不是一场演讲。”
+
+
+The meeting went on for two hours.  
+会开了两个小时。
+
+Tom asked if he could sell hot food to the visitors, and Mrs Santos asked about vegetables.  
+Tom 问他能不能卖热饭给客人，Santos 太太问能不能卖菜。
+
+Carla Benn said that anyone who sold food to the visitors would first need a **regional** **inspection** and would have to **comply** with the new food rules.  
+Carla Benn 说，任何想卖吃的给客人的人，都要先通过一次地区检查，并且遵守新的食品规定。
+
+Frank said the fish club had already passed an **inspection** last year, and Carla Benn said that one was for the **county**, not for the region.  
+Frank 说渔业社去年已经通过了一次检查，Carla Benn 说那一次是县里的，不是地区的。
+
+"It is the same fish," Frank said, and some people laughed.  
+“鱼是同一条鱼，”Frank 说，有人笑了起来。
+
+Eleanor sat in the front row, as she did at every meeting now, and asked only one question.  
+Eleanor 坐在第一排，如今每次开会她都坐那儿，她只问了一个问题。
+
+"If the ships stop coming, what happens to a town that has learned to need them?"  
+“如果有一天船不来了，一个已经学会离不开它们的镇子会怎么样？”
+
+Carla Benn said it was **doubtful** that the ships would ever stop coming; they had come to towns along the coast for years.  
+Carla Benn 说，船不再来的可能性不大；这些年它们一直沿着海岸停靠各个镇子。
+
+Eleanor thanked her and wrote something in her small book.  
+Eleanor 谢过她，在自己的小本子上写了点什么。
+
+
+The next week the fish club's truck broke down on the hill road, with a full load of smoked fish in the back.  
+第二周，渔业社的卡车在山路上坏了，后面还装着满满一车熏鱼。
+
+The **mechanic** from the next town came out on a Sunday, which he never did, and fixed it in an hour.  
+邻镇的修车师傅星期天跑了过来，这可是他从来不做的事，一个小时就修好了。
+
+He said he had heard about the ships, and that his brother's town had them.  
+他说他听说了大船的事，他哥哥住的那个镇就有。
+
+"First year, everybody's rich," he said, cleaning his hands; "third year, everybody works for the ships."  
+“第一年，人人都发财，”他一边擦手一边说，“到第三年，人人都在给船打工。”
+
+Frank wrote that down in his notebook, word for word.  
+Frank 把这句话一字不差地记进了笔记本。
+
+
+At the harbour office I made a table of the numbers in Carla Benn's letter.  
+我在港务办公室把 Carla Benn 信里的数字做成了一张表。
+
+The town would get money from the ships, but the ships would also need water, a new place to land, roads, bins and a police boat.  
+镇子会从船上拿到钱，可船也需要水、新的上岸码头、路、垃圾桶，还有一条警船。
+
+Every one of those things would make the town more **dependent** on the ships, and on the company that owned them.  
+每一样都会让镇子更依赖这些船，也更依赖拥有这些船的公司。
+
+I showed the table to Elena, and she sent it to Carla Benn by email, with the subject "**Re**: The Bay".  
+我把表拿给 Elena 看，她用邮件把表发给了 Carla Benn，标题是“回复：关于海湾”。
+
+Then she sent it again by **fax**, because she wanted to be sure.  
+然后她又用传真发了一遍，因为她想确保万无一失。
+
+
+On Saturday Frank put a sheet of paper on the **bulletin** board outside the shop.  
+星期六，Frank 在商店外面的公告栏上贴了一张纸。
+
+It said, in his large, careful hand: "Ships: a hundred dollars each, **supposedly**. Questions: free."  
+上面是他又大又工整的字：“船：每人一百块，据说。问题：免费。”
+
+By Monday the paper was full of questions, written by thirty different people with thirty different pens.  
+到了星期一，那张纸上写满了问题，是三十个不同的人用三十支不同的笔写的。
+
+Some were angry, some were funny, and one, in a child's writing, asked whether the ships would frighten the birds.  
+有的很生气，有的很好笑，还有一个是孩子的字，问那些船会不会吓到鸟。
+
+Dr Berg took a photo of the **bulletin** board and said it was the best **consultation** she had seen all year.  
+Berg 博士给公告栏拍了张照片，说这是她今年见过最好的一场咨询。
+
+Martin read the questions slowly, one by one, with his hand in his pocket, where the two green stones were.  
+Martin 把那些问题一个一个慢慢读完，一只手插在口袋里，那里装着两颗绿石头。
+
+"I've been **doubtful** about a lot of things in my life," he said, "and usually I was right to be."  
+“我这辈子怀疑过很多事，”他说，“通常我都怀疑对了。”
+
+Eleanor said that we would be careful, but that we would listen to the end first.  
+Eleanor 说，我们会小心，但要先把话听完。
+
+That night the bay glowed as it always did, and far out at sea the lights of a very large ship moved slowly along the edge of the sky.  
+那天夜里，海湾像往常一样发着光；远远的海上，一艘很大的船的灯光，沿着天边慢慢移动。
+
+
+**新词：** re（prep. 关于（邮件标题 Re:）；前缀 re-：再、重新），fax（n. 传真；发传真），representative（n. 代表；（客服等）专员），regional（adj. 地区的，区域的），council（n. 委员会；（市）议会），promote（v. 推广，宣传；晋升），enclose（v. 随信附上；围住），rationale（n. 根本原因，理由），caution（n. 小心，谨慎；警告），reservation（n. 预订；保留意见），consultation（n. 咨询；会诊），supposedly（adv. 据说，按说），specialist（n. 专家；专科医生），engage（v. 吸引（参与）；参与），inspection（n. 检查；视察），comply（v. 遵守，服从），doubtful（adj. 怀疑的；不太可能的），mechanic（n. 机修工，汽车修理工），dependent（adj. 依赖的；取决于），bulletin（n. 公告；简报）
+
+**复习：** county
+
+---
+
+## Ch. 16 · The Cod Come Back｜第 16 章 · 鳕鱼回来了（July）
+
+The first ship came on the third of July.  
+第一艘船七月三日到了。
+
+It was a **transoceanic** ship from Europe, as long as the whole shore road and as tall as the church, and it stopped outside the bay, as the **regional** **council** had promised.  
+那是一艘从欧洲来的跨洋大船，有整条海边路那么长，有教堂那么高；它按照地区议会说好的，停在了湾外。
+
+Small boats brought four hundred visitors to the shore, and they walked up and down our one main street taking photos.  
+小船把四百位客人送上岸，他们在我们唯一的那条大街上走来走去，到处拍照。
+
+Many of them said it was the most **scenic** bay they had ever seen, and some of them said it twice.  
+很多人说这是他们见过风景最美的海湾，有些人还说了两遍。
+
+Tom sold hot food until there was nothing left, and the fish club sold every fish it had.  
+Tom 一直卖热饭，直到什么都不剩；渔业社把所有的鱼都卖光了。
+
+That night Elena checked the numbers: each visitor had spent sixty-one dollars, not the hundred that was **supposedly** coming.  
+那天夜里 Elena 核了数：每位客人花了六十一块，不是据说会来的那一百块。
+
+"Sixty-one is still money," she said with **caution**, and sent the numbers to Carla Benn by **fax**.  
+“六十一也是钱，”她谨慎地说，然后把数字传真给了 Carla Benn。
+
+
+Dr Berg spent the whole month in the marsh, and Leo's children followed her everywhere, like young birds after their mother.  
+Berg 博士整个月都泡在盐沼里，Leo 的学生们像跟着妈妈的小鸟一样，她走到哪儿跟到哪儿。
+
+The **specialist** had a way of **engaging** them that Leo admired: she never told them an answer if they could find it with their own eyes.  
+这位专家有一种让孩子们投入的办法，Leo 很佩服：只要孩子们能用自己的眼睛找到答案，她就从不直接告诉他们。
+
+In the second week a girl called Rosa came running out of the water with a net full of tiny silver fish.  
+第二周，一个叫 Rosa 的女孩从水里跑出来，网里装满了银色的小鱼。
+
+They were young **cod**, hundreds of them, in the narrow channels where the marsh meets the sea.  
+那是小鳕鱼，好几百条，就在盐沼和大海相接的那些窄水道里。
+
+Dr Berg said the **cod** had come back to **reproduce** in the warm water that was not very deep, as they had done before the big boats took them all, forty years ago.  
+Berg 博士说，鳕鱼回到这片又暖又不太深的水里来繁殖了，就像四十年前大渔船把它们捕光之前那样。
+
+Frank said he had not seen such an **abundance** of **cod** since he was a boy, and he went home to find the notebook from that year.  
+Frank 说他从小时候以后就再没见过这么多鳕鱼，他回家去找那一年的笔记本。
+
+On the far side of the marsh a **colony** of white sea birds had made their homes in the grass, more than two hundred of them.  
+在盐沼的另一头，一大群白色的海鸟在草里筑了巢，有两百多只。
+
+Small yellow flies moved from flower to flower in the warm air, collecting **nectar**, and the children learned that the marsh fed many more things than fish.  
+小小的黄色飞虫在暖风里一朵花一朵花地采花蜜，孩子们这才知道，盐沼养活的远不止鱼。
+
+
+But by the end of the month other things began to **emerge**.  
+可是到了月底，别的问题开始浮现出来。
+
+The ship's engines turned the water brown outside the bay, and the mud came in with the tide.  
+大船的发动机把湾外的水搅成了褐色，泥随着潮水涌进来。
+
+One morning Martin saw a small boat from the ship **dump** grey water into the sea, just beyond the line of the bay.  
+一天早上，Martin 看见大船上下来的一条小船把灰水倒进海里，就在海湾边界外面一点。
+
+He said he had seen ships do that all over the world, and that he had never once seen anybody stop them.  
+他说他在世界各地都见过船这么干，却从来没见过有谁拦过一次。
+
+It was also the driest July in thirty years, and the **county** had to **ration** water: two hours in the morning and two in the evening.  
+这也是三十年来最干的一个七月，县里只好限量供水：早上两个小时，晚上两个小时。
+
+In the middle of it a letter came from the ship company, asking to buy fresh water from the town's well for every visit.  
+就在这时候，船公司来了一封信，要求每次停靠都从镇上的井里买淡水。
+
+They called it "the efficient **utilization** of local resources", which Elena read out loud in the voice she usually kept for bad drivers.  
+他们把这叫做“对本地资源的高效利用”，Elena 用她平时只对糟糕司机用的那种腔调把这句话念了出来。
+
+
+Frank sat on the front steps with his notebook and did the **arithmetic**, slowly, with a pen.  
+Frank 坐在门口台阶上，拿着笔记本，用笔慢慢地算了一笔账。
+
+The ships brought money, but they took water and brought mud, and the **regional** plan also wanted to **eliminate** the old wooden landing and build a new one for the ships.  
+船带来了钱，可它们要拿走水，带来泥；地区的计划还想拆掉老木码头，给大船建一个新的。
+
+"The money is real," he said, "but so is what it costs, and the **arithmetic** doesn't care which one we like better."  
+“钱是真的，”他说，“它的代价也是真的，这笔账可不管我们更喜欢哪一个。”
+
+Even the ships themselves would have to **undergo** an **inspection** before they came closer, Dr Berg said, and the rules about grey water were weak.  
+Berg 博士说，大船要想靠近一点，本身也得先接受一次检查，而关于灰水的规定很松。
+
+The fish club had to **comply** with the new rules too, and the man from the region came twice.  
+渔业社也得遵守新规定，地区来的人来了两趟。
+
+
+In the smoke house Leo showed the children how the fish were prepared.  
+在熏鱼房里，Leo 给孩子们演示鱼是怎么做的。
+
+He used salt from the marsh, which was grey, not white, because it was full of **minerals**.  
+他用的是盐沼里的盐，是灰色的，不是白的，因为里面全是矿物质。
+
+"The **minerals** **impart** a taste that no other salt can give," he said, "and that is why people **drive** two hours for our fish."  
+“这些矿物质会带来一种别的盐给不了的味道，”他说，“所以人们愿意开两个小时的车来买我们的鱼。”
+
+He showed them how to put the salt on **evenly**, by hand, so that every part of the fish got the same amount.  
+他教他们怎么用手把盐撒匀，让鱼的每一处都沾到一样多的盐。
+
+Then he told them the **origin** of the salt: the sea comes into the marsh, the sun takes the water away, and the salt stays behind in the mud.  
+然后他给他们讲这种盐的来历：海水流进盐沼，太阳把水晒干，盐就留在了泥里。
+
+"If the mud changes," a boy asked, "does the salt change?"  
+“如果泥变了，”一个男孩问，“盐也会变吗？”
+
+Leo did not answer, because he did not know, and Dr Berg wrote the question down.  
+Leo 没有回答，因为他不知道，Berg 博士把这个问题记了下来。
+
+
+At the end of July I put my own numbers on the **bulletin** board, next to Frank's paper from June.  
+七月底，我把我自己的数字贴到了公告栏上，就在 Frank 六月那张纸旁边。
+
+Four ships had come; the town had made more money than in any month before; and the town well was lower than it had ever been.  
+来了四艘船；镇上赚的钱比以往任何一个月都多；而镇上的井，水位也比以往任何时候都低。
+
+I did not write what it meant, because I was still **doubtful**, and because I had learned from Frank that a good table lets people think for themselves.  
+我没有写这意味着什么，因为我自己也还拿不准，也因为我从 Frank 那里学到：一张好表格，会让大家自己去想。
+
+Carla Benn answered my email the same day, with the subject "**Re**: Re: The Bay".  
+Carla Benn 当天就回了我的邮件，标题是“回复：回复：关于海湾”。
+
+She thanked me for my work and said the **council** would hold a second **consultation** in the fall, and that she had already made a **reservation** at the hotel in the next town for the ship company's **representative**.  
+她感谢我的工作，说议会秋天会开第二次咨询会，还说她已经在邻镇的旅馆替船公司的代表做了预订。
+
+She also **enclosed**, again, the small book with the gold letters, as if I might have lost the first one.  
+她又附上了那本有金色大字的小册子，好像我可能把第一本弄丢了似的。
+
+Her **rationale** had not changed: the town needed money, and the ships were money.  
+她的理由没变：镇子需要钱，而船就是钱。
+
+The **mechanic** from the next town stopped by in his truck to say that his brother's town had **promoted** itself the same way ten years ago, and was now **dependent** on three ships a week.  
+邻镇的修车师傅开着卡车路过，停下来说，他哥哥那个镇十年前也是这么推广自己的，现在每周都依赖三艘船过日子。
+
+"It doesn't **lessen** the money," he said, "but it **lessens** everything else."  
+“钱是不会少，”他说，“可别的东西全都少了。”
+
+That evening the white birds came back to the marsh in hundreds, and behind them, far out, the next ship was already on its way.  
+那天傍晚，几百只白鸟飞回了盐沼；在它们身后的远处，下一艘船已经在路上了。
+
+
+**新词：** transoceanic（adj. 跨洋的），scenic（adj. 风景优美的），cod（n. 鳕鱼），reproduce（v. 繁殖；复制），abundance（n. 丰富，大量），colony（n. 殖民地；（动物）群体），nectar（n. 花蜜），emerge（v. 出现；浮现），dump（n. 垃圾场；倾倒、乱扔），ration（v. 限量供应；配给量），utilization（n. 利用，使用），arithmetic（n. 算术），eliminate（v. 消除，淘汰），undergo（v. 经历；接受（手术、检查等）），mineral（n. 矿物；矿物质），impart（v. 给予（特性）；传授），evenly（adv. 均匀地，平均地），origin（n. 起源；出身），lessen（v. 减少，减轻）
+
+**复习：** regional, council, supposedly, caution, fax, specialist, engage, county, inspection, comply, drive, bulletin, doubtful, re, consultation, reservation, representative, enclose, rationale, mechanic, promote, dependent
+
+---
+
+## Ch. 17 · The Festival｜第 17 章 · 节日（August）
+
+In August the ship company offered to pay for the town's marsh festival.  
+八月，船公司提出要出钱办镇上的盐沼节。
+
+For ten years it had been a small day with a few tables, a band of three old men and a race across the mud.  
+十年来，盐沼节一直只是小小的一天：几张桌子，一支由三个老头组成的乐队，再加一场穿过泥地的赛跑。
+
+This year, the company said, it would be the biggest festival on the coast, and it would not cost the town a dollar.  
+船公司说，今年它会是整个海岸最大的节日，而且不用镇上花一块钱。
+
+The **council**'s vote on the ships was in November, and nobody had to say out loud why the company was being so kind.  
+议会关于大船的表决在十一月，谁都不用说出口，大家都知道船公司为什么这么大方。
+
+Frank said they were trying to **tempt** us, the way you tempt a dog with meat, and Eleanor said that a dog who is offered meat can still think.  
+Frank 说他们想诱惑我们，就像拿肉引诱一条狗；Eleanor 说，被人递肉的狗也还是会想事情的。
+
+
+The festival lasted three days, and it was, I have to say, **incredible**.  
+节日持续了三天，我不得不说，真是难以置信。
+
+There were **performers** on every corner: people who sang, people who danced, and a man who could stand on his hands on a moving boat.  
+每个街角都有表演者：唱歌的，跳舞的，还有一个能在晃动的船上倒立的男人。
+
+A **magician** did **tricks** for the children outside the church, and made Martin's watch disappear and come back in Eleanor's bag.  
+一位魔术师在教堂外面给孩子们变戏法，把 Martin 的手表变没了，又让它出现在 Eleanor 的包里。
+
+A famous **comedian** from the city told jokes on a stage by the water, and people who had not laughed in public for years laughed until they cried.  
+一位城里来的有名的喜剧演员在水边的台子上讲笑话，好多年没在人前笑过的人，笑得眼泪都出来了。
+
+On the first night the company hung a huge white **curtain** between two fishing boats and showed **animation** films on it for the children.  
+第一天晚上，船公司在两条渔船之间挂起一块巨大的白色幕布，给孩子们放动画片。
+
+The light from the films lay on the water, the bay glowed underneath it, and for a while nobody could tell which light was which.  
+电影的光铺在水面上，海湾在下面发着光，有一阵子，谁也分不清哪道光是哪道光。
+
+
+On the second day the **regional** **council** held a **ceremony** at the old wooden landing.  
+第二天，地区议会在老木码头上办了一场仪式。
+
+Carla Benn made a short speech and **dedicated** the bay "to the people of the region and to visitors from all over the world".  
+Carla Benn 讲了几句话，把海湾献给“本地区的人民，以及来自世界各地的客人”。
+
+A small sign was put up with the words in gold, and people said kind things about it, though some of us were not sure that the bay was something she could give away.  
+一块写着金字的小牌子立了起来，大家都说了些好听的话，虽然我们中有些人并不确定，这片海湾是不是她能拿来送人的。
+
+The new landing that the **council** wanted would **eliminate** the old one, and the sign was fixed to the old one, which Frank said was a **remarkable** kind of joke.  
+议会想建的新码头会把老码头拆掉，而牌子偏偏钉在老码头上，Frank 说这真是个了不起的笑话。
+
+After the **ceremony** the **comedian** signed **autographs** for an hour, and the line went all the way down the shore road.  
+仪式结束后，喜剧演员给大家签名签了一个小时，排队的人一直排到海边路的尽头。
+
+But one boy of about nine left the line, walked over to Martin and asked for his **autograph** instead.  
+可是有一个九岁左右的男孩离开了队伍，走到 Martin 面前，要了他的签名。
+
+"My mother's father says you're the man who said no in 1998," he said.  
+“我外公说，你就是 1998 年说了‘不’的那个人，”他说。
+
+Martin was so happy that he signed the boy's arm, his shirt and his hat, and then began to tell the whole story of that night.  
+Martin 高兴极了，在男孩的胳膊、衬衫和帽子上都签了名，然后开始讲那一夜的整个故事。
+
+He told it very well; he had told it a hundred times.  
+他讲得很好；这个故事他已经讲过一百遍了。
+
+Eleanor looked at him once, not for long, and he stopped in the middle of a sentence, said "Well, I was lucky," and gave the boy his pen.  
+Eleanor 看了他一眼，没看多久，他就在一句话中间停了下来，说：“嗯，我只是运气好。”然后把笔给了那个男孩。
+
+
+On the last day the biggest ship yet arrived, a **transoceanic** ship with six floors of windows, and the visitors said again how **scenic** the bay was.  
+最后一天，来了一艘到那时为止最大的船，一艘有六层窗户的跨洋大船，客人们又说这片海湾风景多么美。
+
+The ship had to **undergo** a short **inspection** before it could come closer, and the man from the region did it in twenty minutes.  
+大船靠近之前得接受一次简短的检查，地区来的人二十分钟就查完了。
+
+Water was still **rationed** in the town, but the company had already asked again for the **utilization** of our well.  
+镇上还在限量供水，可船公司已经又一次提出要利用我们的井了。
+
+Martin, out in his boat at night, saw a small boat **dump** grey water again in the same place, and this time he took a photo.  
+Martin 夜里开船出去，又看见一条小船在同一个地方倒灰水，这一次他拍了照。
+
+Frank did the **arithmetic** of the festival on the back of a paper bag: what the company had spent, what the town had earned, and what it had not.  
+Frank 在一个纸袋的背面算了这次节日的账：船公司花了多少，镇上挣了多少，又有什么是挣不来的。
+
+"The money doesn't **lessen** my worry," he said; "it only makes it harder to talk about."  
+“钱不会减少我的担心，”他说，“只会让这份担心更难说出口。”
+
+A new problem had **emerged**, he said: people had begun to enjoy the ships, and that was the hardest thing of all to argue with.  
+他说，一个新问题已经出现了：大家开始喜欢上这些船了，而这是最难反驳的事。
+
+
+The **teens** of the town had their own plan.  
+镇上的青少年有自己的打算。
+
+Every summer they complained of **boredom**; there was nothing to do here, they said, except fish and wait to grow up and leave.  
+每年夏天他们都抱怨无聊；他们说，在这儿除了打鱼，就只能等着长大，然后离开。
+
+This year they made a **workout** race along the marsh path: run, swim across a channel, carry a bag of salt, run back.  
+今年他们沿着盐沼小路办了一场锻炼比赛：跑步，游过一条水道，扛一袋盐，再跑回来。
+
+Forty people did it, and a girl of sixteen came first, and the company gave her a prize and a card with a phone number for summer jobs on the ships.  
+四十个人参加，一个十六岁的女孩赢了；船公司给了她一份奖品，还有一张卡片，上面有在船上打暑期工的电话号码。
+
+By the end of the day half the **teens** in the town had a card like that in their pocket.  
+到那天结束的时候，镇上一半的青少年口袋里都有了一张这样的卡片。
+
+
+Dr Berg was not at the festival; she was in the marsh, counting.  
+Berg 博士没来过节；她在盐沼里数东西。
+
+She said the **abundance** of young **cod** was still there, but less than in July, and that the white birds' **colony** had moved to the far side, away from the noise.  
+她说小鳕鱼还是很多，但比七月少了；那群白鸟的栖息群也搬到了另一头，离吵闹远一点。
+
+The **cod** were still trying to **reproduce**, but the mud from the engines was not good for them.  
+鳕鱼还在努力繁殖，可发动机搅起的泥对它们不好。
+
+Leo said his salt was changing too: it was darker, and its **minerals** did not **impart** quite the same taste.  
+Leo 说他的盐也在变：颜色更深了，里面的矿物质带来的味道也不太一样了。
+
+He still spread it **evenly**, by hand, as always, but he did not like it, and Leo was not a man who complained out loud.  
+他还是像往常一样用手把盐撒匀，可他不喜欢这样，而 Leo 不是一个会把抱怨说出口的人。
+
+He asked Dr Berg about the **origin** of the brown water near the landing, and she said she would know in a week.  
+他问 Berg 博士码头附近那片褐色的水是从哪儿来的，她说一个星期后就能知道。
+
+Out on the marsh the small yellow flies were still busy with the **nectar** of the last flowers, as if nothing had changed.  
+盐沼上，小小的黄色飞虫还在忙着采最后几朵花的花蜜，好像什么都没变。
+
+
+On the third night Carla Benn asked me to have dinner with her at the hotel in the next town.  
+第三天晚上，Carla Benn 请我去邻镇的旅馆和她吃晚饭。
+
+She was friendly and direct, and she offered me a job at the **regional** office: twice my pay, an office in the **county** town, and my own car.  
+她很友好，也很直接，她给了我一份地区办公室的工作：工资是我现在的两倍，在县城有间办公室，还有一辆自己的车。
+
+All I had to do was explain the ship plan to the town, "with numbers, the way you do it".  
+我要做的，只是向全镇解释这个大船计划，“用数字讲，就像你平时那样”。
+
+"You could stay **neutral** at first," she said, "but I **bet** you'd come to see it our way."  
+“一开始你可以保持中立，”她说，“不过我敢打赌，你会慢慢站到我们这边来的。”
+
+It was a very **favourable** offer, and I knew it, and I did not say no.  
+这是一份非常优厚的工作，我心里清楚，我也没有说不。
+
+I said I would think about it, and I **drove** home in the dark with a feeling I had never had before: that I was a person who could be bought.  
+我说我会考虑，然后在黑暗里开车回家，心里有一种从没有过的感觉：我也是一个可以被收买的人。
+
+
+There was a lot of **tension** in the town that week.  
+那个星期，镇上的气氛很紧张。
+
+Tom said the festival was the best thing that had ever happened here, and Frank did not speak to him for two days.  
+Tom 说这次节日是这里有史以来最好的事，Frank 两天没跟他说话。
+
+Julian Hale, to everyone's surprise, stayed **neutral**; he said the town should decide for itself, and he did not come to the **ceremony**.  
+出乎所有人的意料，Julian Hale 保持了中立；他说这件事应该让镇子自己决定，他也没来参加那场仪式。
+
+Maya came home from the city for the weekend and watched the **magician** three times.  
+Maya 周末从城里回来，把那位魔术师的表演看了三遍。
+
+She was **fascinated** by him: not by the **tricks**, she said, but by his hands.  
+她被他迷住了：她说，迷住她的不是那些戏法，而是他的手。
+
+"Every **trick** is the same," she said: "he makes you look at this hand, so that you won't see the other one."  
+“每个戏法都一样，”她说，“他让你看着这只手，好让你看不见另一只。”
+
+Then she asked me what my **takeaway** from the festival was, and I told her about the job.  
+然后她问我，这次节日我最大的收获是什么，我就把那份工作的事告诉了她。
+
+She did not tell me what to do.  
+她没有告诉我该怎么做。
+
+She only said: "Which hand are they asking you to look at?"  
+她只说：“他们想让你看的，是哪一只手？”
+
+
+That night I sat in the attic with Carla Benn's card in my hand for a long time.  
+那天夜里，我坐在阁楼里，手里拿着 Carla Benn 的名片，坐了很久。
+
+Then I put it in the box under my bed, under Frank's old notebooks, which was not a decision, but it was not nothing.  
+然后我把它放进床底下的箱子里，压在 Frank 的旧笔记本下面。这还算不上一个决定，但也不是什么都没做。
+
+
+**新词：** tempt（v. 引诱，吸引），incredible（adj. 难以置信的；极好的），performer（n. 表演者），magician（n. 魔术师），comedian（n. 喜剧演员），curtain（n. 窗帘；（舞台）幕布），animation（n. 动画；动画制作），ceremony（n. 典礼，仪式），dedicate（v. 致力于；献给），remarkable（adj. 非凡的，引人注目的），autograph（n. （名人的）亲笔签名；签名），teen（n. 青少年（13–19 岁）），boredom（n. 无聊，厌倦），workout（n. 锻炼，健身），neutral（adj. 中立的；中性的），bet（v. 打赌；敢肯定），favourable（adj. 有利的；赞同的），tension（n. 紧张；紧张关系），fascinate（v. 使着迷），takeaway（n. 收获，要点；外卖）
+
+**复习：** council, trick, regional, eliminate, transoceanic, scenic, undergo, inspection, ration, utilization, dump, arithmetic, lessen, emerge, abundance, cod, colony, reproduce, mineral, impart, evenly, origin, nectar, county, drive
+
+---
+
+## Ch. 18 · Departures｜第 18 章 · 离开（November）
+
+In September Dr Berg's report came out, and it was not what the **regional** **council** had hoped for.  
+九月，Berg 博士的报告出来了，和地区议会希望的不一样。
+
+The brown water near the landing came from the ships' engines, she wrote, and the young **cod** would not stay if it went on.  
+她写道，码头附近那片褐色的水是大船的发动机搅出来的，如果一直这样下去，小鳕鱼就不会留下来。
+
+Carla Benn said the report was "one view among many", and sent another **invitation** to the town: a **reception** at the **county** hall before the vote in November.  
+Carla Benn 说这份报告只是“众多看法之一”，又给全镇发了一份邀请：十一月表决之前，在县礼堂办一场招待会。
+
+The **invitation** said "Come and See the Future", in the same gold letters as the small book.  
+请柬上写着“来看看未来吧”，用的是和那本小册子一样的金色大字。
+
+I still had her card in the box under my bed.  
+她的名片还在我床底下的箱子里。
+
+One evening in October I took it out, looked at it, and then took out Frank's notebooks instead.  
+十月的一个晚上，我把它拿出来看了看，然后把 Frank 的笔记本拿了出来。
+
+
+There were forty of them, in no order at all, some wet, some written in pen and some in something that looked like fish blood.  
+一共四十本，完全没有顺序，有的湿过，有的用钢笔写，有的用的东西看起来像鱼血。
+
+I asked Frank if I could **rearrange** them, and he said yes, as long as I was **responsible** for them and did not lose a single page.  
+我问 Frank 能不能把它们重新整理一下，他说可以，只要我对它们负责，一页都不能丢。
+
+It took me two weeks of evenings to put them in **chronological** order, from 1979 to this summer.  
+我花了两个星期的晚上，才把它们按时间顺序排好，从 1979 年一直到今年夏天。
+
+**Rearranging** forty years of paper, I learned, is a kind of reading.  
+我这才明白，重新整理四十年的纸，本身就是一种阅读。
+
+When they were in order, a story appeared that nobody had ever seen all at once.  
+等它们排好了，一个谁也没有一次看全过的故事出现了。
+
+In the years when the big fishing boats came, the **cod** left; in the years when the bay was quiet, they came back.  
+大渔船来的那些年，鳕鱼就走了；海湾安静的那些年，它们就回来了。
+
+It was not a perfect study, but it was forty years long, and no university had anything like it.  
+这算不上一份完美的研究，可它有四十年那么长，没有哪所大学有这样的东西。
+
+Frank watched me work with a look I had not seen on him before; I think it was pride, but he said it was the cheese.  
+Frank 看着我干活，脸上的表情我以前从没见过；我想那是骄傲，可他说是奶酪吃多了。
+
+He had always been **fond** of his notebooks, Eleanor told me, in the way other men are fond of their cars.  
+Eleanor 告诉我，他一直很喜爱他的笔记本，就像别的男人喜欢自己的车那样。
+
+
+At the same time, Martin's photo of the grey water had gone to the coast guard, and a **patrol** boat began to visit the bay at night.  
+与此同时，Martin 拍的那张灰水照片交到了海岸警卫队手里，一条巡逻船开始在夜里来海湾。
+
+On its third night the **patrol** caught a small boat from the ship doing exactly what Martin had seen.  
+第三个晚上，巡逻船就抓到了一条大船上下来的小船，干的正是 Martin 看到的那件事。
+
+The company paid a fine and said it was the mistake of one worker; **typically**, Frank said, it is always one worker.  
+公司交了罚款，说那是一名工人的错；Frank 说，通常都是“一名工人”。
+
+
+The **reception** was on the second of November, in the big hall of the **county** town.  
+招待会在十一月二日，在县城的大礼堂里。
+
+There were more **attendees** than at any **council** meeting anybody could remember: half our town came, and many people from other towns on the coast.  
+出席的人比任何人记得的任何一次议会会议都多：我们镇来了一半的人，海岸上别的镇也来了很多人。
+
+There were tables of food, a man playing the piano, and on one wall the **animation** from the festival, playing again and again without sound.  
+有一桌桌吃的，有人在弹钢琴，一面墙上放着节日时的那部动画片，没有声音，一遍又一遍地放。
+
+Carla Benn welcomed everyone at the door, and she was so friendly that I felt bad about what I was going to do.  
+Carla Benn 在门口欢迎每一个人，她那么友好，让我对自己接下来要做的事感到有点过意不去。
+
+I gave her back her card and said thank you, and no.  
+我把名片还给她，说了谢谢，也说了不。
+
+She was not angry; she said, "I **bet** you'll be sorry," and then, in a warmer voice, "I hope you won't be."  
+她没有生气；她说：“我敢打赌你会后悔的。”然后又温和一点地说：“我希望你不会。”
+
+
+The meeting began after the **reception**, and every **attendee** who wanted to speak had three minutes.  
+招待会之后开始开会，每一位想发言的出席者有三分钟。
+
+Maya spoke first, as a law student, and she was calm and very clear.  
+Maya 第一个发言，以法学生的身份，她很冷静，也很清楚。
+
+She said that a **responsible** region does not trade a marsh that has kept a town safe for a hundred years for a few good summers.  
+她说，一个负责任的地区，不会拿一片护了镇子一百年的盐沼，去换几个好夏天。
+
+Then I spoke, which I had never done at a meeting in my life.  
+然后我发了言，这是我这辈子第一次在会上开口。
+
+I did not make a speech; I showed Frank's notebooks, in **chronological** order, and the line of the **cod** going up and down for forty years.  
+我没有演讲；我拿出了按时间顺序排好的 Frank 的笔记本，还有那条四十年来起起落落的鳕鱼曲线。
+
+**Moreover**, I said, the town's own numbers from this summer showed the same thing: more money, less water, fewer fish.  
+而且，我说，镇上今年夏天自己的数字也说明了同一件事：钱多了，水少了，鱼也少了。
+
+Then Elena stood up, which surprised everyone, because **typically** she said nothing in public at all.  
+接着 Elena 站了起来，这让所有人都很意外，因为她通常在公开场合一句话都不说。
+
+She said the harbour office had ten years of numbers on the bay, every one of them sent by **fax** and kept on paper, and **moreover** that she had brought all of them.  
+她说港务办公室有十年的海湾数据，每一份都用传真发过、用纸存着，而且她全都带来了。
+
+She put a box on the table, and it was very heavy, and for a moment the hall was quiet.  
+她把一个箱子放到桌上，箱子很沉，礼堂里一下子安静了。
+
+
+The **teens** from our town sat at the back and listened.  
+我们镇的青少年坐在后排听着。
+
+They were young and **impressionable**, Carla Benn had once said, and she was right, but not in the way she meant.  
+Carla Benn 曾经说过，他们年轻，容易受影响，她说得对，只是和她想的不一样。
+
+They had come to hear about jobs, and they heard about their own marsh instead, and some of them asked questions that made the hall laugh and then go quiet.  
+他们本来是来听工作的事的，结果听到的是他们自己的盐沼；有几个人问的问题，先是让整个礼堂笑了，然后又让大家都安静下来。
+
+The girl who had come first in the **workout** race in August said she still wanted a job on a ship one day, but not one that her town had to pay for.  
+八月那场锻炼比赛拿了第一的女孩说，她以后还是想去船上工作，但不是那种要她的镇子来买单的工作。
+
+**Impressionable** or not, they were the first to ask Dr Berg if they could help her count the **cod** next spring.  
+不管容易受影响与否，他们是最先去问 Berg 博士明年春天能不能帮她数鳕鱼的人。
+
+The vote was close, but it was clear: the ships could stop outside the bay, as before, but there would be no new landing, no water from the town's well, and a **patrol** every night they came.  
+表决结果很接近，但很明确：大船可以像以前一样停在湾外，但不建新码头，不用镇上的井水，而且它们来的每一个晚上都要有巡逻。
+
+
+The next day the **regional** paper printed a photo of Eleanor at the meeting, with her mouth open and her hat at a strange angle.  
+第二天，地区报纸登了一张 Eleanor 在会上的照片，她张着嘴，帽子歪得很奇怪。
+
+It was very **unflattering**, and Tom was angry about it for a week.  
+照片拍得非常难看，Tom 为这事气了一个星期。
+
+Eleanor cut it out, put it on the kitchen wall, and said it was the most honest photo anybody had ever taken of her.  
+Eleanor 把它剪下来，贴在厨房的墙上，说这是有史以来别人给她拍过的最诚实的一张照片。
+
+"An **unflattering** picture of a woman who got what she wanted is better than a nice one of a woman who didn't," she said.  
+“一个如愿以偿的女人的难看照片，比一个没能如愿的女人的好看照片强，”她说。
+
+
+Two weeks later the ship company said it would stop in another town next summer, one with a bigger landing and fewer questions.  
+两周后，船公司说明年夏天会去另一个镇停靠，那里码头更大，问题更少。
+
+Carla Benn's **departure** was quiet; she sent the harbour office a short email with the subject "**Re**: The Bay", and Elena printed it out, because she always did.  
+Carla Benn 的离开很安静；她给港务办公室发了一封短短的邮件，标题是“回复：关于海湾”，Elena 把它打印了出来，因为她向来如此。
+
+The ships' **departure** left the town with less money than it had hoped for and more than it had before, which Frank wrote down as a good result.  
+大船的离开让镇子手里的钱比希望的少，但比以前多，Frank 把这记成了一个好结果。
+
+Some of the **teens** were disappointed, and **boredom** came back with the cold weather, as it does every year.  
+有些青少年很失望，无聊随着冷天又回来了，就像每年一样。
+
+
+That same month the Santos family had a **reunification** of their own.  
+同一个月，Santos 一家也迎来了他们自己的团聚。
+
+Mrs Santos's son Tiago had been working in another country for six years; at last his papers came through, and he arrived with his wife and their new baby girl.  
+Santos 太太的儿子 Tiago 在另一个国家工作了六年；他的手续终于办下来了，他带着妻子和刚出生的女儿来了。
+
+Mrs Santos said that the **reunification** of a family was the best **ceremony** in the world, and that it did not need a sign in gold.  
+Santos 太太说，一家人的团聚是世界上最好的仪式，用不着金字的牌子。
+
+Eleanor **drove** to the **county** town the next morning and came back with the biggest bag of **diapers** the shop had.  
+第二天早上，Eleanor 开车去了县城，买回了店里最大的一包尿布。
+
+Frank said there were now more **diapers** in the house than notebooks, which he did not think was right.  
+Frank 说，现在家里的尿布比笔记本还多，他觉得这不太对。
+
+
+On the first cold night of the year Frank showed me how to light the fire in the front room.  
+那年第一个冷夜，Frank 教我怎么在前屋生火。
+
+"First you **slide** the **damper** to the right," he said, "or the smoke comes into the house instead of going up."  
+“先把风门往右滑开，”他说，“不然烟就不往上走，全进屋里了。”
+
+I **slid** it too far, and he slid it back, and we sat and watched the fire as it caught.  
+我推得太过了，他又推了回去，然后我们坐着看火慢慢烧起来。
+
+He said that the **damper** was the most important part of a fire, because it decides where the smoke goes, and that a town is the same.  
+他说，风门是生火最要紧的部分，因为它决定烟往哪里走，一个镇子也是这样。
+
+
+Martin came over with a bottle of wine, and the three of us sat by the fire.  
+Martin 拿着一瓶酒过来了，我们三个人坐在炉火边。
+
+He said the festival had been **incredible**, the **magician** and the **comedian** and all the **performers**, but that the best thing he had seen all year was a box of paper on a table.  
+他说那次节日真是难以置信，魔术师、喜剧演员，还有所有的表演者，可他这一年见过最好的东西，是桌上的一箱纸。
+
+He said the company had tried to **tempt** the town, and that the town had been **tempted**, which was nothing to feel bad about.  
+他说船公司想诱惑这个镇子，镇子也确实动了心，这没什么好难为情的。
+
+"**Remarkable**," he said, "that a **fax** machine beat a ship."  
+“真是了不起，”他说，“一台传真机打败了一艘大船。”
+
+Julian Hale had stayed **neutral** to the end, and the next week he sent the fish club a short note: "Good fish. Good vote."  
+Julian Hale 一直中立到最后，下一周他给渔业社寄了一张短短的字条：“好鱼。好票。”
+
+The festival **curtain** was still in Tom's kitchen, folded, and he said he would use it next year for a film of our own, with no company's name on it.  
+节日用过的那块幕布还叠着放在 Tom 的厨房里，他说明年要用它放一部我们自己的电影，上面不写任何公司的名字。
+
+The boy who had asked for Martin's **autograph** came to the door one evening with his mother, to say thank you and to ask for a second autograph for his little sister.  
+那个找 Martin 要过签名的男孩，有一天晚上跟着他妈妈来敲门，来道谢，还想给他妹妹再要一个签名。
+
+The **tension** of the summer had mostly gone from the town; some people still thought we had made a mistake, and said so in the shop.  
+夏天的紧张在镇上差不多散了；有些人仍然觉得我们做错了，在商店里也照说不误。
+
+Next spring the **council** would **dedicate** the old landing again, this time to the people who had built it, and Frank said he would come to that **ceremony**.  
+明年春天，议会要把老码头重新献给当年建它的那些人，Frank 说那场仪式他会去。
+
+
+Martin took the two green stones out of his pocket and put them on the table between us.  
+Martin 从口袋里掏出那两颗绿石头，放在我们中间的桌子上。
+
+They were as bright as ever; he had not needed them this year either, and he said he was glad, and a little sorry.  
+它们还和以前一样亮；今年他也没用上，他说他很高兴，也有一点遗憾。
+
+He asked me what my **takeaway** from it all was.  
+他问我，这一切给我最大的收获是什么。
+
+I said it was that I could be **tempted**, that the job had been very **favourable**, and that I was still **fascinated** by how close I had come to saying yes.  
+我说，是我也会被诱惑；那份工作确实非常优厚；而且我到现在还着迷于自己离说“好”曾经有多近。
+
+Frank said that a man who has never been **tempted** has never been tested, and that he would rather have the second kind in his house.  
+Frank 说，一个从没被诱惑过的人，也从没被考验过；他宁愿家里住的是经过考验的那种。
+
+That night he wrote one line in his notebook, the forty-first, and showed it to me before he closed it.  
+那天夜里，他在第四十一本笔记本上写了一行字，合上之前给我看了看。
+
+"The ships went; the **cod** stayed."  
+“船走了，鳕鱼留下了。”
+
+He had always been **fond** of short sentences; he said long ones were for people who were not sure.  
+他一向喜欢短句子；他说，长句子是给拿不准的人用的。
+
+
+**新词：** invitation（n. 邀请；请柬），reception（n. 前台；招待会；（信号）接收），rearrange（v. 重新安排；重新布置），responsible（adj. 负责的；有责任的），chronological（adj. 按时间顺序的），fond（adj. 喜爱的），patrol（n. 巡逻），typically（adv. 通常，一般），attendee（n. 出席者，参加者），moreover（adv. 此外，而且），impressionable（adj. 易受影响的），unflattering（adj. 不讨好的，显得难看的），departure（n. 离开，出发），reunification（n. 重新统一；（家庭）团聚），diaper（n. 尿布），slide（v. 滑动；滑梯；幻灯片），damper（n. （壁炉的）风门；扫兴的事）
+
+**复习：** regional, council, cod, county, animation, bet, fax, teen, workout, re, boredom, ceremony, drive, incredible, magician, comedian, performer, tempt, remarkable, neutral, curtain, autograph, tension, dedicate, takeaway, favourable, fascinate
 
 ---

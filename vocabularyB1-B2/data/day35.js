@@ -1,627 +1,588 @@
 // CELPIP CLB 7 每日词汇 · Day 35 内容数据（由 src/day35.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 35,
+  "uid": 29,
   "level": "B2",
-  "theme": "B2 补充：日常、身体与描述 B2（2/2）",
-  "themeEn": "B2 Extra: Everyday Life, Body & Description (2/2)",
-  "subtitle": "第一层：B2 补充：日常、身体与描述 B2（2/2） 全 17 词"
+  "theme": "自然、地理、农业与环境 B2（1/2）",
+  "themeEn": "Nature, Geography & Environment (1/2)",
+  "subtitle": "第一层 · 场景 11：自然、地理、农业与环境 B2（1/2） 全 14 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "grip",
-    "pos": "n. / v.",
-    "ipa": "/ɡrɪp/",
-    "zh": "紧握；控制；抓地力",
-    "en": "A firm hold; control over something; to hold tightly.",
+    "word": "continent",
+    "pos": "n.",
+    "ipa": "/ˈkɑːntɪnənt/",
+    "zh": "大洲、大陆",
+    "en": "One of the seven large areas of land on Earth, such as Asia or North America.",
     "collocations": [
-      "a firm grip",
-      "get a grip",
-      "lose your grip"
+      "across the continent",
+      "on every continent",
+      "the North American continent"
     ],
-    "example": "Winter tires give your car a much better grip on icy roads.",
-    "exampleZh": "冬季轮胎让汽车在结冰的路面上抓地力好得多。",
+    "example": "The train trip across the continent from Toronto to Vancouver takes four days.",
+    "exampleZh": "从多伦多到温哥华横跨大陆的火车之旅要四天。",
     "related": [
-      "gripping (adj.) 扣人心弦的"
+      "continental (adj.)"
     ],
     "stems": [
-      "grip",
-      "grips",
-      "gripes",
-      "griped",
-      "gripd",
-      "griping",
-      "griply",
-      "gripped",
-      "gripping"
+      "continent",
+      "continents",
+      "continentes",
+      "continented",
+      "continentd",
+      "continenting",
+      "continently"
     ],
-    "celpipNote": "Get a grip!（冷静点！）；winter tires have better grip（冬季胎抓地更好）。"
+    "celpipNote": "continental breakfast（欧陆式早餐，面包咖啡为主）是酒店常见词。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "3",
+        "10"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "blast",
-    "pos": "n. / v.",
-    "ipa": "/blæst/",
-    "zh": "爆炸；一阵（强风）；（口语）非常开心的经历",
-    "en": "An explosion; a sudden strong rush of air; (informal) a very enjoyable time.",
+    "word": "oak",
+    "pos": "n.",
+    "ipa": "/oʊk/",
+    "zh": "橡树；橡木",
+    "en": "A large tree with hard wood; the wood of this tree.",
     "collocations": [
-      "a blast of cold air",
-      "have a blast",
-      "blast music"
+      "oak tree",
+      "oak table",
+      "oak leaves"
     ],
-    "example": "We had a blast at the winter carnival last weekend.",
-    "exampleZh": "上周末我们在冬季嘉年华玩得特别开心。",
-    "related": [],
+    "example": "A huge oak tree shades the playground in the summer.",
+    "exampleZh": "一棵巨大的橡树在夏天为操场遮阴。",
+    "related": [
+      "acorn (n.) 橡子"
+    ],
     "stems": [
-      "blast",
-      "blasts",
-      "blastes",
-      "blasted",
-      "blastd",
-      "blasting",
-      "blastly"
+      "oak",
+      "oaks",
+      "oakes",
+      "oaked",
+      "oakd",
+      "oaking",
+      "oakly"
     ],
-    "celpipNote": "口语：We had a blast!（我们玩得超开心！）"
+    "celpipNote": "solid oak furniture（实木橡木家具）常见于家具广告。",
+    "freq": null
   },
   {
     "id": 3,
-    "word": "headache",
+    "word": "timber",
     "pos": "n.",
-    "ipa": "/ˈhedeɪk/",
-    "zh": "头痛；令人头疼的事",
-    "en": "A pain in your head; a problem that causes worry.",
+    "ipa": "/ˈtɪmbər/",
+    "zh": "木材、木料",
+    "en": "Wood used for building or making things.",
     "collocations": [
-      "have a headache",
-      "a real headache",
-      "splitting headache"
+      "timber industry",
+      "timber frame",
+      "timber house"
     ],
-    "example": "Finding parking downtown on a Saturday is a real headache.",
-    "exampleZh": "周六在市中心找停车位真让人头疼。",
-    "related": [],
+    "example": "British Columbia's economy has long depended on timber.",
+    "exampleZh": "不列颠哥伦比亚省的经济长期依赖木材业。",
+    "related": [
+      "lumber (北美常用)"
+    ],
     "stems": [
-      "headache",
-      "headaches",
-      "headachees",
-      "headacheed",
-      "headached",
-      "headacheing",
-      "headachely",
-      "headaching"
+      "timber",
+      "timbers",
+      "timberes",
+      "timbered",
+      "timberd",
+      "timbering",
+      "timberly",
+      "timberred",
+      "timberring"
     ],
-    "celpipNote": "比喻：Parking downtown is a real headache（市中心停车真让人头疼）。"
+    "celpipNote": "北美日常更多说 lumber；timber 多用于行业和英式英语。",
+    "freq": null
   },
   {
     "id": 4,
-    "word": "handicap",
+    "word": "feather",
     "pos": "n.",
-    "ipa": "/ˈhændikæp/",
-    "zh": "障碍、不利条件；（旧）残疾",
-    "en": "Something that makes progress difficult; (old, now avoided) a disability.",
+    "ipa": "/ˈfeðər/",
+    "zh": "羽毛",
+    "en": "One of the soft, light parts that cover a bird's body.",
     "collocations": [
-      "a big handicap",
-      "handicap parking (旧)"
+      "light as a feather",
+      "feather pillow",
+      "birds of a feather"
     ],
-    "example": "Not speaking French was a handicap when she looked for work in Montreal.",
-    "exampleZh": "在蒙特利尔找工作时，不会说法语对她是个不利条件。",
+    "example": "The child found a blue feather and kept it in her notebook.",
+    "exampleZh": "那个孩子捡到一根蓝色羽毛，夹在了笔记本里。",
     "related": [
-      "disability (n.) 现在常用"
+      "feathered (adj.)"
     ],
     "stems": [
-      "handicap",
-      "handicaps",
-      "handicapes",
-      "handicaped",
-      "handicapd",
-      "handicaping",
-      "handicaply",
-      "handicapped",
-      "handicapping"
+      "feather",
+      "feathers",
+      "featheres",
+      "feathered",
+      "featherd",
+      "feathering",
+      "featherly",
+      "featherred",
+      "featherring"
     ],
-    "celpipNote": "指残疾时现在常用 disability / accessible parking；handicap 多指“不利条件”。"
+    "celpipNote": "Birds of a feather flock together（物以类聚）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "4"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "thou",
-    "pos": "pron.",
-    "ipa": "/ðaʊ/",
-    "zh": "（古）你",
-    "en": "An old word for \"you\", used in old poems, prayers and plays.",
+    "word": "herd",
+    "pos": "n. / v.",
+    "ipa": "/hɜːrd/",
+    "zh": "（牛等）兽群；驱赶",
+    "en": "A large group of animals of one kind; to move people or animals together as a group.",
     "collocations": [
-      "thou art",
-      "thou shalt"
+      "a herd of cattle",
+      "herd of bison",
+      "herd immunity"
     ],
-    "example": "In the old play, the king says, \"Thou art my only friend.\"",
-    "exampleZh": "在那出老戏剧里，国王说：“汝乃吾唯一之友。”",
+    "example": "We stopped the car to watch a herd of bison cross the road.",
+    "exampleZh": "我们停下车，看一群野牛过马路。",
     "related": [
-      "thee",
-      "thy"
+      "herder (n.)"
     ],
     "stems": [
-      "thou",
-      "thous",
-      "thoues",
-      "thoued",
-      "thoud",
-      "thouing",
-      "thouly"
+      "herd",
+      "herds",
+      "herdes",
+      "herded",
+      "herdd",
+      "herding",
+      "herdly"
     ],
-    "celpipNote": "只在莎士比亚、古诗、宗教文本里出现，听懂即可。"
+    "celpipNote": "herd immunity（群体免疫）；herd the kids onto the bus（把孩子们赶上车）。",
+    "freq": null
   },
   {
     "id": 6,
-    "word": "dense",
-    "pos": "adj.",
-    "ipa": "/dens/",
-    "zh": "密集的、浓密的；（口语）笨的",
-    "en": "Containing a lot of things or people close together; thick; slow to understand.",
+    "word": "scent",
+    "pos": "n.",
+    "ipa": "/sent/",
+    "zh": "气味、香味",
+    "en": "A pleasant smell; the smell an animal leaves behind.",
     "collocations": [
-      "dense fog",
-      "densely populated",
-      "dense forest"
+      "the scent of pine",
+      "scented candle",
+      "pick up the scent"
     ],
-    "example": "Dense fog closed the airport for most of the morning.",
-    "exampleZh": "浓雾让机场关闭了大半个上午。",
+    "example": "The scent of pine trees filled the air on the hiking trail.",
+    "exampleZh": "徒步小径上弥漫着松树的香味。",
     "related": [
-      "density (n.)",
-      "densely (adv.)"
+      "scented (adj.)"
     ],
     "stems": [
-      "dense",
-      "denses",
-      "densees",
-      "denseed",
-      "densed",
-      "denseing",
-      "densely",
-      "densing"
+      "scent",
+      "scents",
+      "scentes",
+      "scented",
+      "scentd",
+      "scenting",
+      "scently"
     ],
-    "celpipNote": "Toronto is densely populated（人口密集）。"
+    "celpipNote": "发音同 cent；比 smell 更偏“香味”。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "adverse",
+    "word": "tribal",
     "pos": "adj.",
-    "ipa": "/ədˈvɜːrs/",
-    "zh": "不利的、有害的",
-    "en": "Negative and harmful.",
+    "ipa": "/ˈtraɪbl/",
+    "zh": "部落的",
+    "en": "Related to a tribe, a group of people with the same culture and leaders.",
     "collocations": [
-      "adverse weather",
-      "adverse effects",
-      "adverse reaction"
+      "tribal lands",
+      "tribal council",
+      "tribal traditions"
     ],
-    "example": "Flights were cancelled because of adverse weather conditions.",
-    "exampleZh": "由于天气恶劣，航班被取消了。",
+    "example": "The tribal council asked the government to protect the river.",
+    "exampleZh": "部落议会请求政府保护这条河。",
     "related": [
-      "adversely (adv.)"
+      "tribe (n.)"
     ],
     "stems": [
-      "adverse",
-      "adverses",
-      "adversees",
-      "adverseed",
-      "adversed",
-      "adverseing",
-      "adversely",
-      "adversing"
+      "tribal",
+      "tribals",
+      "tribales",
+      "tribaled",
+      "tribald",
+      "tribaling",
+      "tribally"
     ],
-    "celpipNote": "药品说明：adverse effects（不良反应）；天气：adverse weather conditions。"
+    "celpipNote": "加拿大更常说 First Nations band / Nation；tribal 在阅读中会出现。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "5"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "thorough",
-    "pos": "adj.",
-    "ipa": "/ˈθɜːroʊ/",
-    "zh": "彻底的、仔细的",
-    "en": "Done completely and carefully.",
+    "word": "burial",
+    "pos": "n.",
+    "ipa": "/ˈberiəl/",
+    "zh": "埋葬、葬礼",
+    "en": "The act of putting a dead body into the ground.",
     "collocations": [
-      "a thorough check",
-      "thorough research",
-      "be thorough"
+      "burial ground",
+      "burial site",
+      "burial service"
     ],
-    "example": "The mechanic did a thorough check of the car before our trip.",
-    "exampleZh": "出发前，修车师傅把车仔细检查了一遍。",
+    "example": "Workers stopped digging when they found an old burial ground.",
+    "exampleZh": "工人们发现一处古老墓地后停止了挖掘。",
     "related": [
-      "thoroughly (adv.)"
+      "bury (v.)"
     ],
     "stems": [
-      "thorough",
-      "thoroughs",
-      "thoroughes",
-      "thoroughed",
-      "thoroughd",
-      "thoroughing",
-      "thoroughly"
+      "burial",
+      "burials",
+      "buriales",
+      "burialed",
+      "buriald",
+      "burialing",
+      "burially"
     ],
-    "celpipNote": "注意发音 /ˈθɜːroʊ/，别和 through、though 混淆。"
+    "celpipNote": "注意发音 /ˈberiəl/，和 bury 一样读 /ber/。",
+    "freq": null
   },
   {
     "id": 9,
-    "word": "primitive",
-    "pos": "adj.",
-    "ipa": "/ˈprɪmətɪv/",
-    "zh": "原始的、简陋的",
-    "en": "Very simple and basic; from an early stage of development.",
+    "word": "scenery",
+    "pos": "n.",
+    "ipa": "/ˈsiːnəri/",
+    "zh": "风景、景色；舞台布景",
+    "en": "The natural features of an area, such as mountains and forests; the painted background on a stage.",
     "collocations": [
-      "primitive tools",
-      "primitive conditions",
-      "primitive camping"
+      "beautiful scenery",
+      "change of scenery",
+      "mountain scenery"
     ],
-    "example": "The campsite was primitive: no electricity and no running water.",
-    "exampleZh": "那个营地很简陋：没电，也没有自来水。",
-    "related": [],
+    "example": "The scenery along the Cabot Trail is breathtaking in October.",
+    "exampleZh": "十月卡伯特小径沿途的风景美得令人屏息。",
+    "related": [
+      "scene (n.)",
+      "scenic (adj.)"
+    ],
     "stems": [
-      "primitive",
-      "primitives",
-      "primitivees",
-      "primitiveed",
-      "primitived",
-      "primitiveing",
-      "primitively",
-      "primitiving"
+      "scenery",
+      "scenerys",
+      "sceneryes",
+      "sceneryed",
+      "sceneryd",
+      "scenerying",
+      "sceneryly",
+      "sceneries",
+      "sceneried",
+      "scenerily"
     ],
-    "celpipNote": "primitive camping（无设施的野营）是加拿大露营常见说法。"
+    "celpipNote": "不可数名词，不说 sceneries。a change of scenery（换个环境）。",
+    "freq": null
   },
   {
     "id": 10,
-    "word": "bust",
-    "pos": "n. / v. / adj.",
-    "ipa": "/bʌst/",
-    "zh": "半身像；（口语）弄坏、搜捕；破产的",
-    "en": "A statue of a person's head and shoulders; (informal) to break something or catch someone doing wrong; (adj.) broken or bankrupt.",
+    "word": "plow",
+    "pos": "n. / v.",
+    "ipa": "/plaʊ/",
+    "zh": "犁；铲雪车；耕地、铲雪",
+    "en": "A tool for turning soil; a vehicle for clearing snow; to do either of these.",
     "collocations": [
-      "go bust",
-      "a bronze bust",
-      "drug bust"
+      "snow plow",
+      "plow the field",
+      "plow through"
     ],
-    "example": "The small airline went bust after only two years.",
-    "exampleZh": "那家小航空公司只运营了两年就破产了。",
-    "related": [],
+    "example": "The snow plow did not come to our street until noon.",
+    "exampleZh": "铲雪车直到中午才来到我们这条街。",
+    "related": [
+      "plough (英式拼写)"
+    ],
     "stems": [
-      "bust",
-      "busts",
-      "bustes",
-      "busted",
-      "bustd",
-      "busting",
-      "bustly"
+      "plow",
+      "plows",
+      "plowes",
+      "plowed",
+      "plowd",
+      "plowing",
+      "plowly",
+      "plough"
     ],
-    "celpipNote": "go bust（破产）；boom and bust（繁荣与萧条）。"
+    "celpipNote": "加拿大冬天必备：snow plow（铲雪车）。英式拼写 plough。",
+    "freq": null
   },
   {
     "id": 11,
-    "word": "fringe",
-    "pos": "n. / adj.",
-    "ipa": "/frɪndʒ/",
-    "zh": "边缘；流苏；刘海（英式）；非主流的",
-    "en": "The outer edge of an area or group; a decorative edge of hanging threads; (adj.) not mainstream.",
+    "word": "naval",
+    "pos": "adj.",
+    "ipa": "/ˈneɪvl/",
+    "zh": "海军的",
+    "en": "Related to a navy.",
     "collocations": [
-      "on the fringe of",
-      "fringe benefits",
-      "fringe festival"
+      "naval base",
+      "naval officer",
+      "naval museum"
     ],
-    "example": "Dental coverage is one of the best fringe benefits at my company.",
-    "exampleZh": "牙科保险是我们公司最好的附加福利之一。",
-    "related": [],
+    "example": "Halifax has been an important naval base for more than two hundred years.",
+    "exampleZh": "两百多年来，哈利法克斯一直是重要的海军基地。",
+    "related": [
+      "navy (n.)"
+    ],
     "stems": [
-      "fringe",
-      "fringes",
-      "fringees",
-      "fringeed",
-      "fringed",
-      "fringeing",
-      "fringely",
-      "fringing"
+      "naval",
+      "navals",
+      "navales",
+      "navaled",
+      "navald",
+      "navaling",
+      "navally"
     ],
-    "celpipNote": "fringe benefits（附加福利，如牙医保险）；Fringe Festival（边缘艺术节）。"
+    "celpipNote": "哈利法克斯有加拿大最大的 naval base（海军基地）。",
+    "freq": null
   },
   {
     "id": 12,
-    "word": "quest",
+    "word": "axis",
     "pos": "n.",
-    "ipa": "/kwest/",
-    "zh": "探索、追求",
-    "en": "A long search for something difficult to find.",
+    "ipa": "/ˈæksɪs/",
+    "zh": "轴、轴线；坐标轴",
+    "en": "An imaginary line through the middle of something that turns; a line on a graph.",
     "collocations": [
-      "the quest for",
-      "on a quest",
-      "a quest for knowledge"
+      "the x-axis",
+      "the Earth's axis",
+      "vertical axis"
     ],
-    "example": "Our quest for the perfect butter tart took us to six bakeries.",
-    "exampleZh": "为了寻找完美的黄油挞，我们跑了六家面包店。",
-    "related": [],
+    "example": "On this graph, the vertical axis shows the average temperature.",
+    "exampleZh": "在这张图上，纵轴表示平均气温。",
+    "related": [
+      "axes (pl.)"
+    ],
     "stems": [
-      "quest",
-      "quests",
-      "questes",
-      "quested",
-      "questd",
-      "questing",
-      "questly"
+      "axis",
+      "axiss",
+      "axises",
+      "axised",
+      "axisd",
+      "axising",
+      "axisly"
     ],
-    "celpipNote": "in my quest for a good apartment（我找好公寓的漫长过程中）有幽默感。"
+    "celpipNote": "读图表题：The vertical axis shows the price（纵轴表示价格）。",
+    "freq": null
   },
   {
     "id": 13,
-    "word": "vowel",
+    "word": "velocity",
     "pos": "n.",
-    "ipa": "/ˈvaʊəl/",
-    "zh": "元音",
-    "en": "A speech sound like a, e, i, o, u, or a letter that represents it.",
+    "ipa": "/vəˈlɑːsəti/",
+    "zh": "速度、速率",
+    "en": "The speed of something moving in a particular direction.",
     "collocations": [
-      "vowel sound",
-      "long vowel",
-      "short vowel"
+      "wind velocity",
+      "high velocity",
+      "at a velocity of"
     ],
-    "example": "Many learners find the short vowel in \"ship\" hard to say.",
-    "exampleZh": "很多学习者觉得 “ship” 里的短元音很难发。",
-    "related": [
-      "consonant (n.) 辅音"
-    ],
+    "example": "The wind velocity reached ninety kilometres an hour during the storm.",
+    "exampleZh": "暴风雨期间，风速达到每小时九十公里。",
+    "related": [],
     "stems": [
-      "vowel",
-      "vowels",
-      "voweles",
-      "voweled",
-      "voweld",
-      "voweling",
-      "vowelly"
+      "velocity",
+      "velocitys",
+      "velocityes",
+      "velocityed",
+      "velocityd",
+      "velocitying",
+      "velocityly",
+      "velocities",
+      "velocitied",
+      "velocitily"
     ],
-    "celpipNote": "练口语发音：ship /ɪ/ vs sheep /iː/ 是长短元音的区别。"
+    "celpipNote": "比 speed 更科学正式；天气预报里 wind velocity（风速）。",
+    "freq": null
   },
   {
     "id": 14,
-    "word": "luggage",
+    "word": "equilibrium",
     "pos": "n.",
-    "ipa": "/ˈlʌɡɪdʒ/",
-    "zh": "行李",
-    "en": "The bags and suitcases you take on a trip.",
+    "ipa": "/ˌiːkwɪˈlɪbriəm/",
+    "zh": "平衡、均衡",
+    "en": "A state of balance between different forces or influences.",
     "collocations": [
-      "carry-on luggage",
-      "lost luggage",
-      "luggage allowance"
+      "reach equilibrium",
+      "ecological equilibrium",
+      "emotional equilibrium"
     ],
-    "example": "The airline lost my luggage, so I wore the same clothes for two days.",
-    "exampleZh": "航空公司弄丢了我的行李，我只好两天穿同一身衣服。",
-    "related": [
-      "baggage (n.)"
-    ],
-    "stems": [
-      "luggage",
-      "luggages",
-      "luggagees",
-      "luggageed",
-      "luggaged",
-      "luggageing",
-      "luggagely",
-      "luggaging"
-    ],
-    "celpipNote": "不可数：two pieces of luggage，不说 two luggages。"
-  },
-  {
-    "id": 15,
-    "word": "sting",
-    "pos": "v. / n.",
-    "ipa": "/stɪŋ/",
-    "zh": "刺、蜇；刺痛",
-    "en": "To hurt by putting a sharp point into the skin, like a bee; a sharp burning pain.",
-    "collocations": [
-      "bee sting",
-      "my eyes sting",
-      "a sting operation"
-    ],
-    "example": "My son was stung by a bee at the picnic, but he was fine.",
-    "exampleZh": "我儿子在野餐时被蜜蜂蜇了，不过没事。",
-    "related": [
-      "stung (过去式)"
-    ],
-    "stems": [
-      "sting",
-      "stings",
-      "stinges",
-      "stinged",
-      "stingd",
-      "stinging",
-      "stingly",
-      "stung"
-    ],
-    "celpipNote": "不规则：sting – stung – stung。a police sting（警方诱捕行动）。"
-  },
-  {
-    "id": 16,
-    "word": "dim",
-    "pos": "adj. / v.",
-    "ipa": "/dɪm/",
-    "zh": "昏暗的；模糊的；调暗",
-    "en": "Not bright; not clear; to make a light less bright.",
-    "collocations": [
-      "dim light",
-      "dim the lights",
-      "a dim memory"
-    ],
-    "example": "The restaurant dims the lights after eight to make the room cozy.",
-    "exampleZh": "那家餐厅八点后会调暗灯光，让环境更温馨。",
-    "related": [
-      "dimmer (n.) 调光器"
-    ],
-    "stems": [
-      "dim",
-      "dims",
-      "dimes",
-      "dimed",
-      "dimd",
-      "diming",
-      "dimly",
-      "dimmed",
-      "dimming"
-    ],
-    "celpipNote": "take a dim view of（不赞成）是正式表达。"
-  },
-  {
-    "id": 17,
-    "word": "scout",
-    "pos": "n. / v.",
-    "ipa": "/skaʊt/",
-    "zh": "童子军；侦察员、球探；寻找",
-    "en": "A member of Scouts, a club for young people; a person who looks for talent; to search an area.",
-    "collocations": [
-      "Scouts Canada",
-      "talent scout",
-      "scout for"
-    ],
-    "example": "My daughter joined Scouts and learned how to build a fire safely.",
-    "exampleZh": "我女儿参加了童子军，学会了怎样安全地生火。",
+    "example": "Wolves help keep the forest in equilibrium by controlling the number of deer.",
+    "exampleZh": "狼通过控制鹿的数量，帮助森林保持平衡。",
     "related": [],
     "stems": [
-      "scout",
-      "scouts",
-      "scoutes",
-      "scouted",
-      "scoutd",
-      "scouting",
-      "scoutly"
+      "equilibrium",
+      "equilibriums",
+      "equilibriumes",
+      "equilibriumed",
+      "equilibriumd",
+      "equilibriuming",
+      "equilibriumly"
     ],
-    "celpipNote": "scout out a place（先去探探路）也很常用。"
+    "celpipNote": "可比喻心理平衡：regain my equilibrium（恢复平静）。",
+    "freq": null
   }
 ];
-const PASSAGE_TITLE = "Our First Camping Trip";
-const PASSAGE_TITLE_ZH = "我们的第一次露营";
+const PASSAGE_TITLE = "A Road Trip Across the Prairies";
+const PASSAGE_TITLE_ZH = "穿越草原的公路旅行";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Last August, my daughter's Scout leader convinced us to try camping in Algonquin Park.",
-    "zh": "去年八月，女儿的童子军领队说服我们去阿冈昆公园试试露营。",
+    "en": "Last summer, my family drove across half the continent, from Ontario to Alberta.",
+    "zh": "去年夏天，我们一家开车横穿了半个大陆，从安大略到阿尔伯塔。",
     "words": [
-      "scout"
+      "continent"
     ]
   },
   {
     "id": 2,
-    "en": "Packing was a headache: we had too much luggage for our small car.",
-    "zh": "收拾行李真让人头疼：我们的东西太多，小车装不下。",
+    "en": "After the forests of the north, the flat scenery of the Prairies felt strange at first.",
+    "zh": "看过北部的森林后，草原的平坦景色一开始让人觉得有点陌生。",
     "words": [
-      "headache",
-      "luggage"
+      "scenery"
     ]
   },
   {
     "id": 3,
-    "en": "The campsite was primitive, with no showers and only a dim lamp near the outhouse.",
-    "zh": "营地很简陋，没有淋浴，只有厕所旁边一盏昏暗的灯。",
+    "en": "Farmers were busy with their plows, and the scent of cut hay came through the open windows.",
+    "zh": "农民们忙着犁地，割下的干草香味从开着的车窗飘进来。",
     "words": [
-      "primitive",
-      "dim"
+      "scent",
+      "plow"
     ]
   },
   {
     "id": 4,
-    "en": "On the first night, adverse weather arrived, and a blast of cold wind nearly took our tent away.",
-    "zh": "第一晚就遇上了恶劣天气，一阵冷风差点把帐篷卷走。",
+    "en": "In Saskatchewan, we stopped at a park where a herd of bison lives freely.",
+    "zh": "在萨斯喀彻温，我们在一个公园停下，那里有一群野牛自由生活。",
     "words": [
-      "blast",
-      "adverse"
+      "herd"
     ]
   },
   {
     "id": 5,
-    "en": "I held the tent poles with a tight grip while my husband tied the ropes.",
-    "zh": "我紧紧抓住帐篷杆，丈夫则去系绳子。",
+    "en": "A guide told us that the bison help keep the grassland in equilibrium.",
+    "zh": "向导告诉我们，野牛有助于保持草原的平衡。",
     "words": [
-      "grip"
+      "equilibrium"
     ]
   },
   {
     "id": 6,
-    "en": "In the morning, dense fog covered the lake, and we could hear loons we could not see.",
-    "zh": "早上，浓雾笼罩着湖面，我们能听见潜鸟的叫声，却看不见它们。",
+    "en": "She also showed us an old burial site that is sacred to the local First Nation and protected by the tribal council.",
+    "zh": "她还给我们看了一处古老的墓地，那对当地原住民族来说是神圣的，由部落议会保护。",
     "words": [
-      "dense"
+      "tribal",
+      "burial"
     ]
   },
   {
     "id": 7,
-    "en": "My son was stung by a wasp, and his arm was red for a day.",
-    "zh": "我儿子被黄蜂蜇了，胳膊红了一整天。",
+    "en": "My son picked up a hawk feather, but the guide asked him gently to leave it where it was.",
+    "zh": "我儿子捡起一根鹰的羽毛，但向导温和地请他放回原处。",
     "words": [
-      "sting"
+      "feather"
     ]
   },
   {
     "id": 8,
-    "en": "Not knowing how to start a fire was a real handicap, but my daughter had learned it at Scouts.",
-    "zh": "不会生火真是个大麻烦，好在我女儿在童子军学过。",
+    "en": "In Alberta, the wind was so strong that my daughter wanted to measure its velocity with an app.",
+    "zh": "在阿尔伯塔，风大得我女儿想用手机应用测风速。",
     "words": [
-      "handicap",
-      "scout"
+      "velocity"
     ]
   },
   {
     "id": 9,
-    "en": "She did a thorough check of the area first, then built a small, safe fire.",
-    "zh": "她先把周围仔细检查了一遍，然后生起了一小堆安全的火。",
+    "en": "She made a small chart, with time on one axis and wind speed on the other.",
+    "zh": "她做了一个小图表，一条轴是时间，另一条是风速。",
     "words": [
-      "thorough"
+      "axis"
     ]
   },
   {
     "id": 10,
-    "en": "At night, she read us an old poem with lines like \"Thou art the lake, and I the sky,\" and practised her vowels in a funny British accent.",
-    "zh": "晚上，她给我们读了一首老诗，里面有“汝为湖，吾为天”这样的句子，还用滑稽的英国口音练元音。",
+    "en": "On the way back, we visited a naval museum on a lake, which surprised everyone because the Prairies have no sea.",
+    "zh": "回程时我们参观了湖边的一座海军博物馆，大家都很惊讶，因为草原上没有海。",
     "words": [
-      "thou",
-      "vowel"
+      "naval"
     ]
   },
   {
     "id": 11,
-    "en": "Our quest for the perfect marshmallow went bust when the whole bag fell into the fire.",
-    "zh": "我们追求完美烤棉花糖的努力宣告失败——整袋都掉进了火里。",
+    "en": "We also stayed in a cabin made of oak timber, built by the owner's grandfather.",
+    "zh": "我们还住了一间用橡木建成的小木屋，是主人的祖父盖的。",
     "words": [
-      "bust",
-      "quest"
+      "oak",
+      "timber"
     ]
   },
   {
     "id": 12,
-    "en": "We camped on the fringe of the park, far from the crowds, and in the end, we had a blast.",
-    "zh": "我们在公园边缘露营，远离人群，最后玩得特别开心。",
+    "en": "It was not a fancy trip, but it was the best change of scenery we have ever had.",
+    "zh": "这不是一次豪华旅行，却是我们换环境换得最好的一次。",
     "words": [
-      "blast",
-      "fringe"
+      "scenery"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What problem did the family have before the trip?",
+    "question": "1. Why did the guide say the bison are important?",
     "options": [
-      "Their car broke down",
-      "They had too many bags for the car",
-      "The park was closed",
-      "Their daughter was sick"
+      "They attract tourists",
+      "They help keep the grassland balanced",
+      "They are used by farmers",
+      "They are part of a museum"
     ],
     "answer": 1,
-    "explanation": "第 2 句：we had too much luggage for our small car。"
+    "explanation": "第 5 句：the bison help keep the grassland in equilibrium。"
   },
   {
-    "question": "2. How did the daughter help the family?",
+    "question": "2. What did the guide ask the writer's son to do?",
     "options": [
-      "She cooked marshmallows perfectly",
-      "She knew how to build a safe fire",
-      "She drove the car",
-      "She found a hotel"
+      "Take a photo of the feather",
+      "Leave the feather where he found it",
+      "Give the feather to the council",
+      "Buy a feather from the shop"
     ],
     "answer": 1,
-    "explanation": "第 8–9 句：my daughter had learned it at Scouts… built a small, safe fire。"
+    "explanation": "第 7 句：asked him gently to leave it where it was。"
   },
   {
-    "question": "3. How did the family feel about the trip overall?",
+    "question": "3. Why was the naval museum surprising?",
     "options": [
-      "They hated it",
-      "They enjoyed it very much",
-      "They were too tired to remember it",
-      "They want to sell their tent"
+      "It was free",
+      "It was built of oak",
+      "It was far from any sea",
+      "It was closed"
     ],
-    "answer": 1,
-    "explanation": "最后一句：in the end, we had a blast。"
+    "answer": 2,
+    "explanation": "第 10 句：because the Prairies have no sea。"
   }
 ];

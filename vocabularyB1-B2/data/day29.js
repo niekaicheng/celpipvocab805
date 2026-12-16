@@ -1,548 +1,484 @@
 // CELPIP CLB 7 每日词汇 · Day 29 内容数据（由 src/day29.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 29,
-  "level": "B2",
-  "theme": "自然、地理、农业与环境 B2（1/2）",
-  "themeEn": "Nature, Geography & Environment (1/2)",
-  "subtitle": "第一层 · 场景 11：自然、地理、农业与环境 B2（1/2） 全 14 词"
+  "uid": 6,
+  "level": "B1",
+  "theme": "B1 补齐：教育、思维、行动、健康与农业 B1",
+  "themeEn": "B1 Wrap-up: Learning, Thinking, Action, Health & Farming",
+  "subtitle": "第一层：B1 补齐：教育、思维、行动、健康与农业 B1 全 10 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "continent",
+    "word": "assessment",
     "pos": "n.",
-    "ipa": "/ˈkɑːntɪnənt/",
-    "zh": "大洲、大陆",
-    "en": "One of the seven large areas of land on Earth, such as Asia or North America.",
+    "ipa": "/əˈsesmənt/",
+    "zh": "评估、评定",
+    "en": "The act of judging the quality, value or level of something or someone.",
     "collocations": [
-      "across the continent",
-      "on every continent",
-      "the North American continent"
+      "language assessment",
+      "risk assessment",
+      "carry out an assessment"
     ],
-    "example": "The train trip across the continent from Toronto to Vancouver takes four days.",
-    "exampleZh": "从多伦多到温哥华横跨大陆的火车之旅要四天。",
+    "example": "Before starting the course, every newcomer must complete a short English assessment.",
+    "exampleZh": "开课之前，每位新移民都要完成一次简短的英语评估。",
     "related": [
-      "continental (adj.)"
+      "assess (v.)",
+      "assessor (n.)"
     ],
     "stems": [
-      "continent",
-      "continents",
-      "continentes",
-      "continented",
-      "continentd",
-      "continenting",
-      "continently"
+      "assessment",
+      "assessments",
+      "assessmentes",
+      "assessmented",
+      "assessmentd",
+      "assessmenting",
+      "assessmently"
     ],
-    "celpipNote": "continental breakfast（欧陆式早餐，面包咖啡为主）是酒店常见词。"
+    "celpipNote": "加拿大移民、学校、职场都离不开 assessment：语言评估、学历评估（credential assessment）、风险评估。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "2",
+        "3"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "oak",
-    "pos": "n.",
-    "ipa": "/oʊk/",
-    "zh": "橡树；橡木",
-    "en": "A large tree with hard wood; the wood of this tree.",
+    "word": "mature",
+    "pos": "adj. / v.",
+    "ipa": "/məˈtʃʊr/",
+    "zh": "成熟的；成熟、长大",
+    "en": "Fully grown or developed; behaving in a sensible, adult way. As a verb: to become fully developed.",
     "collocations": [
-      "oak tree",
-      "oak table",
-      "oak leaves"
+      "mature student",
+      "emotionally mature",
+      "mature decision"
     ],
-    "example": "A huge oak tree shades the playground in the summer.",
-    "exampleZh": "一棵巨大的橡树在夏天为操场遮阴。",
+    "example": "As a mature student, Daniel balanced his evening classes with a full-time job.",
+    "exampleZh": "作为一名成人学生，Daniel 要兼顾晚间课程和全职工作。",
     "related": [
-      "acorn (n.) 橡子"
+      "maturity (n.)",
+      "immature (adj.)"
     ],
     "stems": [
-      "oak",
-      "oaks",
-      "oakes",
-      "oaked",
-      "oakd",
-      "oaking",
-      "oakly"
+      "mature",
+      "matures",
+      "maturees",
+      "matureed",
+      "matured",
+      "matureing",
+      "maturely",
+      "maturing"
     ],
-    "celpipNote": "solid oak furniture（实木橡木家具）常见于家具广告。"
+    "celpipNote": "mature student 指年纪较大才回校读书的学生，加拿大大学和学院很常见。",
+    "freq": null
   },
   {
     "id": 3,
-    "word": "timber",
-    "pos": "n.",
-    "ipa": "/ˈtɪmbər/",
-    "zh": "木材、木料",
-    "en": "Wood used for building or making things.",
+    "word": "parallel",
+    "pos": "adj. / n.",
+    "ipa": "/ˈpærəlel/",
+    "zh": "平行的；相似的事物",
+    "en": "Running side by side at the same distance; very similar to something else.",
     "collocations": [
-      "timber industry",
-      "timber frame",
-      "timber house"
+      "parallel to",
+      "draw a parallel",
+      "in parallel"
     ],
-    "example": "British Columbia's economy has long depended on timber.",
-    "exampleZh": "不列颠哥伦比亚省的经济长期依赖木材业。",
+    "example": "The bike lane runs parallel to the main road, so cyclists are safer.",
+    "exampleZh": "自行车道和主路平行，这样骑车的人更安全。",
     "related": [
-      "lumber (北美常用)"
+      "unparalleled (adj.)"
     ],
     "stems": [
-      "timber",
-      "timbers",
-      "timberes",
-      "timbered",
-      "timberd",
-      "timbering",
-      "timberly",
-      "timberred",
-      "timberring"
+      "parallel",
+      "parallels",
+      "paralleles",
+      "paralleled",
+      "paralleld",
+      "paralleling",
+      "parallelly"
     ],
-    "celpipNote": "北美日常更多说 lumber；timber 多用于行业和英式英语。"
+    "celpipNote": "draw a parallel between A and B（把 A 和 B 作类比）在议论文里很好用。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "feather",
-    "pos": "n.",
-    "ipa": "/ˈfeðər/",
-    "zh": "羽毛",
-    "en": "One of the soft, light parts that cover a bird's body.",
+    "word": "vary",
+    "pos": "v.",
+    "ipa": "/ˈveri/",
+    "zh": "变化、各不相同",
+    "en": "To be different in different situations; to change.",
     "collocations": [
-      "light as a feather",
-      "feather pillow",
-      "birds of a feather"
+      "vary from … to …",
+      "vary widely",
+      "prices vary"
     ],
-    "example": "The child found a blue feather and kept it in her notebook.",
-    "exampleZh": "那个孩子捡到一根蓝色羽毛，夹在了笔记本里。",
+    "example": "Rents vary a lot from one neighbourhood to another.",
+    "exampleZh": "不同社区的房租差别很大。",
     "related": [
-      "feathered (adj.)"
+      "variety (n.)",
+      "various (adj.)",
+      "variation (n.)"
     ],
     "stems": [
-      "feather",
-      "feathers",
-      "featheres",
-      "feathered",
-      "featherd",
-      "feathering",
-      "featherly",
-      "featherred",
-      "featherring"
+      "vary",
+      "varys",
+      "varyes",
+      "varyed",
+      "varyd",
+      "varying",
+      "varyly",
+      "varies",
+      "varied",
+      "varily"
     ],
-    "celpipNote": "Birds of a feather flock together（物以类聚）。"
+    "celpipNote": "Prices vary from store to store. 这个句型在阅读和写作里都很高频。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "6"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "herd",
+    "word": "crop",
     "pos": "n. / v.",
-    "ipa": "/hɜːrd/",
-    "zh": "（牛等）兽群；驱赶",
-    "en": "A large group of animals of one kind; to move people or animals together as a group.",
+    "ipa": "/krɑːp/",
+    "zh": "农作物、收成；剪短",
+    "en": "A plant grown in large amounts, such as wheat or corn; the amount harvested. As a verb: to cut something short.",
     "collocations": [
-      "a herd of cattle",
-      "herd of bison",
-      "herd immunity"
+      "crop failure",
+      "a good crop",
+      "crop a photo"
     ],
-    "example": "We stopped the car to watch a herd of bison cross the road.",
-    "exampleZh": "我们停下车，看一群野牛过马路。",
+    "example": "A dry summer damaged the wheat crop across the Prairies.",
+    "exampleZh": "干旱的夏天毁坏了整个草原三省的小麦收成。",
     "related": [
-      "herder (n.)"
+      "crops (n.)",
+      "cropped (adj.)"
     ],
     "stems": [
-      "herd",
-      "herds",
-      "herdes",
-      "herded",
-      "herdd",
-      "herding",
-      "herdly"
+      "crop",
+      "crops",
+      "cropes",
+      "croped",
+      "cropd",
+      "croping",
+      "croply",
+      "cropped",
+      "cropping"
     ],
-    "celpipNote": "herd immunity（群体免疫）；herd the kids onto the bus（把孩子们赶上车）。"
+    "celpipNote": "电脑里 crop a photo 是“裁剪照片”，也是常见用法。",
+    "freq": {
+      "tests": 1,
+      "n": 6,
+      "which": [
+        "4"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "scent",
+    "word": "shot",
     "pos": "n.",
-    "ipa": "/sent/",
-    "zh": "气味、香味",
-    "en": "A pleasant smell; the smell an animal leaves behind.",
+    "ipa": "/ʃɑːt/",
+    "zh": "尝试；射击；照片；针剂",
+    "en": "An attempt to do something; the act of firing a gun; a photograph; an injection.",
     "collocations": [
-      "the scent of pine",
-      "scented candle",
-      "pick up the scent"
+      "give it a shot",
+      "flu shot",
+      "a long shot"
     ],
-    "example": "The scent of pine trees filled the air on the hiking trail.",
-    "exampleZh": "徒步小径上弥漫着松树的香味。",
+    "example": "I had never cooked a turkey before, but I decided to give it a shot.",
+    "exampleZh": "我以前从没烤过火鸡，但我决定试一试。",
     "related": [
-      "scented (adj.)"
+      "shoot (v.)"
     ],
     "stems": [
-      "scent",
-      "scents",
-      "scentes",
-      "scented",
-      "scentd",
-      "scenting",
-      "scently"
+      "shot",
+      "shots",
+      "shotes",
+      "shoted",
+      "shotd",
+      "shoting",
+      "shotly",
+      "shotted",
+      "shotting"
     ],
-    "celpipNote": "发音同 cent；比 smell 更偏“香味”。"
+    "celpipNote": "口语高频：give it a shot（试一试）、a long shot（希望渺茫）、flu shot（流感疫苗）。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "8"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "tribal",
-    "pos": "adj.",
-    "ipa": "/ˈtraɪbl/",
-    "zh": "部落的",
-    "en": "Related to a tribe, a group of people with the same culture and leaders.",
+    "word": "contest",
+    "pos": "n. / v.",
+    "ipa": "n. /ˈkɑːntest/  v. /kənˈtest/",
+    "zh": "比赛、竞争；争夺、对……提出异议",
+    "en": "A competition; as a verb, to compete for something or to say formally that a decision is wrong.",
     "collocations": [
-      "tribal lands",
-      "tribal council",
-      "tribal traditions"
+      "enter a contest",
+      "photo contest",
+      "contest a decision"
     ],
-    "example": "The tribal council asked the government to protect the river.",
-    "exampleZh": "部落议会请求政府保护这条河。",
+    "example": "She decided to contest the parking ticket because the sign was covered by snow.",
+    "exampleZh": "她决定对那张停车罚单提出异议，因为标志被雪盖住了。",
     "related": [
-      "tribe (n.)"
+      "contestant (n.)",
+      "contested (adj.)"
     ],
     "stems": [
-      "tribal",
-      "tribals",
-      "tribales",
-      "tribaled",
-      "tribald",
-      "tribaling",
-      "tribally"
+      "contest",
+      "contests",
+      "contestes",
+      "contested",
+      "contestd",
+      "contesting",
+      "contestly"
     ],
-    "celpipNote": "加拿大更常说 First Nations band / Nation；tribal 在阅读中会出现。"
+    "celpipNote": "名词和动词重音不同。contest a parking ticket（对罚单提出异议）是加拿大生活常用说法。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "6"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "burial",
+    "word": "abortion",
     "pos": "n.",
-    "ipa": "/ˈberiəl/",
-    "zh": "埋葬、葬礼",
-    "en": "The act of putting a dead body into the ground.",
+    "ipa": "/əˈbɔːrʃn/",
+    "zh": "堕胎、人工流产",
+    "en": "A medical procedure to end a pregnancy.",
     "collocations": [
-      "burial ground",
-      "burial site",
-      "burial service"
+      "abortion rights",
+      "abortion law",
+      "the abortion debate"
     ],
-    "example": "Workers stopped digging when they found an old burial ground.",
-    "exampleZh": "工人们发现一处古老墓地后停止了挖掘。",
+    "example": "The debate club agreed not to choose abortion as a topic because it was too personal for some members.",
+    "exampleZh": "辩论社一致同意不选堕胎作为辩题，因为对一些成员来说这太私人了。",
     "related": [
-      "bury (v.)"
+      "abort (v.)"
     ],
     "stems": [
-      "burial",
-      "burials",
-      "buriales",
-      "burialed",
-      "buriald",
-      "burialing",
-      "burially"
+      "abortion",
+      "abortions",
+      "abortiones",
+      "abortioned",
+      "abortiond",
+      "abortioning",
+      "abortionly"
     ],
-    "celpipNote": "注意发音 /ˈberiəl/，和 bury 一样读 /ber/。"
+    "celpipNote": "属于敏感话题，阅读和新闻里会见到；做口语、写作题时一般避开这类话题。",
+    "freq": null
   },
   {
     "id": 9,
-    "word": "scenery",
-    "pos": "n.",
-    "ipa": "/ˈsiːnəri/",
-    "zh": "风景、景色；舞台布景",
-    "en": "The natural features of an area, such as mountains and forests; the painted background on a stage.",
+    "word": "segment",
+    "pos": "n. / v.",
+    "ipa": "/ˈseɡmənt/",
+    "zh": "部分、片段；（市场）细分",
+    "en": "One part of something that has been divided; a section of a radio or TV show; to divide into parts.",
     "collocations": [
-      "beautiful scenery",
-      "change of scenery",
-      "mountain scenery"
+      "a segment of the population",
+      "news segment",
+      "market segment"
     ],
-    "example": "The scenery along the Cabot Trail is breathtaking in October.",
-    "exampleZh": "十月卡伯特小径沿途的风景美得令人屏息。",
+    "example": "The morning radio show has a short segment about local job fairs.",
+    "exampleZh": "早间电台节目有一个介绍本地招聘会的小板块。",
     "related": [
-      "scene (n.)",
-      "scenic (adj.)"
+      "segmentation (n.)"
     ],
     "stems": [
-      "scenery",
-      "scenerys",
-      "sceneryes",
-      "sceneryed",
-      "sceneryd",
-      "scenerying",
-      "sceneryly",
-      "sceneries",
-      "sceneried",
-      "scenerily"
+      "segment",
+      "segments",
+      "segmentes",
+      "segmented",
+      "segmentd",
+      "segmenting",
+      "segmently"
     ],
-    "celpipNote": "不可数名词，不说 sceneries。a change of scenery（换个环境）。"
+    "celpipNote": "新闻广播里 a short segment（一个小板块）；图表题 a large segment of the population（很大一部分人口）。",
+    "freq": null
   },
   {
     "id": 10,
-    "word": "plow",
-    "pos": "n. / v.",
-    "ipa": "/plaʊ/",
-    "zh": "犁；铲雪车；耕地、铲雪",
-    "en": "A tool for turning soil; a vehicle for clearing snow; to do either of these.",
+    "word": "compete",
+    "pos": "v.",
+    "ipa": "/kəmˈpiːt/",
+    "zh": "竞争、比赛",
+    "en": "To try to win something or be more successful than others.",
     "collocations": [
-      "snow plow",
-      "plow the field",
-      "plow through"
+      "compete for",
+      "compete with",
+      "compete in a race"
     ],
-    "example": "The snow plow did not come to our street until noon.",
-    "exampleZh": "铲雪车直到中午才来到我们这条街。",
+    "example": "Small farms find it hard to compete with large companies on price.",
+    "exampleZh": "小农场很难在价格上和大公司竞争。",
     "related": [
-      "plough (英式拼写)"
+      "competition (n.)",
+      "competitive (adj.)",
+      "competitor (n.)"
     ],
     "stems": [
-      "plow",
-      "plows",
-      "plowes",
-      "plowed",
-      "plowd",
-      "plowing",
-      "plowly",
-      "plough"
+      "compete",
+      "competes",
+      "competees",
+      "competeed",
+      "competed",
+      "competeing",
+      "competely",
+      "competing"
     ],
-    "celpipNote": "加拿大冬天必备：snow plow（铲雪车）。英式拼写 plough。"
-  },
-  {
-    "id": 11,
-    "word": "naval",
-    "pos": "adj.",
-    "ipa": "/ˈneɪvl/",
-    "zh": "海军的",
-    "en": "Related to a navy.",
-    "collocations": [
-      "naval base",
-      "naval officer",
-      "naval museum"
-    ],
-    "example": "Halifax has been an important naval base for more than two hundred years.",
-    "exampleZh": "两百多年来，哈利法克斯一直是重要的海军基地。",
-    "related": [
-      "navy (n.)"
-    ],
-    "stems": [
-      "naval",
-      "navals",
-      "navales",
-      "navaled",
-      "navald",
-      "navaling",
-      "navally"
-    ],
-    "celpipNote": "哈利法克斯有加拿大最大的 naval base（海军基地）。"
-  },
-  {
-    "id": 12,
-    "word": "axis",
-    "pos": "n.",
-    "ipa": "/ˈæksɪs/",
-    "zh": "轴、轴线；坐标轴",
-    "en": "An imaginary line through the middle of something that turns; a line on a graph.",
-    "collocations": [
-      "the x-axis",
-      "the Earth's axis",
-      "vertical axis"
-    ],
-    "example": "On this graph, the vertical axis shows the average temperature.",
-    "exampleZh": "在这张图上，纵轴表示平均气温。",
-    "related": [
-      "axes (pl.)"
-    ],
-    "stems": [
-      "axis",
-      "axiss",
-      "axises",
-      "axised",
-      "axisd",
-      "axising",
-      "axisly"
-    ],
-    "celpipNote": "读图表题：The vertical axis shows the price（纵轴表示价格）。"
-  },
-  {
-    "id": 13,
-    "word": "velocity",
-    "pos": "n.",
-    "ipa": "/vəˈlɑːsəti/",
-    "zh": "速度、速率",
-    "en": "The speed of something moving in a particular direction.",
-    "collocations": [
-      "wind velocity",
-      "high velocity",
-      "at a velocity of"
-    ],
-    "example": "The wind velocity reached ninety kilometres an hour during the storm.",
-    "exampleZh": "暴风雨期间，风速达到每小时九十公里。",
-    "related": [],
-    "stems": [
-      "velocity",
-      "velocitys",
-      "velocityes",
-      "velocityed",
-      "velocityd",
-      "velocitying",
-      "velocityly",
-      "velocities",
-      "velocitied",
-      "velocitily"
-    ],
-    "celpipNote": "比 speed 更科学正式；天气预报里 wind velocity（风速）。"
-  },
-  {
-    "id": 14,
-    "word": "equilibrium",
-    "pos": "n.",
-    "ipa": "/ˌiːkwɪˈlɪbriəm/",
-    "zh": "平衡、均衡",
-    "en": "A state of balance between different forces or influences.",
-    "collocations": [
-      "reach equilibrium",
-      "ecological equilibrium",
-      "emotional equilibrium"
-    ],
-    "example": "Wolves help keep the forest in equilibrium by controlling the number of deer.",
-    "exampleZh": "狼通过控制鹿的数量，帮助森林保持平衡。",
-    "related": [],
-    "stems": [
-      "equilibrium",
-      "equilibriums",
-      "equilibriumes",
-      "equilibriumed",
-      "equilibriumd",
-      "equilibriuming",
-      "equilibriumly"
-    ],
-    "celpipNote": "可比喻心理平衡：regain my equilibrium（恢复平静）。"
+    "celpipNote": "compete for jobs（争夺工作）、compete with big stores（和大商店竞争）都是高频搭配。",
+    "freq": {
+      "tests": 4,
+      "n": 5,
+      "which": [
+        "3",
+        "8",
+        "Set 12-1",
+        "Set 12-2"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "A Road Trip Across the Prairies";
-const PASSAGE_TITLE_ZH = "穿越草原的公路旅行";
+const PASSAGE_TITLE = "A Radio Story About a Late Starter";
+const PASSAGE_TITLE_ZH = "一则关于“大器晚成者”的电台故事";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Last summer, my family drove across half the continent, from Ontario to Alberta.",
-    "zh": "去年夏天，我们一家开车横穿了半个大陆，从安大略到阿尔伯塔。",
+    "en": "Last week, a local radio show ran a short segment about Helen, a fifty-year-old farmer who went back to college.",
+    "zh": "上周，本地一档电台节目播出了一个小板块，讲的是 50 岁的农民 Helen 重返学院的故事。",
     "words": [
-      "continent"
+      "segment"
     ]
   },
   {
     "id": 2,
-    "en": "After the forests of the north, the flat scenery of the Prairies felt strange at first.",
-    "zh": "看过北部的森林后，草原的平坦景色一开始让人觉得有点陌生。",
+    "en": "After a bad year when frost destroyed her apple crop, she decided to give a new career a shot.",
+    "zh": "一场霜冻毁掉了她的苹果收成，在那个糟糕的年份之后，她决定试试新的职业。",
     "words": [
-      "scenery"
+      "crop",
+      "shot"
     ]
   },
   {
     "id": 3,
-    "en": "Farmers were busy with their plows, and the scent of cut hay came through the open windows.",
-    "zh": "农民们忙着犁地，割下的干草香味从开着的车窗飘进来。",
+    "en": "The college asked her to complete a skills assessment, and she was placed in an advanced class.",
+    "zh": "学院要求她完成一次技能评估，结果她被分到了高级班。",
     "words": [
-      "scent",
-      "plow"
+      "assessment"
     ]
   },
   {
     "id": 4,
-    "en": "In Saskatchewan, we stopped at a park where a herd of bison lives freely.",
-    "zh": "在萨斯喀彻温，我们在一个公园停下，那里有一群野牛自由生活。",
+    "en": "As a mature student, she worried that she would feel out of place among teenagers.",
+    "zh": "作为一名成人学生，她担心自己在一群十几岁的孩子中间会格格不入。",
     "words": [
-      "herd"
+      "mature"
     ]
   },
   {
     "id": 5,
-    "en": "A guide told us that the bison help keep the grassland in equilibrium.",
-    "zh": "向导告诉我们，野牛有助于保持草原的平衡。",
+    "en": "In fact, the ages of the students varied from eighteen to sixty-two.",
+    "zh": "事实上，学生们的年龄从十八岁到六十二岁不等。",
     "words": [
-      "equilibrium"
+      "vary"
     ]
   },
   {
     "id": 6,
-    "en": "She also showed us an old burial site that is sacred to the local First Nation and protected by the tribal council.",
-    "zh": "她还给我们看了一处古老的墓地，那对当地原住民族来说是神圣的，由部落议会保护。",
+    "en": "Helen drew a parallel between farming and studying: both need patience and early mornings.",
+    "zh": "Helen 把种地和读书作了类比：两者都需要耐心，也都要早起。",
     "words": [
-      "tribal",
-      "burial"
+      "parallel"
     ]
   },
   {
     "id": 7,
-    "en": "My son picked up a hawk feather, but the guide asked him gently to leave it where it was.",
-    "zh": "我儿子捡起一根鹰的羽毛，但向导温和地请他放回原处。",
+    "en": "In spring, her class entered a provincial business contest, where twenty colleges would compete with a plan of their own; hers was a farm-to-school lunch program.",
+    "zh": "春天，她的班级参加了一场省级商业大赛，二十所学院各带方案同台竞争；她们的方案是“农场直供学校午餐”。",
     "words": [
-      "feather"
+      "contest",
+      "compete"
     ]
   },
   {
     "id": 8,
-    "en": "In Alberta, the wind was so strong that my daughter wanted to measure its velocity with an app.",
-    "zh": "在阿尔伯塔，风大得我女儿想用手机应用测风速。",
+    "en": "During the debate round, the judges gave each team a topic, and teams could refuse sensitive ones like abortion.",
+    "zh": "辩论环节中，评委给每个队一个题目，各队可以拒绝像堕胎这样的敏感话题。",
     "words": [
-      "velocity"
+      "abortion"
     ]
   },
   {
     "id": 9,
-    "en": "She made a small chart, with time on one axis and wind speed on the other.",
-    "zh": "她做了一个小图表，一条轴是时间，另一条是风速。",
-    "words": [
-      "axis"
-    ]
+    "en": "Helen's team chose food prices instead and won second place.",
+    "zh": "Helen 的队伍选择了食品价格这个题目，获得了第二名。",
+    "words": []
   },
   {
     "id": 10,
-    "en": "On the way back, we visited a naval museum on a lake, which surprised everyone because the Prairies have no sea.",
-    "zh": "回程时我们参观了湖边的一座海军博物馆，大家都很惊讶，因为草原上没有海。",
+    "en": "The radio host ended the segment by saying it is never too late to try something new.",
+    "zh": "电台主持人在这个板块的结尾说：尝试新事物永远不嫌晚。",
     "words": [
-      "naval"
-    ]
-  },
-  {
-    "id": 11,
-    "en": "We also stayed in a cabin made of oak timber, built by the owner's grandfather.",
-    "zh": "我们还住了一间用橡木建成的小木屋，是主人的祖父盖的。",
-    "words": [
-      "oak",
-      "timber"
-    ]
-  },
-  {
-    "id": 12,
-    "en": "It was not a fancy trip, but it was the best change of scenery we have ever had.",
-    "zh": "这不是一次豪华旅行，却是我们换环境换得最好的一次。",
-    "words": [
-      "scenery"
+      "segment"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. Why did the guide say the bison are important?",
+    "question": "1. Why did Helen decide to start a new career?",
     "options": [
-      "They attract tourists",
-      "They help keep the grassland balanced",
-      "They are used by farmers",
-      "They are part of a museum"
+      "She sold her farm for a lot of money",
+      "Frost had ruined her apple harvest",
+      "The radio show offered her a job",
+      "Her children asked her to study"
     ],
     "answer": 1,
-    "explanation": "第 5 句：the bison help keep the grassland in equilibrium。"
+    "explanation": "第 2 句：frost destroyed her apple crop, she decided to give a new career a shot。"
   },
   {
-    "question": "2. What did the guide ask the writer's son to do?",
+    "question": "2. What did Helen find out about her classmates?",
     "options": [
-      "Take a photo of the feather",
-      "Leave the feather where he found it",
-      "Give the feather to the council",
-      "Buy a feather from the shop"
-    ],
-    "answer": 1,
-    "explanation": "第 7 句：asked him gently to leave it where it was。"
-  },
-  {
-    "question": "3. Why was the naval museum surprising?",
-    "options": [
-      "It was free",
-      "It was built of oak",
-      "It was far from any sea",
-      "It was closed"
+      "They were all teenagers",
+      "They were all farmers",
+      "They were of many different ages",
+      "They did not want to work in groups"
     ],
     "answer": 2,
-    "explanation": "第 10 句：because the Prairies have no sea。"
+    "explanation": "第 5 句：the ages of the students varied from eighteen to sixty-two。"
+  },
+  {
+    "question": "3. What was the result of the contest?",
+    "options": [
+      "Helen's team came second",
+      "Helen's team was disqualified",
+      "Helen's team won first prize",
+      "The contest was cancelled"
+    ],
+    "answer": 0,
+    "explanation": "第 9 句：won second place。"
   }
 ];

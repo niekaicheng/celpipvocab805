@@ -1,555 +1,760 @@
 // CELPIP CLB 7 每日词汇 · Day 9 内容数据（由 src/day09.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 9,
+  "uid": 57,
   "level": "B2",
-  "theme": "政府、法律、政策与公共管理 B2（3/3）",
-  "themeEn": "Government, Law & Public Policy (3/3)",
-  "subtitle": "第一层 · 场景 1：政府、法律、政策与公共管理 B2（3/3） 全 14 词"
+  "theme": "故事高频词：工作、项目与合同 B2",
+  "themeEn": "Story Words in the Test: Work, Projects & Deals",
+  "subtitle": "第一层：故事高频词：工作、项目与合同 B2 全 17 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "hostage",
+    "word": "commitment",
     "pos": "n.",
-    "ipa": "/ˈhɑːstɪdʒ/",
-    "zh": "人质",
-    "en": "A person who is kept as a prisoner until certain demands are met.",
+    "ipa": "/kəˈmɪtmənt/",
+    "zh": "承诺；投入，奉献",
+    "en": "A promise to do something; willingness to give time and energy to something.",
     "collocations": [
-      "take someone hostage",
-      "hold hostage",
-      "hostage crisis"
+      "make a commitment",
+      "commitment to"
     ],
-    "example": "Some drivers feel held hostage by rising insurance prices.",
-    "exampleZh": "一些司机觉得自己被不断上涨的保险费“绑架”了。",
-    "related": [],
+    "example": "Volunteering every Saturday is a big commitment, but she loves it.",
+    "exampleZh": "每个星期六都去做志愿者是很大的投入，但她很喜欢。",
+    "related": [
+      "commit (v.)",
+      "committed (adj.)"
+    ],
     "stems": [
-      "hostage",
-      "hostages",
-      "hostagees",
-      "hostageed",
-      "hostaged",
-      "hostageing",
-      "hostagely",
-      "hostaging"
+      "commitment",
+      "commitments",
+      "commitmentes",
+      "commitmented",
+      "commitmentd",
+      "commitmenting",
+      "commitmently"
     ],
-    "celpipNote": "比喻义常见：Customers are being held hostage by high prices（顾客被高价“绑架”）。"
+    "celpipNote": "求职信常用：my commitment to customer service。",
+    "freq": {
+      "tests": 3,
+      "n": 6,
+      "which": [
+        "1",
+        "Set 12-2",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "raid",
-    "pos": "n. / v.",
-    "ipa": "/reɪd/",
-    "zh": "突击搜查；突袭",
-    "en": "A surprise visit by police to search a place; a sudden attack.",
+    "word": "compensation",
+    "pos": "n.",
+    "ipa": "/ˌkɑːmpenˈseɪʃn/",
+    "zh": "补偿，赔偿；报酬",
+    "en": "Money paid because of loss or injury; pay for work.",
     "collocations": [
-      "police raid",
-      "carry out a raid",
-      "raid the fridge"
+      "receive compensation",
+      "compensation for"
     ],
-    "example": "Police carried out a raid on a warehouse that was selling fake medicine.",
-    "exampleZh": "警方突击搜查了一个出售假药的仓库。",
+    "example": "The airline offered us compensation for the delayed flight.",
+    "exampleZh": "航空公司为航班延误给了我们补偿。",
     "related": [
-      "raider (n.)"
+      "compensate (v.)"
     ],
     "stems": [
-      "raid",
-      "raids",
-      "raides",
-      "raided",
-      "raidd",
-      "raiding",
-      "raidly"
+      "compensation",
+      "compensations",
+      "compensationes",
+      "compensationed",
+      "compensationd",
+      "compensationing",
+      "compensationly"
     ],
-    "celpipNote": "口语幽默用法：raid the fridge（翻冰箱找吃的）。"
+    "celpipNote": "投诉邮件：I would like compensation for the damage.",
+    "freq": {
+      "tests": 3,
+      "n": 6,
+      "which": [
+        "3",
+        "4",
+        "5"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "prosecute",
-    "pos": "v.",
-    "ipa": "/ˈprɑːsɪkjuːt/",
-    "zh": "起诉、检控",
-    "en": "To officially accuse someone of a crime in a court of law.",
+    "word": "mentor",
+    "pos": "n. / v.",
+    "ipa": "/ˈmentɔːr/",
+    "zh": "导师，良师益友；指导",
+    "en": "An experienced person who advises and helps a less experienced person.",
     "collocations": [
-      "be prosecuted for",
-      "prosecute a case",
-      "decide not to prosecute"
+      "a mentor to",
+      "mentor program"
     ],
-    "example": "The company was prosecuted for dumping chemicals into the river.",
-    "exampleZh": "这家公司因向河里倾倒化学品而被起诉。",
+    "example": "My first manager was also my mentor and taught me how to run a meeting.",
+    "exampleZh": "我的第一任经理也是我的导师，教我怎么主持会议。",
     "related": [
-      "prosecution (n.)",
-      "prosecutor (n.)"
+      "mentorship (n.)"
     ],
     "stems": [
-      "prosecute",
-      "prosecutes",
-      "prosecutees",
-      "prosecuteed",
-      "prosecuted",
-      "prosecuteing",
-      "prosecutely",
-      "prosecuting"
+      "mentor",
+      "mentors",
+      "mentores",
+      "mentored",
+      "mentord",
+      "mentoring",
+      "mentorly",
+      "mentorred",
+      "mentorring"
     ],
-    "celpipNote": "Trespassers will be prosecuted（擅闯者将被起诉）是常见告示牌。"
+    "celpipNote": "新人入职常有 a mentor 带。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "6",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "liable",
+    "word": "introductory",
     "pos": "adj.",
-    "ipa": "/ˈlaɪəbl/",
-    "zh": "负有法律责任的；容易……的",
-    "en": "Legally responsible for something; likely to do or suffer something.",
+    "ipa": "/ˌɪntrəˈdʌktəri/",
+    "zh": "入门的，初步的；介绍性的",
+    "en": "Meant for beginners; given at the start, often at a lower price.",
     "collocations": [
-      "be liable for damages",
-      "held liable",
-      "liable to change"
+      "an introductory course",
+      "introductory offer"
     ],
-    "example": "If your dog bites someone, you may be liable for their medical costs.",
-    "exampleZh": "如果你的狗咬了人，你可能要承担对方的医疗费。",
+    "example": "The gym has an introductory offer: the first month costs ten dollars.",
+    "exampleZh": "这家健身房有新人优惠：第一个月只要十块钱。",
     "related": [
-      "liability (n.)"
+      "introduce (v.)",
+      "introduction (n.)"
     ],
     "stems": [
-      "liable",
-      "liables",
-      "liablees",
-      "liableed",
-      "liabled",
-      "liableing",
-      "liablely",
-      "liabling"
+      "introductory",
+      "introductorys",
+      "introductoryes",
+      "introductoryed",
+      "introductoryd",
+      "introductorying",
+      "introductoryly",
+      "introductories",
+      "introductoried",
+      "introductorily"
     ],
-    "celpipNote": "Prices are liable to change（价格可能变动）；You are liable for any damage（损坏由你负责）。"
+    "celpipNote": "introductory price 首月优惠价，广告里很常见。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "3",
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "allegedly",
-    "pos": "adv.",
-    "ipa": "/əˈledʒɪdli/",
-    "zh": "据称",
-    "en": "Used to report something that people say is true but has not been proved.",
+    "word": "upcoming",
+    "pos": "adj.",
+    "ipa": "/ˈʌpkʌmɪŋ/",
+    "zh": "即将到来的",
+    "en": "Happening soon.",
     "collocations": [
-      "allegedly stole",
-      "allegedly involved",
-      "allegedly caused"
+      "the upcoming meeting",
+      "upcoming events"
     ],
-    "example": "The man allegedly broke into three cars on the same street.",
-    "exampleZh": "据称，这名男子在同一条街上撬了三辆车。",
+    "example": "Please read the report before the upcoming meeting.",
+    "exampleZh": "请在即将召开的会议之前读完这份报告。",
     "related": [
-      "allege (v.)",
-      "alleged (adj.)",
-      "allegation (n.)"
+      "forthcoming (adj.)"
     ],
     "stems": [
-      "allegedly",
-      "allegedlys",
-      "allegedlyes",
-      "allegedlyed",
-      "allegedlyd",
-      "allegedlying",
-      "allegedlyly",
-      "allegedlies",
-      "allegedlied",
-      "allegedlily"
+      "upcoming",
+      "upcomings",
+      "upcominges",
+      "upcominged",
+      "upcomingd",
+      "upcominging",
+      "upcomingly"
     ],
-    "celpipNote": "新闻必备词：用 allegedly 表示“还没证实”，避免直接指控。"
+    "celpipNote": "写作里可替换 next：the upcoming election。",
+    "freq": {
+      "tests": 4,
+      "n": 8,
+      "which": [
+        "6",
+        "Set 12-1",
+        "Set 12-2",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "allegation",
-    "pos": "n.",
-    "ipa": "/ˌæləˈɡeɪʃn/",
-    "zh": "指控、说法（未证实）",
-    "en": "A statement that someone has done something wrong, made without proof.",
+    "word": "forthcoming",
+    "pos": "adj.",
+    "ipa": "/ˌfɔːrθˈkʌmɪŋ/",
+    "zh": "即将到来的；（信息、帮助）现成的、愿意提供的",
+    "en": "Happening soon; (of information or help) given or available when needed.",
     "collocations": [
-      "deny the allegation",
-      "serious allegations",
-      "investigate allegations"
+      "the forthcoming report",
+      "not forthcoming"
     ],
-    "example": "The manager denied the allegation that staff were not paid for overtime.",
-    "exampleZh": "经理否认了员工加班没有报酬的指控。",
+    "example": "More details about the new schedule will be forthcoming next week.",
+    "exampleZh": "新时间表的更多细节下周就会公布。",
     "related": [
-      "allege (v.)",
-      "allegedly (adv.)"
+      "upcoming (adj.)"
     ],
     "stems": [
-      "allegation",
-      "allegations",
-      "allegationes",
-      "allegationed",
-      "allegationd",
-      "allegationing",
-      "allegationly"
+      "forthcoming",
+      "forthcomings",
+      "forthcominges",
+      "forthcominged",
+      "forthcomingd",
+      "forthcominging",
+      "forthcomingly"
     ],
-    "celpipNote": "deny the allegations（否认指控）是新闻固定搭配。"
+    "celpipNote": "He was not very forthcoming 他不太愿意多说。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "2",
+        "4"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "conspiracy",
-    "pos": "n.",
-    "ipa": "/kənˈspɪrəsi/",
-    "zh": "阴谋、共谋",
-    "en": "A secret plan by a group to do something harmful or illegal.",
+    "word": "postpone",
+    "pos": "v.",
+    "ipa": "/poʊˈspoʊn/",
+    "zh": "推迟，延期",
+    "en": "To change an event to a later time.",
     "collocations": [
-      "conspiracy theory",
-      "be charged with conspiracy",
-      "a conspiracy to"
+      "postpone a meeting",
+      "postpone until"
     ],
-    "example": "My uncle believes in every conspiracy theory he reads online.",
-    "exampleZh": "我叔叔网上看到什么阴谋论都信。",
+    "example": "The game was postponed because of the snowstorm.",
+    "exampleZh": "比赛因为暴风雪推迟了。",
     "related": [
-      "conspire (v.)"
+      "postponement (n.)",
+      "put off (v.)"
     ],
     "stems": [
-      "conspiracy",
-      "conspiracys",
-      "conspiracyes",
-      "conspiracyed",
-      "conspiracyd",
-      "conspiracying",
-      "conspiracyly",
-      "conspiracies",
-      "conspiracied",
-      "conspiracily"
+      "postpone",
+      "postpones",
+      "postponees",
+      "postponeed",
+      "postponed",
+      "postponeing",
+      "postponely",
+      "postponing"
     ],
-    "celpipNote": "conspiracy theory（阴谋论）在讨论网络信息时非常常用。"
+    "celpipNote": "= put off；邮件常用：Could we postpone our meeting until Friday?",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "7",
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "faction",
-    "pos": "n.",
-    "ipa": "/ˈfækʃn/",
-    "zh": "派系、小集团",
-    "en": "A small group within a larger group that disagrees with the others.",
+    "word": "proceed",
+    "pos": "v.",
+    "ipa": "/proʊˈsiːd/",
+    "zh": "继续进行；(proceeds) 收益",
+    "en": "To continue or go forward; (proceeds, n.) the money earned from selling something.",
     "collocations": [
-      "rival factions",
-      "a small faction",
-      "faction within the party"
+      "proceed with",
+      "the proceeds of"
     ],
-    "example": "The parents' committee split into two factions over the school uniform question.",
-    "exampleZh": "家长委员会因为校服问题分成了两派。",
+    "example": "After the safety check, the work can proceed as planned.",
+    "exampleZh": "安全检查之后，工程可以按计划继续进行。",
     "related": [
-      "factional (adj.)"
+      "procedure (n.)",
+      "process (n.)"
     ],
     "stems": [
-      "faction",
-      "factions",
-      "factiones",
-      "factioned",
-      "factiond",
-      "factioning",
-      "factionly"
+      "proceed",
+      "proceeds",
+      "proceedes",
+      "proceeded",
+      "proceedd",
+      "proceeding",
+      "proceedly"
     ],
-    "celpipNote": "社团、工会、政党内部的“派系”都可用 faction。"
+    "celpipNote": "考题原句：she used the proceeds to finance a trip（卖东西得到的钱）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "10",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "coup",
-    "pos": "n.",
-    "ipa": "/kuː/",
-    "zh": "政变；（意外的）成功",
-    "en": "A sudden, often violent, takeover of a government; also a surprising success.",
+    "word": "implement",
+    "pos": "v.",
+    "ipa": "/ˈɪmplɪment/",
+    "zh": "实施，执行",
+    "en": "To put a plan or decision into action.",
     "collocations": [
-      "military coup",
-      "attempted coup",
-      "a major coup"
+      "implement a plan",
+      "implement changes"
     ],
-    "example": "Getting the famous chef to open a restaurant in our small town was a real coup.",
-    "exampleZh": "能请到那位名厨在我们小镇开餐厅，真是一大成功。",
+    "example": "The school implemented a new recycling program in September.",
+    "exampleZh": "学校九月开始实施新的回收计划。",
     "related": [
-      "coup d'état"
+      "implementation (n.)"
     ],
     "stems": [
-      "coup",
-      "coups",
-      "coupes",
-      "couped",
-      "coupd",
-      "couping",
-      "couply"
+      "implement",
+      "implements",
+      "implementes",
+      "implemented",
+      "implementd",
+      "implementing",
+      "implemently"
     ],
-    "celpipNote": "发音是 /kuː/，p 不发音。比喻义：Hiring her was a real coup（请到她真是一大成功）。"
+    "celpipNote": "政策类阅读常见：the policy was implemented last year。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "8"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "surveillance",
-    "pos": "n.",
-    "ipa": "/sərˈveɪləns/",
-    "zh": "监视、监控",
-    "en": "Careful watching of a person or place, often by police or cameras.",
+    "word": "facilitate",
+    "pos": "v.",
+    "ipa": "/fəˈsɪlɪteɪt/",
+    "zh": "促进，推动；使便利",
+    "en": "To make something easier or help it happen.",
     "collocations": [
-      "surveillance camera",
-      "under surveillance",
-      "video surveillance"
+      "facilitate communication",
+      "facilitate a meeting"
     ],
-    "example": "The building installed surveillance cameras after several parcels were stolen.",
-    "exampleZh": "在几次包裹被偷之后，这栋楼装了监控摄像头。",
+    "example": "A shared calendar facilitates planning for the whole team.",
+    "exampleZh": "共享日历让整个团队安排计划更方便。",
     "related": [
-      "survey (v.)"
+      "facilitator (n.)"
     ],
     "stems": [
-      "surveillance",
-      "surveillances",
-      "surveillancees",
-      "surveillanceed",
-      "surveillanced",
-      "surveillanceing",
-      "surveillancely",
-      "surveillancing"
+      "facilitate",
+      "facilitates",
+      "facilitatees",
+      "facilitateed",
+      "facilitated",
+      "facilitateing",
+      "facilitately",
+      "facilitating"
     ],
-    "celpipNote": "surveillance camera = security camera（监控摄像头），隐私话题常考。"
+    "celpipNote": "a facilitator 会议主持人、引导者。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "6",
+        "7"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "petition",
-    "pos": "n. / v.",
-    "ipa": "/pəˈtɪʃn/",
-    "zh": "请愿（书）；正式申请",
-    "en": "A written request signed by many people asking for something to be done.",
+    "word": "prompt",
+    "pos": "v. / adj.",
+    "ipa": "/prɑːmpt/",
+    "zh": "促使，激发；迅速的",
+    "en": "To cause someone to do something; (adj.) done quickly, without delay.",
     "collocations": [
-      "sign a petition",
-      "start a petition",
-      "online petition"
+      "prompt someone to",
+      "a prompt reply"
     ],
-    "example": "More than two thousand residents signed a petition to keep the pool open.",
-    "exampleZh": "两千多名居民签署请愿书，要求游泳池继续开放。",
+    "example": "The long line at the counter prompted the store to open a second register.",
+    "exampleZh": "柜台前排起的长队促使商店又开了一个收银台。",
     "related": [
-      "petitioner (n.)"
+      "promptly (adv.)"
     ],
     "stems": [
-      "petition",
-      "petitions",
-      "petitiones",
-      "petitioned",
-      "petitiond",
-      "petitioning",
-      "petitionly"
+      "prompt",
+      "prompts",
+      "promptes",
+      "prompted",
+      "promptd",
+      "prompting",
+      "promptly"
     ],
-    "celpipNote": "社区题高频：start an online petition to save the park（发起线上请愿保护公园）。"
+    "celpipNote": "考题原句：Emily's actions were prompted by a survival course。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "1",
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "disclosure",
-    "pos": "n.",
-    "ipa": "/dɪsˈkloʊʒər/",
-    "zh": "披露、公开",
-    "en": "The act of making known information that was secret.",
+    "word": "bid",
+    "pos": "n. / v.",
+    "ipa": "/bɪd/",
+    "zh": "投标，竞标；出价",
+    "en": "An offer to do work or pay a certain price; to make such an offer.",
     "collocations": [
-      "public disclosure",
-      "full disclosure",
-      "disclosure of information"
+      "bid on a contract",
+      "a winning bid"
     ],
-    "example": "The new law requires full disclosure of any known problems before a house is sold.",
-    "exampleZh": "新法律要求房子出售前完全披露所有已知问题。",
+    "example": "Three companies made a bid to build the new library.",
+    "exampleZh": "三家公司投标承建新图书馆。",
     "related": [
-      "disclose (v.)"
+      "bidder (n.)"
     ],
     "stems": [
-      "disclosure",
-      "disclosures",
-      "disclosurees",
-      "disclosureed",
-      "disclosured",
-      "disclosureing",
-      "disclosurely",
-      "disclosuring"
+      "bid",
+      "bids",
+      "bides",
+      "bided",
+      "bidd",
+      "biding",
+      "bidly",
+      "bidded",
+      "bidding"
     ],
-    "celpipNote": "full disclosure 常在口语里说：先声明一下，我和这家公司有关系。"
+    "celpipNote": "考题原句：businesses can bid on work in different provinces。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "2",
+        "5"
+      ]
+    }
   },
   {
     "id": 13,
-    "word": "anonymous",
-    "pos": "adj.",
-    "ipa": "/əˈnɑːnɪməs/",
-    "zh": "匿名的",
-    "en": "Done or given by someone whose name is not known or not made public.",
+    "word": "offset",
+    "pos": "v.",
+    "ipa": "/ˌɔːfˈset/",
+    "zh": "弥补，抵消",
+    "en": "To balance one thing against another so that the effect is reduced.",
     "collocations": [
-      "remain anonymous",
-      "anonymous donor",
-      "anonymous survey"
+      "offset the cost",
+      "offset by"
     ],
-    "example": "The employee survey is anonymous, so please be honest.",
-    "exampleZh": "员工问卷是匿名的，所以请如实回答。",
-    "related": [
-      "anonymously (adv.)",
-      "anonymity (n.)"
-    ],
+    "example": "The higher salary will offset the cost of the longer commute.",
+    "exampleZh": "更高的工资会抵消通勤更远带来的花费。",
+    "related": [],
     "stems": [
-      "anonymous",
-      "anonymouss",
-      "anonymouses",
-      "anonymoused",
-      "anonymousd",
-      "anonymousing",
-      "anonymously"
+      "offset",
+      "offsets",
+      "offsetes",
+      "offseted",
+      "offsetd",
+      "offseting",
+      "offsetly",
+      "offsetted",
+      "offsetting"
     ],
-    "celpipNote": "The survey is anonymous（问卷是匿名的）：职场调查常见。"
+    "celpipNote": "考题原句：blogging offsets the intense challenges of parenthood。",
+    "freq": {
+      "tests": 2,
+      "n": 4,
+      "which": [
+        "10",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 14,
-    "word": "solely",
-    "pos": "adv.",
-    "ipa": "/ˈsoʊlli/",
-    "zh": "仅仅、唯一地",
-    "en": "Only; not involving anyone or anything else.",
+    "word": "obsolete",
+    "pos": "adj.",
+    "ipa": "/ˌɑːbsəˈliːt/",
+    "zh": "过时的，淘汰的",
+    "en": "No longer used because something newer has replaced it.",
     "collocations": [
-      "solely responsible",
-      "solely for",
-      "based solely on"
+      "become obsolete",
+      "obsolete equipment"
     ],
-    "example": "The decision was based solely on the results of the inspection.",
-    "exampleZh": "这个决定完全基于检查结果。",
+    "example": "Our old printer is obsolete, and nobody sells ink for it any more.",
+    "exampleZh": "我们的旧打印机已经过时了，没人再卖它的墨水。",
+    "related": [],
+    "stems": [
+      "obsolete",
+      "obsoletes",
+      "obsoletees",
+      "obsoleteed",
+      "obsoleted",
+      "obsoleteing",
+      "obsoletely",
+      "obsoleting"
+    ],
+    "celpipNote": "科技话题常用：fax machines are almost obsolete。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "6",
+        "Set 13-1"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "word": "viable",
+    "pos": "adj.",
+    "ipa": "/ˈvaɪəbl/",
+    "zh": "可行的，切实可行的",
+    "en": "Able to work successfully.",
+    "collocations": [
+      "a viable option",
+      "economically viable"
+    ],
+    "example": "Working from home two days a week is a viable option for our team.",
+    "exampleZh": "每周在家工作两天，对我们团队是可行的办法。",
     "related": [
-      "sole (adj.)"
+      "viability (n.)"
     ],
     "stems": [
-      "solely",
-      "solelys",
-      "solelyes",
-      "solelyed",
-      "solelyd",
-      "solelying",
-      "solelyly",
-      "solelies",
-      "solelied",
-      "solelily"
+      "viable",
+      "viables",
+      "viablees",
+      "viableed",
+      "viabled",
+      "viableing",
+      "viablely",
+      "viabling"
     ],
-    "celpipNote": "You are solely responsible for…（由你全权负责）是合同和规定里的常见句。"
+    "celpipNote": "提建议时：It is the only viable solution。",
+    "freq": {
+      "tests": 3,
+      "n": 5,
+      "which": [
+        "4",
+        "6",
+        "7"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "word": "recognition",
+    "pos": "n.",
+    "ipa": "/ˌrekəɡˈnɪʃn/",
+    "zh": "认可，赞誉；认出",
+    "en": "Public praise for something good; knowing who or what something is.",
+    "collocations": [
+      "in recognition of",
+      "receive recognition"
+    ],
+    "example": "She received an award in recognition of twenty years of service.",
+    "exampleZh": "她获得一个奖项，以表彰她二十年的服务。",
+    "related": [
+      "recognize (v.)"
+    ],
+    "stems": [
+      "recognition",
+      "recognitions",
+      "recognitiones",
+      "recognitioned",
+      "recognitiond",
+      "recognitioning",
+      "recognitionly"
+    ],
+    "celpipNote": "in recognition of her hard work 为表彰她的努力。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "6",
+        "10"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "word": "accountability",
+    "pos": "n.",
+    "ipa": "/əˌkaʊntəˈbɪləti/",
+    "zh": "责任制，问责",
+    "en": "The fact of being responsible for what you do and able to explain it.",
+    "collocations": [
+      "accountability for",
+      "public accountability"
+    ],
+    "example": "The new rules bring more accountability for how public money is spent.",
+    "exampleZh": "新规让公共资金的使用更加有人负责、可被问责。",
+    "related": [
+      "accountable (adj.)"
+    ],
+    "stems": [
+      "accountability",
+      "accountabilitys",
+      "accountabilityes",
+      "accountabilityed",
+      "accountabilityd",
+      "accountabilitying",
+      "accountabilityly",
+      "accountabilities",
+      "accountabilitied",
+      "accountabilitily"
+    ],
+    "celpipNote": "be held accountable for 被追究责任。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "10",
+        "Set 13-2"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "The Case of the Fake Parking Company";
-const PASSAGE_TITLE_ZH = "假停车公司案";
+const PASSAGE_TITLE = "The New Community Centre";
+const PASSAGE_TITLE_ZH = "新社区中心";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Last spring, drivers in our neighbourhood began receiving parking tickets from a company nobody had heard of.",
-    "zh": "去年春天，我们社区的司机开始收到一家谁都没听说过的公司开的停车罚单。",
-    "words": []
+    "en": "Last spring the city asked companies to make a bid to build a new community centre.",
+    "zh": "去年春天，市里请各家公司投标建一座新社区中心。",
+    "words": [
+      "bid"
+    ]
   },
   {
     "id": 2,
-    "en": "The tickets said that drivers were liable for a fine of ninety dollars, payable within seven days.",
-    "zh": "罚单上说，司机须承担九十元罚款，七天内付清。",
+    "en": "The old centre was cramped, and most of its equipment was obsolete.",
+    "zh": "旧中心很狭窄，大部分设备都过时了。",
     "words": [
-      "liable"
+      "obsolete"
     ]
   },
   {
     "id": 3,
-    "en": "Some people paid quickly; they felt held hostage by the threat of higher fees.",
-    "zh": "有些人很快就付了；他们觉得被更高罚款的威胁“绑架”了。",
+    "en": "The winning company promised to implement the plan quickly and to hire local workers.",
+    "zh": "中标的公司承诺尽快实施计划，并雇用本地工人。",
     "words": [
-      "hostage"
+      "implement"
     ]
   },
   {
     "id": 4,
-    "en": "A local teacher was suspicious and started an online petition asking the city to investigate.",
-    "zh": "一位本地老师起了疑心，发起了一份线上请愿，要求市政府调查。",
+    "en": "Each new worker was given a mentor and an introductory safety course.",
+    "zh": "每个新工人都配了一位导师，还要上一门入门安全课。",
     "words": [
-      "petition"
+      "mentor",
+      "introductory"
     ]
   },
   {
     "id": 5,
-    "en": "Within a week, an anonymous caller told the local newspaper that the company had no licence at all.",
-    "zh": "一周之内，一个匿名来电者告诉本地报纸，这家公司根本没有执照。",
+    "en": "In the summer, heavy rain prompted the manager to postpone the work for two weeks.",
+    "zh": "夏天的一场大雨，促使经理把工程推迟了两个星期。",
     "words": [
-      "anonymous"
+      "postpone",
+      "prompt"
     ]
   },
   {
     "id": 6,
-    "en": "Police placed the company's office under surveillance, and two weeks later they carried out a raid.",
-    "zh": "警方对这家公司的办公室进行了监视，两周后实施了突击搜查。",
+    "en": "Some people worried that the project was no longer viable, but the city decided to proceed.",
+    "zh": "有人担心这个项目已经不可行了，可市里决定继续进行。",
     "words": [
-      "raid",
-      "surveillance"
+      "proceed",
+      "viable"
     ]
   },
   {
     "id": 7,
-    "en": "The owner allegedly printed the tickets at home and collected more than forty thousand dollars.",
-    "zh": "据称，老板在家里打印罚单，收了四万多元。",
+    "en": "Families whose street was closed received a small compensation, which helped to offset their parking costs.",
+    "zh": "街道被封的人家得到了一小笔补偿，帮他们抵消了停车费。",
     "words": [
-      "allegedly"
+      "compensation",
+      "offset"
     ]
   },
   {
     "id": 8,
-    "en": "He denied every allegation and said the idea came solely from his business partner.",
-    "zh": "他否认了所有指控，说这个主意完全是他的生意伙伴出的。",
+    "en": "A weekly public meeting facilitated communication and gave the project more accountability.",
+    "zh": "每周一次的公开会议方便了沟通，也让这个项目更有人负责。",
     "words": [
-      "allegation",
-      "solely"
+      "facilitate",
+      "accountability"
     ]
   },
   {
     "id": 9,
-    "en": "Investigators, however, found emails that suggested a conspiracy between the two men.",
-    "zh": "然而，调查人员找到的电子邮件显示两人是共谋。",
+    "en": "The workers showed great commitment, often staying late to finish on time.",
+    "zh": "工人们非常投入，常常留下来加班，好按时完工。",
     "words": [
-      "conspiracy"
+      "commitment"
     ]
   },
   {
     "id": 10,
-    "en": "The prosecutor's office decided to prosecute both of them for fraud.",
-    "zh": "检察官办公室决定以欺诈罪起诉两人。",
+    "en": "Details of the upcoming opening party will be forthcoming in the next newsletter.",
+    "zh": "即将举行的开幕派对的详情会在下一期通讯里公布。",
     "words": [
-      "prosecute"
+      "upcoming",
+      "forthcoming"
     ]
   },
   {
     "id": 11,
-    "en": "At the next council meeting, one faction demanded stronger rules, while another worried about too much paperwork.",
-    "zh": "在接下来的议会会议上，一派要求更严格的规定，另一派则担心手续太多。",
+    "en": "At the party, the city will give the workers a plaque in recognition of their hard work.",
+    "zh": "派对上，市里会送给工人们一块牌匾，表彰他们的辛勤工作。",
     "words": [
-      "faction"
-    ]
-  },
-  {
-    "id": 12,
-    "en": "In the end, the council passed a rule requiring public disclosure of every licensed parking company, which the newspaper called a small coup for ordinary drivers.",
-    "zh": "最后，议会通过一项规定，要求公开所有持牌停车公司的信息，报纸称这是普通司机的一次小胜利。",
-    "words": [
-      "coup",
-      "disclosure"
+      "recognition"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. How did the newspaper learn that the company had no licence?",
+    "question": "1. Why was a new community centre needed?",
     "options": [
-      "From the police raid",
-      "From an unnamed caller",
-      "From the business partner",
-      "From the city council"
+      "The old one burned down",
+      "The old one was cramped and its equipment was obsolete",
+      "The city had too much money",
+      "The old one was too far away"
     ],
     "answer": 1,
-    "explanation": "第 5 句：an anonymous caller told the local newspaper…"
+    "explanation": "第 2 句：The old centre was cramped, and most of its equipment was obsolete。"
   },
   {
-    "question": "2. What did the owner claim?",
+    "question": "2. Why was the work postponed?",
     "options": [
-      "That he had a valid licence",
-      "That the tickets were printed by the city",
-      "That his partner was the only one responsible for the idea",
-      "That he had never collected any money"
-    ],
-    "answer": 2,
-    "explanation": "第 8 句：the idea came solely from his business partner。"
-  },
-  {
-    "question": "3. What new rule did the council pass?",
-    "options": [
-      "All parking fines must be paid within seven days",
-      "Information about licensed parking companies must be made public",
-      "Surveillance cameras must be installed in every parking lot",
-      "Online petitions are no longer allowed"
+      "The workers went on strike",
+      "Heavy rain",
+      "The money ran out",
+      "The mentor was sick"
     ],
     "answer": 1,
-    "explanation": "最后一句：public disclosure of every licensed parking company。"
+    "explanation": "第 5 句：heavy rain prompted the manager to postpone the work。"
+  },
+  {
+    "question": "3. What did families on the closed street receive?",
+    "options": [
+      "Free parking passes",
+      "A small compensation",
+      "A new kitchen",
+      "An introductory course"
+    ],
+    "answer": 1,
+    "explanation": "第 7 句：received a small compensation。"
   }
 ];

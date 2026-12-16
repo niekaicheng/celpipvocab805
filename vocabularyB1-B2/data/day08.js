@@ -1,548 +1,721 @@
 // CELPIP CLB 7 每日词汇 · Day 8 内容数据（由 src/day08.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 8,
+  "uid": 60,
   "level": "B2",
-  "theme": "政府、法律、政策与公共管理 B2（2/3）",
-  "themeEn": "Government, Law & Public Policy (2/3)",
-  "subtitle": "第一层 · 场景 1：政府、法律、政策与公共管理 B2（2/3） 全 14 词"
+  "theme": "故事高频词：城市、房产与日常生活 B2",
+  "themeEn": "Story Words in the Test: City, Property & Daily Life",
+  "subtitle": "第一层：故事高频词：城市、房产与日常生活 B2 全 17 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "amend",
-    "pos": "v.",
-    "ipa": "/əˈmend/",
-    "zh": "修改、修订（法律、文件）",
-    "en": "To make small changes to a law, rule or document, usually to improve it.",
+    "word": "estate",
+    "pos": "n.",
+    "ipa": "/ɪˈsteɪt/",
+    "zh": "庄园，大片地产；(real estate) 房地产；遗产",
+    "en": "A large area of land with a big house; (real estate) property such as land and buildings.",
     "collocations": [
-      "amend a law",
-      "amend the bylaw",
-      "amended version"
+      "real estate agent",
+      "a country estate"
     ],
-    "example": "The city agreed to amend the parking bylaw after many complaints from residents.",
-    "exampleZh": "在居民多次投诉后，市政府同意修改停车规定。",
-    "related": [
-      "amendment (n.)"
-    ],
+    "example": "My cousin works as a real estate agent and sells houses near the lake.",
+    "exampleZh": "我表哥是房产中介，卖湖边的房子。",
+    "related": [],
     "stems": [
-      "amend",
-      "amends",
-      "amendes",
-      "amended",
-      "amendd",
-      "amending",
-      "amendly"
+      "estate",
+      "estates",
+      "estatees",
+      "estateed",
+      "estated",
+      "estateing",
+      "estately",
+      "estating",
+      "real estate"
     ],
-    "celpipNote": "市政规定叫 bylaw，amend a bylaw（修改市政规定）是社区新闻常见表达。"
+    "celpipNote": "考题原句：a local real estate agent 房产中介。",
+    "freq": {
+      "tests": 3,
+      "n": 5,
+      "which": [
+        "3",
+        "6",
+        "7"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "abolish",
-    "pos": "v.",
-    "ipa": "/əˈbɑːlɪʃ/",
-    "zh": "废除、取消",
-    "en": "To officially end a law, system or practice.",
+    "word": "amenity",
+    "pos": "n.",
+    "ipa": "/əˈmenəti/",
+    "zh": "便利设施",
+    "en": "Something that makes a place comfortable or easy to live in, such as a pool or a park.",
     "collocations": [
-      "abolish a tax",
-      "abolish a fee",
-      "be abolished"
+      "local amenities",
+      "building amenities"
     ],
-    "example": "Many parents hope the school board will abolish the fee for school buses.",
-    "exampleZh": "许多家长希望教育局取消校车费。",
-    "related": [
-      "abolition (n.)"
-    ],
+    "example": "The building's amenities include a small gym and a rooftop garden.",
+    "exampleZh": "这栋楼的配套设施有一个小健身房和一个屋顶花园。",
+    "related": [],
     "stems": [
-      "abolish",
-      "abolishs",
-      "abolishes",
-      "abolished",
-      "abolishd",
-      "abolishing",
-      "abolishly"
+      "amenity",
+      "amenitys",
+      "amenityes",
+      "amenityed",
+      "amenityd",
+      "amenitying",
+      "amenityly",
+      "amenities",
+      "amenitied",
+      "amenitily"
     ],
-    "celpipNote": "abolish 语气比 cancel 更正式、更彻底，常用于制度、税费。"
+    "celpipNote": "租房广告常见：amenities include a gym and laundry。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "4",
+        "5"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "enact",
-    "pos": "v.",
-    "ipa": "/ɪˈnækt/",
-    "zh": "颁布、制定（法律）",
-    "en": "To make something into law; to put a plan into action.",
+    "word": "communal",
+    "pos": "adj.",
+    "ipa": "/kəˈmjuːnl/",
+    "zh": "公共的，公用的",
+    "en": "Shared by a group of people.",
     "collocations": [
-      "enact a law",
-      "enact legislation",
-      "enact a policy"
+      "a communal kitchen",
+      "communal garden"
     ],
-    "example": "The province enacted a new law to protect delivery workers from unfair pay.",
-    "exampleZh": "该省颁布了一项新法律，保护外卖员不被克扣工资。",
+    "example": "The students share a communal kitchen on each floor.",
+    "exampleZh": "学生们每层共用一个公共厨房。",
     "related": [
-      "enactment (n.)"
+      "community (n.)"
     ],
     "stems": [
-      "enact",
-      "enacts",
-      "enactes",
-      "enacted",
-      "enactd",
-      "enacting",
-      "enactly"
+      "communal",
+      "communals",
+      "communales",
+      "communaled",
+      "communald",
+      "communaling",
+      "communally"
     ],
-    "celpipNote": "pass a law 和 enact a law 意思接近，enact 更书面。"
+    "celpipNote": "学生宿舍：communal kitchen 公用厨房。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "7",
+        "9"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "veto",
-    "pos": "v. / n.",
-    "ipa": "/ˈviːtoʊ/",
-    "zh": "否决（权）",
-    "en": "To officially refuse to allow something; the right to do this.",
+    "word": "ferry",
+    "pos": "n. / v.",
+    "ipa": "/ˈferi/",
+    "zh": "渡轮；摆渡，运送",
+    "en": "A boat that carries people and cars across water; to carry people or things.",
     "collocations": [
-      "veto a decision",
-      "use a veto",
-      "have the power of veto"
+      "take the ferry",
+      "a ferry terminal"
     ],
-    "example": "The mayor used her veto to stop the plan to sell the public park.",
-    "exampleZh": "市长动用否决权，阻止了出售公共公园的计划。",
-    "related": [
-      "vetoes (pl.)"
-    ],
+    "example": "We took the ferry to the island and rode our bikes around it.",
+    "exampleZh": "我们坐渡轮去了岛上，骑自行车环岛转了一圈。",
+    "related": [],
     "stems": [
-      "veto",
-      "vetos",
-      "vetoes",
-      "vetoed",
-      "vetod",
-      "vetoing",
-      "vetoly"
+      "ferry",
+      "ferrys",
+      "ferryes",
+      "ferryed",
+      "ferryd",
+      "ferrying",
+      "ferryly",
+      "ferries",
+      "ferried",
+      "ferrily"
     ],
-    "celpipNote": "名词复数是 vetoes。日常也可以说 My wife vetoed the idea（我妻子否决了这个主意）。"
+    "celpipNote": "BC 省常见：the ferry to Vancouver Island。",
+    "freq": {
+      "tests": 2,
+      "n": 6,
+      "which": [
+        "3",
+        "6"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "concession",
+    "word": "portrait",
     "pos": "n.",
-    "ipa": "/kənˈseʃn/",
-    "zh": "让步；优惠；特许经营",
-    "en": "Something you agree to give up in order to end a disagreement; also a reduced price for some groups; or a right to sell goods in a place.",
+    "ipa": "/ˈpɔːrtrət/",
+    "zh": "肖像画，人像照片",
+    "en": "A painting or photo of a person, often of the face.",
     "collocations": [
-      "make a concession",
-      "concession fare",
-      "concession stand"
+      "paint a portrait",
+      "a family portrait"
     ],
-    "example": "After long talks, both sides made concessions and the strike ended.",
-    "exampleZh": "经过长时间谈判，双方都作了让步，罢工结束了。",
-    "related": [
-      "concede (v.)"
-    ],
+    "example": "A portrait of the school's first principal hangs in the main hall.",
+    "exampleZh": "学校第一任校长的肖像挂在大厅里。",
+    "related": [],
     "stems": [
-      "concession",
-      "concessions",
-      "concessiones",
-      "concessioned",
-      "concessiond",
-      "concessioning",
-      "concessionly"
+      "portrait",
+      "portraits",
+      "portraites",
+      "portraited",
+      "portraitd",
+      "portraiting",
+      "portraitly"
     ],
-    "celpipNote": "三个常用义：make concessions（让步）；concession fare（学生/老人优惠票）；concession stand（球场、电影院小卖部）。"
+    "celpipNote": "a portrait of the founder 创始人的肖像。",
+    "freq": {
+      "tests": 2,
+      "n": 5,
+      "which": [
+        "1",
+        "6"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "nominee",
+    "word": "tournament",
     "pos": "n.",
-    "ipa": "/ˌnɑːmɪˈniː/",
-    "zh": "被提名人",
-    "en": "A person who has been officially suggested for a job, position or prize.",
+    "ipa": "/ˈtʊrnəmənt/",
+    "zh": "锦标赛，比赛",
+    "en": "A competition with many players or teams and several games.",
     "collocations": [
-      "award nominee",
-      "the party's nominee",
-      "Oscar nominee"
+      "a hockey tournament",
+      "win a tournament"
     ],
-    "example": "Each nominee for the community award will be invited to the dinner.",
-    "exampleZh": "社区奖的每一位被提名人都会受邀出席晚宴。",
-    "related": [
-      "nominate (v.)",
-      "nomination (n.)"
-    ],
+    "example": "My son's team is playing in a hockey tournament this weekend.",
+    "exampleZh": "我儿子的球队这个周末参加冰球锦标赛。",
+    "related": [],
     "stems": [
-      "nominee",
-      "nominees",
-      "nomineees",
-      "nomineeed",
-      "nomineed",
-      "nomineeing",
-      "nomineely",
-      "nomineing"
+      "tournament",
+      "tournaments",
+      "tournamentes",
+      "tournamented",
+      "tournamentd",
+      "tournamenting",
+      "tournamently"
     ],
-    "celpipNote": "后缀 -ee 表示“被……的人”：employee、trainee、nominee。"
+    "celpipNote": "a weekend hockey tournament 周末冰球赛。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "8",
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "nomination",
-    "pos": "n.",
-    "ipa": "/ˌnɑːmɪˈneɪʃn/",
-    "zh": "提名、任命",
-    "en": "The act of officially suggesting someone for a position or prize.",
+    "word": "applaud",
+    "pos": "v.",
+    "ipa": "/əˈplɔːd/",
+    "zh": "鼓掌；称赞，赞同",
+    "en": "To clap to show approval; to say that you approve of something.",
     "collocations": [
-      "receive a nomination",
-      "nomination form",
-      "win the nomination"
+      "applaud loudly",
+      "applaud a decision"
     ],
-    "example": "She received a nomination for Volunteer of the Year from her neighbours.",
-    "exampleZh": "她被邻居们提名为年度志愿者。",
+    "example": "Parents applauded the school's decision to add more sports.",
+    "exampleZh": "家长们称赞学校增加体育课的决定。",
     "related": [
-      "nominate (v.)",
-      "nominee (n.)"
+      "applause (n.)"
     ],
     "stems": [
-      "nomination",
-      "nominations",
-      "nominationes",
-      "nominationed",
-      "nominationd",
-      "nominationing",
-      "nominationly"
+      "applaud",
+      "applauds",
+      "applaudes",
+      "applauded",
+      "applaudd",
+      "applauding",
+      "applaudly"
     ],
-    "celpipNote": "社区志愿者奖、员工奖常需要填写 nomination form（提名表）。"
+    "celpipNote": "考题原句：Anderson applauds a new atlas 称赞。",
+    "freq": {
+      "tests": 3,
+      "n": 3,
+      "which": [
+        "3",
+        "5",
+        "6"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "deputy",
-    "pos": "n. / adj.",
-    "ipa": "/ˈdepjuti/",
-    "zh": "副职、代理人；副的",
-    "en": "A person who is second in rank and can act for the person in charge.",
+    "word": "spin",
+    "pos": "v. / n.",
+    "ipa": "/spɪn/",
+    "zh": "旋转；动感单车（spin class）；（公关）包装说法",
+    "en": "To turn round and round quickly; (spin class) an exercise class on bikes; a way of presenting information to look good.",
     "collocations": [
-      "deputy mayor",
-      "deputy minister",
-      "deputy manager"
+      "spin class",
+      "put a positive spin on"
     ],
-    "example": "While the mayor was away, the deputy mayor opened the new library.",
-    "exampleZh": "市长外出期间，由副市长为新图书馆揭幕。",
-    "related": [
-      "deputize (v.)"
-    ],
+    "example": "I go to a spin class at the gym every Tuesday morning.",
+    "exampleZh": "我每个星期二早上去健身房上动感单车课。",
+    "related": [],
     "stems": [
-      "deputy",
-      "deputys",
-      "deputyes",
-      "deputyed",
-      "deputyd",
-      "deputying",
-      "deputyly",
-      "deputies",
-      "deputied",
-      "deputily"
+      "spin",
+      "spins",
+      "spines",
+      "spined",
+      "spind",
+      "spining",
+      "spinly",
+      "spinned",
+      "spinning",
+      "spun"
     ],
-    "celpipNote": "加拿大政府里 deputy minister（副部长）是最高级的公务员，不是政治任命的部长。"
+    "celpipNote": "考题：the ceiling fan won't spin；Beginner Spin Class。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "7",
+        "9"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "aide",
-    "pos": "n.",
-    "ipa": "/eɪd/",
-    "zh": "助手、助理",
-    "en": "A person whose job is to help someone important, especially in government.",
+    "word": "convey",
+    "pos": "v.",
+    "ipa": "/kənˈveɪ/",
+    "zh": "传达，表达；运送",
+    "en": "To express a feeling or idea; to carry something from one place to another.",
     "collocations": [
-      "political aide",
-      "senior aide",
-      "teacher's aide"
+      "convey a message",
+      "convey feelings"
     ],
-    "example": "An aide to the minister answered our questions after the meeting.",
-    "exampleZh": "部长的一位助手在会后回答了我们的问题。",
-    "related": [
-      "aid (v./n.)"
-    ],
+    "example": "Her smile conveyed how happy she was to see us.",
+    "exampleZh": "她的笑容表达了她见到我们有多高兴。",
+    "related": [],
     "stems": [
-      "aide",
-      "aides",
-      "aidees",
-      "aideed",
-      "aided",
-      "aideing",
-      "aidely",
-      "aiding"
+      "convey",
+      "conveys",
+      "conveyes",
+      "conveyed",
+      "conveyd",
+      "conveying",
+      "conveyly",
+      "conveies",
+      "conveied",
+      "conveily"
     ],
-    "celpipNote": "注意拼写：aide 是“助手（人）”，aid 是“帮助、援助”。"
+    "celpipNote": "写作：The article conveys the writer's concern。",
+    "freq": {
+      "tests": 3,
+      "n": 3,
+      "which": [
+        "3",
+        "9",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "bureau",
-    "pos": "n.",
-    "ipa": "/ˈbjʊroʊ/",
-    "zh": "局、办事处",
-    "en": "A government department or an office that provides information or a service.",
+    "word": "perceive",
+    "pos": "v.",
+    "ipa": "/pərˈsiːv/",
+    "zh": "察觉；认为，看待",
+    "en": "To notice something; to think of something in a particular way.",
     "collocations": [
-      "tourist bureau",
-      "credit bureau",
-      "Better Business Bureau"
+      "perceive as",
+      "widely perceived"
     ],
-    "example": "You can check a company's reviews with the Better Business Bureau before hiring it.",
-    "exampleZh": "雇用一家公司之前，你可以在商业改进局查看它的评价。",
+    "example": "Many people perceive the downtown area as unsafe at night.",
+    "exampleZh": "很多人认为市中心晚上不安全。",
     "related": [
-      "bureaucracy (n.)",
-      "bureaucrat (n.)"
+      "perception (n.)"
     ],
     "stems": [
-      "bureau",
-      "bureaus",
-      "bureaues",
-      "bureaued",
-      "bureaud",
-      "bureauing",
-      "bureauly"
+      "perceive",
+      "perceives",
+      "perceivees",
+      "perceiveed",
+      "perceived",
+      "perceiveing",
+      "perceively",
+      "perceiving"
     ],
-    "celpipNote": "加拿大生活常见：credit bureau（信用局，如 Equifax）、Better Business Bureau（商业改进局，可投诉商家）。"
+    "celpipNote": "be perceived as 被看作……",
+    "freq": {
+      "tests": 4,
+      "n": 4,
+      "which": [
+        "3",
+        "9",
+        "Set 12-1",
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "tribunal",
-    "pos": "n.",
-    "ipa": "/traɪˈbjuːnl/",
-    "zh": "审裁处、特别法庭",
-    "en": "A special court or official group that decides disagreements in a particular area.",
+    "word": "overlook",
+    "pos": "v.",
+    "ipa": "/ˌoʊvərˈlʊk/",
+    "zh": "忽略，忽视；俯瞰",
+    "en": "To fail to notice something; to have a view of something from above.",
     "collocations": [
-      "Landlord and Tenant Board tribunal",
-      "human rights tribunal",
-      "appeal to a tribunal"
+      "overlook a mistake",
+      "a room overlooking the sea"
     ],
-    "example": "The tenant took her complaint to a housing tribunal instead of a regular court.",
-    "exampleZh": "那位租客把投诉提交给了住房审裁处，而不是普通法院。",
+    "example": "Our hotel room overlooked the harbour, but the manager overlooked our complaint about the noise.",
+    "exampleZh": "我们的酒店房间俯瞰港口，可经理忽视了我们对噪音的投诉。",
     "related": [],
     "stems": [
-      "tribunal",
-      "tribunals",
-      "tribunales",
-      "tribunaled",
-      "tribunald",
-      "tribunaling",
-      "tribunally"
+      "overlook",
+      "overlooks",
+      "overlookes",
+      "overlooked",
+      "overlookd",
+      "overlooking",
+      "overlookly"
     ],
-    "celpipNote": "安大略的 Landlord and Tenant Board 就是一种 tribunal；比法院便宜、快。"
+    "celpipNote": "两个义都常考：overlooks genuine intelligence（忽视）；overlook the pool（俯瞰）。",
+    "freq": {
+      "tests": 4,
+      "n": 5,
+      "which": [
+        "3",
+        "5",
+        "6",
+        "8"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "regime",
+    "word": "obstacle",
     "pos": "n.",
-    "ipa": "/reɪˈʒiːm/",
-    "zh": "政权；制度、体制",
-    "en": "A government, especially one not elected fairly; also a system of rules.",
+    "ipa": "/ˈɑːbstəkl/",
+    "zh": "障碍，困难",
+    "en": "Something that blocks your way or makes progress difficult.",
     "collocations": [
-      "military regime",
-      "tax regime",
-      "training regime"
+      "overcome an obstacle",
+      "a major obstacle"
     ],
-    "example": "The new tax regime makes it easier for small businesses to claim expenses.",
-    "exampleZh": "新的税收制度让小企业更容易申报开支。",
+    "example": "The cost of child care is a big obstacle for many parents who want to work.",
+    "exampleZh": "托儿费用是很多想工作的父母面临的一大障碍。",
     "related": [],
     "stems": [
-      "regime",
-      "regimes",
-      "regimees",
-      "regimeed",
-      "regimed",
-      "regimeing",
-      "regimely",
-      "regiming"
+      "obstacle",
+      "obstacles",
+      "obstaclees",
+      "obstacleed",
+      "obstacled",
+      "obstacleing",
+      "obstaclely",
+      "obstacling"
     ],
-    "celpipNote": "除政治义外，regime 还指“制度、规则体系”：a new tax regime；健身里 a training regime（训练计划）。"
+    "celpipNote": "language is the biggest obstacle 语言是最大的障碍（移民话题）。",
+    "freq": {
+      "tests": 2,
+      "n": 4,
+      "which": [
+        "2",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 13,
-    "word": "doctrine",
+    "word": "band-aid solution",
     "pos": "n.",
-    "ipa": "/ˈdɑːktrɪn/",
-    "zh": "教义；原则、主义",
-    "en": "A set of beliefs or principles held by a religion, political party or legal system.",
+    "ipa": "/ˈbænd eɪd səˈluːʃn/",
+    "zh": "权宜之计，治标不治本的办法",
+    "en": "A quick fix that does not solve the real problem.",
     "collocations": [
-      "religious doctrine",
-      "legal doctrine",
-      "military doctrine"
+      "only a band-aid solution"
     ],
-    "example": "The court followed the old doctrine that a person is innocent until proven guilty.",
-    "exampleZh": "法院遵循“未经证实有罪即为无罪”这一古老原则。",
-    "related": [
-      "doctrinal (adj.)"
-    ],
+    "example": "Adding one more bus is only a band-aid solution to the traffic problem.",
+    "exampleZh": "多加一班公交车只是解决交通问题的权宜之计。",
+    "related": [],
     "stems": [
-      "doctrine",
-      "doctrines",
-      "doctrinees",
-      "doctrineed",
-      "doctrined",
-      "doctrineing",
-      "doctrinely",
-      "doctrining"
+      "band-aid solution",
+      "band-aid solutions"
     ],
-    "celpipNote": "阅读里出现时通常是“一套原则/主张”，不一定和宗教有关。"
+    "celpipNote": "考题原句：a mere band-aid solution to Canada's lack of funding。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "4",
+        "5"
+      ]
+    }
   },
   {
     "id": 14,
-    "word": "embassy",
-    "pos": "n.",
-    "ipa": "/ˈembəsi/",
-    "zh": "大使馆",
-    "en": "The official building where an ambassador and staff from another country work.",
+    "word": "proposed",
+    "pos": "adj.",
+    "ipa": "/prəˈpoʊzd/",
+    "zh": "提议的，拟议的",
+    "en": "Suggested but not yet decided.",
     "collocations": [
-      "contact the embassy",
-      "embassy staff",
-      "the Canadian Embassy"
+      "the proposed plan",
+      "the proposed rule"
     ],
-    "example": "When his passport was stolen abroad, he went straight to the Canadian Embassy.",
-    "exampleZh": "他在国外护照被偷后，直接去了加拿大大使馆。",
+    "example": "Residents can comment on the proposed bike lanes until Friday.",
+    "exampleZh": "居民在星期五之前可以对拟议中的自行车道发表意见。",
     "related": [
-      "ambassador (n.)",
-      "consulate (n.) 领事馆"
+      "propose (v.)",
+      "proposal (n.)"
     ],
     "stems": [
-      "embassy",
-      "embassys",
-      "embassyes",
-      "embassyed",
-      "embassyd",
-      "embassying",
-      "embassyly",
-      "embassies",
-      "embassied",
-      "embassily"
+      "proposed",
+      "proposeds",
+      "proposedes",
+      "proposeded",
+      "proposedd",
+      "proposeding",
+      "proposedly",
+      "proposedded",
+      "proposedding",
+      "propose"
     ],
-    "celpipNote": "护照、签证问题常要联系 embassy（大使馆，在首都）或 consulate（领事馆，在其他城市）。"
+    "celpipNote": "考题原句：Under the proposed restriction, John would be allowed…",
+    "freq": {
+      "tests": 2,
+      "n": 10,
+      "which": [
+        "3",
+        "9"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "word": "restore",
+    "pos": "v.",
+    "ipa": "/rɪˈstɔːr/",
+    "zh": "修复，恢复",
+    "en": "To repair something old so that it looks as it did before; to bring back.",
+    "collocations": [
+      "restore an old building",
+      "restore power"
+    ],
+    "example": "Volunteers restored the old train station and turned it into a café.",
+    "exampleZh": "志愿者们修复了旧火车站，把它改成了咖啡馆。",
+    "related": [
+      "restoration (n.)"
+    ],
+    "stems": [
+      "restore",
+      "restores",
+      "restorees",
+      "restoreed",
+      "restored",
+      "restoreing",
+      "restorely",
+      "restoring"
+    ],
+    "celpipNote": "restore power 恢复供电（停电通知常用）。",
+    "freq": {
+      "tests": 3,
+      "n": 4,
+      "which": [
+        "8",
+        "9",
+        "Set 13-1"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "word": "erect",
+    "pos": "v.",
+    "ipa": "/ɪˈrekt/",
+    "zh": "建立，竖起",
+    "en": "To build something or put it in an upright position.",
+    "collocations": [
+      "erect a statue",
+      "erect a fence"
+    ],
+    "example": "The town erected a statue of the founder in front of city hall.",
+    "exampleZh": "镇上在市政厅前竖起了一座创始人雕像。",
+    "related": [
+      "erection (n.)"
+    ],
+    "stems": [
+      "erect",
+      "erects",
+      "erectes",
+      "erected",
+      "erectd",
+      "erecting",
+      "erectly"
+    ],
+    "celpipNote": "正式用语，= build / put up。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "6",
+        "10"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "word": "feds",
+    "pos": "n.",
+    "ipa": "/fedz/",
+    "zh": "（口语）联邦政府，联邦官员",
+    "en": "(informal) The federal government or its officials.",
+    "collocations": [
+      "the feds"
+    ],
+    "example": "The town hopes the feds will pay for half of the new bridge.",
+    "exampleZh": "镇上希望联邦政府能出新桥一半的钱。",
+    "related": [
+      "federal (adj.)"
+    ],
+    "stems": [
+      "feds",
+      "fedss",
+      "fedses",
+      "fedsed",
+      "fedsd",
+      "fedsing",
+      "fedsly"
+    ],
+    "celpipNote": "考题原句：the Cold-War era feds tried to strengthen their claim（不是 feed 的过去式 fed）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "6",
+        "Set 12-1"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "A Long Year at City Hall";
-const PASSAGE_TITLE_ZH = "市政厅漫长的一年";
+const PASSAGE_TITLE = "Saving the Old Ferry Terminal";
+const PASSAGE_TITLE_ZH = "拯救旧渡轮码头";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "This year, our city council promised to amend the old bylaw that banned food trucks downtown.",
-    "zh": "今年，我们的市议会承诺修改那条禁止市中心餐车营业的旧规定。",
+    "en": "Our small island town has one old ferry terminal, and for years people perceived it as an ugly obstacle on the waterfront.",
+    "zh": "我们这座海岛小镇只有一个旧渡轮码头，多年来人们一直觉得它是海滨上一个难看的障碍。",
     "words": [
-      "amend"
+      "ferry",
+      "perceive",
+      "obstacle"
     ]
   },
   {
     "id": 2,
-    "en": "Some councillors wanted to abolish the ban completely, while others wanted only small changes.",
-    "zh": "一些议员想彻底取消禁令，另一些只想做小修改。",
+    "en": "A real estate company proposed replacing it with expensive condos, but many residents overlooked one fact: the terminal was over a hundred years old.",
+    "zh": "一家房地产公司提议把它拆掉建昂贵的公寓，可很多居民忽略了一个事实：这个码头已经一百多年了。",
     "words": [
-      "abolish"
+      "estate",
+      "overlook",
+      "proposed"
     ]
   },
   {
     "id": 3,
-    "en": "The mayor's aide said the mayor would veto any plan that hurt local restaurants.",
-    "zh": "市长的助手说，任何损害本地餐馆的方案，市长都会否决。",
+    "en": "The town council said that painting it would only be a band-aid solution.",
+    "zh": "镇议会说，只给它刷一遍漆只是权宜之计。",
     "words": [
-      "veto",
-      "aide"
+      "band-aid solution"
     ]
   },
   {
     "id": 4,
-    "en": "After weeks of talks, the restaurant association made a concession: trucks could operate after 8 p.m.",
-    "zh": "经过几周谈判，餐饮协会作出让步：餐车可以在晚上八点以后营业。",
+    "en": "Instead, volunteers decided to restore the building and turn it into a communal space with new amenities: a café, a small library and a room for a spin class.",
+    "zh": "于是志愿者们决定修复这栋建筑，把它变成一个公共空间，配上新设施：一家咖啡馆、一个小图书馆，还有一间上动感单车课的屋子。",
     "words": [
-      "concession"
+      "amenity",
+      "communal",
+      "spin",
+      "restore"
     ]
   },
   {
     "id": 5,
-    "en": "The council then enacted the new rule, and the deputy mayor announced it at a press conference.",
-    "zh": "随后议会颁布了新规定，由副市长在新闻发布会上宣布。",
+    "en": "They held a hockey tournament to raise money, and the feds added a grant for old buildings.",
+    "zh": "他们办了一场冰球锦标赛来筹钱，联邦政府也为老建筑拨了一笔补助。",
     "words": [
-      "enact",
-      "deputy"
+      "tournament",
+      "feds"
     ]
   },
   {
     "id": 6,
-    "en": "Not everyone was happy, and one truck owner took her case to a provincial tribunal.",
-    "zh": "并不是每个人都满意，一位餐车老板把她的案子提交给了省里的审裁处。",
+    "en": "On the wall they hung a portrait of the first ferry captain, and in front they erected a small stone sign.",
+    "zh": "他们在墙上挂了第一位渡轮船长的肖像，门前还竖起了一块小石碑。",
     "words": [
-      "tribunal"
+      "ferry",
+      "portrait",
+      "erect"
     ]
   },
   {
     "id": 7,
-    "en": "She said the city's licence office acted like a closed bureau that nobody could reach.",
-    "zh": "她说市里的执照办公室就像一个谁也联系不上的封闭机构。",
+    "en": "When the building opened, the whole town applauded.",
+    "zh": "大楼开放的那天，全镇的人都鼓起了掌。",
     "words": [
-      "bureau"
+      "applaud"
     ]
   },
   {
     "id": 8,
-    "en": "Her lawyer quoted an old legal doctrine: rules must be clear before people can be punished for breaking them.",
-    "zh": "她的律师引用了一条古老的法律原则：规则必须先清楚，人们才能因违反它而受罚。",
+    "en": "The mayor said the project conveyed something important: an old place can have a new life.",
+    "zh": "镇长说，这个项目传达了一件重要的事：老地方也可以有新的生命。",
     "words": [
-      "doctrine"
+      "convey"
     ]
-  },
-  {
-    "id": 9,
-    "en": "Meanwhile, the council was busy with a nomination for the city's Citizen of the Year award.",
-    "zh": "与此同时，议会正忙着为本市“年度市民奖”进行提名。",
-    "words": [
-      "nomination"
-    ]
-  },
-  {
-    "id": 10,
-    "en": "This year's nominee was a refugee doctor who had left a harsh regime and now ran a free clinic.",
-    "zh": "今年的被提名人是一位难民医生，他逃离了一个严酷的政权，现在开着一家免费诊所。",
-    "words": [
-      "nominee",
-      "regime"
-    ]
-  },
-  {
-    "id": 11,
-    "en": "He told the audience that he once waited eight months outside an embassy for a visa.",
-    "zh": "他告诉观众，他曾经为了一张签证在一个大使馆外等了八个月。",
-    "words": [
-      "embassy"
-    ]
-  },
-  {
-    "id": 12,
-    "en": "\"Here,\" he said, \"even a food truck can argue with City Hall, and that is a kind of freedom.\"",
-    "zh": "“在这里，”他说，“就连一辆餐车都能和市政厅讲理，这也是一种自由。”",
-    "words": []
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What concession did the restaurant association make?",
+    "question": "1. What did the real estate company want to do?",
     "options": [
-      "It agreed that food trucks could work in the evening",
-      "It agreed to abolish all restaurant fees",
-      "It agreed to close restaurants after 8 p.m.",
-      "It agreed to support the mayor's veto"
-    ],
-    "answer": 0,
-    "explanation": "第 4 句：trucks could operate after 8 p.m."
-  },
-  {
-    "question": "2. Why did one truck owner go to a tribunal?",
-    "options": [
-      "She wanted to win the Citizen of the Year award",
-      "She was unhappy with the new rule and how the licence office treated people",
-      "She wanted to open a free clinic",
-      "She was asked to by the deputy mayor"
+      "Paint the terminal",
+      "Replace it with condos",
+      "Build a new ferry",
+      "Open a café"
     ],
     "answer": 1,
-    "explanation": "第 6–7 句：Not everyone was happy… a closed bureau that nobody could reach."
+    "explanation": "第 2 句：proposed replacing it with expensive condos。"
   },
   {
-    "question": "3. What does the doctor's final comment suggest?",
+    "question": "2. How did volunteers raise money?",
     "options": [
-      "Food trucks are better than restaurants",
-      "City Hall is too slow to make decisions",
-      "In Canada, ordinary people are free to challenge the government",
-      "Visas are easier to get in Canada"
+      "With a hockey tournament",
+      "By selling condos",
+      "With a spin class",
+      "By charging for the ferry"
     ],
-    "answer": 2,
-    "explanation": "最后一句：even a food truck can argue with City Hall, and that is a kind of freedom."
+    "answer": 0,
+    "explanation": "第 5 句：They held a hockey tournament to raise money。"
+  },
+  {
+    "question": "3. What did the mayor say the project showed?",
+    "options": [
+      "Old buildings should be removed",
+      "An old place can have a new life",
+      "The feds should pay for everything",
+      "Ferries are obsolete"
+    ],
+    "answer": 1,
+    "explanation": "最后一句：an old place can have a new life。"
   }
 ];

@@ -1,582 +1,568 @@
 // CELPIP CLB 7 每日词汇 · Day 32 内容数据（由 src/day32.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 32,
+  "uid": 14,
   "level": "B2",
-  "theme": "物品、建筑、工具与日常事物 B2（2/3）",
-  "themeEn": "Objects, Buildings & Everyday Items (2/3)",
-  "subtitle": "第一层 · 场景 12：物品、建筑、工具与日常事物 B2（2/3） 全 15 词"
+  "theme": "社区、社会关系与社会问题 B2（2/2）",
+  "themeEn": "Community, Society & Social Issues (2/2)",
+  "subtitle": "第一层 · 场景 4：社区、社会关系与社会问题 B2（2/2） 全 13 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "invoice",
-    "pos": "n. / v.",
-    "ipa": "/ˈɪnvɔɪs/",
-    "zh": "发票、账单；开发票",
-    "en": "A document listing goods or services and how much must be paid.",
+    "word": "inhabit",
+    "pos": "v.",
+    "ipa": "/ɪnˈhæbɪt/",
+    "zh": "居住于、栖息于",
+    "en": "To live in a particular place.",
     "collocations": [
-      "send an invoice",
-      "pay an invoice",
-      "invoice number"
+      "inhabited by",
+      "inhabit the area",
+      "densely inhabited"
     ],
-    "example": "The plumber sent us an invoice for three hundred dollars.",
-    "exampleZh": "水管工给我们寄来了一张三百元的账单。",
-    "related": [],
+    "example": "Beavers and herons inhabit the wetlands behind the school.",
+    "exampleZh": "学校后面的湿地里栖息着河狸和苍鹭。",
+    "related": [
+      "inhabitant (n.)",
+      "uninhabited (adj.)"
+    ],
     "stems": [
-      "invoice",
-      "invoices",
-      "invoicees",
-      "invoiceed",
-      "invoiced",
-      "invoiceing",
-      "invoicely",
-      "invoicing"
+      "inhabit",
+      "inhabits",
+      "inhabites",
+      "inhabited",
+      "inhabitd",
+      "inhabiting",
+      "inhabitly",
+      "inhabitted",
+      "inhabitting"
     ],
-    "celpipNote": "自由职业、小生意常用：I will invoice you at the end of the month。"
+    "celpipNote": "inhabit 是及物动词，后面直接跟地点，不加 in：inhabit the island。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "archive",
+    "word": "exile",
     "pos": "n. / v.",
-    "ipa": "/ˈɑːrkaɪv/",
-    "zh": "档案（馆）；存档",
-    "en": "A collection of historical records, or the place where they are kept; to store records.",
+    "ipa": "/ˈeksaɪl/",
+    "zh": "流亡、放逐；流亡者",
+    "en": "The state of being forced to live outside your own country; a person in this situation.",
     "collocations": [
-      "city archives",
-      "online archive",
-      "archive emails"
+      "live in exile",
+      "go into exile",
+      "political exile"
     ],
-    "example": "The city archive has photos of our street from the 1920s.",
-    "exampleZh": "市档案馆里有我们这条街 1920 年代的照片。",
-    "related": [
-      "archives (pl.)",
-      "archivist (n.)"
-    ],
+    "example": "The writer lived in exile in Montreal for twenty years before returning home.",
+    "exampleZh": "那位作家在蒙特利尔流亡了二十年，才回到祖国。",
+    "related": [],
     "stems": [
-      "archive",
-      "archives",
-      "archivees",
-      "archiveed",
-      "archived",
-      "archiveing",
-      "archively",
-      "archiving"
+      "exile",
+      "exiles",
+      "exilees",
+      "exileed",
+      "exiled",
+      "exileing",
+      "exilely",
+      "exiling"
     ],
-    "celpipNote": "邮箱的“归档”按钮就是 Archive。"
+    "celpipNote": "in exile（流亡中）常见于新闻和人物传记。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "4"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "derivative",
-    "pos": "n. / adj.",
-    "ipa": "/dɪˈrɪvətɪv/",
-    "zh": "派生物；衍生品；缺乏新意的",
-    "en": "Something that comes from something else; a financial product; (adj.) copying others, not original.",
+    "word": "autonomy",
+    "pos": "n.",
+    "ipa": "/ɔːˈtɑːnəmi/",
+    "zh": "自主权；自治",
+    "en": "The freedom to make your own decisions; the right of a group to govern itself.",
     "collocations": [
-      "financial derivatives",
-      "a derivative of",
-      "derivative work"
+      "personal autonomy",
+      "more autonomy",
+      "autonomy at work"
     ],
-    "example": "Critics said the new movie was derivative and full of old ideas.",
-    "exampleZh": "评论家说这部新电影缺乏新意，满是老套路。",
+    "example": "Many workers say that having autonomy is more important than a higher salary.",
+    "exampleZh": "许多员工说，拥有自主权比更高的工资更重要。",
     "related": [
-      "derive (v.)"
+      "autonomous (adj.)"
     ],
     "stems": [
-      "derivative",
-      "derivatives",
-      "derivativees",
-      "derivativeed",
-      "derivatived",
-      "derivativeing",
-      "derivatively",
-      "derivativing"
+      "autonomy",
+      "autonomys",
+      "autonomyes",
+      "autonomyed",
+      "autonomyd",
+      "autonomying",
+      "autonomyly",
+      "autonomies",
+      "autonomied",
+      "autonomily"
     ],
-    "celpipNote": "评论电影/音乐：The movie felt derivative（缺乏原创）。"
+    "celpipNote": "职场话题：Employees want more autonomy（员工想要更多自主权）。",
+    "freq": null
   },
   {
     "id": 4,
-    "word": "generic",
-    "pos": "adj. / n.",
-    "ipa": "/dʒəˈnerɪk/",
-    "zh": "通用的；无品牌的；仿制药",
-    "en": "Shared by or typical of a whole group; not sold under a brand name.",
+    "word": "inclusion",
+    "pos": "n.",
+    "ipa": "/ɪnˈkluːʒn/",
+    "zh": "包容、接纳；包括",
+    "en": "The practice of making sure that everyone, including people from different backgrounds or with disabilities, can take part.",
     "collocations": [
-      "generic drugs",
-      "generic brand",
-      "a generic answer"
+      "diversity and inclusion",
+      "social inclusion",
+      "inclusion of"
     ],
-    "example": "The pharmacist suggested a generic version of the medicine because it was cheaper.",
-    "exampleZh": "药剂师建议用这种药的仿制版本，因为更便宜。",
+    "example": "The community centre is working on the inclusion of seniors in its sports programs.",
+    "exampleZh": "社区中心正努力让老年人也能参与它的体育项目。",
     "related": [
-      "generically (adv.)"
+      "include (v.)",
+      "inclusive (adj.)"
     ],
     "stems": [
-      "generic",
-      "generics",
-      "generices",
-      "genericed",
-      "genericd",
-      "genericing",
-      "genericly"
+      "inclusion",
+      "inclusions",
+      "inclusiones",
+      "inclusioned",
+      "inclusiond",
+      "inclusioning",
+      "inclusionly"
     ],
-    "celpipNote": "药店：Would you like the generic version?（要不要通用名仿制药？更便宜）"
+    "celpipNote": "加拿大职场流行语：diversity, equity and inclusion（多元、公平与包容）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "3"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "sauce",
+    "word": "hostility",
     "pos": "n.",
-    "ipa": "/sɔːs/",
-    "zh": "酱汁、调味汁",
-    "en": "A thick liquid served with food to add flavour.",
+    "ipa": "/hɑːˈstɪləti/",
+    "zh": "敌意、敌对",
+    "en": "Unfriendly or angry feelings or behaviour.",
     "collocations": [
-      "tomato sauce",
-      "soy sauce",
-      "hot sauce"
+      "open hostility",
+      "hostility towards",
+      "face hostility"
     ],
-    "example": "My grandmother's tomato sauce takes four hours to make.",
-    "exampleZh": "我外婆的番茄酱汁要做四个小时。",
+    "example": "The new neighbours were surprised by the hostility of the man next door.",
+    "exampleZh": "新邻居对隔壁男人的敌意感到吃惊。",
     "related": [
-      "saucepan (n.)"
+      "hostile (adj.)"
     ],
     "stems": [
-      "sauce",
-      "sauces",
-      "saucees",
-      "sauceed",
-      "sauced",
-      "sauceing",
-      "saucely",
-      "saucing"
+      "hostility",
+      "hostilitys",
+      "hostilityes",
+      "hostilityed",
+      "hostilityd",
+      "hostilitying",
+      "hostilityly",
+      "hostilities",
+      "hostilitied",
+      "hostilitily"
     ],
-    "celpipNote": "注意和 source（来源）发音相近，听力要分清。"
+    "celpipNote": "hostile 的名词形式；a hostile work environment（敌对的工作环境）也常用。",
+    "freq": null
   },
   {
     "id": 6,
-    "word": "mold",
-    "pos": "n. / v.",
-    "ipa": "/moʊld/",
-    "zh": "霉菌；模具；塑造",
-    "en": "A green or black growth on old food or damp walls; a container that gives shape; to shape.",
+    "word": "aggression",
+    "pos": "n.",
+    "ipa": "/əˈɡreʃn/",
+    "zh": "攻击性；侵略",
+    "en": "Angry or violent behaviour towards another person; an attack by one country on another.",
     "collocations": [
-      "black mold",
-      "grow mold",
-      "mold someone's character"
+      "act of aggression",
+      "signs of aggression",
+      "road aggression"
     ],
-    "example": "There was black mold on the bathroom ceiling, so we called the landlord.",
-    "exampleZh": "浴室天花板上长了黑霉，所以我们给房东打了电话。",
+    "example": "The coach removed the player from the game because of his aggression.",
+    "exampleZh": "教练因为那名球员动作太凶，把他换下了场。",
     "related": [
-      "mould (英/加拼写)",
-      "moldy (adj.)"
+      "aggressive (adj.)",
+      "aggressor (n.)"
     ],
     "stems": [
-      "mold",
-      "molds",
-      "moldes",
-      "molded",
-      "moldd",
-      "molding",
-      "moldly",
-      "mould",
-      "moldy",
-      "mouldy"
+      "aggression",
+      "aggressions",
+      "aggressiones",
+      "aggressioned",
+      "aggressiond",
+      "aggressioning",
+      "aggressionly"
     ],
-    "celpipNote": "加拿大拼作 mould。租房投诉常见：There is mould in the bathroom。"
+    "celpipNote": "注意形容词 aggressive 在商业里可以是褒义：an aggressive sales plan（积极进取的销售计划）。",
+    "freq": null
   },
   {
     "id": 7,
-    "word": "tick",
-    "pos": "n. / v.",
-    "ipa": "/tɪk/",
-    "zh": "（钟表）滴答声；打勾；蜱虫",
-    "en": "The sound a clock makes; a small mark (✓); a small insect that bites; to make a ticking sound or mark with a tick.",
+    "word": "confrontation",
+    "pos": "n.",
+    "ipa": "/ˌkɑːnfrʌnˈteɪʃn/",
+    "zh": "对抗、冲突",
+    "en": "A situation in which people argue angrily or fight.",
     "collocations": [
-      "tick the box",
-      "tick bite",
-      "what makes him tick"
+      "avoid confrontation",
+      "a direct confrontation",
+      "confrontation with"
     ],
-    "example": "After hiking in the woods, check your body for ticks.",
-    "exampleZh": "在树林里徒步之后，要检查身上有没有蜱虫。",
-    "related": [],
+    "example": "She wanted to avoid a confrontation, so she wrote the landlord a polite email.",
+    "exampleZh": "她想避免正面冲突，所以给房东写了一封礼貌的邮件。",
+    "related": [
+      "confront (v.)",
+      "confrontational (adj.)"
+    ],
     "stems": [
-      "tick",
-      "ticks",
-      "tickes",
-      "ticked",
-      "tickd",
-      "ticking",
-      "tickly"
+      "confrontation",
+      "confrontations",
+      "confrontationes",
+      "confrontationed",
+      "confrontationd",
+      "confrontationing",
+      "confrontationly"
     ],
-    "celpipNote": "加拿大夏季户外要防 ticks（蜱虫）；What makes him tick?（是什么驱动他？）"
+    "celpipNote": "I try to avoid confrontation（我尽量避免正面冲突）——口语题谈性格时可用。",
+    "freq": null
   },
   {
     "id": 8,
-    "word": "verse",
+    "word": "restraint",
     "pos": "n.",
-    "ipa": "/vɜːrs/",
-    "zh": "诗句、诗节；（歌曲）主歌；（经文）节",
-    "en": "Writing arranged in lines with rhythm; a part of a song or poem; a numbered part of a holy book.",
+    "ipa": "/rɪˈstreɪnt/",
+    "zh": "克制、节制；限制",
+    "en": "Calm control of your feelings or actions; a rule or limit.",
     "collocations": [
-      "first verse",
-      "in verse",
-      "chapter and verse"
+      "show restraint",
+      "with restraint",
+      "spending restraint"
     ],
-    "example": "The children sang the first verse of the song in French.",
-    "exampleZh": "孩子们用法语唱了这首歌的第一段。",
-    "related": [],
+    "example": "The bus driver showed great restraint when a passenger started shouting at him.",
+    "exampleZh": "一名乘客开始冲他大喊时，公交司机表现得非常克制。",
+    "related": [
+      "restrain (v.)"
+    ],
     "stems": [
-      "verse",
-      "verses",
-      "versees",
-      "verseed",
-      "versed",
-      "verseing",
-      "versely",
-      "versing"
+      "restraint",
+      "restraints",
+      "restraintes",
+      "restrainted",
+      "restraintd",
+      "restrainting",
+      "restraintly"
     ],
-    "celpipNote": "歌曲结构：verse（主歌）+ chorus（副歌）。"
+    "celpipNote": "show great restraint（表现出极大克制）常用于形容冷静处理冲突的人。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "10"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "crap",
-    "pos": "n. / adj.",
-    "ipa": "/kræp/",
-    "zh": "（粗俗）废话；垃圾；很差的",
-    "en": "A rude informal word for nonsense, rubbish or something of poor quality.",
+    "word": "parental",
+    "pos": "adj.",
+    "ipa": "/pəˈrentl/",
+    "zh": "父母的",
+    "en": "Related to parents or being a parent.",
     "collocations": [
-      "a load of crap",
-      "crap weather"
+      "parental leave",
+      "parental consent",
+      "parental controls"
     ],
-    "example": "In the movie, the angry customer said the new phone was \"a piece of crap\".",
-    "exampleZh": "电影里，那个生气的顾客说新手机是“一堆垃圾”。",
+    "example": "He took six months of parental leave after his daughter was born.",
+    "exampleZh": "女儿出生后，他休了六个月的育儿假。",
     "related": [
-      "crappy (adj.)"
+      "parent (n.)",
+      "parenting (n.)"
     ],
     "stems": [
-      "crap",
-      "craps",
-      "crapes",
-      "craped",
-      "crapd",
-      "craping",
-      "craply",
-      "crapped",
-      "crapping",
-      "crappy"
+      "parental",
+      "parentals",
+      "parentales",
+      "parentaled",
+      "parentald",
+      "parentaling",
+      "parentally"
     ],
-    "celpipNote": "粗俗口语，只需听懂。考试口语、写作里不要用，可以换成 terrible / nonsense。"
+    "celpipNote": "加拿大 parental leave（育儿假）最长可达 18 个月，是职场高频词。",
+    "freq": {
+      "tests": 3,
+      "n": 3,
+      "which": [
+        "2",
+        "8",
+        "10"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "bastard",
-    "pos": "n.",
-    "ipa": "/ˈbæstərd/",
-    "zh": "（粗俗）混蛋；私生子（旧）",
-    "en": "A very offensive word for an unpleasant person; (old use) a child whose parents were not married.",
+    "word": "maternal",
+    "pos": "adj.",
+    "ipa": "/məˈtɜːrnl/",
+    "zh": "母亲的；母系的",
+    "en": "Related to a mother or being a mother; related through the mother's side of the family.",
     "collocations": [
-      "lucky bastard (玩笑)",
-      "poor bastard"
+      "maternal grandmother",
+      "maternal health",
+      "maternal instinct"
     ],
-    "example": "In the old novel, the king's bastard son was not allowed to inherit the throne.",
-    "exampleZh": "在那本古老的小说里，国王的私生子无权继承王位。",
-    "related": [],
+    "example": "My maternal grandmother taught me how to make dumplings.",
+    "exampleZh": "我外婆教会了我包饺子。",
+    "related": [
+      "maternity (n.)",
+      "paternal (adj.) 父亲的"
+    ],
     "stems": [
-      "bastard",
-      "bastards",
-      "bastardes",
-      "bastarded",
-      "bastardd",
-      "bastarding",
-      "bastardly"
+      "maternal",
+      "maternals",
+      "maternales",
+      "maternaled",
+      "maternald",
+      "maternaling",
+      "maternally"
     ],
-    "celpipNote": "非常粗俗的骂人话，只需在电影、小说里听懂；自己不要说。"
+    "celpipNote": "maternal grandmother = 外婆；paternal grandmother = 奶奶。maternity leave = 产假。",
+    "freq": null
   },
   {
     "id": 11,
-    "word": "ram",
-    "pos": "n. / v.",
-    "ipa": "/ræm/",
-    "zh": "公羊；猛撞；（电脑）内存",
-    "en": "A male sheep; to hit something with great force; (RAM) a computer's memory.",
+    "word": "sacred",
+    "pos": "adj.",
+    "ipa": "/ˈseɪkrɪd/",
+    "zh": "神圣的；不可侵犯的",
+    "en": "Connected with God or religion; very important and treated with great respect.",
     "collocations": [
-      "ram into",
-      "ram home a point",
-      "16 GB of RAM"
+      "sacred site",
+      "sacred to",
+      "nothing is sacred"
     ],
-    "example": "A delivery truck rammed into a parked car on our street.",
-    "exampleZh": "一辆送货卡车撞上了我们街上一辆停着的车。",
+    "example": "The hill is a sacred site for the local First Nation.",
+    "exampleZh": "这座山是当地原住民族的圣地。",
     "related": [],
     "stems": [
-      "ram",
-      "rams",
-      "rames",
-      "ramed",
-      "ramd",
-      "raming",
-      "ramly",
-      "rammed",
-      "ramming"
+      "sacred",
+      "sacreds",
+      "sacredes",
+      "sacreded",
+      "sacredd",
+      "sacreding",
+      "sacredly",
+      "sacredded",
+      "sacredding"
     ],
-    "celpipNote": "电脑参数 RAM（内存）大写；新闻：A car rammed into a store（车撞进商店）。"
+    "celpipNote": "原住民语境：sacred land / sacred sites（圣地）；也可比喻：Sunday dinner is sacred in our family。",
+    "freq": null
   },
   {
     "id": 12,
-    "word": "corps",
-    "pos": "n.",
-    "ipa": "/kɔːr/",
-    "zh": "（军）团；（专门工作的）团队",
-    "en": "A part of an army with special duties; a group of people doing the same job.",
+    "word": "cult",
+    "pos": "n. / adj.",
+    "ipa": "/kʌlt/",
+    "zh": "邪教；狂热崇拜；（作品）小众热门的",
+    "en": "A small religious group with extreme beliefs; also something very popular with a particular group of fans.",
     "collocations": [
-      "press corps",
-      "army corps",
-      "diplomatic corps"
+      "cult following",
+      "cult film",
+      "religious cult"
     ],
-    "example": "The prime minister answered questions from the press corps.",
-    "exampleZh": "总理回答了记者团的提问。",
+    "example": "The small café has a cult following among university students.",
+    "exampleZh": "这家小咖啡馆在大学生里有一批死忠粉。",
     "related": [],
     "stems": [
-      "corps",
-      "corpss",
-      "corpses",
-      "corpsed",
-      "corpsd",
-      "corpsing",
-      "corpsly"
+      "cult",
+      "cults",
+      "cultes",
+      "culted",
+      "cultd",
+      "culting",
+      "cultly"
     ],
-    "celpipNote": "发音 /kɔːr/，p 和 s 都不发音！注意别和 corpse（尸体）混淆。"
+    "celpipNote": "cult following（一批狂热粉丝）、cult classic（小众经典）是中性甚至褒义的用法。",
+    "freq": null
   },
   {
     "id": 13,
-    "word": "ma",
-    "pos": "n.",
-    "ipa": "/mɑː/",
-    "zh": "（口语）妈",
-    "en": "An informal word for mother.",
+    "word": "worship",
+    "pos": "v. / n.",
+    "ipa": "/ˈwɜːrʃɪp/",
+    "zh": "礼拜、崇拜；敬仰",
+    "en": "To show respect and love for a god; to admire someone very much.",
     "collocations": [
-      "Ma and Pa",
-      "Hi, Ma"
+      "place of worship",
+      "freedom of worship",
+      "worship someone"
     ],
-    "example": "\"Ma, I'm home!\" the boy shouted as he opened the door.",
-    "exampleZh": "“妈，我回来了！”男孩一开门就喊。",
+    "example": "Our street has three places of worship: a church, a mosque and a temple.",
+    "exampleZh": "我们这条街上有三处礼拜场所：一座教堂、一座清真寺和一座寺庙。",
     "related": [
-      "mom (北美)",
-      "mum (英式)"
+      "worshipper (n.)"
     ],
     "stems": [
-      "ma",
-      "mas",
-      "maes",
-      "maed",
-      "mad",
-      "maing",
-      "maly"
+      "worship",
+      "worships",
+      "worshipes",
+      "worshiped",
+      "worshipd",
+      "worshiping",
+      "worshiply",
+      "worshipped",
+      "worshipping"
     ],
-    "celpipNote": "口语、偏乡村或老式说法；正式场合用 mother。"
-  },
-  {
-    "id": 14,
-    "word": "prince",
-    "pos": "n.",
-    "ipa": "/prɪns/",
-    "zh": "王子；亲王",
-    "en": "The son of a king or queen, or a male member of a royal family.",
-    "collocations": [
-      "Prince Edward Island",
-      "Crown Prince",
-      "Prince Charming"
-    ],
-    "example": "Prince Edward Island is famous for its red soil and potatoes.",
-    "exampleZh": "爱德华王子岛以红土和土豆闻名。",
-    "related": [
-      "princess (n.)"
-    ],
-    "stems": [
-      "prince",
-      "princes",
-      "princees",
-      "princeed",
-      "princed",
-      "princeing",
-      "princely",
-      "princing"
-    ],
-    "celpipNote": "Prince Edward Island（爱德华王子岛）是加拿大一个省。"
-  },
-  {
-    "id": 15,
-    "word": "chapel",
-    "pos": "n.",
-    "ipa": "/ˈtʃæpl/",
-    "zh": "小教堂；礼拜堂",
-    "en": "A small church, or a room for prayer in a hospital, school or airport.",
-    "collocations": [
-      "wedding chapel",
-      "hospital chapel",
-      "university chapel"
-    ],
-    "example": "The hospital has a small chapel that is open to people of all faiths.",
-    "exampleZh": "医院里有一间小礼拜堂，对所有信仰的人开放。",
-    "related": [],
-    "stems": [
-      "chapel",
-      "chapels",
-      "chapeles",
-      "chapeled",
-      "chapeld",
-      "chapeling",
-      "chapelly"
-    ],
-    "celpipNote": "机场和医院里常有 chapel / prayer room（祈祷室）。"
+    "celpipNote": "place of worship（礼拜场所）是对教堂、清真寺、寺庙等的统称。",
+    "freq": null
   }
 ];
-const PASSAGE_TITLE = "Cleaning Out Grandpa's House";
-const PASSAGE_TITLE_ZH = "清理爷爷的房子";
+const PASSAGE_TITLE = "A Neighbourhood Learns to Share Space";
+const PASSAGE_TITLE_ZH = "一个社区学会共享空间";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Last spring, my family spent a weekend cleaning out my grandfather's old house in Prince Edward Island.",
-    "zh": "去年春天，我们一家花了一个周末，清理爷爷在爱德华王子岛的老房子。",
+    "en": "Over the last ten years, families from more than forty countries have come to inhabit our small neighbourhood.",
+    "zh": "过去十年里，来自四十多个国家的家庭陆续住进了我们这个小社区。",
     "words": [
-      "prince"
+      "inhabit"
     ]
   },
   {
     "id": 2,
-    "en": "In the basement we found boxes of papers, so damp that some were covered in mold.",
-    "zh": "我们在地下室找到一箱箱文件，潮得有些都发霉了。",
+    "en": "Some came for work, while others arrived after years in exile from their home countries.",
+    "zh": "有的人为工作而来，有的则是在流亡多年之后才来到这里。",
     "words": [
-      "mold"
+      "exile"
     ]
   },
   {
     "id": 3,
-    "en": "There were old invoices from his farm business going back to 1970.",
-    "zh": "里面有他农场生意的旧账单，最早可以追溯到 1970 年。",
+    "en": "Our street now has four places of worship, and each one feels sacred to the people who use it.",
+    "zh": "我们这条街现在有四处礼拜场所，每一处对使用它的人来说都是神圣的。",
     "words": [
-      "invoice"
+      "sacred",
+      "worship"
     ]
   },
   {
     "id": 4,
-    "en": "My uncle wanted to throw everything away. \"It's just old crap,\" he said.",
-    "zh": "我叔叔想全部扔掉。“不过是些旧垃圾，”他说。",
+    "en": "Last year, a plan to build a parking lot next to one temple led to open hostility at a public meeting.",
+    "zh": "去年，一个在某座寺庙旁修停车场的计划，在一次公开会议上引发了公开的敌意。",
     "words": [
-      "crap"
+      "hostility"
     ]
   },
   {
     "id": 5,
-    "en": "But my mother called the provincial archive, and they wanted the farm records for their collection.",
-    "zh": "但我妈妈联系了省档案馆，他们想把农场的记录收进馆藏。",
+    "en": "One man accused the temple of acting like a cult, and the meeting almost turned into a confrontation.",
+    "zh": "一个男人指责那座寺庙像个邪教，会议差点演变成正面冲突。",
     "words": [
-      "archive"
+      "confrontation",
+      "cult"
     ]
   },
   {
     "id": 6,
-    "en": "In a drawer we found Grandpa's Bible, with his favourite verse marked in pencil.",
-    "zh": "我们在抽屉里找到爷爷的圣经，他最喜欢的一节用铅笔做了标记。",
+    "en": "The chair showed great restraint; she stopped the meeting and asked everyone to come back a week later.",
+    "zh": "主持人表现得非常克制；她暂停了会议，请大家一周后再来。",
     "words": [
-      "verse"
+      "restraint"
     ]
   },
   {
     "id": 7,
-    "en": "We also found a letter he wrote to his mother during the war: \"Dear Ma, the food here is terrible.\"",
-    "zh": "我们还找到他战时写给母亲的一封信：“亲爱的妈，这里的饭糟透了。”",
+    "en": "At the second meeting, the city introduced a new inclusion program for local groups.",
+    "zh": "第二次会议上，市政府推出了一个面向本地团体的新包容计划。",
     "words": [
-      "ma"
+      "inclusion"
     ]
   },
   {
     "id": 8,
-    "en": "He had served in a medical corps and later got married in a small chapel near the sea.",
-    "zh": "他曾在一个医疗兵团服役，后来在海边的一座小教堂结婚。",
+    "en": "Each group was given more autonomy to plan events, as long as they shared the community hall fairly.",
+    "zh": "只要公平共用社区礼堂，每个团体在策划活动时都有了更大的自主权。",
     "words": [
-      "corps",
-      "chapel"
+      "autonomy"
     ]
   },
   {
     "id": 9,
-    "en": "In the kitchen, his old recipe for tomato sauce was taped inside a cupboard door.",
-    "zh": "厨房里，他做番茄酱汁的老食谱贴在橱柜门里面。",
+    "en": "A group of mothers started a weekly playgroup, and parental volunteers took turns running it.",
+    "zh": "一群母亲开办了每周一次的游戏小组，由家长志愿者轮流负责。",
     "words": [
-      "sauce"
+      "parental"
     ]
   },
   {
     "id": 10,
-    "en": "Next to it was a box of generic pills and a note from his doctor about cheaper medicine.",
-    "zh": "旁边是一盒仿制药，还有一张医生写的关于更便宜药物的便条。",
+    "en": "Many of the children learned their first English words there, often with a maternal grandmother sitting nearby.",
+    "zh": "许多孩子在那里学会了最早的几个英语单词，旁边常常坐着他们的外婆。",
     "words": [
-      "generic"
+      "maternal"
     ]
   },
   {
     "id": 11,
-    "en": "My cousin, a banker, joked that Grandpa's spice jars were worth more than any financial derivative.",
-    "zh": "我那位做银行的表哥开玩笑说，爷爷的香料罐比任何金融衍生品都值钱。",
+    "en": "Police reports of aggression in the neighbourhood dropped by half the next year.",
+    "zh": "第二年，社区里的攻击性事件报警数量下降了一半。",
     "words": [
-      "derivative"
+      "aggression"
     ]
   },
   {
     "id": 12,
-    "en": "Grandpa's neighbour, a sheep farmer, came by with a story about a ram that once chased Grandpa across a field.",
-    "zh": "爷爷的邻居是个养羊的农民，过来讲了一只公羊曾经追着爷爷跑过一片田的故事。",
-    "words": [
-      "ram"
-    ]
-  },
-  {
-    "id": 13,
-    "en": "\"That lucky old bastard could run fast,\" he laughed, and we laughed too.",
-    "zh": "“那个走运的老家伙跑得可真快，”他笑着说，我们也笑了。",
-    "words": [
-      "bastard"
-    ]
-  },
-  {
-    "id": 14,
-    "en": "Before we left, my mother checked us for ticks, and we drove home with Grandpa's recipe and a box of memories.",
-    "zh": "临走前，妈妈检查了我们身上有没有蜱虫，我们带着爷爷的食谱和一箱回忆开车回家。",
-    "words": [
-      "tick"
-    ]
+    "en": "The man who had shouted at the meeting now volunteers at the playgroup every Saturday.",
+    "zh": "当初在会上大喊的那个男人，现在每周六都在游戏小组做志愿者。",
+    "words": []
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What happened to the old farm records?",
+    "question": "1. What caused the open hostility at the first meeting?",
     "options": [
-      "They were thrown away",
-      "The provincial archive took them",
-      "The uncle kept them",
-      "They were sold"
+      "A plan to build a parking lot beside a temple",
+      "A new playgroup for children",
+      "A rise in police reports",
+      "A plan to close the community hall"
     ],
-    "answer": 1,
-    "explanation": "第 5 句：the provincial archive… wanted the farm records for their collection。"
+    "answer": 0,
+    "explanation": "第 4 句：a plan to build a parking lot next to one temple led to open hostility…"
   },
   {
-    "question": "2. Where did the grandfather get married?",
+    "question": "2. How did the chair handle the angry meeting?",
     "options": [
-      "On his farm",
-      "In a large cathedral",
-      "In a small chapel near the sea",
-      "In the city hall"
+      "She called the police",
+      "She stayed calm and postponed the meeting",
+      "She agreed with the man who was shouting",
+      "She cancelled the parking lot plan immediately"
+    ],
+    "answer": 1,
+    "explanation": "第 6 句：she stopped the meeting and asked everyone to come back a week later。"
+  },
+  {
+    "question": "3. What does the last sentence suggest?",
+    "options": [
+      "The man moved away from the neighbourhood",
+      "The man still does not trust the temple",
+      "The man's attitude changed over time",
+      "The playgroup was closed because of him"
     ],
     "answer": 2,
-    "explanation": "第 8 句：got married in a small chapel near the sea。"
-  },
-  {
-    "question": "3. How did the neighbour describe the grandfather in his story?",
-    "options": [
-      "As a slow runner",
-      "As a fast runner who escaped a ram",
-      "As a good cook",
-      "As a sheep farmer"
-    ],
-    "answer": 1,
-    "explanation": "第 10–11 句：a ram… chased Grandpa… could run fast。"
+    "explanation": "当初大喊的人现在每周去做志愿者，说明他的态度改变了。"
   }
 ];

@@ -1,0 +1,296 @@
+# Clear Harbour story pictures, v2 (2026-12-14). chapter|sentence|shot|place|characters|scene
+# shot: wide / mwide / medium / close / insert. place: a plate key (c_* are Clear Harbour's own plates). characters: codes in make_prompts2.py
+# c0 Prologue
+c0|1|wide|dream_river||a boy on an old bicycle stopping at the edge of a wide fast grey river at dawn, a line of flat stepping stones crossing the water, a soft light on the far bank
+c0|4|close|dream_river||a frightened boy holding his bicycle handlebars, looking at deep fast water
+c0|5|mwide|dream_river||the boy riding his bicycle away from the river along a quiet country road toward home
+c0|7|wide|dream_river||seen from the road: far away one boy standing on a stone in the middle of a grey river, another boy swimming toward a light on the far bank
+c0|10|close||N|the young man waking up in a bus seat, morning light through the window, a country road outside
+# c1 Clear Harbour
+c1|1|wide|c_town||a small quiet seaside town under a very clear blue sky: one main street, a few small shops, fishing boats, an old stone castle on the green hill above
+c1|4|mwide|c_town|D,N|at a small bus stop an old farmer with a big dog beside an old farm truck, lifting a huge travel bag as if it were empty, the young man watching
+c1|6|medium|c_town|D|the old farmer pointing at a small white wooden church on a hill road, smiling with memories
+c1|7|wide|c_farm_ext||a small old farmhouse at the edge of a wide green salt marsh that stretches to the sea, late afternoon
+c1|8|mwide|c_kitchen|E|a warm busy farmhouse kitchen, the old woman singing at the stove, a cat on a chair, a radio, plates and cups
+c1|9|insert|c_kitchen||an oil painting in an old wooden frame hanging on a kitchen wall, the painting shows a young sailor in a blue coat, painted in loud bright blues, wallpaper around the frame
+c1|11|keep|c_attic|N|the young man putting his bag down in a small cosy attic room, soft bed, warm quilt, a window over the marsh
+c1|12|mwide|c_kitchen|E,D,M,N|dinner at the farmhouse table: the old woman, the old farmer and the tall old man in a navy coat welcoming the young man
+c1|15|wide|c_bay_night||the bay at dusk beginning to glow blue, green and silver under the water, as if the stars were under the sea, small figures on the shore
+c1|18|wide|c_bay_night||gigantic glowing translucent silver whale-like creatures flying in the sky swimming across a clear night sky above the glowing bay and the dark hill
+c1|21|insert|||two small green dice glowing like the bay, turning in an old man's weathered fingers
+c1|24|keep|c_attic|N|the young man at the attic window at night, the whole bay below suddenly lit up at once, brilliant light on his face
+# c2 The Old Marsh
+c2|1|wide|c_seawall||an old low wooden sea wall along the shore, a wide salt marsh behind it, clear sky
+c2|3|medium|c_office|L,N|in a small harbour office the woman manager handing the young man a rolled map, morning light
+c2|6|wide|c_marsh||the salt marsh at high tide in the evening, water spread like a lake between the grasses
+c2|9|mwide|c_marsh|O|the thin young teacher leading twelve children in yellow rubber boots along a narrow wooden boardwalk through tall marsh grass
+c2|11|medium|c_marsh|O|the teacher crouching with the children, cupping his hands to show how the marsh is like a big green cup
+c2|14|insert|c_marsh||a hand holding a lump of black marsh mud, full of tiny pale roots
+c2|16|keep|c_attic|N|the young man writing numbers in a notebook and drawing a careful map of the marsh by lamplight
+c2|19|medium|c_kitchen|E|the old woman looking out of the kitchen window toward a neighbour's house, her smile fading
+# c3 The Vote That Went the Other Way
+c3|1|mwide|c_farm_ext|D,M,N|night outside a farmhouse kitchen door: two old men and the young man sitting by a small fire with a bottle of wine, a clear starry sky, an old castle on the hill
+c3|3|close||D|the old farmer by the fire, stretching his legs, beginning to tell an old story
+c3|9|medium|c_harbour|m|1998, night rain on a small fishing boat: a strong fisherman around 45 standing among nets and fishing gear, lit by a deck lamp
+c3|10|medium|c_harbour|m,j|1998, rain on a fishing boat: a smooth man in a camel overcoat with a wide confident smile making an offer to a wet fisherman
+c3|17|mwide|c_hall|m|1998, an old wooden meeting hall: the fisherman standing up and speaking to a shocked crowd, five officials at a table
+c3|19|insert|||an old 1998 local newspaper on a table, a big headline and a photo of a fishing boat, no readable text
+c3|23|insert|||a pile of small worn notebooks full of handwriting tied with string on a kitchen table, no readable text
+c3|26|close||M|the tall old man by the fire, looking at two glowing green dice in his open hand, thoughtful
+c3|28|insert|c_attic||the bright painted portrait of the young sailor on the attic wall, lamplight
+c3|30|mwide|c_bay_day||two old men rowing a small wooden boat on a calm clear bay on a Sunday morning
+c3|32|insert|||green dice in an old man's hand suddenly shining brighter in the dark
+# c4 Two Cities in the Fog
+c4|3|wide|c_cho_ext||a narrow old stone house near the castle on the hill, a warm light in the window, winter evening
+c4|5|medium|c_cho|C|the small older woman with a silver-streaked black bob in her kitchen full of books, holding a teacup, speaking calmly
+c4|8|mwide|c_cho|C,O,D,N|in a cosy book-lined kitchen the older woman placing people in quiet positions on the floor: a thin young man, an old farmer, the young man with glasses
+c4|9|medium|c_cho|Y|a young woman in a wheelchair turning her chair toward a dark window, eyes closed
+c4|11|wide|c_cho||blue-green light from the bay pouring through a kitchen window and filling the room like water, people standing still
+c4|12|wide|||a vision like a dream: a foggy city with glowing glass towers on a hill, grey fog lying in a long strip over the bay
+c4|15|wide|||a vision: a big storm at night, a long grey concrete flood wall breaking in the middle, sea water pouring into a poor street of old houses
+c4|16|wide|||a vision: the same storm, but a low green wall of mud and grass holding, a marsh behind it, a foggy city safe
+c4|17|close|c_cho|Y|the young woman in the wheelchair speaking calmly with closed eyes, her white hands shaking on her knees
+c4|19|close|c_cho|D|the old farmer standing very still, looking at the floor, shaken
+c4|26|medium|c_cho|O|the thin young man listening with shining eyes, imagining a green wall
+c4|32|medium|c_cho|Y|the young woman in the wheelchair opening her eyes, puzzled, looking toward the old farmer
+# c5 The Son Returns
+c5|1|wide|c_town||a shiny black car driving slowly down the small main street, people watching from shop windows
+c5|3|medium|c_town|J|a friendly well-dressed man around fifty stepping out of a black car on a small town street, warm smile
+c5|5|wide|c_town||big glossy posters on every wall of the small main street showing white yachts and holiday homes
+c5|10|insert|c_town||a glossy poster of a happy young family on a white boat, no readable text
+c5|12|medium|c_shop|M|the tall old man in a small general shop arguing with the shopkeeper behind the counter
+c5|15|mwide|c_town||young people and old people arguing outside a small café on the main street
+c5|20|medium|c_farm_ext|J,D|the polished man in a grey suit talking to the old farmer at a farm gate by the marsh
+c5|22|close||D|the old farmer answering sharply, pointing toward the marsh
+c5|26|medium|c_farm_ext|J|the polished man calmly saying he is not his father, hands open
+c5|28|wide|c_bay_day||two old men rowing a small boat on a cold clear bay, the marsh and the farm on the shore behind them
+c5|29|wide|c_bay_day||from a rowing boat: the wide marsh, the old wooden sea wall and the edge of a small farm along the shore
+# c6 The Farm Debt
+c6|2|insert|c_kitchen||bank letters spread on a kitchen table beside a cup of tea and old reading glasses, no readable text
+c6|5|medium|c_kitchen|E,N|the old woman showing the young man the bank letters at the kitchen table, upset and confused
+c6|7|medium|c_farm_ext|J,D|the polished man handing the old farmer a thick envelope at the farm gate
+c6|10|close||D|the old farmer looking at the offer, tempted and ashamed
+c6|11|medium|c_kitchen|E,D|the old couple arguing in the kitchen at night, the old woman angry, the old farmer looking down
+c6|15|medium|c_maya|Y,N|the young man visiting the young woman in a wheelchair in a small bright room by the sea
+c6|17|close|c_maya|Y|the young woman in the wheelchair saying something quietly with serious eyes
+c6|19|wide|||a vision: after a storm, men in coats walking from door to door in a flooded street of a foggy city, holding letters
+c6|20|wide|||a vision: the same street later, a new wall and shiny new houses, men in suits shaking hands
+c6|27|mwide|c_kitchen|E,D,N|the young man telling the old couple everything at the kitchen table in lamplight
+c6|32|close||D|the old farmer sitting up straight, his face changing from worry to resolve
+c6|34|medium|c_kitchen|E,D|the old woman holding the old farmer's hand at the table with her eyes closed
+c6|35|insert|c_kitchen||an old man's big brown hand writing a letter at a kitchen table
+# c7 The Town Meeting
+c7|1|wide|c_hall||a school hall full of townspeople on folding chairs on an April evening, a panel of five at a table at the front
+c7|4|medium|c_hall|D|the old farmer standing at the front table opening the town meeting, papers in hand
+c7|6|medium|c_hall|J|the polished man speaking well at a microphone in a school hall, smiling at the crowd
+c7|9|insert|c_hall||a map of a marsh on a screen with one third marked in red, no readable text
+c7|13|mwide|c_hall||a young man and an old fisherman's wife arguing across the rows of chairs in a school hall
+c7|17|medium|c_hall|O|the thin young teacher pouring water onto two plates, one with grass and mud, one with only sand
+c7|18|insert|c_hall||water running off a plate of sand onto a wooden floor, children laughing in the background
+c7|21|medium|c_hall|L|the woman manager pointing at measurements of the marsh on a screen
+c7|24|mwide|c_hall|M|the tall old man standing up to speak, the whole hall going quiet
+c7|27|close||M|the tall old man speaking honestly, his eyes full of old shame
+c7|28|insert|c_hall||a pile of old notebooks placed on the front table of a meeting hall
+c7|31|wide|c_hall||hands raised in a crowded school hall during a vote
+c7|33|medium|c_hall|J,D|the polished man shaking the old farmer's hand, then leaving quietly
+c7|37|mwide|c_town|E,D,M,N|four people walking home along a dark country road under stars, the old woman silent
+# c8 Sending the Source
+c8|3|medium|c_kitchen|D|the old farmer dropping a letter into a wood stove, flames
+c8|6|medium|c_kitchen|E,D|the old couple smiling at each other at the kitchen table in summer light
+c8|9|mwide|c_cho|C,Y,M,D,O,N|six people in a book-lined kitchen at dusk, the young woman in the wheelchair by the window
+c8|11|medium|c_cho|C,D,M|the older woman gently placing the old farmer and the tall old man side by side in the middle of the kitchen
+c8|15|wide|c_cho||bay light filling a quiet kitchen, people standing very still, the woman in the wheelchair speaking
+c8|16|insert|||a vision of an old cardboard box full of small handwritten notebooks, dusty, in a dark attic corner
+c8|21|mwide|c_cho|C,Y,M,D,O,N|everyone standing very still with closed eyes in the glowing kitchen, thinking about one box
+c8|23|wide|||a vision: in a foggy city, an old woman climbing narrow stairs into an attic and finding a forgotten box
+c8|26|mwide|c_town|M,N|the tall old man and the young man walking home in silence along a night road
+c8|28|insert|||two green dice still bright in an old hand at night
+c8|31|medium|c_library|D|the old farmer handing a box of notebooks to a librarian at a small town library desk
+c8|33|medium|c_office|L,O|the woman manager and the young teacher looking at a new marsh plan on an office table
+# c9 A Summer Without Towers
+c9|2|wide|c_town||a small seaside town holding a summer Marsh Festival: hand-painted signs, bunting, long tables on the beach, families
+c9|3|mwide|c_town||volunteers cooking fish over fires, painting signs and cleaning the beach together in summer sun
+c9|5|wide|c_football||a small-town football match on a rough grass field by the sea, a crowd along the fence
+c9|6|medium|c_football|T|the bearded cook in a flat cap cheering wildly at the edge of a football field
+c9|8|medium|c_football||a sixteen-year-old girl in a muddy football kit making a hard tackle and driving the ball into the goal
+c9|9|wide|c_football||the whole town running onto the football field cheering, lifting a teenage girl onto their shoulders
+c9|11|wide|c_beach||an evening party on the beach after the match, fires, music, long tables, the bay beginning to glow
+c9|13|medium|c_beach|E|the old woman receiving a hand-made prize ribbon from a group of children beside a table of cakes
+c9|18|wide|c_harbour|D,M|two old men loading a small fishing boat with bread, cheese, fruit and wine at a quiet harbour, the old woman watching from the quay
+c9|23|mwide|c_sea|D,M|on a small boat at sea, the tall old man at the wheel and the old farmer reading a book in the stern
+c9|24|wide|c_sea||gigantic glowing translucent silver whale-like creatures flying in the sky flying very low over the evening sea and turning slowly beside a small boat
+c9|27|insert|c_council||a business card with a short handwritten note left on a wooden counter in a small town office, no readable text
+c9|33|medium|c_maya|Y,N|the young woman in the wheelchair calmly looking out at the sea while the young man asks her a question
+c9|36|keep|c_attic|N|the young man drawing the marsh at the attic table, the old woman looking over his shoulder at the drawing
+# c10 The Same Storm
+c10|1|wide|c_bay_storm||a huge December storm arriving over a small seaside town at high tide, black clouds, white waves
+c10|4|mwide|c_church|O|the young teacher leading children with blankets into a small white church on a hill in the rain
+c10|5|medium|c_kitchen|D,M|two old men sitting in a farmhouse kitchen at night with food and a radio, storm at the window
+c10|7|wide|c_seawall||at midnight huge waves hitting an old wooden sea wall in a violent storm, rain blowing sideways
+c10|9|wide|c_marsh||storm water pouring over a low wooden wall into a wide marsh that swallows it like a dry field drinking rain
+c10|12|wide|c_marsh||before dawn the marsh turned into a wide lake, the small town behind it wet but standing
+c10|13|medium|c_tom||the bearded cook in a flat cap standing calmly in his flooded kitchen in rubber boots, stirring a big pot
+c10|14|keep|c_attic|N|at dawn the young man at the attic window looking out over the flooded marsh, the old wall and the softly glowing bay
+c10|16|close||M|the tall old man looking for a long time at two bright green dice in his palm after the storm
+c10|18|insert|c_kitchen||two small green dice in an open wooden box on a kitchen shelf next to knives and old photos
+c10|23|mwide|c_library||a small library exhibition of old handwritten notebooks in glass cases, townspeople looking
+c10|30|insert|c_kitchen||a painting of a storm night: a marsh, an old wall and two old men at a lit window, hung beside an old blue portrait of a young sailor
+c10|32|wide|c_bay_day||two old men rowing a small boat on a calm bay on a Sunday morning after the storm
+c10|37|wide|dream_river||in a dream, a boy standing at the door of his house looking back toward a far river
+c10|38|wide|dream_river||far away across a river, one boy reaching the far bank and another climbing out of the water into the light, both waving
+# c11 The Fish Club
+c11|2|mwide|c_council||a worried small-town council meeting around a long table with numbers on papers
+c11|7|medium|c_council|D|the old farmer standing at the back of a meeting room holding up his old notebook
+c11|8|wide|c_harbour||at dawn small fishing boats unloading their catch on the quay, a big company truck taking all the fish boxes
+c11|10|mwide|c_boathouse|D,M|fishers gathering in an old boat house, the old farmer explaining his idea for a fish club
+c11|13|medium|c_boathouse|M|the tall old man putting an envelope of money on a table in the boat house, the first to say yes
+c11|17|medium|c_boathouse|O|the young teacher writing clear instructions on big sheets of paper in an old boat house
+c11|18|insert|c_boathouse||big instruction sheets stuck on a boat-house wall, covered with children's colourful drawings of fish, no readable text
+c11|19|insert|||an old man's careful hand writing numbers in a worn notebook beside a cash box
+c11|22|mwide|c_shop||a shop with cheap fish in white boxes from a big company, a small-town fisher looking at the price sadly
+c11|26|mwide|c_marsh|O|the young teacher showing children how old coastal people smoked fish over marsh grass and wood
+c11|27|wide|c_boathouse||a small new smoke house built of old stones beside the boat house, grey smoke rising, fish hanging inside
+c11|31|mwide|c_boathouse|O|children carrying bundles of grass and wood and writing labels for smoked fish in big careful letters
+c11|37|medium|c_kitchen|Y|the young woman in the wheelchair working out numbers at a farmhouse kitchen table in the evening
+c11|39|wide|c_bay_night||an old fishing boat taking a few visitors out on the glowing bay at night
+c11|41|mwide|c_council||town council members raising their hands to vote in a small meeting room
+c11|43|medium|c_town|M|the tall old man loading the first box of smoked fish into the back of an old car
+c11|44|close||D|the old farmer looking for a long time at a page in his notebook, moved
+c11|46|wide|c_bay_night||the bay glowing more brightly than ever at night, gigantic glowing translucent silver whale-like creatures flying in the sky above
+# c12 The County Fair
+c12|5|wide|c_fair||a busy county fair in a small country town: animal pens, music tents, food stalls, flags, summer sky
+c12|10|medium|c_boathouse|O|the young teacher beside a small blue-painted smoke house on wheels, children with paint on their hands
+c12|11|mwide|c_boathouse|M|six people lifting a small blue smoke house onto the back of an old truck while the tall old man points and gives orders
+c12|14|wide|c_fair||a big diverse crowd at a county fair: farmers, students, old couples and young families from many countries
+c12|16|medium|c_fair|U|a Filipino-Canadian woman at a vegetable stall full of bright vegetables, smiling
+c12|17|medium|c_fair|U,E|the Filipino-Canadian woman telling the old woman a hard story beside the vegetable stall
+c12|20|insert|c_fair||ice melting fast in boxes of fish in the hot sun at a fair stall
+c12|21|medium|c_fair|U,D|the Filipino-Canadian woman offering her farm's cold room, the old farmer accepting at once
+c12|24|mwide|c_fair||three judges at a long table tasting food at a county fair: a city cook, a farmer and an artist
+c12|26|insert|c_fair||a simple brown box of smoked fish with hand-written children's labels next to clean white company boxes
+c12|27|close|c_fair||a city cook tasting smoked fish and falling silent, eyes closed
+c12|29|insert|c_boathouse||a small blue paper prize card hanging on a boat-house wall above instruction sheets
+c12|30|wide|c_fair||a long line of people waiting to buy fish at a small stall at the fair
+c12|35|mwide|c_bay_night|M|the tall old man taking visitors out on the bay at night in an old boat, the water lighting up around the boat, everyone silent
+c12|36|mwide|c_hall||an old school hall converted into a simple guest room with eight beds and quilts
+c12|43|medium|c_marsh|O|the young teacher with a much larger group of children in yellow boots on the marsh boardwalk
+c12|46|insert|c_boathouse||a children's hand-painted sign on a smoke-house door, no readable text
+c12|49|mwide|c_sea|M,N|the tall old man and the young man fishing from a small boat in the evening, the old man winning again
+# c13 The Election
+c13|2|wide|c_town||large glossy election signs on the small main street showing a smiling man in front of a glowing bay
+c13|3|insert|c_council||a big architectural plan of a hotel and a new road beside a marsh spread on a table, no readable text
+c13|6|medium|c_kitchen|E,D|the old woman calmly announcing at the kitchen table that she will run, the old farmer staring at her
+c13|12|medium|c_town|E|the old woman going door to door with a hand-drawn marsh map, talking to a family on their doorstep
+c13|14|wide|c_hillfarm||a vegetable farm in green hills, a whole family working in the fields, an old woman walking up the path
+c13|17|insert|c_hillfarm||a farmhouse window with a small hand-made election sign next to a blue paper prize card
+c13|19|mwide|c_shore_road|O,E|the young teacher and the old woman fixing small hand-made signs to fences along a shore road of empty houses
+c13|20|insert|c_hall||a playful painting of a fish with an old woman's face
+c13|24|wide|c_hall||an election debate in a school hall with beds pushed against the walls, a packed crowd on folding chairs
+c13|25|medium|c_hall|J|the polished man speaking smoothly at a debate microphone
+c13|26|medium|c_hall|E|the old woman speaking plainly at a debate table with an old notebook in front of her
+c13|33|medium|c_hall|E,D|the old farmer standing up red in the face, the old woman putting a hand on his arm without looking at him
+c13|35|mwide|c_boathouse|O|a county inspector woman with a clipboard reading instruction sheets in the smoke house while the young teacher waits
+c13|38|insert|c_council||property papers of shore-road houses spread on a desk, a signature and a company number, no readable text
+c13|40|insert|c_town||a local newspaper on a café table with a front-page story and a photo of empty houses, no readable text
+c13|43|medium|c_hall|M|the tall old man in an old navy coat standing silently outside a school hall at night
+c13|45|mwide|c_cho|C,E,D,Y|a standing reading in the book-lined kitchen: the old woman, the old farmer and the woman in the wheelchair standing very still in the bay light
+c13|47|wide|||a vision: in a foggy city with half-built towers, a young woman in a wheelchair in a crowded hall while results are read, people around her crying with joy
+c13|50|mwide|c_hall||election results being read in a school hall, the crowd quiet
+c13|52|wide|c_marsh||the wide marsh at sunset, a small official sign at its edge
+c13|59|mwide|c_farm_ext|E,D|the old couple sitting on the front steps of the farmhouse late at night, the old farmer writing one line in his notebook
+# c14 Spring on the Shore
+c14|2|mwide|c_council|J|the polished man sitting quietly at a county council table
+c14|4|insert|c_kitchen||a framed printed law hanging on a farmhouse kitchen wall, no readable text
+c14|7|wide|c_shore_road||spring on the shore road: houses with fresh paint, the fish club's sign, a family carrying boxes into one house
+c14|8|medium|c_shore_road|U|the Filipino-Canadian woman carrying a box of vegetables into a house near the sea
+c14|13|medium|c_council|E|the old woman in the front row of a council meeting, knitting, asking one kind hard question
+c14|16|mwide|c_boathouse|M|children giving the tall old man a cake shaped like a boat, everyone laughing
+c14|19|medium|c_bay_night|M|the tall old man in a boat at night showing a child two green stones that glow like the bay
+c14|21|medium|c_cho|C|the older woman thinking by her kitchen window with a teacup at the end of winter
+c14|25|medium|c_town|Y|the young woman in the wheelchair waiting at the bus stop with a bag of law books, smiling
+c14|28|wide|||a large cold grey university building in a city, students on the steps
+c14|30|mwide|c_hall||a long lively town meeting in the school hall, people arguing politely
+c14|34|mwide|c_farm_ext|D,N|on the last evening of April, the old farmer and the young man sitting on the front steps, the old man writing in his notebook
+c14|35|insert|||a page of a worn notebook with a date, numbers and one short line in old handwriting, no readable text
+c14|37|wide|c_bay_night||the bay quietly beginning to glow as it gets dark over a small poor peaceful town
+# c15 Re: The Bay
+c15|1|insert|c_office||an old fax machine in a small harbour office printing out a letter, morning light, no readable text
+c15|4|medium|c_office|L|the Latina woman in a small harbour office proudly holding a curling sheet of fax paper next to an old fax machine
+c15|5|medium||b|the confident woman with a sleek blonde bob smiling at her desk in a modern regional office, a map of the coast on the wall behind her
+c15|7|insert|c_office||a glossy small tourist booklet on a desk showing a glowing bay, fishing boats and a salt marsh, no readable text
+c15|9|medium|c_office|L,N|the Latina woman reading a letter carefully with narrowed eyes while the young man with glasses waits beside her desk
+c15|13|mwide|c_boathouse||a busy fish club workshop in summer, people packing smoked fish into boxes, many orders pinned on the wall
+c15|15|wide|c_hall||a public meeting in an old wooden school hall, rows of townspeople on folding chairs, a long table at the front
+c15|16|medium|c_town|b|the confident woman in a white blazer stepping out of a clean white car on a small seaside town street, smiling at everyone
+c15|21|medium|c_hall|h|the small scientist woman with a big canvas bag and muddy rubber boots standing at the front of a school hall, ready to speak
+c15|30|medium|c_hall|E|the old woman in the front row of a meeting raising one hand to ask a question, a small notebook on her knee
+c15|34|mwide|c_town|D|an old farm truck broken down on a hill road with boxes of smoked fish in the back, the old farmer standing beside it with his hands on his hips
+c15|37|medium|c_town|D|a tired mechanic in blue overalls wiping his hands on a rag beside an open truck engine, the old farmer listening to him
+c15|39|insert|c_office||hands drawing a simple table of numbers with a pen on paper in a harbour office, columns and lines, no readable text
+c15|44|medium|c_town|D|the old farmer pinning a sheet of paper to a wooden notice board outside a small shop
+c15|46|insert|c_town||a sheet of paper on a wooden notice board covered with many different handwritings in different coloured pens, no readable text
+c15|49|medium|c_town|M|the tall old man with a white beard reading a crowded notice board slowly, one hand in his coat pocket
+c15|52|wide|c_bay_night||a calm bay glowing softly at night, and far out at sea the lights of a very large ship moving along the horizon
+# c16 The Cod Come Back
+c16|1|wide|c_bay_day||a huge white ocean passenger ship anchored outside a small calm bay on a bright July morning, a small fishing town in the foreground
+c16|3|mwide|c_town||crowds of tourists with cameras walking up and down the small main street of a fishing town, small boats bringing more from a huge ship
+c16|5|medium||T|the broad-shouldered cook with a reddish-brown beard selling hot food from his harbour kitchen window to a long line of tourists
+c16|6|insert|c_office||a calculator and a notebook of numbers on a desk at night under a lamp, no readable text
+c16|8|mwide|c_marsh|h|the small scientist woman in a green field jacket walking through a salt marsh followed by a line of children in rubber boots
+c16|10|medium|c_marsh||a girl of ten running out of the water of a salt marsh holding up a net full of tiny silver fish, delighted
+c16|11|insert|c_marsh||hundreds of tiny silver young cod swimming in a narrow clear channel of a salt marsh
+c16|13|medium|c_farm_ext|D|the old farmer sitting on his porch steps holding an old notebook open, amazed
+c16|14|wide|c_marsh||a colony of hundreds of white sea birds nesting in the tall grass of a salt marsh
+c16|15|insert|c_marsh||small yellow flies collecting nectar from small purple marsh flowers in warm summer light
+c16|17|wide|c_bay_day||the water outside a bay turned muddy brown by a huge ship's engines, clear blue water inside the bay
+c16|18|medium||M|the tall old man in a small boat at dawn watching from a distance as a small boat from a huge ship pours grey water into the sea
+c16|20|insert|c_town||an old water tap on a stone well with a small sign hung on it, a few drops falling, dry summer, no readable text
+c16|23|medium|c_farm_ext|D|the old farmer on his front steps doing sums with a pen in a notebook, frowning
+c16|29|insert|c_boathouse||a hand holding coarse grey sea salt from a marsh beside a golden smoked fish on a wooden table
+c16|31|mwide|c_boathouse|O|the thin young teacher in a smoke house showing children how to spread salt evenly over fish by hand
+c16|35|medium|c_town|N|the young man with glasses pinning a page of numbers on a notice board next to an older sheet of paper
+c16|44|wide|c_marsh||hundreds of white birds flying back to a marsh at evening while far out at sea another huge passenger ship approaches
+# c17 The Festival
+c17|1|wide|c_beach||a small seaside town getting ready for a big summer festival, white tents, flags and bunting along the shore, a huge ship far out at sea
+c17|5|medium|c_kitchen|D,E|the old farmer at the kitchen table talking angrily, the old woman calmly pouring tea
+c17|7|mwide|c_town||street performers on every corner of a small seaside town: singers, dancers, and a man standing on his hands on a small boat in the harbour
+c17|8|medium|c_church||a magician in a black coat doing a trick for a crowd of laughing children outside a small white wooden church
+c17|9|mwide|c_beach||a comedian on a small stage by the water, a large crowd laughing until they cry
+c17|10|wide|||at night, a huge white cloth screen stretched between the masts of two fishing boats on a calm bay, showing a bright cartoon film, children sitting on the beach watching
+c17|12|mwide|c_harbour|b|a small ceremony on an old wooden landing, the confident woman in a white blazer making a speech, townspeople listening
+c17|14|insert|c_harbour||a small new sign with gold paint nailed to an old weathered wooden post on a landing, no readable text
+c17|16|mwide|c_town||a famous comedian signing autographs at a table, a long line of people stretching down a shore road
+c17|17|medium|||a boy of about nine holding up a pen and a cap to a tall old man with close-cropped white hair and a neatly trimmed white beard in a navy peacoat, the old man smiling, sunny seaside town street
+c17|21|medium|c_town|M,E|the tall old man stopping in the middle of telling a story, the old woman giving him one quiet look
+c17|22|wide|c_bay_day||a gigantic ocean passenger ship with six floors of windows outside a small bay, tourists on its decks
+c17|25|medium||M|the tall old man at night in a small boat taking a photo with a phone of a small boat dumping grey water into the sea
+c17|29|mwide|c_marsh||teenagers running a race along a marsh path, one swimming across a channel, another carrying a bag of salt on her shoulder
+c17|32|medium|c_marsh||a sixteen-year-old girl who came first in a race, out of breath, holding a prize and a small card
+c17|35|medium|c_marsh|h|the small scientist woman kneeling in a marsh counting young fish in a net, a notebook in her other hand
+c17|41|medium||N,b|inside a quiet hotel restaurant at night, the confident woman in a white blazer sliding a business card across the table to the young man with glasses
+c17|46|medium||N|the young man with glasses driving home alone at night on a dark country road, his face lit by the dashboard, troubled
+c17|51|medium|c_town|Y|the woman in a wheelchair watching a magician's hands very closely, fascinated
+c17|55|medium|c_kitchen|Y,N|the woman in the wheelchair asking the young man with glasses a quiet question at a kitchen table
+c17|57|insert|c_attic||a business card placed in a box under a bed, beneath a pile of old handwritten notebooks
+# c18 Departures
+c18|1|insert|c_office||a thick printed scientific report with charts of fish and birds on a desk, no readable text
+c18|3|insert|||an elegant cream invitation card with gold lettering lying on a wooden kitchen table beside a teacup, no readable text
+c18|7|mwide|c_attic|N|the young man with glasses in an attic surrounded by forty old handwritten notebooks spread across the floor, some stained
+c18|9|medium|c_attic|N|the young man with glasses arranging old notebooks in a long row in order on a wooden table under a lamp, absorbed
+c18|14|medium|c_attic|D,N|the old farmer in the attic doorway watching the young man with glasses work, quietly proud
+c18|16|wide|c_bay_night||a coast guard patrol boat with a searchlight crossing a dark glowing bay at night
+c18|19|wide||| a busy reception in a large old county hall, tables of food, a man playing piano, a silent animated film on one wall, many people
+c18|23|medium||b|the confident woman in a white blazer at an open door taking back a business card from a young man with glasses seen from behind, surprised but polite
+c18|26|medium|c_hall|Y|the woman in a wheelchair speaking calmly at a public meeting, a microphone in front of her
+c18|29|medium|c_hall|N|the young man with glasses holding up an old notebook in front of a crowded hall, nervous but steady, a simple chart behind him
+c18|31|medium|c_hall|L|the Latina woman standing up at a meeting and putting a heavy box of papers on the table
+c18|34|mwide|c_hall||teenagers sitting in the back row of a crowded hall listening closely
+c18|39|wide|c_hall||a crowded hall voting by raising hands, tension and relief on faces
+c18|41|insert|||a newspaper page pinned to a kitchen wall showing a photo of an old woman with her mouth open and her hat crooked, no readable text
+c18|45|wide|c_bay_day||a huge white passenger ship sailing away from a small bay, a fishing town watching from the shore
+c18|49|mwide|c_shore_road|U,t|the Filipino-Canadian woman hugging her grown son at the door of a seaside house, his wife beside them holding a newborn baby
+c18|51|insert|||a huge plastic-wrapped pack of baby diapers on a wooden kitchen table next to a pile of old notebooks
+c18|54|medium|c_kitchen|D,N|the old farmer showing the young man with glasses how to slide the metal damper handle of an old fireplace, a small fire starting
+c18|57|mwide|c_kitchen|D,M,N|three men sitting by a fire in a farmhouse front room at night with a bottle of wine, the young man with glasses among them
+c18|66|insert|||two glowing green stones lying on a wooden table in warm firelight, close-up
+c18|71|insert|c_kitchen||an old hand writing one short line in a worn notebook by firelight, no readable text

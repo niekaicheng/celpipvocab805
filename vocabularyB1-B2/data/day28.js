@@ -1,512 +1,833 @@
 // CELPIP CLB 7 每日词汇 · Day 28 内容数据（由 src/day28.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 28,
-  "level": "B2",
-  "theme": "健康、医学与身体 B2（2/2）",
-  "themeEn": "Health, Medicine & Human Body (2/2)",
-  "subtitle": "第一层 · 场景 10：健康、医学与身体 B2（2/2） 全 13 词"
+  "uid": 43,
+  "level": "B1",
+  "theme": "考试缺口词：自然、资源与生活常识 B1",
+  "themeEn": "Test Gap Words: Nature, Resources & How Things Work",
+  "subtitle": "第一层：考试缺口词：自然、资源与生活常识 B1 全 19 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "mammal",
+    "word": "mineral",
     "pos": "n.",
-    "ipa": "/ˈmæml/",
-    "zh": "哺乳动物",
-    "en": "An animal that gives birth to live babies and feeds them with milk.",
+    "ipa": "/ˈmɪnərəl/",
+    "zh": "矿物；矿物质",
+    "en": "A natural substance found in rocks or soil; a substance like iron that the body needs.",
     "collocations": [
-      "marine mammal",
-      "small mammals"
+      "mineral water",
+      "vitamins and minerals",
+      "mineral resources"
     ],
-    "example": "Whales are mammals, not fish, because they breathe air and feed their young with milk.",
-    "exampleZh": "鲸是哺乳动物，不是鱼，因为它们呼吸空气并用奶喂养幼崽。",
+    "example": "Spinach is rich in vitamins and minerals such as iron.",
+    "exampleZh": "菠菜富含维生素和铁等矿物质。",
     "related": [
-      "mammalian (adj.)"
+      "mine (n.)"
     ],
     "stems": [
-      "mammal",
-      "mammals",
-      "mammales",
-      "mammaled",
-      "mammald",
-      "mammaling",
-      "mammally"
+      "mineral",
+      "minerals",
+      "minerales",
+      "mineraled",
+      "minerald",
+      "mineraling",
+      "minerally"
     ],
-    "celpipNote": "鲸、海豹是 marine mammals（海洋哺乳动物）。"
+    "celpipNote": "营养话题 vitamins and minerals；加拿大经济话题 mineral resources（矿产资源）。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "5",
+        "10"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "antibiotic",
+    "word": "nectar",
     "pos": "n.",
-    "ipa": "/ˌæntibaɪˈɑːtɪk/",
-    "zh": "抗生素",
-    "en": "A medicine that kills bacteria.",
+    "ipa": "/ˈnektər/",
+    "zh": "花蜜",
+    "en": "The sweet liquid in flowers that bees collect.",
     "collocations": [
-      "take antibiotics",
-      "a course of antibiotics",
-      "antibiotic resistance"
+      "collect nectar",
+      "flower nectar"
     ],
-    "example": "Antibiotics do not work against colds, because colds are caused by viruses.",
-    "exampleZh": "抗生素对感冒无效，因为感冒是病毒引起的。",
-    "related": [],
+    "example": "Bees collect nectar from flowers and turn it into honey.",
+    "exampleZh": "蜜蜂从花中采集花蜜，再把它变成蜂蜜。",
+    "related": [
+      "honey (n.)"
+    ],
     "stems": [
-      "antibiotic",
-      "antibiotics",
-      "antibiotices",
-      "antibioticed",
-      "antibioticd",
-      "antibioticing",
-      "antibioticly"
+      "nectar",
+      "nectars",
+      "nectares",
+      "nectared",
+      "nectard",
+      "nectaring",
+      "nectarly",
+      "nectarred",
+      "nectarring"
     ],
-    "celpipNote": "医嘱：Finish the whole course of antibiotics（把整个疗程的抗生素吃完）。抗生素对病毒性感冒无效。"
+    "celpipNote": "Bees collect nectar to make honey. 阅读出现过昆虫吸植物汁液的话题。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "3"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "epidemic",
-    "pos": "n. / adj.",
-    "ipa": "/ˌepɪˈdemɪk/",
-    "zh": "流行病；（坏事的）蔓延",
-    "en": "A large number of cases of a disease in one area at the same time; a fast increase in something bad.",
+    "word": "cod",
+    "pos": "n.",
+    "ipa": "/kɑːd/",
+    "zh": "鳕鱼",
+    "en": "A large sea fish that people eat.",
     "collocations": [
-      "flu epidemic",
-      "an epidemic of",
-      "reach epidemic levels"
+      "cod fishing",
+      "Atlantic cod",
+      "fish and chips with cod"
     ],
-    "example": "Some experts talk about an epidemic of loneliness among seniors.",
-    "exampleZh": "一些专家谈到老年人中孤独感的蔓延。",
-    "related": [
-      "pandemic (n.) 全球大流行"
-    ],
+    "example": "For centuries, Newfoundland's economy depended on cod fishing.",
+    "exampleZh": "几百年来，纽芬兰的经济依赖鳕鱼捕捞。",
+    "related": [],
     "stems": [
-      "epidemic",
-      "epidemics",
-      "epidemices",
-      "epidemiced",
-      "epidemicd",
-      "epidemicing",
-      "epidemicly"
+      "cod",
+      "cods",
+      "codes",
+      "coded",
+      "codd",
+      "coding",
+      "codly",
+      "codded",
+      "codding"
     ],
-    "celpipNote": "比喻：an epidemic of loneliness（孤独感的蔓延）。"
+    "celpipNote": "加拿大历史常考：纽芬兰的鳕鱼捕捞，1992 年因过度捕捞而禁捕（cod moratorium）。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "8"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "outbreak",
+    "word": "colony",
     "pos": "n.",
-    "ipa": "/ˈaʊtbreɪk/",
-    "zh": "（疾病、战争）爆发",
-    "en": "The sudden start of a disease, war or violence.",
+    "ipa": "/ˈkɑːləni/",
+    "zh": "殖民地；（动物）群体",
+    "en": "A place ruled by another country; a group of animals or insects living together.",
     "collocations": [
-      "an outbreak of flu",
-      "measles outbreak",
-      "contain the outbreak"
+      "a British colony",
+      "a colony of ants",
+      "former colony"
     ],
-    "example": "The care home closed to visitors because of a flu outbreak.",
-    "exampleZh": "因为流感爆发，养老院暂停了探视。",
+    "example": "Thousands of seabirds live in a colony on the cliffs.",
+    "exampleZh": "成千上万只海鸟成群栖息在悬崖上。",
     "related": [
-      "break out (v.)"
+      "colonial (adj.)",
+      "colonist (n.)"
     ],
     "stems": [
-      "outbreak",
-      "outbreaks",
-      "outbreakes",
-      "outbreaked",
-      "outbreakd",
-      "outbreaking",
-      "outbreakly"
+      "colony",
+      "colonys",
+      "colonyes",
+      "colonyed",
+      "colonyd",
+      "colonying",
+      "colonyly",
+      "colonies",
+      "colonied",
+      "colonily"
     ],
-    "celpipNote": "学校、养老院通知：There is a flu outbreak on the third floor。"
+    "celpipNote": "两个意思：历史上的殖民地；生物里的 a colony of bees / seabirds（一群）。",
+    "freq": {
+      "tests": 3,
+      "n": 3,
+      "which": [
+        "5",
+        "Set 13-1",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "psychiatric",
-    "pos": "adj.",
-    "ipa": "/ˌsaɪkiˈætrɪk/",
-    "zh": "精神病学的、精神科的",
-    "en": "Related to the treatment of mental illness.",
+    "word": "abundance",
+    "pos": "n.",
+    "ipa": "/əˈbʌndəns/",
+    "zh": "丰富，大量",
+    "en": "A large amount of something; more than enough.",
     "collocations": [
-      "psychiatric care",
-      "psychiatric hospital",
-      "psychiatric nurse"
+      "an abundance of",
+      "in abundance"
     ],
-    "example": "Wait times for psychiatric care are very long in some provinces.",
-    "exampleZh": "在一些省份，等待精神科治疗的时间非常长。",
+    "example": "In September the farmers' market has an abundance of fresh apples.",
+    "exampleZh": "九月的农贸市场有大量新鲜苹果。",
     "related": [
-      "psychiatrist (n.)",
-      "psychiatry (n.)"
+      "abundant (adj.)"
     ],
     "stems": [
-      "psychiatric",
-      "psychiatrics",
-      "psychiatrices",
-      "psychiatriced",
-      "psychiatricd",
-      "psychiatricing",
-      "psychiatricly"
+      "abundance",
+      "abundances",
+      "abundancees",
+      "abundanceed",
+      "abundanced",
+      "abundanceing",
+      "abundancely",
+      "abundancing",
+      "abundant"
     ],
-    "celpipNote": "p 不发音；psychiatrist（精神科医生，可开药）≠ psychologist（心理学家）。"
+    "celpipNote": "an abundance of = a lot of，正式说法。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "4"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "juvenile",
-    "pos": "adj. / n.",
-    "ipa": "/ˈdʒuːvənl/",
-    "zh": "青少年的；幼稚的；少年",
-    "en": "Related to young people; childish; a young person in law.",
+    "word": "scenic",
+    "pos": "adj.",
+    "ipa": "/ˈsiːnɪk/",
+    "zh": "风景优美的",
+    "en": "Having beautiful views of nature.",
     "collocations": [
-      "juvenile court",
-      "juvenile crime",
-      "juvenile behaviour"
+      "scenic route",
+      "scenic drive",
+      "scenic view"
     ],
-    "example": "The city started a sports program to reduce juvenile crime.",
-    "exampleZh": "市政府开展了一个体育项目，以减少青少年犯罪。",
-    "related": [],
+    "example": "We took the scenic route along the coast instead of the highway.",
+    "exampleZh": "我们没走高速，而是走了沿海风景好的路线。",
+    "related": [
+      "scenery (n.)",
+      "scene (n.)"
+    ],
     "stems": [
-      "juvenile",
-      "juveniles",
-      "juvenilees",
-      "juvenileed",
-      "juveniled",
-      "juvenileing",
-      "juvenilely",
-      "juveniling"
+      "scenic",
+      "scenics",
+      "scenices",
+      "sceniced",
+      "scenicd",
+      "scenicing",
+      "scenicly"
     ],
-    "celpipNote": "法律：juvenile court（少年法庭）；批评：juvenile behaviour（幼稚的行为）。"
+    "celpipNote": "开车出游常说 take the scenic route（走风景好的路线，通常更慢）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "5"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "sore",
-    "pos": "adj. / n.",
-    "ipa": "/sɔːr/",
-    "zh": "疼痛的、酸痛的；伤处",
-    "en": "Painful, especially from injury or too much use; a painful place on the body.",
+    "word": "transoceanic",
+    "pos": "adj.",
+    "ipa": "/ˌtrænzoʊʃiˈænɪk/",
+    "zh": "跨洋的",
+    "en": "Crossing an ocean.",
     "collocations": [
-      "sore throat",
-      "sore muscles",
-      "a sore point"
+      "a transoceanic flight",
+      "transoceanic cables"
     ],
-    "example": "I have a sore throat, so I will call in sick today.",
-    "exampleZh": "我嗓子疼，今天打电话请病假。",
+    "example": "Early transoceanic telephone cables were laid along the floor of the sea.",
+    "exampleZh": "早期的跨洋电话电缆是沿着海底铺设的。",
     "related": [
-      "soreness (n.)"
+      "ocean (n.)",
+      "transatlantic",
+      "transpacific"
     ],
     "stems": [
-      "sore",
-      "sores",
-      "sorees",
-      "soreed",
-      "sored",
-      "soreing",
-      "sorely",
-      "soring"
+      "transoceanic",
+      "transoceanics",
+      "transoceanices",
+      "transoceaniced",
+      "transoceanicd",
+      "transoceanicing",
+      "transoceanicly"
     ],
-    "celpipNote": "看病高频：I have a sore throat（我嗓子疼）。a sore point（敏感话题）。"
+    "celpipNote": "trans- = 跨越：transatlantic（跨大西洋）、transcontinental（横贯大陆）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "6"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "fatal",
-    "pos": "adj.",
-    "ipa": "/ˈfeɪtl/",
-    "zh": "致命的；灾难性的",
-    "en": "Causing death; causing failure.",
+    "word": "reunification",
+    "pos": "n.",
+    "ipa": "/ˌriːjuːnɪfɪˈkeɪʃn/",
+    "zh": "重新统一；（家庭）团聚",
+    "en": "Bringing people or parts of a country back together.",
     "collocations": [
-      "fatal accident",
-      "fatal mistake",
-      "prove fatal"
+      "family reunification",
+      "German reunification"
     ],
-    "example": "Police are investigating a fatal crash on Highway 401.",
-    "exampleZh": "警方正在调查 401 号高速上的一起致命车祸。",
+    "example": "The program helps with family reunification for refugees who were separated by war.",
+    "exampleZh": "这个项目帮助因战争而分离的难民家庭团聚。",
     "related": [
-      "fatality (n.)",
-      "fatally (adv.)"
+      "reunite (v.)",
+      "reunion (n.)"
     ],
     "stems": [
-      "fatal",
-      "fatals",
-      "fatales",
-      "fataled",
-      "fatald",
-      "fataling",
-      "fatally"
+      "reunification",
+      "reunifications",
+      "reunificationes",
+      "reunificationed",
+      "reunificationd",
+      "reunificationing",
+      "reunificationly"
     ],
-    "celpipNote": "比喻：a fatal mistake（致命错误）。"
+    "celpipNote": "移民话题常见：family reunification（家庭团聚）。",
+    "freq": {
+      "tests": 1,
+      "n": 3,
+      "which": [
+        "4"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "incidence",
-    "pos": "n.",
-    "ipa": "/ˈɪnsɪdəns/",
-    "zh": "发生率、发病率",
-    "en": "How often something happens, especially a disease.",
+    "word": "emerge",
+    "pos": "v.",
+    "ipa": "/ɪˈmɜːrdʒ/",
+    "zh": "出现；浮现",
+    "en": "To come out from somewhere; to become known.",
     "collocations": [
-      "high incidence",
-      "the incidence of",
-      "reduce the incidence"
+      "emerge from",
+      "an emerging market",
+      "it emerged that"
     ],
-    "example": "The incidence of skin cancer is rising among young adults.",
-    "exampleZh": "年轻成年人中皮肤癌的发病率正在上升。",
+    "example": "After the long winter, the first flowers emerged from the snow.",
+    "exampleZh": "漫长的冬天过后，第一批花从雪里冒了出来。",
     "related": [
-      "incident (n.)"
+      "emergence (n.)",
+      "emerging (adj.)"
     ],
     "stems": [
-      "incidence",
-      "incidences",
-      "incidencees",
-      "incidenceed",
-      "incidenced",
-      "incidenceing",
-      "incidencely",
-      "incidencing"
+      "emerge",
+      "emerges",
+      "emergees",
+      "emergeed",
+      "emerged",
+      "emergeing",
+      "emergely",
+      "emerging",
+      "emergence"
     ],
-    "celpipNote": "注意 incidence（发生率）≠ incident（事件）。"
+    "celpipNote": "听力出现过 the emerging market of river kayaking（新兴市场）。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "2"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "onset",
-    "pos": "n.",
-    "ipa": "/ˈɑːnset/",
-    "zh": "（坏事的）开始、发作",
-    "en": "The beginning of something, especially something unpleasant.",
+    "word": "undergo",
+    "pos": "v.",
+    "ipa": "/ˌʌndərˈɡoʊ/",
+    "zh": "经历；接受（手术、检查等）",
+    "en": "To experience something, especially a change or a medical treatment.",
     "collocations": [
-      "the onset of winter",
-      "sudden onset",
-      "onset of symptoms"
+      "undergo surgery",
+      "undergo changes",
+      "undergo training"
     ],
-    "example": "With the onset of winter, many people feel tired and less active.",
-    "exampleZh": "冬天一到，许多人感到疲倦，也不爱动了。",
+    "example": "The old bridge will undergo major repairs next summer.",
+    "exampleZh": "这座旧桥明年夏天将进行大修。",
     "related": [],
     "stems": [
-      "onset",
-      "onsets",
-      "onsetes",
-      "onseted",
-      "onsetd",
-      "onseting",
-      "onsetly",
-      "onsetted",
-      "onsetting"
+      "undergo",
+      "undergos",
+      "undergoes",
+      "undergoed",
+      "undergod",
+      "undergoing",
+      "undergoly",
+      "underwent",
+      "undergone"
     ],
-    "celpipNote": "the onset of winter（冬天的到来）也很常用。"
+    "celpipNote": "不规则：undergo – underwent – undergone。",
+    "freq": {
+      "tests": 3,
+      "n": 3,
+      "which": [
+        "4",
+        "7",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "peripheral",
-    "pos": "adj.",
-    "ipa": "/pəˈrɪfərəl/",
-    "zh": "外围的、次要的；周边设备",
-    "en": "Not central or main; at the edge; (computing) a device connected to a computer.",
+    "word": "reproduce",
+    "pos": "v.",
+    "ipa": "/ˌriːprəˈduːs/",
+    "zh": "繁殖；复制",
+    "en": "To produce babies or young; to make a copy of something.",
     "collocations": [
-      "peripheral vision",
-      "peripheral issue",
-      "computer peripherals"
+      "reproduce quickly",
+      "reproduce a document"
     ],
-    "example": "Older drivers sometimes lose some of their peripheral vision.",
-    "exampleZh": "年长的司机有时会失去部分周边视觉。",
+    "example": "Some insects reproduce so quickly that one plant can be covered in a week.",
+    "exampleZh": "有些昆虫繁殖得非常快，一周就能爬满一株植物。",
     "related": [
-      "periphery (n.)"
+      "reproduction (n.)"
     ],
     "stems": [
-      "peripheral",
-      "peripherals",
-      "peripherales",
-      "peripheraled",
-      "peripherald",
-      "peripheraling",
-      "peripherally"
+      "reproduce",
+      "reproduces",
+      "reproducees",
+      "reproduceed",
+      "reproduced",
+      "reproduceing",
+      "reproducely",
+      "reproducing",
+      "reproduction"
     ],
-    "celpipNote": "peripheral vision（余光、周边视觉），开车话题常见。"
+    "celpipNote": "生物：Rabbits reproduce quickly；版权：You may not reproduce this article。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "1"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "vet",
-    "pos": "n. / v.",
-    "ipa": "/vet/",
-    "zh": "兽医；退伍军人；审查",
-    "en": "An animal doctor (veterinarian); a veteran; to check someone or something carefully.",
+    "word": "eliminate",
+    "pos": "v.",
+    "ipa": "/ɪˈlɪmɪneɪt/",
+    "zh": "消除，淘汰",
+    "en": "To remove something completely.",
     "collocations": [
-      "take the dog to the vet",
-      "vet bills",
-      "carefully vetted"
+      "eliminate waste",
+      "eliminate the need for",
+      "be eliminated from"
     ],
-    "example": "Our dog has a sore paw, so we are taking him to the vet.",
-    "exampleZh": "我们的狗爪子疼，所以要带它去看兽医。",
+    "example": "The new system will eliminate the need for paper forms.",
+    "exampleZh": "新系统将不再需要纸质表格。",
     "related": [
-      "veterinarian (n.)"
+      "elimination (n.)"
     ],
     "stems": [
-      "vet",
-      "vets",
-      "vetes",
-      "veted",
-      "vetd",
-      "veting",
-      "vetly",
-      "vetted",
-      "vetting"
+      "eliminate",
+      "eliminates",
+      "eliminatees",
+      "eliminateed",
+      "eliminated",
+      "eliminateing",
+      "eliminately",
+      "eliminating",
+      "elimination"
     ],
-    "celpipNote": "两个 vet：兽医（veterinarian）和退伍军人（veteran）；动词：vet candidates（审查候选人）。"
+    "celpipNote": "阅读题干常用 eliminate 代替 remove / get rid of。",
+    "freq": {
+      "tests": 4,
+      "n": 6,
+      "which": [
+        "1",
+        "2",
+        "3",
+        "10"
+      ]
+    }
   },
   {
     "id": 13,
-    "word": "athletic",
-    "pos": "adj.",
-    "ipa": "/æθˈletɪk/",
-    "zh": "运动的；健壮的",
-    "en": "Related to sports; physically strong and fit.",
+    "word": "utilization",
+    "pos": "n.",
+    "ipa": "/ˌjuːtələˈzeɪʃn/",
+    "zh": "利用，使用",
+    "en": "The act of using something, especially in an effective way.",
     "collocations": [
-      "athletic ability",
-      "athletic build",
-      "athletic shoes"
+      "land utilization",
+      "better utilization of"
     ],
-    "example": "She was very athletic in high school and played three sports.",
-    "exampleZh": "她高中时很擅长运动，参加了三项体育项目。",
+    "example": "Better utilization of empty classrooms could save the school board money.",
+    "exampleZh": "更好地利用空教室能为教育局省钱。",
     "related": [
-      "athlete (n.)",
-      "athletics (n.)"
+      "utilize (v.)",
+      "utility (n.)"
     ],
     "stems": [
-      "athletic",
-      "athletics",
-      "athletices",
-      "athleticed",
-      "athleticd",
-      "athleticing",
-      "athleticly"
+      "utilization",
+      "utilizations",
+      "utilizationes",
+      "utilizationed",
+      "utilizationd",
+      "utilizationing",
+      "utilizationly",
+      "utilize"
     ],
-    "celpipNote": "athletic shoes（运动鞋）；He is very athletic（他很擅长运动）。"
+    "celpipNote": "= use，但更正式，多见于报告和学术文章。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "5"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "word": "impart",
+    "pos": "v.",
+    "ipa": "/ɪmˈpɑːrt/",
+    "zh": "给予（特性）；传授",
+    "en": "To give a quality to something; to pass knowledge to someone.",
+    "collocations": [
+      "impart a flavour",
+      "impart knowledge"
+    ],
+    "example": "Cooking the fish over wood imparts a smoky flavour.",
+    "exampleZh": "用木头烤鱼会给鱼带来烟熏味。",
+    "related": [],
+    "stems": [
+      "impart",
+      "imparts",
+      "impartes",
+      "imparted",
+      "impartd",
+      "imparting",
+      "impartly"
+    ],
+    "celpipNote": "正式用词：Smoking the fish imparts a rich flavour；teachers impart knowledge。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "1"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "word": "ration",
+    "pos": "v. / n.",
+    "ipa": "/ˈræʃn/",
+    "zh": "限量供应；配给量",
+    "en": "To limit how much of something each person can use; a fixed amount.",
+    "collocations": [
+      "ration water",
+      "food rations"
+    ],
+    "example": "During the dry summer, the town rationed water for gardens and lawns.",
+    "exampleZh": "在干旱的夏天，镇上限制了花园和草坪的用水。",
+    "related": [
+      "rationing (n.)"
+    ],
+    "stems": [
+      "ration",
+      "rations",
+      "rationes",
+      "rationed",
+      "rationd",
+      "rationing",
+      "rationly"
+    ],
+    "celpipNote": "听力出现过：rationing the water for watering lawns（限制浇草坪用水）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "9"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "word": "dump",
+    "pos": "n. / v.",
+    "ipa": "/dʌmp/",
+    "zh": "垃圾场；倾倒、乱扔",
+    "en": "A place where waste is left; to throw something away carelessly.",
+    "collocations": [
+      "garbage dump",
+      "dump trash",
+      "illegal dumping"
+    ],
+    "example": "Someone dumped an old sofa at the side of the road.",
+    "exampleZh": "有人把一张旧沙发扔在了路边。",
+    "related": [
+      "landfill (n.)"
+    ],
+    "stems": [
+      "dump",
+      "dumps",
+      "dumpes",
+      "dumped",
+      "dumpd",
+      "dumping",
+      "dumply"
+    ],
+    "celpipNote": "口语 This place is a dump = 这地方又脏又乱。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "8"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "word": "damper",
+    "pos": "n.",
+    "ipa": "/ˈdæmpər/",
+    "zh": "（壁炉）风门；扫兴的事",
+    "en": "A metal plate that controls air in a chimney; (put a damper on) to make something less enjoyable.",
+    "collocations": [
+      "open the damper",
+      "put a damper on"
+    ],
+    "example": "The rain put a damper on our plans for a picnic.",
+    "exampleZh": "下雨让我们的野餐计划泡了汤。",
+    "related": [
+      "damp (adj.)"
+    ],
+    "stems": [
+      "damper",
+      "dampers",
+      "damperes",
+      "dampered",
+      "damperd",
+      "dampering",
+      "damperly",
+      "damperred",
+      "damperring"
+    ],
+    "celpipNote": "听力出现过壁炉的 damper；习语 put a damper on sth = 给……泼冷水。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "7"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "word": "slide",
+    "pos": "v. / n.",
+    "ipa": "/slaɪd/",
+    "zh": "滑动；滑梯；幻灯片",
+    "en": "To move smoothly over a surface; a thing children slide down; one page of a presentation.",
+    "collocations": [
+      "slide the door open",
+      "playground slide",
+      "presentation slides"
+    ],
+    "example": "Slide the handle to the right to open the window.",
+    "exampleZh": "把把手往右滑就能打开窗户。",
+    "related": [],
+    "stems": [
+      "slide",
+      "slides",
+      "slidees",
+      "slideed",
+      "slided",
+      "slideing",
+      "slidely",
+      "sliding",
+      "slid"
+    ],
+    "celpipNote": "不规则：slide – slid – slid；PPT 的每一页也叫 slide。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "7"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "word": "evenly",
+    "pos": "adv.",
+    "ipa": "/ˈiːvənli/",
+    "zh": "均匀地，平均地",
+    "en": "In equal amounts or parts; smoothly.",
+    "collocations": [
+      "spread evenly",
+      "evenly divided"
+    ],
+    "example": "Spread the paint evenly so that there are no thick spots.",
+    "exampleZh": "把油漆涂均匀，别有厚的地方。",
+    "related": [
+      "even (adj.)"
+    ],
+    "stems": [
+      "evenly",
+      "evenlys",
+      "evenlyes",
+      "evenlyed",
+      "evenlyd",
+      "evenlying",
+      "evenlyly",
+      "evenlies",
+      "evenlied",
+      "evenlily"
+    ],
+    "celpipNote": "烹饪和分配常用：Spread the sauce evenly；The votes were evenly split.",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "8"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "Notes from a Walk-in Clinic";
-const PASSAGE_TITLE_ZH = "无预约诊所笔记";
+const PASSAGE_TITLE = "Summer on the Island";
+const PASSAGE_TITLE_ZH = "岛上的夏天";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "On a cold Monday in January, the walk-in clinic near my home was full by eight o'clock.",
-    "zh": "一月的一个寒冷周一，我家附近的无预约诊所八点就满了。",
-    "words": []
+    "en": "Every July we drive the scenic road along the coast to my uncle's farm on a small island.",
+    "zh": "每年七月，我们都沿着风景优美的海岸公路开车去舅舅在小岛上的农场。",
+    "words": [
+      "scenic"
+    ]
   },
   {
     "id": 2,
-    "en": "With the onset of winter, there had been an outbreak of flu at two local schools.",
-    "zh": "入冬以后，本地两所学校爆发了流感。",
+    "en": "In the old days, the island was a fishing colony, and its families lived on cod.",
+    "zh": "早年间，这座岛是个渔民聚居地，家家户户靠鳕鱼为生。",
     "words": [
-      "outbreak",
-      "onset"
+      "cod",
+      "colony"
     ]
   },
   {
     "id": 3,
-    "en": "The doctor told a man with a sore throat that antibiotics would not help a virus.",
-    "zh": "医生告诉一个嗓子疼的男人，抗生素对病毒没用。",
+    "en": "Today the farm has an abundance of fruit trees, and bees collect nectar from the flowers all day.",
+    "zh": "如今农场里果树很多，蜜蜂整天在花间采蜜。",
     "words": [
-      "antibiotic",
-      "sore"
+      "nectar",
+      "abundance"
     ]
   },
   {
     "id": 4,
-    "en": "A young athletic woman came in with a knee injury from hockey practice.",
-    "zh": "一位年轻、擅长运动的女士因为冰球训练伤了膝盖来看病。",
+    "en": "My uncle says the soil is full of minerals, which imparts a sweet taste to his apples.",
+    "zh": "舅舅说土壤里矿物质丰富，让他的苹果吃起来很甜。",
     "words": [
-      "athletic"
+      "mineral",
+      "impart"
     ]
   },
   {
     "id": 5,
-    "en": "A nurse explained that the incidence of sports injuries rises every January.",
-    "zh": "一位护士解释说，每年一月运动损伤的发生率都会上升。",
+    "en": "Last year the farm underwent big changes because a dry summer forced the island to ration water.",
+    "zh": "去年农场经历了很大的变化，因为夏天干旱，岛上不得不限量用水。",
     "words": [
-      "incidence"
+      "undergo",
+      "ration"
     ]
   },
   {
     "id": 6,
-    "en": "An older patient said his doctor had found a problem with his peripheral vision and told him to stop driving at night.",
-    "zh": "一位年长的病人说，医生发现他的周边视觉有问题，叫他晚上别开车了。",
+    "en": "To eliminate waste, he now collects rainwater and plans its utilization carefully.",
+    "zh": "为了避免浪费，他现在收集雨水，并仔细规划怎么用。",
     "words": [
-      "peripheral"
+      "eliminate",
+      "utilization"
     ]
   },
   {
     "id": 7,
-    "en": "He was upset, but the doctor reminded him that a night crash could be fatal.",
-    "zh": "他很不高兴，但医生提醒他，夜间撞车可能是致命的。",
+    "en": "He also stopped people from using an old field as a dump and turned it into a vegetable garden.",
+    "zh": "他还不让人再把一块旧地当垃圾场，把它改成了菜园。",
     "words": [
-      "fatal"
+      "dump"
     ]
   },
   {
     "id": 8,
-    "en": "A social worker at the clinic also helped a teenager find psychiatric care.",
-    "zh": "诊所的一位社工还帮一个十几岁的孩子找到了精神科治疗。",
+    "en": "In the evening we light a fire in the stove, and he reminds me to slide the damper open first.",
+    "zh": "晚上我们在炉子里生火，他总提醒我先把风门拉开。",
     "words": [
-      "psychiatric"
+      "damper",
+      "slide"
     ]
   },
   {
     "id": 9,
-    "en": "She said that early help can keep young people out of the juvenile justice system.",
-    "zh": "她说，早期帮助能让年轻人远离少年司法系统。",
+    "en": "Insects reproduce quickly in the heat, so he welcomes the birds that emerge from the woods every evening to eat them.",
+    "zh": "天热时虫子繁殖得很快，所以他很欢迎每天傍晚从林子里飞出来吃虫的鸟。",
     "words": [
-      "juvenile"
+      "emerge",
+      "reproduce"
     ]
   },
   {
     "id": 10,
-    "en": "In the waiting room, a boy read a book about sea mammals and talked loudly about whales.",
-    "zh": "候诊室里，一个男孩在读一本关于海洋哺乳动物的书，大声谈论鲸鱼。",
+    "en": "At the end of the summer, we divide the harvest evenly between the families on the island.",
+    "zh": "夏天结束时，我们把收成平分给岛上的几户人家。",
     "words": [
-      "mammal"
+      "evenly"
     ]
   },
   {
     "id": 11,
-    "en": "His mother laughed and said he wants to be a vet, not a doctor.",
-    "zh": "他妈妈笑着说，他想当兽医，不想当医生。",
+    "en": "For my aunt, who came from Ireland after a transoceanic journey forty years ago, these summers are a kind of family reunification.",
+    "zh": "舅妈四十年前漂洋过海从爱尔兰来到这里，对她来说，这些夏天就像一次次家庭团聚。",
     "words": [
-      "vet"
-    ]
-  },
-  {
-    "id": 12,
-    "en": "The doctor joked that during a flu epidemic, every job looks easier than hers.",
-    "zh": "医生开玩笑说，流感流行期间，哪份工作看起来都比她的轻松。",
-    "words": [
-      "epidemic"
+      "transoceanic",
+      "reunification"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. Why was the clinic so busy?",
+    "question": "1. Why did the farm change last year?",
     "options": [
-      "Many schools had a flu outbreak",
-      "The hospital was closed",
-      "It was offering free vaccines",
-      "Doctors were on strike"
-    ],
-    "answer": 0,
-    "explanation": "第 2 句：there had been an outbreak of flu at two local schools。"
-  },
-  {
-    "question": "2. What did the doctor tell the man with a sore throat?",
-    "options": [
-      "He needed antibiotics",
-      "Antibiotics would not cure a viral illness",
-      "He should go to a vet",
-      "He had a fatal disease"
+      "A storm destroyed the trees",
+      "A dry summer forced the island to ration water",
+      "The uncle sold half the land",
+      "The bees left the island"
     ],
     "answer": 1,
-    "explanation": "第 3 句：antibiotics would not help a virus。"
+    "explanation": "第 5 句：a dry summer forced the island to ration water。"
   },
   {
-    "question": "3. Why was the older patient told to stop driving at night?",
+    "question": "2. According to the uncle, what gives his apples a sweet taste?",
     "options": [
-      "He had a knee injury",
-      "He had lost part of his side vision",
-      "He had a sore throat",
-      "He was too tired"
+      "Rainwater",
+      "The minerals in the soil",
+      "The bees",
+      "The cold nights"
     ],
     "answer": 1,
-    "explanation": "第 6 句：a problem with his peripheral vision。"
+    "explanation": "第 4 句：the soil is full of minerals, which imparts a sweet taste to his apples。"
+  },
+  {
+    "question": "3. What did the uncle do with the field that people used as a dump?",
+    "options": [
+      "He sold it",
+      "He built a house on it",
+      "He turned it into a vegetable garden",
+      "He left it for the birds"
+    ],
+    "answer": 2,
+    "explanation": "第 7 句：turned it into a vegetable garden。"
   }
 ];

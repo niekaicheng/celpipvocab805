@@ -1,426 +1,762 @@
 // CELPIP CLB 7 每日词汇 · Day 6 内容数据（由 src/day06.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 6,
-  "level": "B1",
-  "theme": "B1 补齐：教育、思维、行动、健康与农业 B1",
-  "themeEn": "B1 Wrap-up: Learning, Thinking, Action, Health & Farming",
-  "subtitle": "第一层：B1 补齐：教育、思维、行动、健康与农业 B1 全 10 词"
+  "uid": 56,
+  "level": "B2",
+  "theme": "故事高频词：态度、性格与评价 B2",
+  "themeEn": "Story Words in the Test: Attitudes & Descriptions",
+  "subtitle": "第一层：故事高频词：态度、性格与评价 B2 全 17 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "assessment",
-    "pos": "n.",
-    "ipa": "/əˈsesmənt/",
-    "zh": "评估、评定",
-    "en": "The act of judging the quality, value or level of something or someone.",
+    "word": "optimistic",
+    "pos": "adj.",
+    "ipa": "/ˌɑːptɪˈmɪstɪk/",
+    "zh": "乐观的",
+    "en": "Hopeful and expecting good things to happen.",
     "collocations": [
-      "language assessment",
-      "risk assessment",
-      "carry out an assessment"
+      "optimistic about",
+      "cautiously optimistic"
     ],
-    "example": "Before starting the course, every newcomer must complete a short English assessment.",
-    "exampleZh": "开课之前，每位新移民都要完成一次简短的英语评估。",
+    "example": "The coach is optimistic about the team's chances this season.",
+    "exampleZh": "教练对球队这个赛季的前景很乐观。",
     "related": [
-      "assess (v.)",
-      "assessor (n.)"
+      "optimism (n.)",
+      "optimist (n.)"
     ],
     "stems": [
-      "assessment",
-      "assessments",
-      "assessmentes",
-      "assessmented",
-      "assessmentd",
-      "assessmenting",
-      "assessmently"
+      "optimistic",
+      "optimistics",
+      "optimistices",
+      "optimisticed",
+      "optimisticd",
+      "optimisticing",
+      "optimisticly"
     ],
-    "celpipNote": "加拿大移民、学校、职场都离不开 assessment：语言评估、学历评估（credential assessment）、风险评估。"
+    "celpipNote": "be optimistic about the future 对未来乐观；反义 pessimistic。",
+    "freq": {
+      "tests": 4,
+      "n": 5,
+      "which": [
+        "7",
+        "9",
+        "Set 12-2",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "mature",
-    "pos": "adj. / v.",
-    "ipa": "/məˈtʃʊr/",
-    "zh": "成熟的；成熟、长大",
-    "en": "Fully grown or developed; behaving in a sensible, adult way. As a verb: to become fully developed.",
+    "word": "pessimistic",
+    "pos": "adj.",
+    "ipa": "/ˌpesɪˈmɪstɪk/",
+    "zh": "悲观的",
+    "en": "Expecting bad things to happen.",
     "collocations": [
-      "mature student",
-      "emotionally mature",
-      "mature decision"
+      "pessimistic about",
+      "a pessimistic view"
     ],
-    "example": "As a mature student, Daniel balanced his evening classes with a full-time job.",
-    "exampleZh": "作为一名成人学生，Daniel 要兼顾晚间课程和全职工作。",
+    "example": "My father is pessimistic about the economy and refuses to buy a new car.",
+    "exampleZh": "我父亲对经济很悲观，不肯买新车。",
     "related": [
-      "maturity (n.)",
-      "immature (adj.)"
+      "pessimism (n.)",
+      "pessimist (n.)"
     ],
     "stems": [
-      "mature",
-      "matures",
-      "maturees",
-      "matureed",
-      "matured",
-      "matureing",
-      "maturely",
-      "maturing"
+      "pessimistic",
+      "pessimistics",
+      "pessimistices",
+      "pessimisticed",
+      "pessimisticd",
+      "pessimisticing",
+      "pessimisticly"
     ],
-    "celpipNote": "mature student 指年纪较大才回校读书的学生，加拿大大学和学院很常见。"
+    "celpipNote": "和 optimistic 成对出现，听力里常用来对比两个人的态度。",
+    "freq": {
+      "tests": 3,
+      "n": 3,
+      "which": [
+        "4",
+        "5",
+        "8"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "parallel",
-    "pos": "adj. / n.",
-    "ipa": "/ˈpærəlel/",
-    "zh": "平行的；相似的事物",
-    "en": "Running side by side at the same distance; very similar to something else.",
+    "word": "indifferent",
+    "pos": "adj.",
+    "ipa": "/ɪnˈdɪfrənt/",
+    "zh": "冷漠的，不关心的",
+    "en": "Not interested in or not caring about something.",
     "collocations": [
-      "parallel to",
-      "draw a parallel",
-      "in parallel"
+      "indifferent to",
+      "an indifferent attitude"
     ],
-    "example": "The bike lane runs parallel to the main road, so cyclists are safer.",
-    "exampleZh": "自行车道和主路平行，这样骑车的人更安全。",
+    "example": "Some residents seemed indifferent to the problem until their own street flooded.",
+    "exampleZh": "有些居民一直对这个问题漠不关心，直到自己的街道被淹。",
     "related": [
-      "unparalleled (adj.)"
+      "indifference (n.)"
     ],
     "stems": [
-      "parallel",
-      "parallels",
-      "paralleles",
-      "paralleled",
-      "paralleld",
-      "paralleling",
-      "parallelly"
+      "indifferent",
+      "indifferents",
+      "indifferentes",
+      "indifferented",
+      "indifferentd",
+      "indifferenting",
+      "indifferently"
     ],
-    "celpipNote": "draw a parallel between A and B（把 A 和 B 作类比）在议论文里很好用。"
+    "celpipNote": "be indifferent to 对……漠不关心；不是“没区别”。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "8",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "vary",
-    "pos": "v.",
-    "ipa": "/ˈveri/",
-    "zh": "变化、各不相同",
-    "en": "To be different in different situations; to change.",
+    "word": "passive",
+    "pos": "adj.",
+    "ipa": "/ˈpæsɪv/",
+    "zh": "被动的，消极的",
+    "en": "Accepting what happens without trying to change it or take part.",
     "collocations": [
-      "vary from … to …",
-      "vary widely",
-      "prices vary"
+      "a passive role",
+      "passive interest"
     ],
-    "example": "Rents vary a lot from one neighbourhood to another.",
-    "exampleZh": "不同社区的房租差别很大。",
+    "example": "Instead of taking a passive role in the meeting, she asked three good questions.",
+    "exampleZh": "她没有在会上被动旁听，而是提了三个好问题。",
     "related": [
-      "variety (n.)",
-      "various (adj.)",
-      "variation (n.)"
+      "passively (adv.)"
     ],
     "stems": [
-      "vary",
-      "varys",
-      "varyes",
-      "varyed",
-      "varyd",
-      "varying",
-      "varyly",
-      "varies",
-      "varied",
-      "varily"
+      "passive",
+      "passives",
+      "passivees",
+      "passiveed",
+      "passived",
+      "passiveing",
+      "passively",
+      "passiving"
     ],
-    "celpipNote": "Prices vary from store to store. 这个句型在阅读和写作里都很高频。"
+    "celpipNote": "反义 active；passive voice 被动语态。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "5"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "crop",
-    "pos": "n. / v.",
-    "ipa": "/krɑːp/",
-    "zh": "农作物、收成；剪短",
-    "en": "A plant grown in large amounts, such as wheat or corn; the amount harvested. As a verb: to cut something short.",
+    "word": "hostile",
+    "pos": "adj.",
+    "ipa": "/ˈhɑːstl/",
+    "zh": "敌对的，充满敌意的",
+    "en": "Unfriendly and angry; showing strong dislike.",
     "collocations": [
-      "crop failure",
-      "a good crop",
-      "crop a photo"
+      "hostile to",
+      "a hostile reaction"
     ],
-    "example": "A dry summer damaged the wheat crop across the Prairies.",
-    "exampleZh": "干旱的夏天毁坏了整个草原三省的小麦收成。",
+    "example": "The crowd became hostile when the meeting was cancelled at the last minute.",
+    "exampleZh": "会议在最后一刻被取消，人群变得充满敌意。",
     "related": [
-      "crops (n.)",
-      "cropped (adj.)"
+      "hostility (n.)"
     ],
     "stems": [
-      "crop",
-      "crops",
-      "cropes",
-      "croped",
-      "cropd",
-      "croping",
-      "croply",
-      "cropped",
-      "cropping"
+      "hostile",
+      "hostiles",
+      "hostilees",
+      "hostileed",
+      "hostiled",
+      "hostileing",
+      "hostilely",
+      "hostiling"
     ],
-    "celpipNote": "电脑里 crop a photo 是“裁剪照片”，也是常见用法。"
+    "celpipNote": "a hostile crowd 怀有敌意的人群；hostile to new ideas 排斥新想法。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "5",
+        "7"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "shot",
-    "pos": "n.",
-    "ipa": "/ʃɑːt/",
-    "zh": "尝试；射击；照片；针剂",
-    "en": "An attempt to do something; the act of firing a gun; a photograph; an injection.",
+    "word": "competent",
+    "pos": "adj.",
+    "ipa": "/ˈkɑːmpɪtənt/",
+    "zh": "胜任的，有能力的",
+    "en": "Having enough skill or knowledge to do something well.",
     "collocations": [
-      "give it a shot",
-      "flu shot",
-      "a long shot"
+      "a competent driver",
+      "competent at"
     ],
-    "example": "I had never cooked a turkey before, but I decided to give it a shot.",
-    "exampleZh": "我以前从没烤过火鸡，但我决定试一试。",
+    "example": "We need a competent electrician to check the old wiring.",
+    "exampleZh": "我们需要一位能干的电工来检查旧电线。",
     "related": [
-      "shoot (v.)"
+      "competence (n.)",
+      "incompetent (adj.)"
     ],
     "stems": [
-      "shot",
-      "shots",
-      "shotes",
-      "shoted",
-      "shotd",
-      "shoting",
-      "shotly",
-      "shotted",
-      "shotting"
+      "competent",
+      "competents",
+      "competentes",
+      "competented",
+      "competentd",
+      "competenting",
+      "competently"
     ],
-    "celpipNote": "口语高频：give it a shot（试一试）、a long shot（希望渺茫）、flu shot（流感疫苗）。"
+    "celpipNote": "评价同事、员工常用：a competent manager。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "9",
+        "10"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "contest",
-    "pos": "n. / v.",
-    "ipa": "n. /ˈkɑːntest/  v. /kənˈtest/",
-    "zh": "比赛、竞争；争夺、对……提出异议",
-    "en": "A competition; as a verb, to compete for something or to say formally that a decision is wrong.",
+    "word": "distinct",
+    "pos": "adj.",
+    "ipa": "/dɪˈstɪŋkt/",
+    "zh": "明显的；截然不同的",
+    "en": "Clearly noticeable; clearly different from something else.",
     "collocations": [
-      "enter a contest",
-      "photo contest",
-      "contest a decision"
+      "a distinct smell",
+      "distinct from"
     ],
-    "example": "She decided to contest the parking ticket because the sign was covered by snow.",
-    "exampleZh": "她决定对那张停车罚单提出异议，因为标志被雪盖住了。",
+    "example": "There was a distinct smell of smoke in the hallway.",
+    "exampleZh": "走廊里有一股明显的烟味。",
     "related": [
-      "contestant (n.)",
-      "contested (adj.)"
+      "distinction (n.)",
+      "distinctly (adv.)"
     ],
     "stems": [
-      "contest",
-      "contests",
-      "contestes",
-      "contested",
-      "contestd",
-      "contesting",
-      "contestly"
+      "distinct",
+      "distincts",
+      "distinctes",
+      "distincted",
+      "distinctd",
+      "distincting",
+      "distinctly"
     ],
-    "celpipNote": "名词和动词重音不同。contest a parking ticket（对罚单提出异议）是加拿大生活常用说法。"
+    "celpipNote": "a distinct possibility 很有可能；distinct from 与……不同。",
+    "freq": {
+      "tests": 3,
+      "n": 3,
+      "which": [
+        "2",
+        "3",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "abortion",
-    "pos": "n.",
-    "ipa": "/əˈbɔːrʃn/",
-    "zh": "堕胎、人工流产",
-    "en": "A medical procedure to end a pregnancy.",
+    "word": "striking",
+    "pos": "adj.",
+    "ipa": "/ˈstraɪkɪŋ/",
+    "zh": "显著的；惊人的，引人注目的",
+    "en": "Very noticeable or unusual in an interesting way.",
     "collocations": [
-      "abortion rights",
-      "abortion law",
-      "the abortion debate"
+      "striking similarities",
+      "a striking difference"
     ],
-    "example": "The debate club agreed not to choose abortion as a topic because it was too personal for some members.",
-    "exampleZh": "辩论社一致同意不选堕胎作为辩题，因为对一些成员来说这太私人了。",
+    "example": "There are striking similarities between the two paintings.",
+    "exampleZh": "这两幅画之间有惊人的相似之处。",
     "related": [
-      "abort (v.)"
+      "strikingly (adv.)"
     ],
     "stems": [
-      "abortion",
-      "abortions",
-      "abortiones",
-      "abortioned",
-      "abortiond",
-      "abortioning",
-      "abortionly"
+      "striking",
+      "strikings",
+      "strikinges",
+      "strikinged",
+      "strikingd",
+      "strikinging",
+      "strikingly"
     ],
-    "celpipNote": "属于敏感话题，阅读和新闻里会见到；做口语、写作题时一般避开这类话题。"
+    "celpipNote": "考题原句：crow behaviour has striking similarities to that of humans。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "3",
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "segment",
-    "pos": "n. / v.",
-    "ipa": "/ˈseɡmənt/",
-    "zh": "部分、片段；（市场）细分",
-    "en": "One part of something that has been divided; a section of a radio or TV show; to divide into parts.",
+    "word": "spectacular",
+    "pos": "adj.",
+    "ipa": "/spekˈtækjələr/",
+    "zh": "壮观的，惊人的",
+    "en": "Extremely impressive and exciting to look at.",
     "collocations": [
-      "a segment of the population",
-      "news segment",
-      "market segment"
+      "a spectacular view",
+      "spectacular display"
     ],
-    "example": "The morning radio show has a short segment about local job fairs.",
-    "exampleZh": "早间电台节目有一个介绍本地招聘会的小板块。",
+    "example": "From the top of the hill there is a spectacular view of the lake.",
+    "exampleZh": "从山顶上可以看到湖泊的壮观景色。",
     "related": [
-      "segmentation (n.)"
+      "spectacle (n.)"
     ],
     "stems": [
-      "segment",
-      "segments",
-      "segmentes",
-      "segmented",
-      "segmentd",
-      "segmenting",
-      "segmently"
+      "spectacular",
+      "spectaculars",
+      "spectaculares",
+      "spectaculared",
+      "spectaculard",
+      "spectacularing",
+      "spectacularly",
+      "spectacularred",
+      "spectacularring"
     ],
-    "celpipNote": "新闻广播里 a short segment（一个小板块）；图表题 a large segment of the population（很大一部分人口）。"
+    "celpipNote": "考题：Gatineau Park's spectacular seasonal display 秋叶美景。",
+    "freq": {
+      "tests": 3,
+      "n": 3,
+      "which": [
+        "2",
+        "6",
+        "9"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "compete",
-    "pos": "v.",
-    "ipa": "/kəmˈpiːt/",
-    "zh": "竞争、比赛",
-    "en": "To try to win something or be more successful than others.",
+    "word": "chaotic",
+    "pos": "adj.",
+    "ipa": "/keɪˈɑːtɪk/",
+    "zh": "混乱的，无序的",
+    "en": "In a state of complete confusion and disorder.",
     "collocations": [
-      "compete for",
-      "compete with",
-      "compete in a race"
+      "a chaotic morning",
+      "chaotic traffic"
     ],
-    "example": "Small farms find it hard to compete with large companies on price.",
-    "exampleZh": "小农场很难在价格上和大公司竞争。",
+    "example": "The first day of school is always chaotic in our house.",
+    "exampleZh": "开学第一天，我们家总是一团乱。",
     "related": [
-      "competition (n.)",
-      "competitive (adj.)",
-      "competitor (n.)"
+      "chaos (n.)"
     ],
     "stems": [
-      "compete",
-      "competes",
-      "competees",
-      "competeed",
-      "competed",
-      "competeing",
-      "competely",
-      "competing"
+      "chaotic",
+      "chaotics",
+      "chaotices",
+      "chaoticed",
+      "chaoticd",
+      "chaoticing",
+      "chaoticly"
     ],
-    "celpipNote": "compete for jobs（争夺工作）、compete with big stores（和大商店竞争）都是高频搭配。"
+    "celpipNote": "读音 /keɪ/ 开头；chaos /ˈkeɪɑːs/。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "5",
+        "9"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "word": "cramped",
+    "pos": "adj.",
+    "ipa": "/kræmpt/",
+    "zh": "狭窄的；拥挤的",
+    "en": "Too small for the people or things in it.",
+    "collocations": [
+      "a cramped apartment",
+      "cramped conditions"
+    ],
+    "example": "The apartment was cheap, but the kitchen was very cramped.",
+    "exampleZh": "公寓很便宜，可是厨房非常狭窄。",
+    "related": [],
+    "stems": [
+      "cramped",
+      "crampeds",
+      "crampedes",
+      "crampeded",
+      "crampedd",
+      "crampeding",
+      "crampedly",
+      "crampedded",
+      "crampedding"
+    ],
+    "celpipNote": "租房听力常见：the bedroom is a bit cramped。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "5",
+        "9"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "word": "distracted",
+    "pos": "adj.",
+    "ipa": "/dɪˈstræktɪd/",
+    "zh": "分心的，注意力分散的",
+    "en": "Unable to pay attention because you are thinking about something else.",
+    "collocations": [
+      "get distracted",
+      "distracted driving"
+    ],
+    "example": "I got distracted by my phone and missed the bus stop.",
+    "exampleZh": "我被手机分了心，坐过了站。",
+    "related": [
+      "distract (v.)",
+      "distraction (n.)"
+    ],
+    "stems": [
+      "distracted",
+      "distracteds",
+      "distractedes",
+      "distracteded",
+      "distractedd",
+      "distracteding",
+      "distractedly",
+      "distractedded",
+      "distractedding",
+      "distract",
+      "distracts"
+    ],
+    "celpipNote": "distracted driving 分心驾驶（看手机开车）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "6"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "word": "consistent",
+    "pos": "adj.",
+    "ipa": "/kənˈsɪstənt/",
+    "zh": "一贯的，持续的；一致的",
+    "en": "Always behaving or happening in the same way; agreeing with something else.",
+    "collocations": [
+      "consistent with",
+      "consistent results"
+    ],
+    "example": "Her work has been consistent and careful all year.",
+    "exampleZh": "她一整年的工作都一贯认真细致。",
+    "related": [
+      "consistency (n.)",
+      "consistently (adv.)"
+    ],
+    "stems": [
+      "consistent",
+      "consistents",
+      "consistentes",
+      "consistented",
+      "consistentd",
+      "consistenting",
+      "consistently"
+    ],
+    "celpipNote": "consistent with the facts 与事实一致。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "6",
+        "8"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "word": "superiority",
+    "pos": "n.",
+    "ipa": "/suːˌpɪriˈɔːrəti/",
+    "zh": "优越感；优势",
+    "en": "The feeling or fact of being better than others.",
+    "collocations": [
+      "a sense of superiority",
+      "superiority over"
+    ],
+    "example": "He talked to the new staff with an air of superiority that nobody liked.",
+    "exampleZh": "他跟新员工说话时一副高人一等的样子，谁都不喜欢。",
+    "related": [
+      "superior (adj.)"
+    ],
+    "stems": [
+      "superiority",
+      "superioritys",
+      "superiorityes",
+      "superiorityed",
+      "superiorityd",
+      "superioritying",
+      "superiorityly",
+      "superiorities",
+      "superioritied",
+      "superioritily"
+    ],
+    "celpipNote": "an air of superiority 一副高人一等的样子。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "2",
+        "6"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "word": "preference",
+    "pos": "n.",
+    "ipa": "/ˈprefrəns/",
+    "zh": "偏好，倾向",
+    "en": "A feeling of liking one thing more than another.",
+    "collocations": [
+      "a preference for",
+      "food preferences"
+    ],
+    "example": "Please tell us if you have a preference for a window seat.",
+    "exampleZh": "如果您想坐靠窗的座位，请告诉我们。",
+    "related": [
+      "prefer (v.)",
+      "preferable (adj.)"
+    ],
+    "stems": [
+      "preference",
+      "preferences",
+      "preferencees",
+      "preferenceed",
+      "preferenced",
+      "preferenceing",
+      "preferencely",
+      "preferencing"
+    ],
+    "celpipNote": "写邮件：Do you have a preference for the date? 你对日期有偏好吗？",
+    "freq": {
+      "tests": 5,
+      "n": 8,
+      "which": [
+        "4",
+        "7",
+        "Set 12-1",
+        "Set 12-2",
+        "Set 13-2"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "word": "appreciation",
+    "pos": "n.",
+    "ipa": "/əˌpriːʃiˈeɪʃn/",
+    "zh": "感激；欣赏；（价值）增长",
+    "en": "Thanks; understanding of the value of something; a rise in value.",
+    "collocations": [
+      "in appreciation of",
+      "show appreciation"
+    ],
+    "example": "The team gave the volunteers a small gift in appreciation of their help.",
+    "exampleZh": "团队送给志愿者一份小礼物，感谢他们的帮助。",
+    "related": [
+      "appreciate (v.)"
+    ],
+    "stems": [
+      "appreciation",
+      "appreciations",
+      "appreciationes",
+      "appreciationed",
+      "appreciationd",
+      "appreciationing",
+      "appreciationly"
+    ],
+    "celpipNote": "三个义：感谢 / 欣赏 / 房价升值 the appreciation of property。",
+    "freq": {
+      "tests": 3,
+      "n": 3,
+      "which": [
+        "9",
+        "Set 12-1",
+        "Set 12-2"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "word": "manner",
+    "pos": "n.",
+    "ipa": "/ˈmænər/",
+    "zh": "方式；举止；(all manner of) 各种各样的",
+    "en": "The way something is done; the way a person behaves.",
+    "collocations": [
+      "in a calm manner",
+      "all manner of",
+      "good manners"
+    ],
+    "example": "The nurse spoke to the children in a calm and friendly manner.",
+    "exampleZh": "护士用平静友好的方式和孩子们说话。",
+    "related": [],
+    "stems": [
+      "manner",
+      "manners",
+      "manneres",
+      "mannered",
+      "mannerd",
+      "mannering",
+      "mannerly",
+      "mannerred",
+      "mannerring"
+    ],
+    "celpipNote": "考题原句：I've paddled through all manner of ocean currents（各种各样的）。",
+    "freq": {
+      "tests": 3,
+      "n": 5,
+      "which": [
+        "2",
+        "3",
+        "Set 12-1"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "A Radio Story About a Late Starter";
-const PASSAGE_TITLE_ZH = "一则关于“大器晚成者”的电台故事";
+const PASSAGE_TITLE = "Two Neighbours, One Renovation";
+const PASSAGE_TITLE_ZH = "两个邻居，一次装修";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Last week, a local radio show ran a short segment about Helen, a fifty-year-old farmer who went back to college.",
-    "zh": "上周，本地一档电台节目播出了一个小板块，讲的是 50 岁的农民 Helen 重返学院的故事。",
+    "en": "When the city decided to renovate our cramped old apartment building, my two neighbours reacted in very different ways.",
+    "zh": "市里决定翻修我们那栋又旧又挤的公寓楼时，我的两个邻居反应截然不同。",
     "words": [
-      "segment"
+      "cramped"
     ]
   },
   {
     "id": 2,
-    "en": "After a bad year when frost destroyed her apple crop, she decided to give a new career a shot.",
-    "zh": "一场霜冻毁掉了她的苹果收成，在那个糟糕的年份之后，她决定试试新的职业。",
+    "en": "Mrs Lee was optimistic: she said the work would be chaotic for a few months, but the building would be spectacular in the end.",
+    "zh": "李太太很乐观：她说工程会乱上几个月，但最后楼会变得非常漂亮。",
     "words": [
-      "crop",
-      "shot"
+      "optimistic",
+      "spectacular",
+      "chaotic"
     ]
   },
   {
     "id": 3,
-    "en": "The college asked her to complete a skills assessment, and she was placed in an advanced class.",
-    "zh": "学院要求她完成一次技能评估，结果她被分到了高级班。",
+    "en": "Mr Grant was pessimistic, and at the first meeting he was almost hostile to the builders.",
+    "zh": "格兰特先生很悲观，第一次开会时，他对施工方几乎充满敌意。",
     "words": [
-      "assessment"
+      "pessimistic",
+      "hostile"
     ]
   },
   {
     "id": 4,
-    "en": "As a mature student, she worried that she would feel out of place among teenagers.",
-    "zh": "作为一名成人学生，她担心自己在一群十几岁的孩子中间会格格不入。",
+    "en": "Most of the other tenants were indifferent or passive; they sat at the back and looked at their phones, distracted.",
+    "zh": "其他租户大多漠不关心或者消极被动；他们坐在后排看手机，心不在焉。",
     "words": [
-      "mature"
+      "indifferent",
+      "passive",
+      "distracted"
     ]
   },
   {
     "id": 5,
-    "en": "In fact, the ages of the students varied from eighteen to sixty-two.",
-    "zh": "事实上，学生们的年龄从十八岁到六十二岁不等。",
+    "en": "Mrs Lee asked about the plan in a polite manner and told the manager her preference for quiet work hours.",
+    "zh": "李太太礼貌地询问了计划，并告诉经理她希望在安静的时段施工。",
     "words": [
-      "vary"
+      "preference",
+      "manner"
     ]
   },
   {
     "id": 6,
-    "en": "Helen drew a parallel between farming and studying: both need patience and early mornings.",
-    "zh": "Helen 把种地和读书作了类比：两者都需要耐心，也都要早起。",
+    "en": "The manager turned out to be very competent, and his answers were clear and consistent.",
+    "zh": "这位经理原来很能干，他的回答清楚又前后一致。",
     "words": [
-      "parallel"
+      "competent",
+      "consistent"
     ]
   },
   {
     "id": 7,
-    "en": "In spring, her class entered a provincial business contest, where twenty colleges would compete with a plan of their own; hers was a farm-to-school lunch program.",
-    "zh": "春天，她的班级参加了一场省级商业大赛，二十所学院各带方案同台竞争；她们的方案是“农场直供学校午餐”。",
+    "en": "There was a striking difference between the two neighbours by the end of the evening.",
+    "zh": "到那天晚上结束时，两位邻居之间的差别非常明显。",
     "words": [
-      "contest",
-      "compete"
+      "striking"
     ]
   },
   {
     "id": 8,
-    "en": "During the debate round, the judges gave each team a topic, and teams could refuse sensitive ones like abortion.",
-    "zh": "辩论环节中，评委给每个队一个题目，各队可以拒绝像堕胎这样的敏感话题。",
+    "en": "Mr Grant spoke with an air of superiority, as if he knew more about buildings than anyone.",
+    "zh": "格兰特先生说话时一副高人一等的样子，好像他比谁都懂房子。",
     "words": [
-      "abortion"
+      "superiority"
     ]
   },
   {
     "id": 9,
-    "en": "Helen's team chose food prices instead and won second place.",
-    "zh": "Helen 的队伍选择了食品价格这个题目，获得了第二名。",
-    "words": []
+    "en": "But there was a distinct change in him when the manager showed him the new plans for his kitchen.",
+    "zh": "可是当经理给他看他家厨房的新图纸时，他的态度明显变了。",
+    "words": [
+      "distinct"
+    ]
   },
   {
     "id": 10,
-    "en": "The radio host ended the segment by saying it is never too late to try something new.",
-    "zh": "电台主持人在这个板块的结尾说：尝试新事物永远不嫌晚。",
+    "en": "In the end, both neighbours signed a card in appreciation of the workers' patience.",
+    "zh": "最后，两位邻居都在一张卡片上签了名，感谢工人们的耐心。",
     "words": [
-      "segment"
+      "appreciation"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. Why did Helen decide to start a new career?",
+    "question": "1. How did Mrs Lee feel about the renovation?",
     "options": [
-      "She sold her farm for a lot of money",
-      "Frost had ruined her apple harvest",
-      "The radio show offered her a job",
-      "Her children asked her to study"
-    ],
-    "answer": 1,
-    "explanation": "第 2 句：frost destroyed her apple crop, she decided to give a new career a shot。"
-  },
-  {
-    "question": "2. What did Helen find out about her classmates?",
-    "options": [
-      "They were all teenagers",
-      "They were all farmers",
-      "They were of many different ages",
-      "They did not want to work in groups"
+      "Pessimistic",
+      "Indifferent",
+      "Optimistic",
+      "Hostile"
     ],
     "answer": 2,
-    "explanation": "第 5 句：the ages of the students varied from eighteen to sixty-two。"
+    "explanation": "第 2 句：Mrs Lee was optimistic。"
   },
   {
-    "question": "3. What was the result of the contest?",
+    "question": "2. What did most of the other tenants do at the meeting?",
     "options": [
-      "Helen's team came second",
-      "Helen's team was disqualified",
-      "Helen's team won first prize",
-      "The contest was cancelled"
+      "They asked many questions",
+      "They looked at their phones",
+      "They argued with the builders",
+      "They left early"
     ],
-    "answer": 0,
-    "explanation": "第 9 句：won second place。"
+    "answer": 1,
+    "explanation": "第 4 句：they sat at the back and looked at their phones, distracted。"
+  },
+  {
+    "question": "3. What changed Mr Grant's attitude?",
+    "options": [
+      "A gift card",
+      "The new plans for his kitchen",
+      "Mrs Lee's speech",
+      "Lower rent"
+    ],
+    "answer": 1,
+    "explanation": "第 9 句：when the manager showed him the new plans for his kitchen。"
   }
 ];

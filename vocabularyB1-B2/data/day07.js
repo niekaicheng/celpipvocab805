@@ -1,562 +1,738 @@
 // CELPIP CLB 7 每日词汇 · Day 7 内容数据（由 src/day07.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 7,
+  "uid": 59,
   "level": "B2",
-  "theme": "政府、法律、政策与公共管理 B2（1/3）",
-  "themeEn": "Government, Law & Public Policy (1/3)",
-  "subtitle": "第一层 · 场景 1：政府、法律、政策与公共管理 B2（1/3） 全 14 词"
+  "theme": "故事高频词：自然、健康与环境 B2",
+  "themeEn": "Story Words in the Test: Nature, Health & Environment",
+  "subtitle": "第一层：故事高频词：自然、健康与环境 B2 全 17 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "constitutional",
-    "pos": "adj.",
-    "ipa": "/ˌkɑːnstəˈtuːʃənl/",
-    "zh": "宪法的；符合宪法的",
-    "en": "Related to or allowed by a country's constitution.",
+    "word": "conservation",
+    "pos": "n.",
+    "ipa": "/ˌkɑːnsərˈveɪʃn/",
+    "zh": "保护（自然）；节约",
+    "en": "The protection of nature; careful use of something so that it lasts.",
     "collocations": [
-      "constitutional right",
-      "constitutional challenge",
-      "constitutional law"
+      "wildlife conservation",
+      "energy conservation"
     ],
-    "example": "The group argued that the new rule violated their constitutional right to free expression.",
-    "exampleZh": "该团体认为新规定侵犯了他们言论自由的宪法权利。",
+    "example": "The park runs a conservation program to protect rare birds.",
+    "exampleZh": "公园开展了一个保护珍稀鸟类的项目。",
     "related": [
-      "constitution (n.)",
-      "unconstitutional (adj.)"
+      "conserve (v.)"
     ],
     "stems": [
-      "constitutional",
-      "constitutionals",
-      "constitutionales",
-      "constitutionaled",
-      "constitutionald",
-      "constitutionaling",
-      "constitutionally"
+      "conservation",
+      "conservations",
+      "conservationes",
+      "conservationed",
+      "conservationd",
+      "conservationing",
+      "conservationly"
     ],
-    "celpipNote": "a constitutional right（宪法权利）在加拿大新闻里很常见，常和 the Charter of Rights and Freedoms 一起出现。"
+    "celpipNote": "两个义：自然保护 / 节约能源。",
+    "freq": {
+      "tests": 4,
+      "n": 6,
+      "which": [
+        "2",
+        "6",
+        "10",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "constitution",
-    "pos": "n.",
-    "ipa": "/ˌkɑːnstəˈtuːʃn/",
-    "zh": "宪法；章程；体质",
-    "en": "The basic laws and principles of a country or organization; also a person's physical health.",
+    "word": "indigenous",
+    "pos": "adj.",
+    "ipa": "/ɪnˈdɪdʒənəs/",
+    "zh": "本土的，原生的；原住民的",
+    "en": "Living or growing naturally in a place; belonging to the first people of a place.",
     "collocations": [
-      "the Canadian Constitution",
-      "amend the constitution",
-      "a strong constitution"
+      "indigenous plants",
+      "Indigenous peoples"
     ],
-    "example": "Canada's Constitution divides power between the federal government and the provinces.",
-    "exampleZh": "加拿大宪法把权力划分给联邦政府和各省。",
-    "related": [
-      "constitutional (adj.)",
-      "constitute (v.)"
-    ],
+    "example": "The garden uses only indigenous plants, which need less water.",
+    "exampleZh": "这座花园只种本地原生植物，它们需要的水更少。",
+    "related": [],
     "stems": [
-      "constitution",
-      "constitutions",
-      "constitutiones",
-      "constitutioned",
-      "constitutiond",
-      "constitutioning",
-      "constitutionly"
+      "indigenous",
+      "indigenouss",
+      "indigenouses",
+      "indigenoused",
+      "indigenousd",
+      "indigenousing",
+      "indigenously"
     ],
-    "celpipNote": "社团、协会也有 constitution（章程）；a strong constitution 指“体质好”。"
+    "celpipNote": "加拿大：Indigenous peoples 原住民（首字母大写）。",
+    "freq": {
+      "tests": 4,
+      "n": 5,
+      "which": [
+        "2",
+        "7",
+        "Set 13-1",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "congressional",
-    "pos": "adj.",
-    "ipa": "/kənˈɡreʃənl/",
-    "zh": "（美国）国会的",
-    "en": "Related to the US Congress.",
+    "word": "predator",
+    "pos": "n.",
+    "ipa": "/ˈpredətər/",
+    "zh": "捕食者；掠夺者",
+    "en": "An animal that kills and eats other animals; a person who uses others for gain.",
     "collocations": [
-      "congressional hearing",
-      "congressional report",
-      "congressional election"
+      "natural predators",
+      "protect from predators"
     ],
-    "example": "The trade agreement was discussed at a congressional hearing in Washington.",
-    "exampleZh": "这项贸易协定在华盛顿的一次国会听证会上被讨论。",
+    "example": "Foxes are the main predators of the rabbits in this field.",
+    "exampleZh": "狐狸是这片田野里兔子的主要天敌。",
     "related": [
-      "Congress (n.)"
+      "predatory (adj.)"
     ],
     "stems": [
-      "congressional",
-      "congressionals",
-      "congressionales",
-      "congressionaled",
-      "congressionald",
-      "congressionaling",
-      "congressionally"
+      "predator",
+      "predators",
+      "predatores",
+      "predatored",
+      "predatord",
+      "predatoring",
+      "predatorly",
+      "predatorred",
+      "predatorring"
     ],
-    "celpipNote": "这是美国用词。加拿大对应的是 parliamentary（议会的），两个可以对照记。"
+    "celpipNote": "考题原句：crows cooperate to guard their territory from predators。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "3",
+        "4"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "legislative",
-    "pos": "adj.",
-    "ipa": "/ˈledʒɪsleɪtɪv/",
-    "zh": "立法的",
-    "en": "Related to making laws.",
+    "word": "resin",
+    "pos": "n.",
+    "ipa": "/ˈrezɪn/",
+    "zh": "树脂",
+    "en": "A sticky substance that comes out of some trees.",
     "collocations": [
-      "legislative assembly",
-      "legislative change",
-      "legislative process"
+      "pine resin",
+      "tree resin"
     ],
-    "example": "The legislative process can take months, even for a small change to the law.",
-    "exampleZh": "即使是法律上的一个小改动，立法程序也可能要好几个月。",
-    "related": [
-      "legislation (n.)",
-      "legislature (n.)",
-      "legislator (n.)"
-    ],
+    "example": "Sticky resin ran down the trunk of the old pine tree.",
+    "exampleZh": "黏黏的树脂顺着老松树的树干往下流。",
+    "related": [],
     "stems": [
-      "legislative",
-      "legislatives",
-      "legislativees",
-      "legislativeed",
-      "legislatived",
-      "legislativeing",
-      "legislatively",
-      "legislativing"
+      "resin",
+      "resins",
+      "resines",
+      "resined",
+      "resind",
+      "resining",
+      "resinly",
+      "resinned",
+      "resinning"
     ],
-    "celpipNote": "安大略省议会正式名称就是 Legislative Assembly of Ontario。"
+    "celpipNote": "考题原句：settlers chewed resin made from the sap of spruce trees。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "1",
+        "10"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "legislature",
+    "word": "nutrition",
     "pos": "n.",
-    "ipa": "/ˈledʒɪsleɪtʃər/",
-    "zh": "立法机关、议会",
-    "en": "The group of elected people who make the laws of a country or province.",
+    "ipa": "/nuˈtrɪʃn/",
+    "zh": "营养",
+    "en": "The food your body needs to stay healthy, and the study of it.",
     "collocations": [
-      "provincial legislature",
-      "pass through the legislature",
-      "members of the legislature"
+      "good nutrition",
+      "nutrition label"
     ],
-    "example": "The bill was approved by the provincial legislature on Thursday.",
-    "exampleZh": "该法案在周四获得省议会通过。",
+    "example": "Good nutrition is important for children's growth.",
+    "exampleZh": "良好的营养对孩子的成长很重要。",
     "related": [
-      "legislative (adj.)",
-      "legislation (n.)"
+      "nutritious (adj.)",
+      "nutrient (n.)"
     ],
     "stems": [
-      "legislature",
-      "legislatures",
-      "legislaturees",
-      "legislatureed",
-      "legislatured",
-      "legislatureing",
-      "legislaturely",
-      "legislaturing"
+      "nutrition",
+      "nutritions",
+      "nutritiones",
+      "nutritioned",
+      "nutritiond",
+      "nutritioning",
+      "nutritionly"
     ],
-    "celpipNote": "注意区分：legislation 是“法律/立法”，legislature 是“立法机关”。"
+    "celpipNote": "nutrition facts 营养成分表。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "10",
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "parliamentary",
+    "word": "therapeutic",
     "pos": "adj.",
-    "ipa": "/ˌpɑːrləˈmentri/",
-    "zh": "议会的",
-    "en": "Related to a parliament, the elected group that makes laws in countries like Canada and the UK.",
+    "ipa": "/ˌθerəˈpjuːtɪk/",
+    "zh": "有治疗作用的，有益身心的",
+    "en": "Helping to heal the body or make the mind relaxed.",
     "collocations": [
-      "parliamentary committee",
-      "parliamentary system",
-      "parliamentary debate"
+      "a therapeutic effect",
+      "therapeutic massage"
     ],
-    "example": "A parliamentary committee will study the housing report next month.",
-    "exampleZh": "一个议会委员会将在下个月研究这份住房报告。",
+    "example": "Many people find walking in the forest very therapeutic.",
+    "exampleZh": "很多人觉得在森林里散步很能放松身心。",
     "related": [
-      "parliament (n.)"
+      "therapy (n.)",
+      "therapist (n.)"
     ],
     "stems": [
-      "parliamentary",
-      "parliamentarys",
-      "parliamentaryes",
-      "parliamentaryed",
-      "parliamentaryd",
-      "parliamentarying",
-      "parliamentaryly",
-      "parliamentaries",
-      "parliamentaried",
-      "parliamentarily"
+      "therapeutic",
+      "therapeutics",
+      "therapeutices",
+      "therapeuticed",
+      "therapeuticd",
+      "therapeuticing",
+      "therapeuticly"
     ],
-    "celpipNote": "加拿大是 parliamentary democracy（议会民主制），在 Ottawa 的 Parliament Hill 开会。"
+    "celpipNote": "Gardening is very therapeutic 园艺很能疗愈身心。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "4",
+        "9"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "judicial",
-    "pos": "adj.",
-    "ipa": "/dʒuˈdɪʃl/",
-    "zh": "司法的、法庭的",
-    "en": "Related to judges and courts of law.",
+    "word": "ailment",
+    "pos": "n.",
+    "ipa": "/ˈeɪlmənt/",
+    "zh": "小病，微恙",
+    "en": "An illness, usually not a serious one.",
     "collocations": [
-      "judicial review",
-      "judicial system",
-      "judicial decision"
+      "minor ailments",
+      "common ailments"
     ],
-    "example": "The residents asked for a judicial review of the city's decision to close the clinic.",
-    "exampleZh": "居民们要求对市政府关闭诊所的决定进行司法审查。",
+    "example": "The pharmacist can help with minor ailments like colds and headaches.",
+    "exampleZh": "药剂师可以帮你处理感冒、头痛这类小病。",
     "related": [
-      "judge (n.)",
-      "judiciary (n.)"
+      "ail (v.)"
     ],
     "stems": [
-      "judicial",
-      "judicials",
-      "judiciales",
-      "judicialed",
-      "judiciald",
-      "judicialing",
-      "judicially"
+      "ailment",
+      "ailments",
+      "ailmentes",
+      "ailmented",
+      "ailmentd",
+      "ailmenting",
+      "ailmently"
     ],
-    "celpipNote": "judicial review（司法审查）指法院审查政府决定是否合法。"
+    "celpipNote": "考题原句：a safe, drug-free remedy for ailments such as arthritis。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "9",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "statute",
+    "word": "fatigue",
     "pos": "n.",
-    "ipa": "/ˈstætʃuːt/",
-    "zh": "成文法、法规",
-    "en": "A law that has been formally written down and passed by a government.",
+    "ipa": "/fəˈtiːɡ/",
+    "zh": "疲劳，劳累",
+    "en": "Great tiredness.",
     "collocations": [
-      "by statute",
-      "federal statute",
-      "statute of limitations"
+      "driver fatigue",
+      "suffer from fatigue"
     ],
-    "example": "The minimum wage in each province is set by statute.",
-    "exampleZh": "每个省的最低工资都由法规规定。",
-    "related": [
-      "statutory (adj.)"
-    ],
+    "example": "Driver fatigue causes many accidents on long highways.",
+    "exampleZh": "司机疲劳在长途高速路上造成了很多事故。",
+    "related": [],
     "stems": [
-      "statute",
-      "statutes",
-      "statutees",
-      "statuteed",
-      "statuted",
-      "statuteing",
-      "statutely",
-      "statuting"
+      "fatigue",
+      "fatigues",
+      "fatiguees",
+      "fatigueed",
+      "fatigued",
+      "fatigueing",
+      "fatiguely",
+      "fatiguing"
     ],
-    "celpipNote": "statute of limitations（诉讼时效）：超过期限就不能再起诉。"
+    "celpipNote": "读音 /fəˈtiːɡ/；考题：fatigue discourages utilization of public networks。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "5",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "statutory",
-    "pos": "adj.",
-    "ipa": "/ˈstætʃətɔːri/",
-    "zh": "法定的",
-    "en": "Required or fixed by law.",
+    "word": "soothe",
+    "pos": "v.",
+    "ipa": "/suːð/",
+    "zh": "舒缓，缓解；安抚",
+    "en": "To make pain less or make someone calmer.",
     "collocations": [
-      "statutory holiday",
-      "statutory rights",
-      "statutory duty"
+      "soothe a sore throat",
+      "soothe a crying baby"
     ],
-    "example": "Employees who work on a statutory holiday usually receive extra pay.",
-    "exampleZh": "在法定假日上班的员工通常能拿到额外工资。",
+    "example": "Warm tea with honey can soothe a sore throat.",
+    "exampleZh": "加蜂蜜的热茶能缓解喉咙痛。",
     "related": [
-      "statute (n.)"
+      "soothing (adj.)"
     ],
     "stems": [
-      "statutory",
-      "statutorys",
-      "statutoryes",
-      "statutoryed",
-      "statutoryd",
-      "statutorying",
-      "statutoryly",
-      "statutories",
-      "statutoried",
-      "statutorily"
+      "soothe",
+      "soothes",
+      "soothees",
+      "sootheed",
+      "soothed",
+      "sootheing",
+      "soothely",
+      "soothing"
     ],
-    "celpipNote": "加拿大人常说 stat holiday（法定假日），就是 statutory holiday 的简称，工作题里常考。"
+    "celpipNote": "soothing music 舒缓的音乐。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "4",
+        "9"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "solicitor",
+    "word": "substance",
     "pos": "n.",
-    "ipa": "/səˈlɪsɪtər/",
-    "zh": "律师（尤指办理文书事务的）",
-    "en": "A lawyer who gives legal advice and prepares documents, especially in British-style legal systems.",
+    "ipa": "/ˈsʌbstəns/",
+    "zh": "物质；实质，内容",
+    "en": "A particular kind of solid, liquid or gas; the real meaning or importance of something.",
     "collocations": [
-      "consult a solicitor",
-      "family solicitor",
-      "barrister and solicitor"
+      "a sticky substance",
+      "harmful substances"
     ],
-    "example": "Before buying the house, they asked a solicitor to check the contract.",
-    "exampleZh": "买房之前，他们请一位律师检查了合同。",
+    "example": "The cleaner contains a substance that can hurt your eyes.",
+    "exampleZh": "这种清洁剂含有一种会伤眼睛的物质。",
     "related": [
-      "solicit (v.)"
+      "substantial (adj.)"
     ],
     "stems": [
-      "solicitor",
-      "solicitors",
-      "solicitores",
-      "solicitored",
-      "solicitord",
-      "solicitoring",
-      "solicitorly",
-      "solicitorred",
-      "solicitorring"
+      "substance",
+      "substances",
+      "substancees",
+      "substanceed",
+      "substanced",
+      "substanceing",
+      "substancely",
+      "substancing"
     ],
-    "celpipNote": "加拿大律师头衔常写 Barrister & Solicitor；日常一般直接说 lawyer。"
+    "celpipNote": "考题原句：gum was made of a latex sap substance called chicle。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "1",
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "plaintiff",
-    "pos": "n.",
-    "ipa": "/ˈpleɪntɪf/",
-    "zh": "原告",
-    "en": "The person who brings a case against someone in a court of law.",
+    "word": "prevalent",
+    "pos": "adj.",
+    "ipa": "/ˈprevələnt/",
+    "zh": "普遍的，流行的",
+    "en": "Common in a particular place or time.",
     "collocations": [
-      "the plaintiff claims",
-      "act for the plaintiff",
-      "plaintiff and defendant"
+      "prevalent among",
+      "more prevalent"
     ],
-    "example": "The plaintiff claimed that the moving company had damaged her furniture.",
-    "exampleZh": "原告声称搬家公司损坏了她的家具。",
+    "example": "Back pain is prevalent among office workers.",
+    "exampleZh": "背痛在办公室职员中很普遍。",
     "related": [
-      "defendant (n.) 被告"
+      "prevalence (n.)"
     ],
     "stems": [
-      "plaintiff",
-      "plaintiffs",
-      "plaintiffes",
-      "plaintiffed",
-      "plaintiffd",
-      "plaintiffing",
-      "plaintiffly"
+      "prevalent",
+      "prevalents",
+      "prevalentes",
+      "prevalented",
+      "prevalentd",
+      "prevalenting",
+      "prevalently"
     ],
-    "celpipNote": "和 defendant（被告）成对出现；小额钱债法庭（Small Claims Court）的新闻里常见。"
+    "celpipNote": "= common；阅读里描述现象常用。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "6",
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "custody",
-    "pos": "n.",
-    "ipa": "/ˈkʌstədi/",
-    "zh": "监护权；拘留",
-    "en": "The legal right to take care of a child; or the state of being kept in prison by the police.",
+    "word": "evolve",
+    "pos": "v.",
+    "ipa": "/ɪˈvɑːlv/",
+    "zh": "演变，进化；逐渐发展",
+    "en": "To change and develop slowly over time.",
     "collocations": [
-      "joint custody",
-      "in custody",
-      "take into custody"
+      "evolve from",
+      "evolve into"
     ],
-    "example": "After the divorce, the parents agreed to share custody of their two children.",
-    "exampleZh": "离婚后，父母同意共同监护两个孩子。",
+    "example": "The small festival has evolved into a big event over twenty years.",
+    "exampleZh": "二十年里，这个小节日逐渐发展成了一个大活动。",
     "related": [
-      "custodian (n.)",
-      "custodial (adj.)"
+      "evolution (n.)"
     ],
     "stems": [
-      "custody",
-      "custodys",
-      "custodyes",
-      "custodyed",
-      "custodyd",
-      "custodying",
-      "custodyly",
-      "custodies",
-      "custodied",
-      "custodily"
+      "evolve",
+      "evolves",
+      "evolvees",
+      "evolveed",
+      "evolved",
+      "evolveing",
+      "evolvely",
+      "evolving"
     ],
-    "celpipNote": "两个意思都常见：joint custody（共同监护）；in police custody（被警方拘留）。"
+    "celpipNote": "The plan evolved over time 计划逐渐演变。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "9",
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 13,
-    "word": "compliance",
-    "pos": "n.",
-    "ipa": "/kəmˈplaɪəns/",
-    "zh": "遵守、合规",
-    "en": "The act of obeying a rule, law or request.",
+    "word": "adapt",
+    "pos": "v.",
+    "ipa": "/əˈdæpt/",
+    "zh": "适应；改编",
+    "en": "To change to fit a new situation; to change something for a new use.",
     "collocations": [
-      "in compliance with",
-      "compliance officer",
-      "ensure compliance"
+      "adapt to",
+      "adapt a book into a film"
     ],
-    "example": "The restaurant was closed until it was in compliance with the fire safety rules.",
-    "exampleZh": "这家餐厅被关停，直到它符合消防安全规定为止。",
+    "example": "It took my children a year to adapt to Canadian winters.",
+    "exampleZh": "我的孩子们花了一年才适应加拿大的冬天。",
     "related": [
-      "comply (v.)",
-      "compliant (adj.)"
+      "adaptation (n.)",
+      "adaptable (adj.)"
     ],
     "stems": [
-      "compliance",
-      "compliances",
-      "compliancees",
-      "complianceed",
-      "complianced",
-      "complianceing",
-      "compliancely",
-      "compliancing"
+      "adapt",
+      "adapts",
+      "adaptes",
+      "adapted",
+      "adaptd",
+      "adapting",
+      "adaptly"
     ],
-    "celpipNote": "in compliance with the regulations（符合规定）是职场邮件高频短语。"
+    "celpipNote": "adapt to a new job 适应新工作；移民话题高频。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "Set 12-2",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 14,
-    "word": "accordance",
-    "pos": "n.",
-    "ipa": "/əˈkɔːrdns/",
-    "zh": "一致、依照",
-    "en": "Used in the phrase \"in accordance with\", meaning following a rule or wish.",
+    "word": "sustain",
+    "pos": "v.",
+    "ipa": "/səˈsteɪn/",
+    "zh": "维持，保持；遭受",
+    "en": "To keep something going over time; to suffer (an injury or loss).",
     "collocations": [
-      "in accordance with",
-      "in accordance with the law",
-      "in accordance with your request"
+      "sustain growth",
+      "sustain an injury"
     ],
-    "example": "In accordance with the lease, tenants must give sixty days' notice before moving out.",
-    "exampleZh": "根据租约，租户搬走前必须提前六十天通知。",
+    "example": "The town cannot sustain its fishing industry without cleaner water.",
+    "exampleZh": "没有更清洁的水，这个镇维持不了它的渔业。",
     "related": [
-      "accord (n./v.)",
-      "accordingly (adv.)"
+      "sustainable (adj.)"
     ],
     "stems": [
-      "accordance",
-      "accordances",
-      "accordancees",
-      "accordanceed",
-      "accordanced",
-      "accordanceing",
-      "accordancely",
-      "accordancing"
+      "sustain",
+      "sustains",
+      "sustaines",
+      "sustained",
+      "sustaind",
+      "sustaining",
+      "sustainly"
     ],
-    "celpipNote": "几乎只用在 in accordance with 里，正式书信很常用：In accordance with our policy, …"
+    "celpipNote": "sustain minor injuries 受轻伤（新闻常用）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "6"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "word": "extent",
+    "pos": "n.",
+    "ipa": "/ɪkˈstent/",
+    "zh": "程度，范围",
+    "en": "How large, important or serious something is.",
+    "collocations": [
+      "to some extent",
+      "the extent of"
+    ],
+    "example": "Nobody knew the full extent of the damage until the water went down.",
+    "exampleZh": "直到水退了，大家才知道损失到底有多严重。",
+    "related": [
+      "extend (v.)",
+      "extensive (adj.)"
+    ],
+    "stems": [
+      "extent",
+      "extents",
+      "extentes",
+      "extented",
+      "extentd",
+      "extenting",
+      "extently"
+    ],
+    "celpipNote": "考题原句：astonished by the extent of their intelligence。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "3",
+        "6"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "word": "extensive",
+    "pos": "adj.",
+    "ipa": "/ɪkˈstensɪv/",
+    "zh": "广泛的，大量的；大面积的",
+    "en": "Covering a large area or including a lot of things.",
+    "collocations": [
+      "extensive research",
+      "extensive damage"
+    ],
+    "example": "The library has an extensive collection of local history books.",
+    "exampleZh": "图书馆收藏了大量本地历史书。",
+    "related": [
+      "extensively (adv.)"
+    ],
+    "stems": [
+      "extensive",
+      "extensives",
+      "extensivees",
+      "extensiveed",
+      "extensived",
+      "extensiveing",
+      "extensively",
+      "extensiving"
+    ],
+    "celpipNote": "extensive experience 丰富的经验（求职信）。",
+    "freq": {
+      "tests": 3,
+      "n": 4,
+      "which": [
+        "2",
+        "3",
+        "8"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "word": "flavour",
+    "pos": "n.",
+    "ipa": "/ˈfleɪvər/",
+    "zh": "风味，味道",
+    "en": "The particular taste of food or drink.",
+    "collocations": [
+      "a strong flavour",
+      "add flavour"
+    ],
+    "example": "The fresh herbs give the soup a wonderful flavour.",
+    "exampleZh": "新鲜香草让这道汤味道好极了。",
+    "related": [
+      "flavourful (adj.)"
+    ],
+    "stems": [
+      "flavour",
+      "flavours",
+      "flavoures",
+      "flavoured",
+      "flavourd",
+      "flavouring",
+      "flavourly",
+      "flavor"
+    ],
+    "celpipNote": "加拿大、英国拼写 flavour，美国拼写 flavor。",
+    "freq": {
+      "tests": 2,
+      "n": 5,
+      "which": [
+        "1",
+        "Set 12-1"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "Who Decides the Rules for Renters?";
-const PASSAGE_TITLE_ZH = "租客的规则由谁决定？";
+const PASSAGE_TITLE = "The Forest Walk";
+const PASSAGE_TITLE_ZH = "森林散步";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Last month, a group of tenants in Hamilton took their landlord to court over a sudden rent increase.",
-    "zh": "上个月，汉密尔顿的一群租客因为房东突然涨租，把房东告上了法庭。",
-    "words": []
+    "en": "Every Saturday our nature group walks through a conservation area north of the city.",
+    "zh": "每个星期六，我们的自然小组都去城北的一片保护区散步。",
+    "words": [
+      "conservation"
+    ]
   },
   {
     "id": 2,
-    "en": "The plaintiff, a retired nurse, said the increase was far above the limit set by statute.",
-    "zh": "原告是一位退休护士，她说这次涨幅远远超过法规规定的上限。",
+    "en": "The guide, an Indigenous woman, knows an extensive range of indigenous plants and their uses.",
+    "zh": "向导是一位原住民女性，她知道大量本地原生植物和它们的用途。",
     "words": [
-      "statute",
-      "plaintiff"
+      "indigenous",
+      "extensive"
     ]
   },
   {
     "id": 3,
-    "en": "Her solicitor explained that in Ontario, rent rules are made by the provincial legislature, not by the city.",
-    "zh": "她的律师解释说，在安大略省，房租规则由省议会制定，而不是市政府。",
+    "en": "Last week she showed us resin on a pine tree, a sticky substance that people once chewed or used to soothe small cuts.",
+    "zh": "上周她给我们看松树上的树脂，这种黏黏的东西，人们以前会嚼，或者用来舒缓小伤口。",
     "words": [
-      "legislature",
-      "solicitor"
+      "resin",
+      "soothe",
+      "substance"
     ]
   },
   {
     "id": 4,
-    "en": "The landlord replied that he had acted in accordance with the lease and in full compliance with the law.",
-    "zh": "房东回应说，他是按照租约办事，而且完全遵守了法律。",
+    "en": "She explained that the forest has evolved over thousands of years, and that every animal has adapted to its place.",
+    "zh": "她解释说，这片森林经过了几千年的演变，每种动物都适应了自己的位置。",
     "words": [
-      "compliance",
-      "accordance"
+      "evolve",
+      "adapt"
     ]
   },
   {
     "id": 5,
-    "en": "However, the tenants argued that the lease itself broke their statutory rights.",
-    "zh": "然而，租客们认为租约本身就侵犯了他们的法定权利。",
+    "en": "Even small predators like owls help to sustain the balance of the forest.",
+    "zh": "就连猫头鹰这样的小型捕食者，也在帮着维持森林的平衡。",
     "words": [
-      "statutory"
+      "predator",
+      "sustain"
     ]
   },
   {
     "id": 6,
-    "en": "Some even claimed that housing should be a constitutional right, although Canada's Constitution does not say so directly.",
-    "zh": "有人甚至主张住房应该是一项宪法权利，尽管加拿大宪法并没有直接这样规定。",
+    "en": "Some of us joined the group because of common ailments: stress, back pain or fatigue from long hours at work.",
+    "zh": "我们中有些人参加这个小组，是因为一些常见的小毛病：压力、背痛，或者长时间工作带来的疲劳。",
     "words": [
-      "constitutional",
-      "constitution"
+      "ailment",
+      "fatigue"
     ]
   },
   {
     "id": 7,
-    "en": "Experts said this question was better suited to a legislative debate than to a single court case.",
-    "zh": "专家们说，这个问题更适合在立法辩论中讨论，而不是靠一桩官司解决。",
+    "en": "Doctors say these problems are prevalent in cities, and that time in nature can be truly therapeutic.",
+    "zh": "医生说这些问题在城市里很普遍，而待在大自然里真的能疗愈身心。",
     "words": [
-      "legislative"
+      "therapeutic",
+      "prevalent"
     ]
   },
   {
     "id": 8,
-    "en": "In Ottawa, a parliamentary committee has also been studying housing costs across the country.",
-    "zh": "在渥太华，一个议会委员会也一直在研究全国的住房成本。",
+    "en": "To some extent, the walk is also about nutrition: we pick wild berries and learn which ones are safe.",
+    "zh": "某种程度上，散步也和营养有关：我们摘野莓，学习哪些能吃。",
     "words": [
-      "parliamentary"
+      "nutrition",
+      "extent"
     ]
   },
   {
     "id": 9,
-    "en": "One member compared it with a congressional hearing on the same topic in the United States.",
-    "zh": "一位委员把它和美国就同一议题举行的一次国会听证会作了比较。",
+    "en": "At the end we drink tea made from forest leaves, which has a fresh, slightly sweet flavour.",
+    "zh": "最后我们喝用林中树叶泡的茶，味道清新，微微有点甜。",
     "words": [
-      "congressional"
+      "flavour"
     ]
-  },
-  {
-    "id": 10,
-    "en": "Back in Hamilton, the judicial process moved slowly, and the hearing was delayed twice.",
-    "zh": "回到汉密尔顿，司法程序进展缓慢，听证会被推迟了两次。",
-    "words": [
-      "judicial"
-    ]
-  },
-  {
-    "id": 11,
-    "en": "For the nurse, the case was personal: she has custody of her grandson and cannot afford to move.",
-    "zh": "对这位护士来说，这件事关乎切身：她是外孙的监护人，搬不起家。",
-    "words": [
-      "custody"
-    ]
-  },
-  {
-    "id": 12,
-    "en": "Whatever the result, the case has made many renters read their leases more carefully.",
-    "zh": "不管结果如何，这桩案子让很多租客更仔细地读起了自己的租约。",
-    "words": []
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. Who makes the rent rules in Ontario, according to the solicitor?",
+    "question": "1. Who leads the forest walk?",
     "options": [
-      "The city council",
-      "The provincial legislature",
-      "The landlord and tenants together",
-      "A parliamentary committee in Ottawa"
+      "A doctor",
+      "An Indigenous woman",
+      "A city official",
+      "A university student"
     ],
     "answer": 1,
-    "explanation": "第 3 句：rent rules are made by the provincial legislature, not by the city."
+    "explanation": "第 2 句：The guide, an Indigenous woman。"
   },
   {
-    "question": "2. What did the landlord say in his defence?",
+    "question": "2. What was resin once used for?",
     "options": [
-      "That the tenants had not paid rent",
-      "That he followed both the lease and the law",
-      "That housing is a constitutional right",
-      "That the hearing should be delayed"
+      "Making tea",
+      "Chewing or soothing small cuts",
+      "Feeding owls",
+      "Building houses"
     ],
     "answer": 1,
-    "explanation": "第 4 句：in accordance with the lease and in full compliance with the law。"
+    "explanation": "第 3 句：people once chewed or used to soothe small cuts。"
   },
   {
-    "question": "3. Why is the case personal for the nurse?",
+    "question": "3. Why did some people join the group?",
     "options": [
-      "She owns several rental buildings",
-      "She works for the provincial government",
-      "She looks after her grandson and cannot afford to move",
-      "She is the landlord's former employee"
+      "To find a job",
+      "Because of stress, back pain or fatigue",
+      "To hunt animals",
+      "To sell berries"
     ],
-    "answer": 2,
-    "explanation": "第 11 句：she has custody of her grandson and cannot afford to move。"
+    "answer": 1,
+    "explanation": "第 6 句：common ailments: stress, back pain or fatigue。"
   }
 ];

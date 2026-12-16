@@ -1,555 +1,547 @@
 // CELPIP CLB 7 每日词汇 · Day 13 内容数据（由 src/day13.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 13,
-  "level": "B2",
-  "theme": "社区、社会关系与社会问题 B2（1/2）",
-  "themeEn": "Community, Society & Social Issues (1/2)",
-  "subtitle": "第一层 · 场景 4：社区、社会关系与社会问题 B2（1/2） 全 14 词"
+  "uid": 5,
+  "level": "B1",
+  "theme": "人际关系、情感与个人行为 B1",
+  "themeEn": "Relationships, Emotions & Behaviour",
+  "subtitle": "第一层 · 场景 7：人际关系、情感与个人行为 B1 全 11 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "discrimination",
+    "word": "affair",
     "pos": "n.",
-    "ipa": "/dɪˌskrɪmɪˈneɪʃn/",
-    "zh": "歧视；辨别",
-    "en": "Treating a person or group unfairly because of their race, age, gender, religion, etc.",
+    "ipa": "/əˈfer/",
+    "zh": "事务、事情；事件；（男女）私情",
+    "en": "A matter or event of a particular kind; public or personal business; also a secret romantic relationship.",
     "collocations": [
-      "age discrimination",
-      "discrimination against",
-      "face discrimination"
+      "current affairs",
+      "the whole affair",
+      "family affairs"
     ],
-    "example": "It is illegal for a landlord to refuse a tenant because of discrimination.",
-    "exampleZh": "房东因歧视而拒绝租客是违法的。",
+    "example": "The whole affair started with a small misunderstanding between two neighbours.",
+    "exampleZh": "整件事起因于两位邻居之间的一个小误会。",
     "related": [
-      "discriminate (v.)",
-      "discriminatory (adj.)"
+      "affairs (pl.)",
+      "state of affairs"
     ],
     "stems": [
-      "discrimination",
-      "discriminations",
-      "discriminationes",
-      "discriminationed",
-      "discriminationd",
-      "discriminationing",
-      "discriminationly"
+      "affair",
+      "affairs",
+      "affaires",
+      "affaired",
+      "affaird",
+      "affairing",
+      "affairly"
     ],
-    "celpipNote": "在加拿大，因种族、宗教、年龄等歧视求职者或租客是违法的，可向 human rights tribunal 投诉。"
+    "celpipNote": "复数 affairs 常指“事务”：current affairs（时事）；the whole affair 指“整件事”。注意另一义是“婚外情”，语境要分清。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "7"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "activist",
-    "pos": "n.",
-    "ipa": "/ˈæktɪvɪst/",
-    "zh": "活动人士、积极分子",
-    "en": "A person who works hard to bring political or social change.",
+    "word": "hunt",
+    "pos": "v. / n.",
+    "ipa": "/hʌnt/",
+    "zh": "寻找、搜寻；打猎",
+    "en": "To search hard for something or someone; to chase and kill wild animals.",
     "collocations": [
-      "environmental activist",
-      "community activist",
-      "student activists"
+      "job hunt",
+      "apartment hunting",
+      "hunt for a bargain"
     ],
-    "example": "A group of young activists cleaned the riverbank every Saturday morning.",
-    "exampleZh": "一群年轻的活动人士每周六早上清理河岸。",
+    "example": "After three weeks of apartment hunting, we finally found a place near the subway.",
+    "exampleZh": "找了三个星期的公寓，我们终于在地铁站附近找到一个地方。",
     "related": [
-      "activism (n.)"
+      "hunter (n.)",
+      "hunting (n.)"
     ],
     "stems": [
-      "activist",
-      "activists",
-      "activistes",
-      "activisted",
-      "activistd",
-      "activisting",
-      "activistly"
+      "hunt",
+      "hunts",
+      "huntes",
+      "hunted",
+      "huntd",
+      "hunting",
+      "huntly"
     ],
-    "celpipNote": "community activist（社区活动人士）常出现在本地新闻。"
+    "celpipNote": "在 CELPIP 生活场景里 hunt 多指“找”：job hunting（找工作）、house hunting（找房子）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "2",
+        "7"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "coalition",
+    "word": "intention",
     "pos": "n.",
-    "ipa": "/ˌkoʊəˈlɪʃn/",
-    "zh": "联盟、联合（政府）",
-    "en": "A group of people or organizations that join together for a shared purpose.",
+    "ipa": "/ɪnˈtenʃn/",
+    "zh": "意图、打算",
+    "en": "Something that you plan or want to do.",
     "collocations": [
-      "form a coalition",
-      "coalition government",
-      "a coalition of groups"
+      "have no intention of",
+      "good intentions",
+      "announce an intention"
     ],
-    "example": "A coalition of parents and teachers asked the province for smaller classes.",
-    "exampleZh": "一个由家长和教师组成的联盟要求省政府缩小班级规模。",
+    "example": "My intention was to help, but my advice only made the situation more confusing.",
+    "exampleZh": "我的本意是帮忙，可我的建议只让情况更混乱了。",
     "related": [
-      "coalesce (v.)"
+      "intend (v.)",
+      "intentional (adj.)",
+      "intentionally (adv.)"
     ],
     "stems": [
-      "coalition",
-      "coalitions",
-      "coalitiones",
-      "coalitioned",
-      "coalitiond",
-      "coalitioning",
-      "coalitionly"
+      "intention",
+      "intentions",
+      "intentiones",
+      "intentioned",
+      "intentiond",
+      "intentioning",
+      "intentionly"
     ],
-    "celpipNote": "政治：coalition government（联合政府）；社区：a coalition of tenant groups（租客团体联盟）。"
+    "celpipNote": "I have no intention of… 语气很坚定，写投诉信表态时很好用。",
+    "freq": {
+      "tests": 3,
+      "n": 5,
+      "which": [
+        "1",
+        "3",
+        "4"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "ideology",
-    "pos": "n.",
-    "ipa": "/ˌaɪdiˈɑːlədʒi/",
-    "zh": "意识形态、思想体系",
-    "en": "A set of ideas and beliefs, especially about politics and how society should work.",
+    "word": "expose",
+    "pos": "v.",
+    "ipa": "/ɪkˈspoʊz/",
+    "zh": "暴露；揭露；使接触",
+    "en": "To leave something uncovered or unprotected; to make a hidden truth known; to let someone experience something.",
     "collocations": [
-      "political ideology",
-      "based on ideology",
-      "different ideologies"
+      "expose to",
+      "be exposed to the cold",
+      "expose the truth"
     ],
-    "example": "Good public policy should be based on evidence rather than ideology.",
-    "exampleZh": "好的公共政策应该基于证据，而不是意识形态。",
+    "example": "Living in Toronto exposed my children to dozens of languages and cultures.",
+    "exampleZh": "住在多伦多，让我的孩子们接触到了几十种语言和文化。",
     "related": [
-      "ideological (adj.)"
+      "exposure (n.)",
+      "exposed (adj.)"
     ],
     "stems": [
-      "ideology",
-      "ideologys",
-      "ideologyes",
-      "ideologyed",
-      "ideologyd",
-      "ideologying",
-      "ideologyly",
-      "ideologies",
-      "ideologied",
-      "ideologily"
+      "expose",
+      "exposes",
+      "exposees",
+      "exposeed",
+      "exposed",
+      "exposeing",
+      "exposely",
+      "exposing"
     ],
-    "celpipNote": "议论文中 decisions should be based on evidence, not ideology（决策应基于证据而非意识形态）。"
+    "celpipNote": "be exposed to 常用来说“接触到”：be exposed to different cultures（接触不同文化）。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "1",
+        "3"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "ideological",
-    "pos": "adj.",
-    "ipa": "/ˌaɪdiəˈlɑːdʒɪkl/",
-    "zh": "意识形态的",
-    "en": "Based on or related to a set of political beliefs.",
+    "word": "depress",
+    "pos": "v.",
+    "ipa": "/dɪˈpres/",
+    "zh": "使沮丧；使降低",
+    "en": "To make someone feel sad and without hope; to make prices or activity lower.",
     "collocations": [
-      "ideological differences",
-      "ideological debate",
-      "for ideological reasons"
+      "depress prices",
+      "feel depressed",
+      "depressing news"
     ],
-    "example": "The two neighbours stayed friends despite their ideological differences.",
-    "exampleZh": "尽管理念不同，这两位邻居还是保持着友谊。",
+    "example": "The long, dark winter can depress people who have just moved from a warmer country.",
+    "exampleZh": "漫长昏暗的冬天，会让刚从温暖国家搬来的人情绪低落。",
     "related": [
-      "ideology (n.)"
+      "depressed (adj.)",
+      "depressing (adj.)",
+      "depression (n.)"
     ],
     "stems": [
-      "ideological",
-      "ideologicals",
-      "ideologicales",
-      "ideologicaled",
-      "ideologicald",
-      "ideologicaling",
-      "ideologically"
+      "depress",
+      "depresss",
+      "depresses",
+      "depressed",
+      "depressd",
+      "depressing",
+      "depressly"
     ],
-    "celpipNote": "ideological differences（理念分歧）常用来解释团体为何吵架。"
+    "celpipNote": "注意形容词：depressed 指人感到沮丧，depressing 指事情令人沮丧。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "democrat",
-    "pos": "n.",
-    "ipa": "/ˈdeməkræt/",
-    "zh": "民主主义者；（大写）美国民主党人",
-    "en": "A person who believes in democracy; with a capital D, a member of the US Democratic Party.",
+    "word": "allege",
+    "pos": "v.",
+    "ipa": "/əˈledʒ/",
+    "zh": "声称、指控（未经证实）",
+    "en": "To say that something is true or that someone has done something wrong, without giving proof.",
     "collocations": [
-      "a true democrat",
-      "Democrats and Republicans",
-      "social democrat"
+      "it is alleged that",
+      "allege fraud",
+      "alleged victim"
     ],
-    "example": "My grandfather was a true democrat who never missed a chance to vote.",
-    "exampleZh": "我祖父是个真正的民主主义者，从不错过任何一次投票。",
+    "example": "Several tenants allege that the landlord ignored their repair requests for months.",
+    "exampleZh": "几位租户声称，房东几个月来一直不理他们的维修请求。",
     "related": [
-      "democracy (n.)",
-      "democratic (adj.)"
+      "allegation (n.)",
+      "alleged (adj.)",
+      "allegedly (adv.)"
     ],
     "stems": [
-      "democrat",
-      "democrats",
-      "democrates",
-      "democrated",
-      "democratd",
-      "democrating",
-      "democratly",
-      "democratted",
-      "democratting"
+      "allege",
+      "alleges",
+      "allegees",
+      "allegeed",
+      "alleged",
+      "allegeing",
+      "allegely",
+      "alleging"
     ],
-    "celpipNote": "小写泛指“支持民主的人”；大写 Democrat 专指美国民主党人。"
+    "celpipNote": "新闻里常见 It is alleged that…，表示“据称”，说话人不为真假负责。",
+    "freq": null
   },
   {
     "id": 7,
-    "word": "feminist",
-    "pos": "n. / adj.",
-    "ipa": "/ˈfemənɪst/",
-    "zh": "女权主义者；女权主义的",
-    "en": "A person who supports equal rights for women.",
+    "word": "presumably",
+    "pos": "adv.",
+    "ipa": "/prɪˈzuːməbli/",
+    "zh": "大概、据推测",
+    "en": "Used to say that you think something is probably true.",
     "collocations": [
-      "feminist movement",
-      "feminist writer",
-      "feminist issues"
+      "presumably because",
+      "presumably not",
+      "which presumably means"
     ],
-    "example": "The library hosted a talk by a feminist writer about women in science.",
-    "exampleZh": "图书馆举办了一位女权主义作家关于科学界女性的讲座。",
+    "example": "The bus is late again, presumably because of the snowstorm.",
+    "exampleZh": "公交车又晚点了，大概是因为暴风雪。",
     "related": [
-      "feminism (n.)"
+      "presume (v.)",
+      "presumption (n.)"
     ],
     "stems": [
-      "feminist",
-      "feminists",
-      "feministes",
-      "feministed",
-      "feministd",
-      "feministing",
-      "feministly"
+      "presumably",
+      "presumablys",
+      "presumablyes",
+      "presumablyed",
+      "presumablyd",
+      "presumablying",
+      "presumablyly",
+      "presumablies",
+      "presumablied",
+      "presumablily"
     ],
-    "celpipNote": "中性用词，指支持男女权利平等的人，男女都可以是 feminist。"
+    "celpipNote": "比 maybe 更正式，表示“根据已知情况推测”，口语题里说出来很加分。",
+    "freq": {
+      "tests": 3,
+      "n": 3,
+      "which": [
+        "4",
+        "7",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "racism",
-    "pos": "n.",
-    "ipa": "/ˈreɪsɪzəm/",
-    "zh": "种族主义、种族歧视",
-    "en": "Unfair treatment of people because of their race, or the belief that some races are better than others.",
+    "word": "damn",
+    "pos": "adj. / int.",
+    "ipa": "/dæm/",
+    "zh": "（口语）该死的；见鬼",
+    "en": "A rude word used to show anger or annoyance.",
     "collocations": [
-      "fight racism",
-      "experience racism",
-      "anti-racism"
+      "damn it",
+      "a damn good idea",
+      "I don't give a damn"
     ],
-    "example": "The school created an anti-racism club after several students reported unfair treatment.",
-    "exampleZh": "在几名学生反映受到不公平对待后，学校成立了一个反种族歧视社团。",
+    "example": "\"Damn, I left my phone on the bus,\" Mark said as the doors closed.",
+    "exampleZh": "“该死，我把手机落在公交车上了，”车门关上时 Mark 说。",
     "related": [
-      "racist (adj./n.)",
-      "race (n.)"
+      "damned (adj.)"
     ],
     "stems": [
-      "racism",
-      "racisms",
-      "racismes",
-      "racismed",
-      "racismd",
-      "racisming",
-      "racismly"
+      "damn",
+      "damns",
+      "damnes",
+      "damned",
+      "damnd",
+      "damning",
+      "damnly"
     ],
-    "celpipNote": "学校和职场常有 anti-racism training（反种族歧视培训）。"
+    "celpipNote": "这是粗口，只需要听懂（电影、日常对话里常有）。CELPIP 写作和口语里不要用。",
+    "freq": null
   },
   {
     "id": 9,
-    "word": "nationalist",
-    "pos": "n. / adj.",
-    "ipa": "/ˈnæʃnəlɪst/",
-    "zh": "民族主义者；民族主义的",
-    "en": "A person who strongly supports their nation's independence or interests.",
+    "word": "intense",
+    "pos": "adj.",
+    "ipa": "/ɪnˈtens/",
+    "zh": "强烈的、激烈的",
+    "en": "Very great or strong; needing a lot of effort.",
     "collocations": [
-      "nationalist party",
-      "Quebec nationalists",
-      "nationalist feelings"
+      "intense pressure",
+      "intense heat",
+      "intense competition"
     ],
-    "example": "Quebec nationalists have long wanted more control over language and education.",
-    "exampleZh": "魁北克民族主义者一直希望在语言和教育上有更多自主权。",
+    "example": "Competition for summer jobs in the city is intense, so students apply early.",
+    "exampleZh": "城里暑期工的竞争很激烈，所以学生们都提早申请。",
     "related": [
-      "nationalism (n.)",
-      "nation (n.)"
+      "intensity (n.)",
+      "intensive (adj.)",
+      "intensely (adv.)"
     ],
     "stems": [
-      "nationalist",
-      "nationalists",
-      "nationalistes",
-      "nationalisted",
-      "nationalistd",
-      "nationalisting",
-      "nationalistly"
+      "intense",
+      "intenses",
+      "intensees",
+      "intenseed",
+      "intensed",
+      "intenseing",
+      "intensely",
+      "intensing"
     ],
-    "celpipNote": "加拿大语境：Quebec nationalists 指主张魁北克自治或独立的人。"
+    "celpipNote": "intense 形容程度强烈；intensive 形容“集中的、密集的”，如 intensive course（强化课程）。",
+    "freq": {
+      "tests": 3,
+      "n": 5,
+      "which": [
+        "6",
+        "8",
+        "10"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "militant",
-    "pos": "adj. / n.",
-    "ipa": "/ˈmɪlɪtənt/",
-    "zh": "激进的、好斗的；激进分子",
-    "en": "Using strong or violent action to achieve a political or social aim.",
+    "word": "attraction",
+    "pos": "n.",
+    "ipa": "/əˈtrækʃn/",
+    "zh": "吸引力；景点；喜爱",
+    "en": "A feeling of liking someone or something; a place people visit for fun; a quality that makes something interesting.",
     "collocations": [
-      "militant group",
-      "militant action",
-      "armed militants"
+      "tourist attraction",
+      "physical attraction",
+      "the main attraction"
     ],
-    "example": "The union was becoming more militant as the strike went on.",
-    "exampleZh": "随着罢工持续，工会的态度越来越强硬。",
+    "example": "For many newcomers, the main attraction of small towns is a quieter life.",
+    "exampleZh": "对许多新移民来说，小镇最大的吸引力是更安静的生活。",
     "related": [
-      "militancy (n.)"
+      "attract (v.)",
+      "attractive (adj.)"
     ],
     "stems": [
-      "militant",
-      "militants",
-      "militantes",
-      "militanted",
-      "militantd",
-      "militanting",
-      "militantly"
+      "attraction",
+      "attractions",
+      "attractiones",
+      "attractioned",
+      "attractiond",
+      "attractioning",
+      "attractionly"
     ],
-    "celpipNote": "新闻里 militant 常带负面色彩；形容人态度强硬也可用。"
+    "celpipNote": "两大用法：tourist attraction（旅游景点）；the attraction of…（……的吸引力）。",
+    "freq": {
+      "tests": 5,
+      "n": 8,
+      "which": [
+        "2",
+        "5",
+        "9",
+        "Set 12-2",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "partisan",
-    "pos": "adj. / n.",
-    "ipa": "/ˈpɑːrtəzn/",
-    "zh": "党派的、偏袒一方的；坚定支持者",
-    "en": "Strongly supporting one party or group, often without thinking fairly about others.",
+    "word": "wed",
+    "pos": "v.",
+    "ipa": "/wed/",
+    "zh": "结婚、嫁、娶",
+    "en": "To marry; often used in newspapers or formal writing.",
     "collocations": [
-      "partisan politics",
-      "non-partisan",
-      "partisan debate"
+      "newly wed",
+      "be wed",
+      "wed in a small ceremony"
     ],
-    "example": "Elections Canada is a non-partisan agency that runs federal elections.",
-    "exampleZh": "加拿大选举局是一个负责联邦选举的无党派机构。",
+    "example": "My neighbours were wed in a small ceremony at the community garden last June.",
+    "exampleZh": "我的邻居去年六月在社区花园里办了一场小小的婚礼。",
     "related": [
-      "bipartisan (adj.)"
+      "wedding (n.)",
+      "newlywed (n.)"
     ],
     "stems": [
-      "partisan",
-      "partisans",
-      "partisanes",
-      "partisaned",
-      "partisand",
-      "partisaning",
-      "partisanly",
-      "partisanned",
-      "partisanning"
+      "wed",
+      "weds",
+      "wedes",
+      "weded",
+      "wedd",
+      "weding",
+      "wedly",
+      "wedded",
+      "wedding",
+      "newlyweds"
     ],
-    "celpipNote": "non-partisan（无党派的）常用来形容公正的组织，如 Elections Canada。"
-  },
-  {
-    "id": 12,
-    "word": "constituency",
-    "pos": "n.",
-    "ipa": "/kənˈstɪtʃuənsi/",
-    "zh": "选区；选民群体",
-    "en": "An area whose voters elect a representative; the people who support or are served by someone.",
-    "collocations": [
-      "in my constituency",
-      "voters in the constituency",
-      "a key constituency"
-    ],
-    "example": "The MP held a town hall meeting for voters in her constituency.",
-    "exampleZh": "这位议员为她选区的选民举办了一场市民大会。",
-    "related": [
-      "constituent (n.)"
-    ],
-    "stems": [
-      "constituency",
-      "constituencys",
-      "constituencyes",
-      "constituencyed",
-      "constituencyd",
-      "constituencying",
-      "constituencyly",
-      "constituencies",
-      "constituencied",
-      "constituencily"
-    ],
-    "celpipNote": "加拿大常把选区叫 riding；constituency 在英国和正式文本里更常见。"
-  },
-  {
-    "id": 13,
-    "word": "constituent",
-    "pos": "n. / adj.",
-    "ipa": "/kənˈstɪtʃuənt/",
-    "zh": "选民；组成部分（的）",
-    "en": "A voter who lives in a particular area; one of the parts that make up a whole.",
-    "collocations": [
-      "local constituents",
-      "contact constituents",
-      "constituent parts"
-    ],
-    "example": "The councillor's office answers hundreds of calls from constituents every week.",
-    "exampleZh": "这位市议员的办公室每周要接听几百个选民来电。",
-    "related": [
-      "constituency (n.)",
-      "constitute (v.)"
-    ],
-    "stems": [
-      "constituent",
-      "constituents",
-      "constituentes",
-      "constituented",
-      "constituentd",
-      "constituenting",
-      "constituently"
-    ],
-    "celpipNote": "议员办公室的工作之一就是 help constituents（帮助选民解决问题）。"
-  },
-  {
-    "id": 14,
-    "word": "inhabitant",
-    "pos": "n.",
-    "ipa": "/ɪnˈhæbɪtənt/",
-    "zh": "居民、住户",
-    "en": "A person or animal that lives in a particular place.",
-    "collocations": [
-      "local inhabitants",
-      "the original inhabitants",
-      "a town of 5,000 inhabitants"
-    ],
-    "example": "The village has fewer than two thousand inhabitants.",
-    "exampleZh": "这个村子的居民不到两千人。",
-    "related": [
-      "inhabit (v.)",
-      "uninhabited (adj.)"
-    ],
-    "stems": [
-      "inhabitant",
-      "inhabitants",
-      "inhabitantes",
-      "inhabitanted",
-      "inhabitantd",
-      "inhabitanting",
-      "inhabitantly"
-    ],
-    "celpipNote": "the original inhabitants of this land（这片土地最早的居民）常出现在原住民相关表述里。"
+    "celpipNote": "日常说 get married，wed 多见于新闻标题和正式文字；newlyweds 是“新婚夫妇”。",
+    "freq": {
+      "tests": 2,
+      "n": 15,
+      "which": [
+        "5",
+        "6"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "A Town Hall on Fair Housing";
-const PASSAGE_TITLE_ZH = "一场关于公平住房的市民大会";
+const PASSAGE_TITLE = "The Ring Under the Table";
+const PASSAGE_TITLE_ZH = "桌子下的戒指";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Last month, our MP held a town hall meeting for the inhabitants of the east end, the poorest part of her constituency.",
-    "zh": "上个月，我们的联邦议员为东区居民举办了一场市民大会，那是她选区里最穷的地方。",
+    "en": "Last summer, my cousin Priya and her partner Tom were wed in a small garden in Mississauga.",
+    "zh": "去年夏天，我表姐 Priya 和她的伴侣 Tom 在密西沙加的一个小花园里举行了婚礼。",
     "words": [
-      "constituency",
-      "inhabitant"
+      "wed"
     ]
   },
   {
     "id": 2,
-    "en": "More than two hundred constituents came, many of them renters who had faced discrimination when looking for apartments.",
-    "zh": "来了两百多位选民，其中很多是找房时受过歧视的租客。",
+    "en": "The main attraction of the day was supposed to be the exchange of rings.",
+    "zh": "那天最引人注目的环节本该是交换戒指。",
     "words": [
-      "discrimination",
-      "constituent"
+      "attraction"
     ]
   },
   {
     "id": 3,
-    "en": "A young activist described how three landlords refused her after hearing her accent on the phone.",
-    "zh": "一位年轻的活动人士讲述了三个房东在电话里听到她的口音后就拒绝了她。",
+    "en": "But just before the ceremony, Tom's brother realized that the ring was missing, and the mood became intense.",
+    "zh": "可就在仪式开始前，Tom 的弟弟发现戒指不见了，气氛一下子紧张起来。",
     "words": [
-      "activist"
+      "intense"
     ]
   },
   {
     "id": 4,
-    "en": "An older man said that racism in housing was not new; he had seen it since the 1970s.",
-    "zh": "一位老人说，住房方面的种族歧视并不新鲜，他从 1970 年代就见过。",
+    "en": "\"Damn,\" he whispered, checking every pocket twice.",
+    "zh": "“该死，”他小声说，把每个口袋都翻了两遍。",
     "words": [
-      "racism"
+      "damn"
     ]
   },
   {
     "id": 5,
-    "en": "A coalition of tenant groups asked for stronger penalties and faster hearings.",
-    "zh": "一个租客团体联盟要求更重的处罚和更快的听证。",
+    "en": "Within minutes, the whole family was on a hunt for the ring, looking under chairs and in flower pots.",
+    "zh": "几分钟之内，全家人都在找戒指，椅子底下、花盆里都找遍了。",
     "words": [
-      "coalition"
+      "hunt"
     ]
   },
   {
     "id": 6,
-    "en": "The MP promised that the discussion would not become partisan, and she invited speakers from every party.",
-    "zh": "议员承诺讨论不会变成党派之争，并邀请了各党派的发言人。",
+    "en": "One guest even alleged that a waiter had taken it, which upset the catering staff.",
+    "zh": "一位客人甚至声称是某个服务员拿走了戒指，这让餐饮团队很不高兴。",
     "words": [
-      "partisan"
+      "allege"
     ]
   },
   {
     "id": 7,
-    "en": "Still, ideological differences appeared quickly: some speakers wanted more public housing, while others wanted fewer rules for builders.",
-    "zh": "不过，理念分歧很快就出现了：一些人想要更多公共住房，另一些人想减少对开发商的限制。",
+    "en": "His intention was to help, but his words only made the situation worse.",
+    "zh": "他本意是想帮忙，可他的话只让情况更糟。",
     "words": [
-      "ideological"
+      "intention"
     ]
   },
   {
     "id": 8,
-    "en": "One speaker said that ideology should not matter when families have nowhere to live.",
-    "zh": "一位发言人说，当家庭无处可住时，意识形态不应该成为问题。",
+    "en": "The delay started to depress Priya, who had planned every detail for months.",
+    "zh": "这番耽搁开始让 Priya 情绪低落，她为了每个细节筹备了好几个月。",
     "words": [
-      "ideology"
+      "depress"
     ]
   },
   {
     "id": 9,
-    "en": "A feminist group pointed out that single mothers are often the first to lose their homes.",
-    "zh": "一个女权团体指出，单身母亲往往是最先失去住所的人。",
+    "en": "Finally, a gust of wind lifted the tablecloth and exposed a small velvet box under the gift table.",
+    "zh": "终于，一阵风掀起了桌布，露出了礼物桌下面的一个小天鹅绒盒子。",
     "words": [
-      "feminist"
+      "expose"
     ]
   },
   {
     "id": 10,
-    "en": "When a small militant group tried to shout down a landlord who was speaking, the crowd asked them to stop.",
-    "zh": "一小群激进分子想用喊叫压过一位正在发言的房东时，人群请他们停下来。",
+    "en": "Presumably it had fallen there when the gifts were being arranged.",
+    "zh": "大概是在摆放礼物的时候掉在那里的。",
     "words": [
-      "militant"
+      "presumably"
     ]
   },
   {
     "id": 11,
-    "en": "\"Everyone gets to speak here,\" said a retired teacher, \"because that is what it means to be a democrat.\"",
-    "zh": "“在这里每个人都可以发言，”一位退休教师说，“因为这才是民主的意义。”",
+    "en": "The guest apologized to the waiter, and everyone laughed about the whole affair during dinner.",
+    "zh": "那位客人向服务员道了歉，晚餐时大家都笑着谈起整件事。",
     "words": [
-      "democrat"
-    ]
-  },
-  {
-    "id": 12,
-    "en": "Even a visitor who called himself a proud nationalist agreed that a fair country must have fair housing.",
-    "zh": "就连一位自称骄傲的民族主义者的来访者也同意：一个公平的国家必须有公平的住房。",
-    "words": [
-      "nationalist"
+      "affair"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. Who were many of the people who attended the meeting?",
+    "question": "1. Why did the mood at the wedding suddenly change?",
     "options": [
-      "Landlords looking for new tenants",
-      "Renters who had been treated unfairly",
-      "Members of the MP's political party",
-      "Builders asking for fewer rules"
+      "The weather turned bad",
+      "The ring could not be found",
+      "The waiter refused to work",
+      "The couple had an argument"
     ],
     "answer": 1,
-    "explanation": "第 2 句：many of them renters who had faced discrimination…"
+    "explanation": "第 3 句：the ring was missing, and the mood became intense。"
   },
   {
-    "question": "2. What did the MP do to keep the meeting fair?",
+    "question": "2. What did one guest claim without proof?",
     "options": [
-      "She invited speakers from every party",
-      "She banned landlords from speaking",
-      "She asked the militant group to lead the discussion",
-      "She ended the meeting early"
+      "That a waiter had taken the ring",
+      "That Tom had lost the ring on purpose",
+      "That Priya had hidden the ring",
+      "That the ring was fake"
     ],
     "answer": 0,
-    "explanation": "第 6 句：she invited speakers from every party。"
+    "explanation": "第 6 句：One guest even alleged that a waiter had taken it。allege = 无证据地声称。"
   },
   {
-    "question": "3. How did the crowd react when a small group shouted at a landlord?",
+    "question": "3. Where was the ring found?",
     "options": [
-      "They joined in the shouting",
-      "They left the meeting",
-      "They asked the group to let him speak",
-      "They called the police"
+      "In Tom's brother's pocket",
+      "In a flower pot",
+      "Under the gift table",
+      "In the kitchen"
     ],
     "answer": 2,
-    "explanation": "第 10–11 句：the crowd asked them to stop… Everyone gets to speak here。"
+    "explanation": "第 9 句：exposed a small velvet box under the gift table。"
   }
 ];

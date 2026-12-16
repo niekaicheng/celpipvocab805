@@ -1,0 +1,842 @@
+[
+ {
+  "file": "places/c_town_a.jpg",
+  "chapter": "place plate",
+  "note": "c_town",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), the small main street of a quiet Canadian seaside fishing town, painted wooden shops, a bus stop, fishing boats in a little harbour, an old stone castle on a green hill above, a small white wooden church on a hill road, very clear blue sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 202250033,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_town_b.jpg",
+  "chapter": "place plate",
+  "note": "c_town",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), the small main street of a quiet Canadian seaside fishing town, painted wooden shops, a bus stop, fishing boats in a little harbour, an old stone castle on a green hill above, a small white wooden church on a hill road, very clear blue sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 123073458,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_farm_ext_a.jpg",
+  "chapter": "place plate",
+  "note": "c_farm_ext",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a small old white farmhouse with a porch and front steps at the edge of a wide green salt marsh that stretches to the sea, a vegetable garden, a farm truck, clear evening sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1229822575,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_farm_ext_b.jpg",
+  "chapter": "place plate",
+  "note": "c_farm_ext",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a small old white farmhouse with a porch and front steps at the edge of a wide green salt marsh that stretches to the sea, a vegetable garden, a farm truck, clear evening sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1541359337,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_kitchen_a.jpg",
+  "chapter": "place plate",
+  "note": "c_kitchen",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a warm cluttered farmhouse kitchen, a worn wooden table, a wood stove, a radio on a shelf, plates and cups, a cat on a chair, a window over the marsh, an odd bright painted portrait of a young sailor on the wall, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 375214709,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_kitchen_b.jpg",
+  "chapter": "place plate",
+  "note": "c_kitchen",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a warm cluttered farmhouse kitchen, a worn wooden table, a wood stove, a radio on a shelf, plates and cups, a cat on a chair, a window over the marsh, an odd bright painted portrait of a young sailor on the wall, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1386269963,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_attic_a.jpg",
+  "chapter": "place plate",
+  "note": "c_attic",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small cosy attic room under a sloping roof, a soft bed with a warm quilt, a small table with a lamp, a window looking over a marsh and a bay, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 693109146,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_attic_b.jpg",
+  "chapter": "place plate",
+  "note": "c_attic",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small cosy attic room under a sloping roof, a soft bed with a warm quilt, a small table with a lamp, a window looking over a marsh and a bay, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 642181611,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_bay_night_a.jpg",
+  "chapter": "place plate",
+  "note": "c_bay_night",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a calm bay at night glowing softly from under the water in blue, green and silver, a small fishing town and an old castle on a dark hill, a clear starry sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1312797236,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_bay_night_b.jpg",
+  "chapter": "place plate",
+  "note": "c_bay_night",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a calm bay at night glowing softly from under the water in blue, green and silver, a small fishing town and an old castle on a dark hill, a clear starry sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1813941136,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_bay_day_a.jpg",
+  "chapter": "place plate",
+  "note": "c_bay_day",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a calm clear bay on a bright morning, a wide salt marsh along the shore, an old low wooden sea wall, a small farmhouse, gulls, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 228880023,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_bay_day_b.jpg",
+  "chapter": "place plate",
+  "note": "c_bay_day",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a calm clear bay on a bright morning, a wide salt marsh along the shore, an old low wooden sea wall, a small farmhouse, gulls, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 373098329,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_bay_storm_a.jpg",
+  "chapter": "place plate",
+  "note": "c_bay_storm",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a huge winter storm over a small seaside town at night, black clouds, white waves on the bay, rain blowing sideways, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 418426107,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_bay_storm_b.jpg",
+  "chapter": "place plate",
+  "note": "c_bay_storm",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a huge winter storm over a small seaside town at night, black clouds, white waves on the bay, rain blowing sideways, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1475612700,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_marsh_a.jpg",
+  "chapter": "place plate",
+  "note": "c_marsh",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a wide green salt marsh with tall grasses and winding tidal channels, a narrow wooden boardwalk through it, clear sky, an old castle on the hill in the distance, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 605455701,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_marsh_b.jpg",
+  "chapter": "place plate",
+  "note": "c_marsh",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a wide green salt marsh with tall grasses and winding tidal channels, a narrow wooden boardwalk through it, clear sky, an old castle on the hill in the distance, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1200929323,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_seawall_a.jpg",
+  "chapter": "place plate",
+  "note": "c_seawall",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), an old low wooden sea wall of weathered posts and planks along a shore, a wide salt marsh behind it, the sea in front, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 680615433,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_seawall_b.jpg",
+  "chapter": "place plate",
+  "note": "c_seawall",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), an old low wooden sea wall of weathered posts and planks along a shore, a wide salt marsh behind it, the sea in front, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1731614081,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_office_a.jpg",
+  "chapter": "place plate",
+  "note": "c_office",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small plain harbour office in an old wooden building, two desks, maps of the coast pinned on the wall, a window onto fishing boats, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 945264984,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_office_b.jpg",
+  "chapter": "place plate",
+  "note": "c_office",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small plain harbour office in an old wooden building, two desks, maps of the coast pinned on the wall, a window onto fishing boats, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1244179609,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_cho_a.jpg",
+  "chapter": "place plate",
+  "note": "c_cho",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a narrow old kitchen in a stone house, books on every wall from floor to ceiling, a small table with a teapot, a window toward the bay, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1892057772,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_cho_b.jpg",
+  "chapter": "place plate",
+  "note": "c_cho",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a narrow old kitchen in a stone house, books on every wall from floor to ceiling, a small table with a teapot, a window toward the bay, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 269068928,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_cho_ext_a.jpg",
+  "chapter": "place plate",
+  "note": "c_cho_ext",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a narrow old stone house with a small garden on a hill road just below an old castle, a warm light in the window, winter evening, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 673331908,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_cho_ext_b.jpg",
+  "chapter": "place plate",
+  "note": "c_cho_ext",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a narrow old stone house with a small garden on a hill road just below an old castle, a warm light in the window, winter evening, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 253611893,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_harbour_a.jpg",
+  "chapter": "place plate",
+  "note": "c_harbour",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a small fishing harbour quay with wooden boats, nets, lobster traps and fish boxes, a few old wooden sheds, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 117969326,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_harbour_b.jpg",
+  "chapter": "place plate",
+  "note": "c_harbour",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a small fishing harbour quay with wooden boats, nets, lobster traps and fish boxes, a few old wooden sheds, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 222256146,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_hall_a.jpg",
+  "chapter": "place plate",
+  "note": "c_hall",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of an old wooden school hall with a small stage, rows of folding chairs, tall windows, a long table at the front, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 15528930,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_hall_b.jpg",
+  "chapter": "place plate",
+  "note": "c_hall",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of an old wooden school hall with a small stage, rows of folding chairs, tall windows, a long table at the front, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 965830993,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_shop_a.jpg",
+  "chapter": "place plate",
+  "note": "c_shop",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small old general shop in a fishing town, a wooden counter, shelves of tins, a fridge of fish, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 992204231,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_shop_b.jpg",
+  "chapter": "place plate",
+  "note": "c_shop",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small old general shop in a fishing town, a wooden counter, shelves of tins, a fridge of fish, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1520728681,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_maya_a.jpg",
+  "chapter": "place plate",
+  "note": "c_maya",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small bright room in a ground-floor flat by the sea, a big window onto the water, plants, books, a wide doorway, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 629983874,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_maya_b.jpg",
+  "chapter": "place plate",
+  "note": "c_maya",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small bright room in a ground-floor flat by the sea, a big window onto the water, plants, books, a wide doorway, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1610081710,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_football_a.jpg",
+  "chapter": "place plate",
+  "note": "c_football",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a rough grass football field by the sea in a small town, old goal posts, a wooden fence with people leaning on it, summer evening, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1922354147,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_football_b.jpg",
+  "chapter": "place plate",
+  "note": "c_football",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a rough grass football field by the sea in a small town, old goal posts, a wooden fence with people leaning on it, summer evening, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 426454672,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_beach_a.jpg",
+  "chapter": "place plate",
+  "note": "c_beach",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a small sandy beach by a fishing town at summer evening, long tables, bunting, a fire, the bay beginning to glow, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1110901991,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_beach_b.jpg",
+  "chapter": "place plate",
+  "note": "c_beach",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a small sandy beach by a fishing town at summer evening, long tables, bunting, a fire, the bay beginning to glow, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1457441880,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_sea_a.jpg",
+  "chapter": "place plate",
+  "note": "c_sea",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), open calm sea far from land on a summer evening, a small old fishing boat, wide sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 89194676,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_sea_b.jpg",
+  "chapter": "place plate",
+  "note": "c_sea",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), open calm sea far from land on a summer evening, a small old fishing boat, wide sky, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 381662392,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_council_a.jpg",
+  "chapter": "place plate",
+  "note": "c_council",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small old town office meeting room, a long table, wooden chairs, a flag, a counter and a notice board, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1938398740,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_council_b.jpg",
+  "chapter": "place plate",
+  "note": "c_council",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small old town office meeting room, a long table, wooden chairs, a flag, a counter and a notice board, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 124510371,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_church_a.jpg",
+  "chapter": "place plate",
+  "note": "c_church",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a small white wooden church on a green hill above a fishing town, a short bell tower, old gravestones, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1719812547,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_church_b.jpg",
+  "chapter": "place plate",
+  "note": "c_church",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a small white wooden church on a green hill above a fishing town, a short bell tower, old gravestones, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1409346741,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_tom_a.jpg",
+  "chapter": "place plate",
+  "note": "c_tom",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small harbourside cook-shop kitchen, big pots on an old stove, a tiled floor, a door onto the quay, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1757176509,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_tom_b.jpg",
+  "chapter": "place plate",
+  "note": "c_tom",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small harbourside cook-shop kitchen, big pots on an old stove, a tiled floor, a door onto the quay, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1149787694,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_library_a.jpg",
+  "chapter": "place plate",
+  "note": "c_library",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small old town library, wooden shelves, a desk, glass display cases, warm lamps, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 301803733,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_library_b.jpg",
+  "chapter": "place plate",
+  "note": "c_library",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), interior of a small old town library, wooden shelves, a desk, glass display cases, warm lamps, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 124092563,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_boathouse_a.jpg",
+  "chapter": "place plate",
+  "note": "c_boathouse",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), an old stone and wood boat house on a fishing quay turned into a workshop, long tables, ice boxes, big sheets of paper on the walls, a small stone smoke house beside it, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1049070319,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_boathouse_b.jpg",
+  "chapter": "place plate",
+  "note": "c_boathouse",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), an old stone and wood boat house on a fishing quay turned into a workshop, long tables, ice boxes, big sheets of paper on the walls, a small stone smoke house beside it, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 407539185,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_fair_a.jpg",
+  "chapter": "place plate",
+  "note": "c_fair",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a busy county fair in a small country town in summer, animal pens, white tents, food stalls, flags and bunting, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 734071435,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_fair_b.jpg",
+  "chapter": "place plate",
+  "note": "c_fair",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a busy county fair in a small country town in summer, animal pens, white tents, food stalls, flags and bunting, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1167575964,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_hillfarm_a.jpg",
+  "chapter": "place plate",
+  "note": "c_hillfarm",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a small vegetable farm in green rolling hills, rows of bright crops, a farmhouse with a big window, a gate, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 1013308423,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_hillfarm_b.jpg",
+  "chapter": "place plate",
+  "note": "c_hillfarm",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a small vegetable farm in green rolling hills, rows of bright crops, a farmhouse with a big window, a gate, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 378289350,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_shore_road_a.jpg",
+  "chapter": "place plate",
+  "note": "c_shore_road",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a quiet shore road of small old wooden houses facing the sea, some empty with closed shutters, fences, a marsh nearby, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 708090869,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/c_shore_road_b.jpg",
+  "chapter": "place plate",
+  "note": "c_shore_road",
+  "prompt": "(small quiet Canadian seaside fishing town in the 2020s, clear sky, no tall buildings:1.1), a quiet shore road of small old wooden houses facing the sea, some empty with closed shutters, fences, a marsh nearby, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (soft bright sea-blue and warm sunlight palette:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw, skyscrapers, glass towers, construction cranes, fog, smog",
+  "seed": 705140558,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_cathedral_a.jpg",
+  "chapter": "place plate",
+  "note": "t_cathedral",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of an old stone cathedral by a harbour, rows of wooden benches, tall red and blue stained glass windows, many candles, stone columns, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1972373573,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_cathedral_b.jpg",
+  "chapter": "place plate",
+  "note": "t_cathedral",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of an old stone cathedral by a harbour, rows of wooden benches, tall red and blue stained glass windows, many candles, stone columns, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1564652917,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_maya_flat_a.jpg",
+  "chapter": "place plate",
+  "note": "t_maya_flat",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of a small worn ground-floor flat on a poor harbour street, a kitchen table, a window onto a foggy street, family photos, a wide doorway for a wheelchair, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1386192783,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_maya_flat_b.jpg",
+  "chapter": "place plate",
+  "note": "t_maya_flat",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of a small worn ground-floor flat on a poor harbour street, a kitchen table, a window onto a foggy street, family photos, a wide doorway for a wheelchair, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1820845630,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_well_a.jpg",
+  "chapter": "place plate",
+  "note": "t_well",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), the end of a poor harbour street where an old stone pump well goes down beside a wooden pier, dark water, fog, a strange faint glint in the air, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1659596,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_well_b.jpg",
+  "chapter": "place plate",
+  "note": "t_well",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), the end of a poor harbour street where an old stone pump well goes down beside a wooden pier, dark water, fog, a strange faint glint in the air, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 275899604,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_seal_rocks_a.jpg",
+  "chapter": "place plate",
+  "note": "t_seal_rocks",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), dark rocks at the foot of an old white harbour lighthouse, grey sea, fog, a few grey seals, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1799983378,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_seal_rocks_b.jpg",
+  "chapter": "place plate",
+  "note": "t_seal_rocks",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), dark rocks at the foot of an old white harbour lighthouse, grey sea, fog, a few grey seals, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1368637970,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_tunnel_a.jpg",
+  "chapter": "place plate",
+  "note": "t_tunnel",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), an old stone-lined canal tunnel deep underground, wet walls, a junction of three tunnels, a new grey steel valve with a wheel, lamp light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1708702213,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_tunnel_b.jpg",
+  "chapter": "place plate",
+  "note": "t_tunnel",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), an old stone-lined canal tunnel deep underground, wet walls, a junction of three tunnels, a new grey steel valve with a wheel, lamp light, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1933142535,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_reservoir_a.jpg",
+  "chapter": "place plate",
+  "note": "t_reservoir",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), an old city reservoir with a high concrete wall behind a large engine house on a hill at night, half-built towers in the distance, fog below, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 738190553,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_reservoir_b.jpg",
+  "chapter": "place plate",
+  "note": "t_reservoir",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), an old city reservoir with a high concrete wall behind a large engine house on a hill at night, half-built towers in the distance, fog below, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1003444426,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_valve_a.jpg",
+  "chapter": "place plate",
+  "note": "t_valve",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of a small concrete valve house on a reservoir wall, a steel hatch in the floor, a metal rail, pipes, one bare lamp, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 909222582,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_valve_b.jpg",
+  "chapter": "place plate",
+  "note": "t_valve",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of a small concrete valve house on a reservoir wall, a steel hatch in the floor, a metal rail, pipes, one bare lamp, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1789944938,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_radio_a.jpg",
+  "chapter": "place plate",
+  "note": "t_radio",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of a small radio studio, a big microphone, headphones, a mixing desk, an ON AIR light, a window onto the city at night, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1338250054,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_radio_b.jpg",
+  "chapter": "place plate",
+  "note": "t_radio",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of a small radio studio, a big microphone, headphones, a mixing desk, an ON AIR light, a window onto the city at night, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 242687467,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_chapel_a.jpg",
+  "chapter": "place plate",
+  "note": "t_chapel",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of an old small stone chapel lit by many candles, wooden pews, a plain altar, dim and warm, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1187272802,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_chapel_b.jpg",
+  "chapter": "place plate",
+  "note": "t_chapel",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of an old small stone chapel lit by many candles, wooden pews, a plain altar, dim and warm, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1941284985,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_chapel_ext_a.jpg",
+  "chapter": "place plate",
+  "note": "t_chapel_ext",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), an old small stone chapel on a hill above a foggy harbour city, lights in its windows, dusk, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1592150690,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_chapel_ext_b.jpg",
+  "chapter": "place plate",
+  "note": "t_chapel_ext",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), an old small stone chapel on a hill above a foggy harbour city, lights in its windows, dusk, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 674724909,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_lodge_a.jpg",
+  "chapter": "place plate",
+  "note": "t_lodge",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of a grand old hotel lounge in a hill lodge, a big stone fireplace with a fire, a long dark oak table, leather chairs, windows onto snowy pines, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 477872071,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_lodge_b.jpg",
+  "chapter": "place plate",
+  "note": "t_lodge",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of a grand old hotel lounge in a hill lodge, a big stone fireplace with a fire, a long dark oak table, leather chairs, windows onto snowy pines, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1791272994,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_lodge_ext_a.jpg",
+  "chapter": "place plate",
+  "note": "t_lodge_ext",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), a grand old wooden lodge hotel at the very top of a winding hill road where a city ends and a snowy pine forest begins, a shuttle bus, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 926471358,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_lodge_ext_b.jpg",
+  "chapter": "place plate",
+  "note": "t_lodge_ext",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), a grand old wooden lodge hotel at the very top of a winding hill road where a city ends and a snowy pine forest begins, a shuttle bus, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1363981949,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_pub_a.jpg",
+  "chapter": "place plate",
+  "note": "t_pub",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of an old harbour pub by a pier, dark wood, a long bar, lamps, ship pictures on the walls, a fire, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 576444817,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_pub_b.jpg",
+  "chapter": "place plate",
+  "note": "t_pub",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of an old harbour pub by a pier, dark wood, a long bar, lamps, ship pictures on the walls, a fire, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 180811341,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_hearing_a.jpg",
+  "chapter": "place plate",
+  "note": "t_hearing",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of a hearing room on a hill with wooden walls and a very large wall clock, a judge's bench, long tables, public seats, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 497244426,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_hearing_b.jpg",
+  "chapter": "place plate",
+  "note": "t_hearing",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of a hearing room on a hill with wooden walls and a very large wall clock, a judge's bench, long tables, public seats, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1118278405,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_basement_a.jpg",
+  "chapter": "place plate",
+  "note": "t_basement",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of a library basement room with low ceilings, old pipes along the ceiling, shelves of old books, a little damp on the walls, a few chairs, lamplight, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 1597176309,
+  "place": null,
+  "char": false
+ },
+ {
+  "file": "places/t_basement_b.jpg",
+  "chapter": "place plate",
+  "note": "t_basement",
+  "prompt": "(modern day 2020s coastal city with half-built towers wrapped in plastic and grey harbour fog:1.1), interior of a library basement room with low ceilings, old pipes along the ceiling, shelves of old books, a little damp on the walls, a few chairs, lamplight, painterly concept art illustration, thick visible brushstrokes, hand-painted textures, cinematic composition, dramatic rim lighting, (cool slate and teal palette with warm amber lamplight and glowing blue-white accents:1.2), rich atmosphere, graphic-novel storytelling, establishing shot, empty scene",
+  "negative": "people, person, man, woman, child, crowd, figure, text, letters, words, signage text, watermark, logo, signature, photo, 3d render, lowres, blurry, deformed, nsfw",
+  "seed": 291391614,
+  "place": null,
+  "char": false
+ }
+]

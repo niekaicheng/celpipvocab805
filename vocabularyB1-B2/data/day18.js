@@ -1,449 +1,885 @@
 // CELPIP CLB 7 每日词汇 · Day 18 内容数据（由 src/day18.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 18,
-  "level": "B2",
-  "theme": "交通、城市设施与公共场所 B2（2/2）",
-  "themeEn": "Transportation, City & Public Facilities (2/2)",
-  "subtitle": "第一层 · 场景 6：交通、城市设施与公共场所 B2（2/2） 全 11 词"
+  "uid": 42,
+  "level": "B1",
+  "theme": "考试缺口词：人物、活动与情绪 B1",
+  "themeEn": "Test Gap Words: People, Events & Feelings",
+  "subtitle": "第一层：考试缺口词：人物、活动与情绪 B1 全 20 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "aground",
-    "pos": "adv.",
-    "ipa": "/əˈɡraʊnd/",
-    "zh": "搁浅",
-    "en": "Of a ship, stuck on the ground in shallow water.",
+    "word": "ceremony",
+    "pos": "n.",
+    "ipa": "/ˈserəmoʊni/",
+    "zh": "典礼，仪式",
+    "en": "A formal public event, such as a wedding or a prize-giving.",
     "collocations": [
-      "run aground",
-      "go aground",
-      "be stuck aground"
+      "wedding ceremony",
+      "award ceremony",
+      "citizenship ceremony"
     ],
-    "example": "A small fishing boat ran aground near the harbour during the storm.",
-    "exampleZh": "暴风雨中，一艘小渔船在港口附近搁浅了。",
-    "related": [],
+    "example": "Over sixty people became Canadian citizens at the ceremony on Friday.",
+    "exampleZh": "星期五的仪式上，六十多人成为了加拿大公民。",
+    "related": [
+      "ceremonial (adj.)"
+    ],
     "stems": [
-      "aground",
-      "agrounds",
-      "agroundes",
-      "agrounded",
-      "agroundd",
-      "agrounding",
-      "agroundly"
+      "ceremony",
+      "ceremonys",
+      "ceremonyes",
+      "ceremonyed",
+      "ceremonyd",
+      "ceremonying",
+      "ceremonyly",
+      "ceremonies",
+      "ceremonied",
+      "ceremonily"
     ],
-    "celpipNote": "固定搭配 run aground（船搁浅）。也可比喻计划“搁浅”。"
+    "celpipNote": "加拿大入籍仪式叫 citizenship ceremony；颁奖典礼 award ceremony。",
+    "freq": {
+      "tests": 3,
+      "n": 11,
+      "which": [
+        "4",
+        "6",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "boardwalk",
-    "pos": "n.",
-    "ipa": "/ˈbɔːrdwɔːk/",
-    "zh": "（海边、湿地的）木板步道",
-    "en": "A path made of wooden boards, usually along a beach or through wet land.",
-    "collocations": [
-      "walk along the boardwalk",
-      "beach boardwalk",
-      "wooden boardwalk"
-    ],
-    "example": "On summer evenings, we walk along the boardwalk by the lake.",
-    "exampleZh": "夏天的傍晚，我们沿着湖边的木板步道散步。",
-    "related": [],
-    "stems": [
-      "boardwalk",
-      "boardwalks",
-      "boardwalkes",
-      "boardwalked",
-      "boardwalkd",
-      "boardwalking",
-      "boardwalkly"
-    ],
-    "celpipNote": "多伦多 The Beaches 社区的 boardwalk 是夏天散步的好地方。"
-  },
-  {
-    "id": 3,
-    "word": "plaza",
-    "pos": "n.",
-    "ipa": "/ˈplɑːzə/",
-    "zh": "广场；购物中心",
-    "en": "An open public square in a town; in Canada, also a small shopping centre.",
-    "collocations": [
-      "city plaza",
-      "shopping plaza",
-      "Nathan Phillips Square"
-    ],
-    "example": "The new grocery store is in the plaza across from the library.",
-    "exampleZh": "新开的超市在图书馆对面的购物广场里。",
-    "related": [],
-    "stems": [
-      "plaza",
-      "plazas",
-      "plazaes",
-      "plazaed",
-      "plazad",
-      "plazaing",
-      "plazaly"
-    ],
-    "celpipNote": "加拿大口语里 plaza 常指路边的小型商场（strip mall），里面有超市、药店。"
-  },
-  {
-    "id": 4,
-    "word": "laundromat",
-    "pos": "n.",
-    "ipa": "/ˈlɔːndrəmæt/",
-    "zh": "自助洗衣店",
-    "en": "A shop with coin-operated washing machines and dryers that people pay to use.",
-    "collocations": [
-      "go to the laundromat",
-      "coin laundromat",
-      "24-hour laundromat"
-    ],
-    "example": "Our apartment has no washing machine, so I go to the laundromat every Sunday.",
-    "exampleZh": "我们公寓没有洗衣机，所以我每周日去自助洗衣店。",
-    "related": [
-      "laundry (n.)"
-    ],
-    "stems": [
-      "laundromat",
-      "laundromats",
-      "laundromates",
-      "laundromated",
-      "laundromatd",
-      "laundromating",
-      "laundromatly",
-      "laundromatted",
-      "laundromatting"
-    ],
-    "celpipNote": "很多老公寓没有洗衣机，租房时要问 Is there laundry in the building?"
-  },
-  {
-    "id": 5,
-    "word": "stairwell",
-    "pos": "n.",
-    "ipa": "/ˈsterwel/",
-    "zh": "楼梯间、楼梯井",
-    "en": "The space in a building where the stairs are.",
-    "collocations": [
-      "emergency stairwell",
-      "in the stairwell",
-      "stairwell door"
-    ],
-    "example": "During a fire, use the stairwell instead of the elevator.",
-    "exampleZh": "发生火灾时，要走楼梯间，不要乘电梯。",
-    "related": [
-      "stairs (n.)"
-    ],
-    "stems": [
-      "stairwell",
-      "stairwells",
-      "stairwelles",
-      "stairwelled",
-      "stairwelld",
-      "stairwelling",
-      "stairwellly"
-    ],
-    "celpipNote": "火灾演习：Use the stairwell, not the elevator（走楼梯，别坐电梯）。"
-  },
-  {
-    "id": 6,
-    "word": "vault",
-    "pos": "n. / v.",
-    "ipa": "/vɔːlt/",
-    "zh": "金库、保险库；拱顶；跳跃",
-    "en": "A strong room for keeping money or valuable things safe; an arched roof; to jump over something.",
-    "collocations": [
-      "bank vault",
-      "pole vault",
-      "vaulted ceiling"
-    ],
-    "example": "The old bank vault is now a small museum about the town's history.",
-    "exampleZh": "那个旧银行金库现在成了一个介绍小镇历史的小博物馆。",
-    "related": [],
-    "stems": [
-      "vault",
-      "vaults",
-      "vaultes",
-      "vaulted",
-      "vaultd",
-      "vaulting",
-      "vaultly"
-    ],
-    "celpipNote": "体育：pole vault（撑竿跳）；建筑：vaulted ceiling（拱形天花板）。"
-  },
-  {
-    "id": 7,
-    "word": "arena",
-    "pos": "n.",
-    "ipa": "/əˈriːnə/",
-    "zh": "室内运动场、溜冰场；领域",
-    "en": "A large building for sports or concerts; in Canada, often a hockey rink; also an area of activity.",
-    "collocations": [
-      "hockey arena",
-      "community arena",
-      "the political arena"
-    ],
-    "example": "The community arena is full of families every Saturday during hockey season.",
-    "exampleZh": "冰球季的每个周六，社区冰场都挤满了家庭。",
-    "related": [],
-    "stems": [
-      "arena",
-      "arenas",
-      "arenaes",
-      "arenaed",
-      "arenad",
-      "arenaing",
-      "arenaly"
-    ],
-    "celpipNote": "加拿大小镇的 arena 通常就是社区冰球场；比喻：the political arena（政治舞台）。"
-  },
-  {
-    "id": 8,
-    "word": "lodge",
-    "pos": "n. / v.",
-    "ipa": "/lɑːdʒ/",
-    "zh": "小屋、旅馆；正式提出（投诉）",
-    "en": "A small house or hotel in the countryside; as a verb, to make a formal complaint.",
-    "collocations": [
-      "ski lodge",
-      "fishing lodge",
-      "lodge a complaint"
-    ],
-    "example": "If the noise continues, you can lodge a complaint with the city.",
-    "exampleZh": "如果噪音持续，你可以向市政府正式投诉。",
-    "related": [
-      "lodging (n.)"
-    ],
-    "stems": [
-      "lodge",
-      "lodges",
-      "lodgees",
-      "lodgeed",
-      "lodged",
-      "lodgeing",
-      "lodgely",
-      "lodging"
-    ],
-    "celpipNote": "投诉信必备：lodge a complaint（正式提出投诉）。"
-  },
-  {
-    "id": 9,
-    "word": "lounge",
-    "pos": "n. / v.",
-    "ipa": "/laʊndʒ/",
-    "zh": "休息室、候机室；闲躺",
-    "en": "A comfortable room for relaxing or waiting; to sit or lie in a relaxed way.",
-    "collocations": [
-      "airport lounge",
-      "staff lounge",
-      "lounge around"
-    ],
-    "example": "There is free coffee in the staff lounge on the second floor.",
-    "exampleZh": "二楼的员工休息室有免费咖啡。",
-    "related": [],
-    "stems": [
-      "lounge",
-      "lounges",
-      "loungees",
-      "loungeed",
-      "lounged",
-      "loungeing",
-      "loungely",
-      "lounging"
-    ],
-    "celpipNote": "staff lounge（员工休息室）是职场场景常见地点。"
-  },
-  {
-    "id": 10,
-    "word": "layout",
-    "pos": "n.",
-    "ipa": "/ˈleɪaʊt/",
-    "zh": "布局、格局",
-    "en": "The way the parts of something, such as a room, page or town, are arranged.",
-    "collocations": [
-      "floor layout",
-      "page layout",
-      "open layout"
-    ],
-    "example": "We chose this apartment because the layout makes good use of space.",
-    "exampleZh": "我们选这套公寓，是因为它的格局空间利用得好。",
-    "related": [
-      "lay out (v.)"
-    ],
-    "stems": [
-      "layout",
-      "layouts",
-      "layoutes",
-      "layouted",
-      "layoutd",
-      "layouting",
-      "layoutly"
-    ],
-    "celpipNote": "看房：I like the layout of this apartment（我喜欢这套公寓的格局）。"
-  },
-  {
-    "id": 11,
-    "word": "pave",
+    "word": "dedicate",
     "pos": "v.",
-    "ipa": "/peɪv/",
-    "zh": "铺（路）；为……铺平道路",
-    "en": "To cover a road or path with a hard surface; to make something possible in the future.",
+    "ipa": "/ˈdedɪkeɪt/",
+    "zh": "致力于；献给",
+    "en": "To give your time or energy to something; to say that a book, song or place honours someone.",
     "collocations": [
-      "pave the road",
-      "paved path",
-      "pave the way for"
+      "dedicate yourself to",
+      "be dedicated to",
+      "dedicate a book to"
     ],
-    "example": "The new trail was paved so that wheelchairs and strollers could use it.",
-    "exampleZh": "新步道铺了路面，好让轮椅和婴儿车都能通行。",
+    "example": "The new park bench is dedicated to a nurse who worked in our town for forty years.",
+    "exampleZh": "这张新公园长椅是献给一位在我们镇工作了四十年的护士的。",
     "related": [
-      "pavement (n.)"
+      "dedication (n.)",
+      "dedicated (adj.)"
     ],
     "stems": [
-      "pave",
-      "paves",
-      "pavees",
-      "paveed",
-      "paved",
-      "paveing",
-      "pavely",
-      "paving"
+      "dedicate",
+      "dedicates",
+      "dedicatees",
+      "dedicateed",
+      "dedicated",
+      "dedicateing",
+      "dedicately",
+      "dedicating"
     ],
-    "celpipNote": "pave the way for（为……铺路）是议论文常用表达。"
-  }
-];
-const PASSAGE_TITLE = "A Walking Tour of Our Neighbourhood";
-const PASSAGE_TITLE_ZH = "社区步行游览";
-const PASSAGE_DATA = [
-  {
-    "id": 1,
-    "en": "Welcome to our walking tour; please stay together and follow the yellow flag.",
-    "zh": "欢迎参加我们的步行游览，请大家跟紧，跟着黄旗走。",
-    "words": []
-  },
-  {
-    "id": 2,
-    "en": "We begin at the lake, where the wooden boardwalk stretches for almost three kilometres.",
-    "zh": "我们从湖边出发，这里的木板步道绵延近三公里。",
-    "words": [
-      "boardwalk"
-    ]
+    "celpipNote": "be dedicated to + 名词 / doing（to 是介词）：She is dedicated to helping newcomers.",
+    "freq": {
+      "tests": 2,
+      "n": 4,
+      "which": [
+        "2",
+        "3"
+      ]
+    }
   },
   {
     "id": 3,
-    "en": "In 1954, a steamboat ran aground just there, and the town still celebrates the rescue every summer.",
-    "zh": "1954 年，一艘蒸汽船就在那里搁浅，小镇至今每年夏天都会纪念那次救援。",
-    "words": [
-      "aground"
-    ]
+    "word": "autograph",
+    "pos": "n. / v.",
+    "ipa": "/ˈɔːtəɡræf/",
+    "zh": "（名人的）亲笔签名；签名",
+    "en": "A famous person's name written by that person; to sign your name for a fan.",
+    "collocations": [
+      "ask for an autograph",
+      "signed autograph"
+    ],
+    "example": "After the game, the kids waited outside to get the players' autographs.",
+    "exampleZh": "比赛结束后，孩子们在外面等着要球员的签名。",
+    "related": [
+      "signature (n.)"
+    ],
+    "stems": [
+      "autograph",
+      "autographs",
+      "autographes",
+      "autographed",
+      "autographd",
+      "autographing",
+      "autographly"
+    ],
+    "celpipNote": "名人签名是 autograph；文件上的签名是 signature。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "8"
+      ]
+    }
   },
   {
     "id": 4,
-    "en": "Next is the old bank, and its vault is now a tiny museum about the town's history.",
-    "zh": "接下来是老银行，它的金库现在是一个介绍小镇历史的迷你博物馆。",
-    "words": [
-      "vault"
-    ]
+    "word": "magician",
+    "pos": "n.",
+    "ipa": "/məˈdʒɪʃn/",
+    "zh": "魔术师",
+    "en": "A person who does magic tricks to entertain people.",
+    "collocations": [
+      "hire a magician",
+      "a magician's trick"
+    ],
+    "example": "We hired a magician for my daughter's seventh birthday party.",
+    "exampleZh": "我们为女儿七岁的生日派对请了一位魔术师。",
+    "related": [
+      "magic (n.)",
+      "magical (adj.)"
+    ],
+    "stems": [
+      "magician",
+      "magicians",
+      "magicianes",
+      "magicianed",
+      "magiciand",
+      "magicianing",
+      "magicianly"
+    ],
+    "celpipNote": "儿童生日派对常请 magician 表演。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "3"
+      ]
+    }
   },
   {
     "id": 5,
-    "en": "Across the street is the plaza, with a grocery store, a pharmacy and a 24-hour laundromat.",
-    "zh": "街对面是购物广场，里面有超市、药店和一家二十四小时自助洗衣店。",
-    "words": [
-      "plaza",
-      "laundromat"
-    ]
+    "word": "animation",
+    "pos": "n.",
+    "ipa": "/ˌænɪˈmeɪʃn/",
+    "zh": "动画；动画制作",
+    "en": "Moving pictures made from drawings or computer images.",
+    "collocations": [
+      "computer animation",
+      "animation studio",
+      "animated film"
+    ],
+    "example": "The sign uses bright lights and animation to catch drivers' attention.",
+    "exampleZh": "这块广告牌用亮灯和动画吸引司机的注意。",
+    "related": [
+      "animate (v.)",
+      "animated (adj.)"
+    ],
+    "stems": [
+      "animation",
+      "animations",
+      "animationes",
+      "animationed",
+      "animationd",
+      "animationing",
+      "animationly",
+      "animated"
+    ],
+    "celpipNote": "阅读出现过：a sign with blinking lights and animation（带动画的广告牌）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "6"
+      ]
+    }
   },
   {
     "id": 6,
-    "en": "The laundromat owner says students do their homework there while their clothes dry.",
-    "zh": "洗衣店老板说，学生们边等衣服烘干边在那里写作业。",
-    "words": [
-      "laundromat"
-    ]
+    "word": "workout",
+    "pos": "n.",
+    "ipa": "/ˈwɜːrkaʊt/",
+    "zh": "锻炼，健身",
+    "en": "A period of physical exercise.",
+    "collocations": [
+      "a 30-minute workout",
+      "morning workout"
+    ],
+    "example": "I do a short workout every morning before breakfast.",
+    "exampleZh": "我每天早饭前做一小段锻炼。",
+    "related": [
+      "work out (v.)"
+    ],
+    "stems": [
+      "workout",
+      "workouts",
+      "workoutes",
+      "workouted",
+      "workoutd",
+      "workouting",
+      "workoutly"
+    ],
+    "celpipNote": "名词写成一个词 workout；动词是两个词 work out。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "7"
+      ]
+    }
   },
   {
     "id": 7,
-    "en": "If you look up the hill, you can see the community arena, home of our junior hockey team.",
-    "zh": "往山上看，可以看到社区冰场，那是我们青少年冰球队的主场。",
-    "words": [
-      "arena"
-    ]
+    "word": "teen",
+    "pos": "n.",
+    "ipa": "/tiːn/",
+    "zh": "青少年（13–19 岁）",
+    "en": "A teenager, a person between 13 and 19 years old.",
+    "collocations": [
+      "teen programs",
+      "in your teens"
+    ],
+    "example": "The library runs a free coding club for teens on Saturdays.",
+    "exampleZh": "图书馆每周六给青少年办免费的编程俱乐部。",
+    "related": [
+      "teenager (n.)",
+      "teenage (adj.)"
+    ],
+    "stems": [
+      "teen",
+      "teens",
+      "teenes",
+      "teened",
+      "teend",
+      "teening",
+      "teenly",
+      "teenager",
+      "teenagers"
+    ],
+    "celpipNote": "teen = teenager，口语常用；in her teens 十几岁。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "1",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 8,
-    "en": "The arena was recently renovated, and the new layout includes a warm lounge where parents can watch practice.",
-    "zh": "冰场最近翻修过，新格局里有一个暖和的休息室，家长可以在那里看训练。",
-    "words": [
-      "arena",
-      "lounge",
-      "layout"
-    ]
+    "word": "diaper",
+    "pos": "n.",
+    "ipa": "/ˈdaɪpər/",
+    "zh": "尿布",
+    "en": "A piece of soft material worn by a baby to catch waste.",
+    "collocations": [
+      "change a diaper",
+      "disposable diapers"
+    ],
+    "example": "Can you watch the baby while I go and buy more diapers?",
+    "exampleZh": "我去买尿布，你能帮忙看一下孩子吗？",
+    "related": [
+      "nappy (英式)"
+    ],
+    "stems": [
+      "diaper",
+      "diapers",
+      "diaperes",
+      "diapered",
+      "diaperd",
+      "diapering",
+      "diaperly",
+      "diaperred",
+      "diaperring"
+    ],
+    "celpipNote": "北美说 diaper，英式说 nappy。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "10"
+      ]
+    }
   },
   {
     "id": 9,
-    "en": "Last year, residents lodged several complaints about the dark, narrow stairwell at the arena entrance.",
-    "zh": "去年，居民们就冰场入口那个又暗又窄的楼梯间提出了好几次投诉。",
-    "words": [
-      "stairwell",
-      "arena",
-      "lodge"
-    ]
+    "word": "curtain",
+    "pos": "n.",
+    "ipa": "/ˈkɜːrtn/",
+    "zh": "窗帘；（舞台）幕布",
+    "en": "A piece of cloth that covers a window or the front of a stage.",
+    "collocations": [
+      "draw the curtains",
+      "shower curtain",
+      "behind the curtain"
+    ],
+    "example": "She opened the curtains and let the morning sun into the room.",
+    "exampleZh": "她拉开窗帘，让早晨的阳光照进屋里。",
+    "related": [
+      "blind (n.)"
+    ],
+    "stems": [
+      "curtain",
+      "curtains",
+      "curtaines",
+      "curtained",
+      "curtaind",
+      "curtaining",
+      "curtainly"
+    ],
+    "celpipNote": "draw / close the curtains 拉上窗帘；open the curtains 拉开。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "3"
+      ]
+    }
   },
   {
     "id": 10,
-    "en": "The city listened, added an elevator and paved a smooth path from the parking lot.",
-    "zh": "市政府听取了意见，加装了电梯，还从停车场铺了一条平整的小路。",
-    "words": [
-      "pave"
-    ]
+    "word": "takeaway",
+    "pos": "n.",
+    "ipa": "/ˈteɪkəweɪ/",
+    "zh": "外卖；要点、收获",
+    "en": "Food bought from a restaurant to eat somewhere else; also the main idea you remember from something.",
+    "collocations": [
+      "order takeaway",
+      "key takeaway"
+    ],
+    "example": "The main takeaway from the workshop was that small savings add up quickly.",
+    "exampleZh": "这次讲座最重要的收获是：小钱省下来，积少成多很快。",
+    "related": [
+      "takeout (北美)"
+    ],
+    "stems": [
+      "takeaway",
+      "takeaways",
+      "takeawayes",
+      "takeawayed",
+      "takeawayd",
+      "takeawaying",
+      "takeawayly",
+      "takeawaies",
+      "takeawaied",
+      "takeawaily"
+    ],
+    "celpipNote": "北美买外卖多说 takeout；会议里 the key takeaway 指“最重要的收获”。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "8"
+      ]
+    }
   },
   {
     "id": 11,
-    "en": "Those small changes paved the way for seniors and wheelchair users to enjoy the games again.",
-    "zh": "这些小改变让老人和轮椅使用者又能来看比赛了。",
-    "words": [
-      "pave"
-    ]
+    "word": "boredom",
+    "pos": "n.",
+    "ipa": "/ˈbɔːrdəm/",
+    "zh": "无聊，厌倦",
+    "en": "The feeling of being bored.",
+    "collocations": [
+      "out of boredom",
+      "fight boredom"
+    ],
+    "example": "Long car trips can lead to boredom, so we always bring games for the kids.",
+    "exampleZh": "长途开车容易让人无聊，所以我们总给孩子带些游戏。",
+    "related": [
+      "bored (adj.)",
+      "boring (adj.)"
+    ],
+    "stems": [
+      "boredom",
+      "boredoms",
+      "boredomes",
+      "boredomed",
+      "boredomd",
+      "boredoming",
+      "boredomly",
+      "boredommed",
+      "boredomming"
+    ],
+    "celpipNote": "out of boredom 出于无聊：He started drawing out of boredom.",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "9"
+      ]
+    }
   },
   {
     "id": 12,
-    "en": "Our tour ends at the old fishing lodge, where hot chocolate is waiting for everyone.",
-    "zh": "我们的游览在老渔夫小屋结束，那里有热巧克力等着大家。",
+    "word": "tension",
+    "pos": "n.",
+    "ipa": "/ˈtenʃn/",
+    "zh": "紧张；紧张关系",
+    "en": "A nervous, worried feeling; a feeling that people do not trust each other.",
+    "collocations": [
+      "relieve tension",
+      "tension between",
+      "rising tension"
+    ],
+    "example": "There was some tension between the two neighbours after the fence was built.",
+    "exampleZh": "篱笆建好后，两家邻居之间有些紧张。",
+    "related": [
+      "tense (adj.)"
+    ],
+    "stems": [
+      "tension",
+      "tensions",
+      "tensiones",
+      "tensioned",
+      "tensiond",
+      "tensioning",
+      "tensionly"
+    ],
+    "celpipNote": "听力出现过：music for relieving tension（放松用的音乐）。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "4"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "word": "tempt",
+    "pos": "v.",
+    "ipa": "/tempt/",
+    "zh": "引诱，吸引",
+    "en": "To make someone want to do or have something, often something they should not.",
+    "collocations": [
+      "be tempted to",
+      "a tempting offer"
+    ],
+    "example": "The sale prices tempted me to buy a jacket I didn't really need.",
+    "exampleZh": "打折价诱惑我买了一件其实不需要的外套。",
+    "related": [
+      "temptation (n.)",
+      "tempting (adj.)"
+    ],
+    "stems": [
+      "tempt",
+      "tempts",
+      "temptes",
+      "tempted",
+      "temptd",
+      "tempting",
+      "temptly",
+      "temptation"
+    ],
+    "celpipNote": "I'm tempted to… 我真想……（但可能不会去做）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "6"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "word": "bet",
+    "pos": "v. / n.",
+    "ipa": "/bet/",
+    "zh": "打赌；敢肯定",
+    "en": "To risk money on a result; (I bet…) to say you are sure something is true.",
+    "collocations": [
+      "I bet…",
+      "place a bet",
+      "your best bet"
+    ],
+    "example": "I bet the bus will be late again because of the snow.",
+    "exampleZh": "我敢说因为下雪，公交车又要晚了。",
+    "related": [],
+    "stems": [
+      "bet",
+      "bets",
+      "betes",
+      "beted",
+      "betd",
+      "beting",
+      "betly",
+      "betted",
+      "betting"
+    ],
+    "celpipNote": "口语 I bet you're tired = 我敢说你累了；your best bet = 最好的选择。",
+    "freq": {
+      "tests": 5,
+      "n": 5,
+      "which": [
+        "2",
+        "4",
+        "10",
+        "Set 12-1",
+        "Set 13-2"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "word": "incredible",
+    "pos": "adj.",
+    "ipa": "/ɪnˈkredəbl/",
+    "zh": "难以置信的；极好的",
+    "en": "Very hard to believe; extremely good or big.",
+    "collocations": [
+      "an incredible view",
+      "an incredible amount of"
+    ],
+    "example": "The view from the top of the mountain was incredible.",
+    "exampleZh": "山顶的景色好得令人难以置信。",
+    "related": [
+      "incredibly (adv.)"
+    ],
+    "stems": [
+      "incredible",
+      "incredibles",
+      "incrediblees",
+      "incredibleed",
+      "incredibled",
+      "incredibleing",
+      "incrediblely",
+      "incredibling",
+      "incredibly"
+    ],
+    "celpipNote": "口语里多表示“太棒了”：The food was incredible!",
+    "freq": {
+      "tests": 3,
+      "n": 5,
+      "which": [
+        "6",
+        "8",
+        "Set 12-2"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "word": "remarkable",
+    "pos": "adj.",
+    "ipa": "/rɪˈmɑːrkəbl/",
+    "zh": "非凡的，引人注目的",
+    "en": "Unusual or special in a way that makes people notice.",
+    "collocations": [
+      "a remarkable achievement",
+      "remarkable progress"
+    ],
+    "example": "She made remarkable progress in English in just one year.",
+    "exampleZh": "她仅用一年，英语就取得了显著进步。",
+    "related": [
+      "remarkably (adv.)",
+      "remark (n. / v.)"
+    ],
+    "stems": [
+      "remarkable",
+      "remarkables",
+      "remarkablees",
+      "remarkableed",
+      "remarkabled",
+      "remarkableing",
+      "remarkablely",
+      "remarkabling"
+    ],
+    "celpipNote": "副词 remarkably 也很常用：remarkably well（出奇地好）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "3"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "word": "favourable",
+    "pos": "adj.",
+    "ipa": "/ˈfeɪvərəbl/",
+    "zh": "有利的；赞同的",
+    "en": "Good for something; showing that you like or approve of something.",
+    "collocations": [
+      "favourable weather",
+      "a favourable review",
+      "favourable conditions"
+    ],
+    "example": "The new café received favourable reviews in the local paper.",
+    "exampleZh": "这家新咖啡馆在本地报纸上得到了好评。",
+    "related": [
+      "favour (n.)",
+      "favorable (美式)"
+    ],
+    "stems": [
+      "favourable",
+      "favourables",
+      "favourablees",
+      "favourableed",
+      "favourabled",
+      "favourableing",
+      "favourablely",
+      "favourabling",
+      "favorable",
+      "favourably"
+    ],
+    "celpipNote": "加拿大拼写保留 u：favourable, colour, neighbour。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "5",
+        "9"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "word": "neutral",
+    "pos": "adj.",
+    "ipa": "/ˈnuːtrəl/",
+    "zh": "中立的；中性的",
+    "en": "Not supporting either side in an argument; (of colours) not strong or bright.",
+    "collocations": [
+      "stay neutral",
+      "neutral colours",
+      "a neutral opinion"
+    ],
+    "example": "When my two friends argued, I tried to stay neutral.",
+    "exampleZh": "两个朋友吵架时，我尽量保持中立。",
+    "related": [
+      "neutrality (n.)"
+    ],
+    "stems": [
+      "neutral",
+      "neutrals",
+      "neutrales",
+      "neutraled",
+      "neutrald",
+      "neutraling",
+      "neutrally"
+    ],
+    "celpipNote": "装修常说 neutral colours（米色、灰色等中性色）；吵架时 stay neutral 不站队。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "Set 12-1",
+        "Set 13-2"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "word": "moreover",
+    "pos": "adv.",
+    "ipa": "/mɔːrˈoʊvər/",
+    "zh": "此外，而且",
+    "en": "Used to add another important point.",
+    "collocations": [
+      "Moreover, …"
+    ],
+    "example": "The apartment is close to the subway; moreover, the rent is very reasonable.",
+    "exampleZh": "这套公寓离地铁近，而且房租很合理。",
+    "related": [
+      "furthermore",
+      "in addition"
+    ],
+    "stems": [
+      "moreover",
+      "moreovers",
+      "moreoveres",
+      "moreovered",
+      "moreoverd",
+      "moreovering",
+      "moreoverly",
+      "moreoverred",
+      "moreoverring"
+    ],
+    "celpipNote": "写作 Task 2 加论点用，放句首后接逗号；口语里用 also / plus 更自然。",
+    "freq": {
+      "tests": 3,
+      "n": 4,
+      "which": [
+        "1",
+        "4",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "word": "typically",
+    "pos": "adv.",
+    "ipa": "/ˈtɪpɪkli/",
+    "zh": "通常，一般",
+    "en": "Usually; in the way that is normal.",
+    "collocations": [
+      "typically takes",
+      "typically costs"
+    ],
+    "example": "Delivery typically takes three to five business days.",
+    "exampleZh": "送货通常需要三到五个工作日。",
+    "related": [
+      "typical (adj.)"
+    ],
+    "stems": [
+      "typically",
+      "typicallys",
+      "typicallyes",
+      "typicallyed",
+      "typicallyd",
+      "typicallying",
+      "typicallyly",
+      "typicallies",
+      "typicallied",
+      "typicallily"
+    ],
+    "celpipNote": "= usually，但更正式；写作和阅读里常见。",
+    "freq": {
+      "tests": 2,
+      "n": 5,
+      "which": [
+        "1",
+        "Set 13-1"
+      ]
+    }
+  }
+];
+const PASSAGE_TITLE = "A Big Family Weekend";
+const PASSAGE_TITLE_ZH = "热闹的家庭周末";
+const PASSAGE_DATA = [
+  {
+    "id": 1,
+    "en": "Weekends are typically busy for my sister Leah, a new mother with a six-month-old baby.",
+    "zh": "对我姐姐 Leah 来说，周末通常都很忙，她刚当妈妈，宝宝六个月大。",
     "words": [
-      "lodge"
+      "typically"
+    ]
+  },
+  {
+    "id": 2,
+    "en": "On Saturday morning she squeezed in a quick workout while I changed the baby's diapers.",
+    "zh": "星期六早上，她抽空做了一小段锻炼，我在旁边给宝宝换尿布。",
+    "words": [
+      "workout",
+      "diaper"
+    ]
+  },
+  {
+    "id": 3,
+    "en": "Then we went to the citizenship ceremony of her husband, Omar, who had dedicated five years to this moment.",
+    "zh": "然后我们去参加她丈夫 Omar 的入籍仪式，为了这一刻，他投入了五年。",
+    "words": [
+      "ceremony",
+      "dedicate"
+    ]
+  },
+  {
+    "id": 4,
+    "en": "The judge said it was a remarkable day for every family in the room, and Omar looked incredibly proud.",
+    "zh": "法官说这对在场的每个家庭都是非凡的一天，Omar 看起来骄傲极了。",
+    "words": [
+      "incredible",
+      "remarkable"
+    ]
+  },
+  {
+    "id": 5,
+    "en": "In the afternoon our cousin Sam, a teen who usually complains of boredom at family events, helped set up the party.",
+    "zh": "下午，我们的表弟 Sam 帮忙布置派对；他是个青少年，平时总抱怨家庭聚会无聊。",
+    "words": [
+      "teen",
+      "boredom"
+    ]
+  },
+  {
+    "id": 6,
+    "en": "We had hired a magician, and when he pulled a rabbit out from behind a curtain, even Sam laughed.",
+    "zh": "我们请了一位魔术师，当他从幕布后面拉出一只兔子时，连 Sam 都笑了。",
+    "words": [
+      "magician",
+      "curtain"
+    ]
+  },
+  {
+    "id": 7,
+    "en": "Afterwards, the magician signed autographs on paper plates for the younger kids.",
+    "zh": "表演结束后，魔术师在纸盘子上给小孩子们签名。",
+    "words": [
+      "autograph",
+      "magician"
+    ]
+  },
+  {
+    "id": 8,
+    "en": "I bet nobody wanted to cook after that, so we ordered takeaway from the Thai place next door.",
+    "zh": "我敢说之后谁都不想做饭了，所以我们从隔壁的泰国餐馆叫了外卖。",
+    "words": [
+      "takeaway",
+      "bet"
+    ]
+  },
+  {
+    "id": 9,
+    "en": "There was a moment of tension when two uncles started arguing about hockey, but I stayed neutral.",
+    "zh": "两个叔叔为冰球吵起来时，气氛一度紧张，但我保持了中立。",
+    "words": [
+      "tension",
+      "neutral"
+    ]
+  },
+  {
+    "id": 10,
+    "en": "The weather was favourable on Sunday, so we watched an animated film on a big screen in the park.",
+    "zh": "星期天天气很好，我们在公园的大屏幕上看了一部动画片。",
+    "words": [
+      "animation",
+      "favourable"
+    ]
+  },
+  {
+    "id": 11,
+    "en": "I was tempted to stay longer; moreover, the baby had finally fallen asleep, but we all had work on Monday.",
+    "zh": "我真想多待一会儿，而且宝宝终于睡着了，可我们星期一都要上班。",
+    "words": [
+      "tempt",
+      "moreover"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What happened near the boardwalk in 1954?",
+    "question": "1. What special event did the family attend on Saturday?",
     "options": [
-      "A new museum opened",
-      "A steamboat got stuck in shallow water",
-      "The town built its first arena",
-      "A bank was robbed"
+      "A wedding",
+      "Omar's citizenship ceremony",
+      "A hockey game",
+      "A birthday at a restaurant"
     ],
     "answer": 1,
-    "explanation": "第 3 句：a steamboat ran aground just there。"
+    "explanation": "第 3 句：we went to the citizenship ceremony of her husband, Omar。"
   },
   {
-    "question": "2. Why did residents complain about the arena?",
+    "question": "2. Why did they order takeaway?",
     "options": [
-      "The hockey team lost too often",
-      "The stairwell at the entrance was dark and narrow",
-      "The lounge was too cold",
-      "There was no laundromat nearby"
+      "The kitchen was broken",
+      "The magician asked for it",
+      "Nobody wanted to cook",
+      "It was cheaper"
     ],
-    "answer": 1,
-    "explanation": "第 9 句：complaints about the dark, narrow stairwell at the arena entrance。"
+    "answer": 2,
+    "explanation": "第 8 句：nobody wanted to cook after that, so we ordered takeaway。"
   },
   {
-    "question": "3. What was the result of the city's changes?",
+    "question": "3. What did the writer do when the uncles argued?",
     "options": [
-      "Fewer people visited the arena",
-      "Seniors and wheelchair users could attend games again",
-      "The arena was turned into a museum",
-      "The parking lot was closed"
+      "Took one uncle's side",
+      "Stayed neutral",
+      "Left the party",
+      "Called the police"
     ],
     "answer": 1,
-    "explanation": "第 11 句：paved the way for seniors and wheelchair users to enjoy the games again。"
+    "explanation": "第 9 句：but I stayed neutral。"
   }
 ];

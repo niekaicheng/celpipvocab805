@@ -1,526 +1,677 @@
 // CELPIP CLB 7 每日词汇 · Day 33 内容数据（由 src/day33.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 33,
+  "uid": 35,
   "level": "B2",
-  "theme": "物品、建筑、工具与日常事物 B2（3/3）",
-  "themeEn": "Objects, Buildings & Everyday Items (3/3)",
-  "subtitle": "第一层 · 场景 12：物品、建筑、工具与日常事物 B2（3/3） 全 14 词"
+  "theme": "B2 补充：日常、身体与描述 B2（2/2）",
+  "themeEn": "B2 Extra: Everyday Life, Body & Description (2/2)",
+  "subtitle": "第一层：B2 补充：日常、身体与描述 B2（2/2） 全 17 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "cathedral",
-    "pos": "n.",
-    "ipa": "/kəˈθiːdrəl/",
-    "zh": "大教堂",
-    "en": "The main church of an area, usually very large.",
+    "word": "grip",
+    "pos": "n. / v.",
+    "ipa": "/ɡrɪp/",
+    "zh": "紧握；控制；抓地力",
+    "en": "A firm hold; control over something; to hold tightly.",
     "collocations": [
-      "Notre-Dame Cathedral",
-      "cathedral ceiling"
+      "a firm grip",
+      "get a grip",
+      "lose your grip"
     ],
-    "example": "Thousands of tourists visit the old cathedral in Quebec City every year.",
-    "exampleZh": "每年都有成千上万的游客参观魁北克城的老教堂。",
-    "related": [],
+    "example": "Winter tires give your car a much better grip on icy roads.",
+    "exampleZh": "冬季轮胎让汽车在结冰的路面上抓地力好得多。",
+    "related": [
+      "gripping (adj.) 扣人心弦的"
+    ],
     "stems": [
-      "cathedral",
-      "cathedrals",
-      "cathedrales",
-      "cathedraled",
-      "cathedrald",
-      "cathedraling",
-      "cathedrally"
+      "grip",
+      "grips",
+      "gripes",
+      "griped",
+      "gripd",
+      "griping",
+      "griply",
+      "gripped",
+      "gripping"
     ],
-    "celpipNote": "cathedral ceiling（拱形挑高天花板）在房屋广告里常见。"
+    "celpipNote": "Get a grip!（冷静点！）；winter tires have better grip（冬季胎抓地更好）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "6"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "monument",
-    "pos": "n.",
-    "ipa": "/ˈmɑːnjumənt/",
-    "zh": "纪念碑、纪念建筑；历史遗迹",
-    "en": "A building or statue built to remember a person or event; an old important building.",
+    "word": "blast",
+    "pos": "n. / v.",
+    "ipa": "/blæst/",
+    "zh": "爆炸；一阵（强风）；（口语）非常开心的经历",
+    "en": "An explosion; a sudden strong rush of air; (informal) a very enjoyable time.",
     "collocations": [
-      "war monument",
-      "historic monument",
-      "a monument to"
+      "a blast of cold air",
+      "have a blast",
+      "blast music"
     ],
-    "example": "Every November, people lay flowers at the war monument downtown.",
-    "exampleZh": "每年十一月，人们都会在市中心的战争纪念碑前献花。",
-    "related": [
-      "monumental (adj.) 巨大的"
-    ],
+    "example": "We had a blast at the winter carnival last weekend.",
+    "exampleZh": "上周末我们在冬季嘉年华玩得特别开心。",
+    "related": [],
     "stems": [
-      "monument",
-      "monuments",
-      "monumentes",
-      "monumented",
-      "monumentd",
-      "monumenting",
-      "monumently"
+      "blast",
+      "blasts",
+      "blastes",
+      "blasted",
+      "blastd",
+      "blasting",
+      "blastly"
     ],
-    "celpipNote": "monumental task（艰巨的任务）也很常用。"
+    "celpipNote": "口语：We had a blast!（我们玩得超开心！）",
+    "freq": null
   },
   {
     "id": 3,
-    "word": "windowsill",
+    "word": "headache",
     "pos": "n.",
-    "ipa": "/ˈwɪndoʊsɪl/",
-    "zh": "窗台",
-    "en": "The flat shelf at the bottom of a window.",
+    "ipa": "/ˈhedeɪk/",
+    "zh": "头痛；令人头疼的事",
+    "en": "A pain in your head; a problem that causes worry.",
     "collocations": [
-      "on the windowsill",
-      "kitchen windowsill"
+      "have a headache",
+      "a real headache",
+      "splitting headache"
     ],
-    "example": "She grows basil and mint on the kitchen windowsill.",
-    "exampleZh": "她在厨房窗台上种罗勒和薄荷。",
-    "related": [
-      "sill (n.)"
-    ],
+    "example": "Finding parking downtown on a Saturday is a real headache.",
+    "exampleZh": "周六在市中心找停车位真让人头疼。",
+    "related": [],
     "stems": [
-      "windowsill",
-      "windowsills",
-      "windowsilles",
-      "windowsilled",
-      "windowsilld",
-      "windowsilling",
-      "windowsillly"
+      "headache",
+      "headaches",
+      "headachees",
+      "headacheed",
+      "headached",
+      "headacheing",
+      "headachely",
+      "headaching"
     ],
-    "celpipNote": "也写作 window sill。"
+    "celpipNote": "比喻：Parking downtown is a real headache（市中心停车真让人头疼）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "5"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "crate",
+    "word": "handicap",
     "pos": "n.",
-    "ipa": "/kreɪt/",
-    "zh": "板条箱、货箱；（狗）笼",
-    "en": "A large wooden or plastic box for carrying goods; a cage for a dog.",
+    "ipa": "/ˈhændikæp/",
+    "zh": "障碍、不利条件；（旧）残疾",
+    "en": "Something that makes progress difficult; (old, now avoided) a disability.",
     "collocations": [
-      "wooden crate",
-      "milk crate",
-      "dog crate"
+      "a big handicap",
+      "handicap parking (旧)"
     ],
-    "example": "The farmers' market sells apples by the crate.",
-    "exampleZh": "农夫市场按箱卖苹果。",
-    "related": [],
+    "example": "Not speaking French was a handicap when she looked for work in Montreal.",
+    "exampleZh": "在蒙特利尔找工作时，不会说法语对她是个不利条件。",
+    "related": [
+      "disability (n.) 现在常用"
+    ],
     "stems": [
-      "crate",
-      "crates",
-      "cratees",
-      "crateed",
-      "crated",
-      "crateing",
-      "crately",
-      "crating"
+      "handicap",
+      "handicaps",
+      "handicapes",
+      "handicaped",
+      "handicapd",
+      "handicaping",
+      "handicaply",
+      "handicapped",
+      "handicapping"
     ],
-    "celpipNote": "养狗常说 crate training（笼训）。"
+    "celpipNote": "指残疾时现在常用 disability / accessible parking；handicap 多指“不利条件”。",
+    "freq": null
   },
   {
     "id": 5,
-    "word": "plaster",
-    "pos": "n. / v.",
-    "ipa": "/ˈplæstər/",
-    "zh": "灰泥、石膏；创可贴（英式）；涂抹",
-    "en": "A material that becomes hard when dry, used on walls; (UK) a sticky bandage; to cover a surface thickly.",
+    "word": "thou",
+    "pos": "pron.",
+    "ipa": "/ðaʊ/",
+    "zh": "（古）你",
+    "en": "An old word for \"you\", used in old poems, prayers and plays.",
     "collocations": [
-      "plaster wall",
-      "plaster cast",
-      "plastered with posters"
+      "thou art",
+      "thou shalt"
     ],
-    "example": "The old house has plaster walls that crack easily.",
-    "exampleZh": "那栋老房子的灰泥墙很容易开裂。",
-    "related": [],
+    "example": "In the old play, the king says, \"Thou art my only friend.\"",
+    "exampleZh": "在那出老戏剧里，国王说：“汝乃吾唯一之友。”",
+    "related": [
+      "thee",
+      "thy"
+    ],
     "stems": [
-      "plaster",
-      "plasters",
-      "plasteres",
-      "plastered",
-      "plasterd",
-      "plastering",
-      "plasterly",
-      "plasterred",
-      "plasterring"
+      "thou",
+      "thous",
+      "thoues",
+      "thoued",
+      "thoud",
+      "thouing",
+      "thouly"
     ],
-    "celpipNote": "北美创可贴说 Band-Aid，英式说 plaster；plaster cast（石膏模型/石膏绷带）。"
+    "celpipNote": "只在莎士比亚、古诗、宗教文本里出现，听懂即可。",
+    "freq": null
   },
   {
     "id": 6,
-    "word": "vial",
-    "pos": "n.",
-    "ipa": "/ˈvaɪəl/",
-    "zh": "小玻璃瓶、药瓶",
-    "en": "A small glass bottle for medicine or liquids.",
+    "word": "dense",
+    "pos": "adj.",
+    "ipa": "/dens/",
+    "zh": "密集的、浓密的；（口语）笨的",
+    "en": "Containing a lot of things or people close together; thick; slow to understand.",
     "collocations": [
-      "a vial of vaccine",
-      "glass vial"
+      "dense fog",
+      "densely populated",
+      "dense forest"
     ],
-    "example": "The nurse took a small vial of vaccine from the fridge.",
-    "exampleZh": "护士从冰箱里拿出一小瓶疫苗。",
-    "related": [],
+    "example": "Dense fog closed the airport for most of the morning.",
+    "exampleZh": "浓雾让机场关闭了大半个上午。",
+    "related": [
+      "density (n.)",
+      "densely (adv.)"
+    ],
     "stems": [
-      "vial",
-      "vials",
-      "viales",
-      "vialed",
-      "viald",
-      "vialing",
-      "vially"
+      "dense",
+      "denses",
+      "densees",
+      "denseed",
+      "densed",
+      "denseing",
+      "densely",
+      "densing"
     ],
-    "celpipNote": "医疗新闻常见：vials of vaccine（疫苗小瓶）。"
+    "celpipNote": "Toronto is densely populated（人口密集）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "5",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "headset",
-    "pos": "n.",
-    "ipa": "/ˈhedset/",
-    "zh": "头戴式耳机（带麦克风）",
-    "en": "A pair of headphones, often with a microphone attached.",
+    "word": "adverse",
+    "pos": "adj.",
+    "ipa": "/ədˈvɜːrs/",
+    "zh": "不利的、有害的",
+    "en": "Negative and harmful.",
     "collocations": [
-      "wear a headset",
-      "VR headset",
-      "wireless headset"
+      "adverse weather",
+      "adverse effects",
+      "adverse reaction"
     ],
-    "example": "During the CELPIP test, you wear a headset for listening and speaking.",
-    "exampleZh": "CELPIP 考试时，你要戴着耳机完成听力和口语。",
-    "related": [],
+    "example": "Flights were cancelled because of adverse weather conditions.",
+    "exampleZh": "由于天气恶劣，航班被取消了。",
+    "related": [
+      "adversely (adv.)"
+    ],
     "stems": [
-      "headset",
-      "headsets",
-      "headsetes",
-      "headseted",
-      "headsetd",
-      "headseting",
-      "headsetly",
-      "headsetted",
-      "headsetting"
+      "adverse",
+      "adverses",
+      "adversees",
+      "adverseed",
+      "adversed",
+      "adverseing",
+      "adversely",
+      "adversing"
     ],
-    "celpipNote": "CELPIP 考试就是戴 headset 答题的！"
+    "celpipNote": "药品说明：adverse effects（不良反应）；天气：adverse weather conditions。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "mudguard",
-    "pos": "n.",
-    "ipa": "/ˈmʌdɡɑːrd/",
-    "zh": "（自行车等）挡泥板",
-    "en": "A curved cover over a bicycle wheel that stops mud from flying up.",
+    "word": "thorough",
+    "pos": "adj.",
+    "ipa": "/ˈθɜːroʊ/",
+    "zh": "彻底的、仔细的",
+    "en": "Done completely and carefully.",
     "collocations": [
-      "bike mudguard",
-      "front mudguard"
+      "a thorough check",
+      "thorough research",
+      "be thorough"
     ],
-    "example": "Without a mudguard, my back gets wet every time I ride in the rain.",
-    "exampleZh": "没有挡泥板，每次下雨骑车我后背都会湿。",
+    "example": "The mechanic did a thorough check of the car before our trip.",
+    "exampleZh": "出发前，修车师傅把车仔细检查了一遍。",
     "related": [
-      "fender (北美)"
+      "thoroughly (adv.)"
     ],
     "stems": [
-      "mudguard",
-      "mudguards",
-      "mudguardes",
-      "mudguarded",
-      "mudguardd",
-      "mudguarding",
-      "mudguardly"
+      "thorough",
+      "thoroughs",
+      "thoroughes",
+      "thoroughed",
+      "thoroughd",
+      "thoroughing",
+      "thoroughly"
     ],
-    "celpipNote": "北美多叫 fender；英式叫 mudguard。"
+    "celpipNote": "注意发音 /ˈθɜːroʊ/，别和 through、though 混淆。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "5"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "badge",
-    "pos": "n.",
-    "ipa": "/bædʒ/",
-    "zh": "徽章；工作证、胸牌",
-    "en": "A small piece of plastic or metal with a name or symbol on it.",
+    "word": "primitive",
+    "pos": "adj.",
+    "ipa": "/ˈprɪmətɪv/",
+    "zh": "原始的、简陋的",
+    "en": "Very simple and basic; from an early stage of development.",
     "collocations": [
-      "name badge",
-      "security badge",
-      "police badge"
+      "primitive tools",
+      "primitive conditions",
+      "primitive camping"
     ],
-    "example": "New employees receive a security badge on their first day.",
-    "exampleZh": "新员工第一天会领到一张门禁工牌。",
+    "example": "The campsite was primitive: no electricity and no running water.",
+    "exampleZh": "那个营地很简陋：没电，也没有自来水。",
     "related": [],
     "stems": [
-      "badge",
-      "badges",
-      "badgees",
-      "badgeed",
-      "badged",
-      "badgeing",
-      "badgely",
-      "badging"
+      "primitive",
+      "primitives",
+      "primitivees",
+      "primitiveed",
+      "primitived",
+      "primitiveing",
+      "primitively",
+      "primitiving"
     ],
-    "celpipNote": "公司里 security badge（门禁工牌）。"
+    "celpipNote": "primitive camping（无设施的野营）是加拿大露营常见说法。",
+    "freq": null
   },
   {
     "id": 10,
-    "word": "lapel",
-    "pos": "n.",
-    "ipa": "/ləˈpel/",
-    "zh": "（西装）翻领",
-    "en": "The folded part at the front of a jacket below the collar.",
+    "word": "bust",
+    "pos": "n. / v. / adj.",
+    "ipa": "/bʌst/",
+    "zh": "半身像；（口语）弄坏、搜捕；破产的",
+    "en": "A statue of a person's head and shoulders; (informal) to break something or catch someone doing wrong; (adj.) broken or bankrupt.",
     "collocations": [
-      "lapel pin",
-      "wide lapels"
+      "go bust",
+      "a bronze bust",
+      "drug bust"
     ],
-    "example": "In November, many Canadians wear a red poppy on their lapel.",
-    "exampleZh": "十一月，许多加拿大人在翻领上别一朵红色虞美人花。",
+    "example": "The small airline went bust after only two years.",
+    "exampleZh": "那家小航空公司只运营了两年就破产了。",
     "related": [],
     "stems": [
-      "lapel",
-      "lapels",
-      "lapeles",
-      "lapeled",
-      "lapeld",
-      "lapeling",
-      "lapelly"
+      "bust",
+      "busts",
+      "bustes",
+      "busted",
+      "bustd",
+      "busting",
+      "bustly"
     ],
-    "celpipNote": "十一月加拿大人在 lapel 上别 poppy（虞美人花）纪念阵亡将士。"
+    "celpipNote": "go bust（破产）；boom and bust（繁荣与萧条）。",
+    "freq": null
   },
   {
     "id": 11,
-    "word": "scarf",
-    "pos": "n.",
-    "ipa": "/skɑːrf/",
-    "zh": "围巾、头巾",
-    "en": "A long piece of cloth worn around the neck or head.",
+    "word": "fringe",
+    "pos": "n. / adj.",
+    "ipa": "/frɪndʒ/",
+    "zh": "边缘；流苏；刘海（英式）；非主流的",
+    "en": "The outer edge of an area or group; a decorative edge of hanging threads; (adj.) not mainstream.",
     "collocations": [
-      "wool scarf",
-      "wear a scarf",
-      "silk scarf"
+      "on the fringe of",
+      "fringe benefits",
+      "fringe festival"
     ],
-    "example": "Wear a warm scarf; the wind chill is minus twenty today.",
-    "exampleZh": "戴条暖和的围巾吧，今天体感温度零下二十度。",
-    "related": [
-      "scarves (pl.)"
-    ],
+    "example": "Dental coverage is one of the best fringe benefits at my company.",
+    "exampleZh": "牙科保险是我们公司最好的附加福利之一。",
+    "related": [],
     "stems": [
-      "scarf",
-      "scarfs",
-      "scarfes",
-      "scarfed",
-      "scarfd",
-      "scarfing",
-      "scarfly",
-      "scarves"
+      "fringe",
+      "fringes",
+      "fringees",
+      "fringeed",
+      "fringed",
+      "fringeing",
+      "fringely",
+      "fringing"
     ],
-    "celpipNote": "复数 scarves。"
+    "celpipNote": "fringe benefits（附加福利，如牙医保险）；Fringe Festival（边缘艺术节）。",
+    "freq": null
   },
   {
     "id": 12,
-    "word": "sling",
-    "pos": "n. / v.",
-    "ipa": "/slɪŋ/",
-    "zh": "吊带、悬带；抛、挂",
-    "en": "A piece of cloth tied around the neck to support an injured arm; to throw or hang loosely.",
+    "word": "quest",
+    "pos": "n.",
+    "ipa": "/kwest/",
+    "zh": "探索、追求",
+    "en": "A long search for something difficult to find.",
     "collocations": [
-      "arm in a sling",
-      "baby sling",
-      "sling a bag over your shoulder"
+      "the quest for",
+      "on a quest",
+      "a quest for knowledge"
     ],
-    "example": "After he broke his wrist, he wore his arm in a sling for six weeks.",
-    "exampleZh": "他手腕骨折后，用吊带吊了六个星期的胳膊。",
+    "example": "Our quest for the perfect butter tart took us to six bakeries.",
+    "exampleZh": "为了寻找完美的黄油挞，我们跑了六家面包店。",
     "related": [],
     "stems": [
-      "sling",
-      "slings",
-      "slinges",
-      "slinged",
-      "slingd",
-      "slinging",
-      "slingly",
-      "slung"
+      "quest",
+      "quests",
+      "questes",
+      "quested",
+      "questd",
+      "questing",
+      "questly"
     ],
-    "celpipNote": "不规则：sling – slung – slung。"
+    "celpipNote": "in my quest for a good apartment（我找好公寓的漫长过程中）有幽默感。",
+    "freq": null
   },
   {
     "id": 13,
-    "word": "disinfectant",
+    "word": "vowel",
     "pos": "n.",
-    "ipa": "/ˌdɪsɪnˈfektənt/",
-    "zh": "消毒剂",
-    "en": "A chemical that kills bacteria, used for cleaning.",
+    "ipa": "/ˈvaʊəl/",
+    "zh": "元音",
+    "en": "A speech sound like a, e, i, o, u, or a letter that represents it.",
     "collocations": [
-      "hand disinfectant",
-      "disinfectant wipes",
-      "spray disinfectant"
+      "vowel sound",
+      "long vowel",
+      "short vowel"
     ],
-    "example": "The clinic cleans every chair with disinfectant after each patient.",
-    "exampleZh": "诊所在每位病人之后都用消毒剂擦拭每把椅子。",
+    "example": "Many learners find the short vowel in \"ship\" hard to say.",
+    "exampleZh": "很多学习者觉得 “ship” 里的短元音很难发。",
     "related": [
-      "disinfect (v.)"
+      "consonant (n.) 辅音"
     ],
     "stems": [
-      "disinfectant",
-      "disinfectants",
-      "disinfectantes",
-      "disinfectanted",
-      "disinfectantd",
-      "disinfectanting",
-      "disinfectantly"
+      "vowel",
+      "vowels",
+      "voweles",
+      "voweled",
+      "voweld",
+      "voweling",
+      "vowelly"
     ],
-    "celpipNote": "工作场景：wipe the counter with disinfectant（用消毒剂擦柜台）。"
+    "celpipNote": "练口语发音：ship /ɪ/ vs sheep /iː/ 是长短元音的区别。",
+    "freq": null
   },
   {
     "id": 14,
-    "word": "hologram",
+    "word": "luggage",
     "pos": "n.",
-    "ipa": "/ˈhɑːləɡræm/",
-    "zh": "全息图",
-    "en": "A three-dimensional image made with laser light.",
+    "ipa": "/ˈlʌɡɪdʒ/",
+    "zh": "行李",
+    "en": "The bags and suitcases you take on a trip.",
     "collocations": [
-      "hologram sticker",
-      "a security hologram"
+      "carry-on luggage",
+      "lost luggage",
+      "luggage allowance"
     ],
-    "example": "Canadian bank notes have a hologram to stop people from copying them.",
-    "exampleZh": "加拿大纸币上有全息图，防止被伪造。",
+    "example": "The airline lost my luggage, so I wore the same clothes for two days.",
+    "exampleZh": "航空公司弄丢了我的行李，我只好两天穿同一身衣服。",
     "related": [
-      "holographic (adj.)"
+      "baggage (n.)"
     ],
     "stems": [
-      "hologram",
-      "holograms",
-      "hologrames",
-      "hologramed",
-      "hologramd",
-      "holograming",
-      "hologramly",
-      "hologrammed",
-      "hologramming"
+      "luggage",
+      "luggages",
+      "luggagees",
+      "luggageed",
+      "luggaged",
+      "luggageing",
+      "luggagely",
+      "luggaging"
     ],
-    "celpipNote": "加拿大钞票和护照上都有防伪 hologram。"
+    "celpipNote": "不可数：two pieces of luggage，不说 two luggages。",
+    "freq": null
+  },
+  {
+    "id": 15,
+    "word": "sting",
+    "pos": "v. / n.",
+    "ipa": "/stɪŋ/",
+    "zh": "刺、蜇；刺痛",
+    "en": "To hurt by putting a sharp point into the skin, like a bee; a sharp burning pain.",
+    "collocations": [
+      "bee sting",
+      "my eyes sting",
+      "a sting operation"
+    ],
+    "example": "My son was stung by a bee at the picnic, but he was fine.",
+    "exampleZh": "我儿子在野餐时被蜜蜂蜇了，不过没事。",
+    "related": [
+      "stung (过去式)"
+    ],
+    "stems": [
+      "sting",
+      "stings",
+      "stinges",
+      "stinged",
+      "stingd",
+      "stinging",
+      "stingly",
+      "stung"
+    ],
+    "celpipNote": "不规则：sting – stung – stung。a police sting（警方诱捕行动）。",
+    "freq": null
+  },
+  {
+    "id": 16,
+    "word": "dim",
+    "pos": "adj. / v.",
+    "ipa": "/dɪm/",
+    "zh": "昏暗的；模糊的；调暗",
+    "en": "Not bright; not clear; to make a light less bright.",
+    "collocations": [
+      "dim light",
+      "dim the lights",
+      "a dim memory"
+    ],
+    "example": "The restaurant dims the lights after eight to make the room cozy.",
+    "exampleZh": "那家餐厅八点后会调暗灯光，让环境更温馨。",
+    "related": [
+      "dimmer (n.) 调光器"
+    ],
+    "stems": [
+      "dim",
+      "dims",
+      "dimes",
+      "dimed",
+      "dimd",
+      "diming",
+      "dimly",
+      "dimmed",
+      "dimming"
+    ],
+    "celpipNote": "take a dim view of（不赞成）是正式表达。",
+    "freq": null
+  },
+  {
+    "id": 17,
+    "word": "scout",
+    "pos": "n. / v.",
+    "ipa": "/skaʊt/",
+    "zh": "童子军；侦察员、球探；寻找",
+    "en": "A member of Scouts, a club for young people; a person who looks for talent; to search an area.",
+    "collocations": [
+      "Scouts Canada",
+      "talent scout",
+      "scout for"
+    ],
+    "example": "My daughter joined Scouts and learned how to build a fire safely.",
+    "exampleZh": "我女儿参加了童子军，学会了怎样安全地生火。",
+    "related": [],
+    "stems": [
+      "scout",
+      "scouts",
+      "scoutes",
+      "scouted",
+      "scoutd",
+      "scouting",
+      "scoutly"
+    ],
+    "celpipNote": "scout out a place（先去探探路）也很常用。",
+    "freq": null
   }
 ];
-const PASSAGE_TITLE = "A Day as a Museum Volunteer";
-const PASSAGE_TITLE_ZH = "当博物馆志愿者的一天";
+const PASSAGE_TITLE = "Our First Camping Trip";
+const PASSAGE_TITLE_ZH = "我们的第一次露营";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "On my first day as a volunteer at the city museum, I received a name badge and a red vest.",
-    "zh": "在市博物馆做志愿者的第一天，我领到了一个胸牌和一件红马甲。",
+    "en": "Last August, my daughter's Scout leader convinced us to try camping in Algonquin Park.",
+    "zh": "去年八月，女儿的童子军领队说服我们去阿冈昆公园试试露营。",
     "words": [
-      "badge"
+      "scout"
     ]
   },
   {
     "id": 2,
-    "en": "My supervisor, a retired history teacher, wore a poppy on his lapel and a wool scarf, even indoors.",
-    "zh": "我的主管是一位退休历史老师，即使在室内，他也在翻领上别着虞美人花，围着羊毛围巾。",
+    "en": "Packing was a headache: we had too much luggage for our small car.",
+    "zh": "收拾行李真让人头疼：我们的东西太多，小车装不下。",
     "words": [
-      "lapel",
-      "scarf"
+      "headache",
+      "luggage"
     ]
   },
   {
     "id": 3,
-    "en": "He gave me a headset so I could hear his tour in the noisy main hall.",
-    "zh": "他给了我一副耳机，好让我在嘈杂的大厅里听清他的讲解。",
+    "en": "The campsite was primitive, with no showers and only a dim lamp near the outhouse.",
+    "zh": "营地很简陋，没有淋浴，只有厕所旁边一盏昏暗的灯。",
     "words": [
-      "headset"
+      "primitive",
+      "dim"
     ]
   },
   {
     "id": 4,
-    "en": "Our first room had a model of the old cathedral and photos of the war monument downtown.",
-    "zh": "第一个展厅里有一座老教堂的模型和市中心战争纪念碑的照片。",
+    "en": "On the first night, adverse weather arrived, and a blast of cold wind nearly took our tent away.",
+    "zh": "第一晚就遇上了恶劣天气，一阵冷风差点把帐篷卷走。",
     "words": [
-      "cathedral",
-      "monument"
+      "blast",
+      "adverse"
     ]
   },
   {
     "id": 5,
-    "en": "In the next room, a hologram showed how the city looked in 1900.",
-    "zh": "下一个展厅里，一个全息影像展示了 1900 年这座城市的样子。",
+    "en": "I held the tent poles with a tight grip while my husband tied the ropes.",
+    "zh": "我紧紧抓住帐篷杆，丈夫则去系绳子。",
     "words": [
-      "hologram"
+      "grip"
     ]
   },
   {
     "id": 6,
-    "en": "There was an old bicycle with a leather seat and a rusty mudguard.",
-    "zh": "还有一辆老自行车，皮座椅，挡泥板生了锈。",
+    "en": "In the morning, dense fog covered the lake, and we could hear loons we could not see.",
+    "zh": "早上，浓雾笼罩着湖面，我们能听见潜鸟的叫声，却看不见它们。",
     "words": [
-      "mudguard"
+      "dense"
     ]
   },
   {
     "id": 7,
-    "en": "Behind the glass, small medicine vials from an early hospital stood on a wooden windowsill.",
-    "zh": "玻璃柜后面，一家早期医院的小药瓶摆在木窗台上。",
+    "en": "My son was stung by a wasp, and his arm was red for a day.",
+    "zh": "我儿子被黄蜂蜇了，胳膊红了一整天。",
     "words": [
-      "windowsill",
-      "vial"
+      "sting"
     ]
   },
   {
     "id": 8,
-    "en": "Part of the plaster wall was cracked, so workers had covered it with plastic.",
-    "zh": "一部分灰泥墙裂了，工人们用塑料布盖了起来。",
+    "en": "Not knowing how to start a fire was a real handicap, but my daughter had learned it at Scouts.",
+    "zh": "不会生火真是个大麻烦，好在我女儿在童子军学过。",
     "words": [
-      "plaster"
+      "handicap",
+      "scout"
     ]
   },
   {
     "id": 9,
-    "en": "In the afternoon, I helped unpack wooden crates of new items for a special exhibition.",
-    "zh": "下午，我帮忙拆开装着特展新展品的木箱。",
+    "en": "She did a thorough check of the area first, then built a small, safe fire.",
+    "zh": "她先把周围仔细检查了一遍，然后生起了一小堆安全的火。",
     "words": [
-      "crate"
+      "thorough"
     ]
   },
   {
     "id": 10,
-    "en": "One visitor had her arm in a sling, so I carried her coat to the coat room.",
-    "zh": "一位参观者胳膊吊着吊带，我就帮她把外套送到衣帽间。",
+    "en": "At night, she read us an old poem with lines like \"Thou art the lake, and I the sky,\" and practised her vowels in a funny British accent.",
+    "zh": "晚上，她给我们读了一首老诗，里面有“汝为湖，吾为天”这样的句子，还用滑稽的英国口音练元音。",
     "words": [
-      "sling"
+      "thou",
+      "vowel"
     ]
   },
   {
     "id": 11,
-    "en": "At the end of the day, we wiped the touch screens with disinfectant.",
-    "zh": "一天结束时，我们用消毒剂擦了触摸屏。",
+    "en": "Our quest for the perfect marshmallow went bust when the whole bag fell into the fire.",
+    "zh": "我们追求完美烤棉花糖的努力宣告失败——整袋都掉进了火里。",
     "words": [
-      "disinfectant"
+      "bust",
+      "quest"
     ]
   },
   {
     "id": 12,
-    "en": "I went home tired, but I could not wait for my next shift.",
-    "zh": "我累着回了家，却已经迫不及待地想上下一班了。",
-    "words": []
+    "en": "We camped on the fringe of the park, far from the crowds, and in the end, we had a blast.",
+    "zh": "我们在公园边缘露营，远离人群，最后玩得特别开心。",
+    "words": [
+      "blast",
+      "fringe"
+    ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. Why did the supervisor give the writer a headset?",
+    "question": "1. What problem did the family have before the trip?",
     "options": [
-      "To listen to music",
-      "To hear the tour in a noisy hall",
-      "To make phone calls",
-      "To use the hologram"
+      "Their car broke down",
+      "They had too many bags for the car",
+      "The park was closed",
+      "Their daughter was sick"
     ],
     "answer": 1,
-    "explanation": "第 3 句：so I could hear his tour in the noisy main hall。"
+    "explanation": "第 2 句：we had too much luggage for our small car。"
   },
   {
-    "question": "2. What did the hologram show?",
+    "question": "2. How did the daughter help the family?",
     "options": [
-      "The war monument",
-      "The city in 1900",
-      "An early hospital",
-      "An old bicycle"
+      "She cooked marshmallows perfectly",
+      "She knew how to build a safe fire",
+      "She drove the car",
+      "She found a hotel"
     ],
     "answer": 1,
-    "explanation": "第 5 句：a hologram showed how the city looked in 1900。"
+    "explanation": "第 8–9 句：my daughter had learned it at Scouts… built a small, safe fire。"
   },
   {
-    "question": "3. How did the writer help the visitor with an injured arm?",
+    "question": "3. How did the family feel about the trip overall?",
     "options": [
-      "Gave her disinfectant",
-      "Carried her coat",
-      "Opened a crate",
-      "Gave her a headset"
+      "They hated it",
+      "They enjoyed it very much",
+      "They were too tired to remember it",
+      "They want to sell their tent"
     ],
     "answer": 1,
-    "explanation": "第 10 句：I carried her coat to the coat room。"
+    "explanation": "最后一句：in the end, we had a blast。"
   }
 ];

@@ -1,315 +1,42 @@
 window.DAY_DATA = {
- "day": 5,
- "level": "B1",
- "theme": "人际关系、情感与个人行为",
- "themeEn": "Relationships, Emotions & Behaviour",
- "words": [
-  {
-   "word": "affair",
-   "pos": "n.",
-   "ipa": "/əˈfer/",
-   "zh": "事务、事情；事件；（男女）私情",
-   "def": "A matter or event of a particular kind; public or personal business; also a secret romantic relationship.",
-   "col": [
-    "current affairs",
-    "the whole affair",
-    "family affairs"
-   ],
-   "rel": [
-    "affairs (pl.)",
-    "state of affairs"
-   ],
-   "tip": "复数 affairs 常指“事务”：current affairs（时事）；the whole affair 指“整件事”。注意另一义是“婚外情”，语境要分清。",
-   "ex": "The whole affair started with a small misunderstanding between two neighbours.",
-   "exZh": "整件事起因于两位邻居之间的一个小误会。",
-   "forms": [
-    "affairs"
-   ]
-  },
-  {
-   "word": "hunt",
-   "pos": "v. / n.",
-   "ipa": "/hʌnt/",
-   "zh": "寻找、搜寻；打猎",
-   "def": "To search hard for something or someone; to chase and kill wild animals.",
-   "col": [
-    "job hunt",
-    "apartment hunting",
-    "hunt for a bargain"
-   ],
-   "rel": [
-    "hunter (n.)",
-    "hunting (n.)"
-   ],
-   "tip": "在 CELPIP 生活场景里 hunt 多指“找”：job hunting（找工作）、house hunting（找房子）。",
-   "ex": "After three weeks of apartment hunting, we finally found a place near the subway.",
-   "exZh": "找了三个星期的公寓，我们终于在地铁站附近找到一个地方。"
-  },
-  {
-   "word": "intention",
-   "pos": "n.",
-   "ipa": "/ɪnˈtenʃn/",
-   "zh": "意图、打算",
-   "def": "Something that you plan or want to do.",
-   "col": [
-    "have no intention of",
-    "good intentions",
-    "announce an intention"
-   ],
-   "rel": [
-    "intend (v.)",
-    "intentional (adj.)",
-    "intentionally (adv.)"
-   ],
-   "tip": "I have no intention of… 语气很坚定，写投诉信表态时很好用。",
-   "ex": "My intention was to help, but my advice only made the situation more confusing.",
-   "exZh": "我的本意是帮忙，可我的建议只让情况更混乱了。"
-  },
-  {
-   "word": "expose",
-   "pos": "v.",
-   "ipa": "/ɪkˈspoʊz/",
-   "zh": "暴露；揭露；使接触",
-   "def": "To leave something uncovered or unprotected; to make a hidden truth known; to let someone experience something.",
-   "col": [
-    "expose to",
-    "be exposed to the cold",
-    "expose the truth"
-   ],
-   "rel": [
-    "exposure (n.)",
-    "exposed (adj.)"
-   ],
-   "tip": "be exposed to 常用来说“接触到”：be exposed to different cultures（接触不同文化）。",
-   "ex": "Living in Toronto exposed my children to dozens of languages and cultures.",
-   "exZh": "住在多伦多，让我的孩子们接触到了几十种语言和文化。"
-  },
-  {
-   "word": "depress",
-   "pos": "v.",
-   "ipa": "/dɪˈpres/",
-   "zh": "使沮丧；使降低",
-   "def": "To make someone feel sad and without hope; to make prices or activity lower.",
-   "col": [
-    "depress prices",
-    "feel depressed",
-    "depressing news"
-   ],
-   "rel": [
-    "depressed (adj.)",
-    "depressing (adj.)",
-    "depression (n.)"
-   ],
-   "tip": "注意形容词：depressed 指人感到沮丧，depressing 指事情令人沮丧。",
-   "ex": "The long, dark winter can depress people who have just moved from a warmer country.",
-   "exZh": "漫长昏暗的冬天，会让刚从温暖国家搬来的人情绪低落。"
-  },
-  {
-   "word": "allege",
-   "pos": "v.",
-   "ipa": "/əˈledʒ/",
-   "zh": "声称、指控（未经证实）",
-   "def": "To say that something is true or that someone has done something wrong, without giving proof.",
-   "col": [
-    "it is alleged that",
-    "allege fraud",
-    "alleged victim"
-   ],
-   "rel": [
-    "allegation (n.)",
-    "alleged (adj.)",
-    "allegedly (adv.)"
-   ],
-   "tip": "新闻里常见 It is alleged that…，表示“据称”，说话人不为真假负责。",
-   "ex": "Several tenants allege that the landlord ignored their repair requests for months.",
-   "exZh": "几位租户声称，房东几个月来一直不理他们的维修请求。"
-  },
-  {
-   "word": "presumably",
-   "pos": "adv.",
-   "ipa": "/prɪˈzuːməbli/",
-   "zh": "大概、据推测",
-   "def": "Used to say that you think something is probably true.",
-   "col": [
-    "presumably because",
-    "presumably not",
-    "which presumably means"
-   ],
-   "rel": [
-    "presume (v.)",
-    "presumption (n.)"
-   ],
-   "tip": "比 maybe 更正式，表示“根据已知情况推测”，口语题里说出来很加分。",
-   "ex": "The bus is late again, presumably because of the snowstorm.",
-   "exZh": "公交车又晚点了，大概是因为暴风雪。"
-  },
-  {
-   "word": "damn",
-   "pos": "adj. / int.",
-   "ipa": "/dæm/",
-   "zh": "（口语）该死的；见鬼",
-   "def": "A rude word used to show anger or annoyance.",
-   "col": [
-    "damn it",
-    "a damn good idea",
-    "I don't give a damn"
-   ],
-   "rel": [
-    "damned (adj.)"
-   ],
-   "tip": "这是粗口，只需要听懂（电影、日常对话里常有）。CELPIP 写作和口语里不要用。",
-   "ex": "\"Damn, I left my phone on the bus,\" Mark said as the doors closed.",
-   "exZh": "“该死，我把手机落在公交车上了，”车门关上时 Mark 说。"
-  },
-  {
-   "word": "intense",
-   "pos": "adj.",
-   "ipa": "/ɪnˈtens/",
-   "zh": "强烈的、激烈的",
-   "def": "Very great or strong; needing a lot of effort.",
-   "col": [
-    "intense pressure",
-    "intense heat",
-    "intense competition"
-   ],
-   "rel": [
-    "intensity (n.)",
-    "intensive (adj.)",
-    "intensely (adv.)"
-   ],
-   "tip": "intense 形容程度强烈；intensive 形容“集中的、密集的”，如 intensive course（强化课程）。",
-   "ex": "Competition for summer jobs in the city is intense, so students apply early.",
-   "exZh": "城里暑期工的竞争很激烈，所以学生们都提早申请。"
-  },
-  {
-   "word": "attraction",
-   "pos": "n.",
-   "ipa": "/əˈtrækʃn/",
-   "zh": "吸引力；景点；喜爱",
-   "def": "A feeling of liking someone or something; a place people visit for fun; a quality that makes something interesting.",
-   "col": [
-    "tourist attraction",
-    "physical attraction",
-    "the main attraction"
-   ],
-   "rel": [
-    "attract (v.)",
-    "attractive (adj.)"
-   ],
-   "tip": "两大用法：tourist attraction（旅游景点）；the attraction of…（……的吸引力）。",
-   "ex": "For many newcomers, the main attraction of small towns is a quieter life.",
-   "exZh": "对许多新移民来说，小镇最大的吸引力是更安静的生活。",
-   "forms": [
-    "attractions"
-   ]
-  },
-  {
-   "word": "wed",
-   "pos": "v.",
-   "ipa": "/wed/",
-   "zh": "结婚、嫁、娶",
-   "def": "To marry; often used in newspapers or formal writing.",
-   "col": [
-    "newly wed",
-    "be wed",
-    "wed in a small ceremony"
-   ],
-   "rel": [
-    "wedding (n.)",
-    "newlywed (n.)"
-   ],
-   "tip": "日常说 get married，wed 多见于新闻标题和正式文字；newlyweds 是“新婚夫妇”。",
-   "ex": "My neighbours were wed in a small ceremony at the community garden last June.",
-   "exZh": "我的邻居去年六月在社区花园里办了一场小小的婚礼。",
-   "forms": [
-    "wedded",
-    "newlyweds"
-   ]
-  }
- ],
- "passage": {
-  "title": "The Ring Under the Table",
-  "titleZh": "桌子下的戒指",
-  "sentences": [
-   {
-    "en": "Last summer, my cousin Priya and her partner Tom were wed in a small garden in Mississauga.",
-    "zh": "去年夏天，我表姐 Priya 和她的伴侣 Tom 在密西沙加的一个小花园里举行了婚礼。"
-   },
-   {
-    "en": "The main attraction of the day was supposed to be the exchange of rings.",
-    "zh": "那天最引人注目的环节本该是交换戒指。"
-   },
-   {
-    "en": "But just before the ceremony, Tom's brother realized that the ring was missing, and the mood became intense.",
-    "zh": "可就在仪式开始前，Tom 的弟弟发现戒指不见了，气氛一下子紧张起来。"
-   },
-   {
-    "en": "\"Damn,\" he whispered, checking every pocket twice.",
-    "zh": "“该死，”他小声说，把每个口袋都翻了两遍。"
-   },
-   {
-    "en": "Within minutes, the whole family was on a hunt for the ring, looking under chairs and in flower pots.",
-    "zh": "几分钟之内，全家人都在找戒指，椅子底下、花盆里都找遍了。"
-   },
-   {
-    "en": "One guest even alleged that a waiter had taken it, which upset the catering staff.",
-    "zh": "一位客人甚至声称是某个服务员拿走了戒指，这让餐饮团队很不高兴。"
-   },
-   {
-    "en": "His intention was to help, but his words only made the situation worse.",
-    "zh": "他本意是想帮忙，可他的话只让情况更糟。"
-   },
-   {
-    "en": "The delay started to depress Priya, who had planned every detail for months.",
-    "zh": "这番耽搁开始让 Priya 情绪低落，她为了每个细节筹备了好几个月。"
-   },
-   {
-    "en": "Finally, a gust of wind lifted the tablecloth and exposed a small velvet box under the gift table.",
-    "zh": "终于，一阵风掀起了桌布，露出了礼物桌下面的一个小天鹅绒盒子。"
-   },
-   {
-    "en": "Presumably it had fallen there when the gifts were being arranged.",
-    "zh": "大概是在摆放礼物的时候掉在那里的。"
-   },
-   {
-    "en": "The guest apologized to the waiter, and everyone laughed about the whole affair during dinner.",
-    "zh": "那位客人向服务员道了歉，晚餐时大家都笑着谈起整件事。"
-   }
+  "day": 5, "level": "B2", "theme": "故事高频词：法律、政府与公共争议", "themeEn": "Story Words in the Test: Law, Government & Public Debate",
+  "words": [
+    {"word": "controversy", "pos": "n.", "ipa": "/ˈkɑːntrəvɜːrsi/", "zh": "争论，争议", "def": "A lot of public disagreement about something.", "col": ["cause controversy", "controversy over"], "rel": ["controversial (adj.)"], "tip": "the plan caused a lot of controversy 计划引发很大争议。", "ex": "The new parking rules caused a lot of controversy in the neighbourhood.", "exZh": "新的停车规定在街区里引起了很大争议。"},
+    {"word": "dispute", "pos": "n. / v.", "ipa": "/dɪˈspjuːt/", "zh": "争议，纠纷；对……提出异议", "def": "A serious disagreement; to say that something is not true or correct.", "col": ["a dispute over", "dispute a bill"], "rel": [], "tip": "dispute a charge 对一笔扣款提出异议（信用卡投诉常用）。", "ex": "The neighbours had a dispute over the fence between their gardens.", "exZh": "两家邻居为花园之间的围栏起了纠纷。", "forms": ["disputes", "disputed"]},
+    {"word": "sue", "pos": "v.", "ipa": "/suː/", "zh": "起诉，控告", "def": "To take legal action against someone to get money for harm they caused.", "col": ["sue someone for", "sue the city"], "rel": ["lawsuit (n.)"], "tip": "sue sb for damages 起诉索赔。", "ex": "She decided to sue the landlord for the damage to her furniture.", "exZh": "她决定为家具受损起诉房东。", "forms": ["sued", "suing", "sues"]},
+    {"word": "negligent", "pos": "adj.", "ipa": "/ˈneɡlɪdʒənt/", "zh": "疏忽的，失职的", "def": "Not taking enough care, especially when you are responsible for something.", "col": ["negligent driving", "found negligent"], "rel": ["negligence (n.)", "neglect (v.)"], "tip": "法律里：the company was negligent 公司有过失。", "ex": "The court found the company negligent for not fixing the broken stairs.", "exZh": "法院认定公司失职，因为它没有修好坏掉的楼梯。"},
+    {"word": "jurisdiction", "pos": "n.", "ipa": "/ˌdʒʊrɪsˈdɪkʃn/", "zh": "管辖权，管辖范围", "def": "The official power to make legal decisions in an area.", "col": ["under the jurisdiction of", "outside our jurisdiction"], "rel": [], "tip": "加拿大省与联邦常讲 provincial jurisdiction 省级管辖。", "ex": "Health care is mainly under provincial jurisdiction in Canada.", "exZh": "在加拿大，医疗主要归省级管辖。"},
+    {"word": "enactment", "pos": "n.", "ipa": "/ɪˈnæktmənt/", "zh": "（法律的）制定，颁布", "def": "The process of making a law official.", "col": ["the enactment of a law"], "rel": ["enact (v.)"], "tip": "enact a law = pass a law。", "ex": "Since the enactment of the new law, smoking is not allowed on patios.", "exZh": "新法颁布以后，露台上不许吸烟了。"},
+    {"word": "democratic", "pos": "adj.", "ipa": "/ˌdeməˈkrætɪk/", "zh": "民主的", "def": "Based on the idea that everyone has an equal say, often through voting.", "col": ["a democratic decision", "democratic process"], "rel": ["democracy (n.)"], "tip": "The club made a democratic decision 社团投票决定。", "ex": "The club made a democratic decision: everyone voted on the new logo.", "exZh": "俱乐部用民主的方式做了决定：大家投票选新标志。"},
+    {"word": "campaign", "pos": "n. / v.", "ipa": "/kæmˈpeɪn/", "zh": "（社会、竞选）运动，活动；发起运动", "def": "A planned series of actions to achieve something; to take part in one.", "col": ["an election campaign", "campaign for"], "rel": [], "tip": "a campaign to save the park 拯救公园的运动。", "ex": "Students started a campaign to keep the library open on weekends.", "exZh": "学生们发起了一场运动，要求图书馆周末照常开放。", "forms": ["campaigns", "campaigned"]},
+    {"word": "designate", "pos": "v.", "ipa": "/ˈdezɪɡneɪt/", "zh": "指定，划定；委派", "def": "To officially choose something or someone for a purpose.", "col": ["a designated area", "designated driver"], "rel": ["designation (n.)"], "tip": "考题原句：they decided to leave the designated trail（规定路线）。", "ex": "Dogs must stay in the designated area of the park.", "exZh": "狗必须待在公园的指定区域内。", "forms": ["designated"]},
+    {"word": "deem", "pos": "v.", "ipa": "/diːm/", "zh": "认为，视为", "def": "To think of something in a particular way (formal).", "col": ["deem it necessary", "be deemed safe"], "rel": [], "tip": "考题原句：dentists deem chewing gum in moderation to be harmless。", "ex": "The bridge was deemed unsafe and closed for repairs.", "exZh": "那座桥被认定不安全，关闭维修。", "forms": ["deemed"]},
+    {"word": "dismiss", "pos": "v.", "ipa": "/dɪsˈmɪs/", "zh": "不予理会，驳回；解雇", "def": "To refuse to consider something seriously; to remove someone from their job.", "col": ["dismiss an idea", "dismiss a case"], "rel": ["dismissal (n.)"], "tip": "考题原句：prompting students to dismiss valuable information。", "ex": "The manager dismissed my idea without even reading it.", "exZh": "经理连看都没看就否定了我的想法。", "forms": ["dismissed", "dismissing"]},
+    {"word": "disregard", "pos": "v. / n.", "ipa": "/ˌdɪsrɪˈɡɑːrd/", "zh": "忽视，漠视", "def": "To pay no attention to something.", "col": ["disregard the rules", "complete disregard for"], "rel": [], "tip": "邮件：Please disregard my last email 请忽略我上一封邮件。", "ex": "Please disregard my last email; the meeting is still on Monday.", "exZh": "请忽略我上一封邮件，会议仍在星期一。", "forms": ["disregarded"]},
+    {"word": "grant", "pos": "v. / n.", "ipa": "/ɡrænt/", "zh": "授予，批准；拨款，补助金", "def": "To officially give or allow something; (n.) money given for a purpose.", "col": ["grant permission", "apply for a grant"], "rel": [], "tip": "考题：granted status as a national park；granting extensions 批准延期；a grant of up to $300。", "ex": "The city granted the school permission to use the park for its sports day.", "exZh": "市里批准学校使用公园举办运动会。", "forms": ["granted", "granting", "grants"]},
+    {"word": "detrimental", "pos": "adj.", "ipa": "/ˌdetrɪˈmentl/", "zh": "有害的，不利的", "def": "Causing harm or damage.", "col": ["detrimental to", "a detrimental effect"], "rel": [], "tip": "= harmful；detrimental to your health。", "ex": "Too much screen time can be detrimental to children's sleep.", "exZh": "看屏幕时间太长可能对孩子的睡眠有害。"},
+    {"word": "ethic", "pos": "n.", "ipa": "/ˈeθɪk/", "zh": "伦理；道德规范；(ethics) 伦理学", "def": "A set of moral principles; (ethics) the study of right and wrong.", "col": ["work ethic", "professional ethics"], "rel": ["ethical (adj.)"], "tip": "a strong work ethic 敬业精神，求职信高频。", "ex": "Her strong work ethic made her the first person promoted in the team.", "exZh": "她极强的敬业精神让她成了团队里第一个升职的人。", "forms": ["ethics", "ethical"]},
+    {"word": "foster", "pos": "v. / adj.", "ipa": "/ˈfɔːstər/", "zh": "促进，培养；寄养的", "def": "To help something grow or develop; (adj.) taking care of a child who is not your own.", "col": ["foster cooperation", "foster parents"], "rel": [], "tip": "foster a sense of community 培养社区感。", "ex": "The school garden fosters a sense of teamwork among the students.", "exZh": "学校菜园培养了学生的团队精神。", "forms": ["fosters", "fostered"]},
+    {"word": "appeal", "pos": "n. / v.", "ipa": "/əˈpiːl/", "zh": "吸引力；上诉；呼吁", "def": "The quality that makes something attractive; a request to a higher court; an urgent request.", "col": ["the appeal of", "appeal to", "appealing (adj.)"], "rel": ["appealing (adj.)"], "tip": "考题里多是“吸引力”：little appeal、an appealing substitute。", "ex": "The appeal of living by the sea is the fresh air and the quiet.", "exZh": "住在海边的吸引力，在于空气清新和安静。", "forms": ["appealing", "appealed", "appeals"]},
+    {"word": "circumstance", "pos": "n.", "ipa": "/ˈsɜːrkəmstæns/", "zh": "情况；环境，处境", "def": "A fact or condition that affects a situation.", "col": ["under the circumstances", "under no circumstances"], "rel": [], "tip": "under the circumstances 在这种情况下；under no circumstances 无论如何都不。", "ex": "Under the circumstances, the teacher allowed him to hand in the essay late.", "exZh": "考虑到这种情况，老师允许他晚交论文。", "forms": ["circumstances"]}
+  ],
+  "passage": {"title": "The Dog Park Dispute", "titleZh": "狗公园之争", "sentences": [
+    {"en": "Last year our town designated a corner of Riverside Park as a dog park, and it caused a surprising amount of controversy.", "zh": "去年，镇上把河滨公园的一角划成了狗公园，没想到引起了很大争议。"},
+    {"en": "Some residents said barking dogs were detrimental to the quiet of the neighbourhood.", "zh": "有些居民说，狗叫声破坏了街区的安静。"},
+    {"en": "Others said the park had great appeal for families and fostered a sense of community.", "zh": "另一些人说，这个公园对家庭很有吸引力，还培养了社区感。"},
+    {"en": "The dispute grew when one man threatened to sue the town because a dog had knocked him over.", "zh": "后来一个男人扬言要起诉镇政府，因为一条狗把他撞倒了，这场争议就闹大了。"},
+    {"en": "He said the town had been negligent, but a lawyer explained that dog owners, not the town, were responsible under the circumstances.", "zh": "他说镇政府失职，可一位律师解释说，在这种情况下，该负责的是狗主人，而不是镇政府。"},
+    {"en": "A group of neighbours started a campaign to close the park, and another group started a campaign to keep it.", "zh": "一群邻居发起运动要关掉公园，另一群人则发起运动要保住它。"},
+    {"en": "The town council first dismissed the complaints, which made people angrier.", "zh": "镇议会一开始对投诉不予理会，这让大家更生气了。"},
+    {"en": "Then it decided on a democratic solution: a public vote.", "zh": "后来它决定用一个民主的办法：公开投票。"},
+    {"en": "Parks are under the town's jurisdiction, so the council could deem the result final.", "zh": "公园归镇里管辖，所以议会可以把投票结果视为最终决定。"},
+    {"en": "The dog park stayed, and since the enactment of new rules, owners must keep dogs on a leash near the entrance.", "zh": "狗公园保住了；新规颁布以后，主人在入口附近必须牵绳。"},
+    {"en": "The council also granted a small sum for a fence, and asked everyone to follow a simple ethic of respect.", "zh": "议会还拨了一小笔钱修围栏，并请大家遵守一条简单的道德准则：互相尊重。"},
+    {"en": "A few owners still disregard the leash rule, but the park is much calmer now.", "zh": "仍有几个主人不理会牵绳的规定，可公园比以前安静多了。"}
+  ]},
+  "questions": [
+    {"q": "Why did one man want to sue the town?", "options": ["The park was too small", "A dog had knocked him over", "His dog was not allowed in", "The fence was broken"], "answer": 1, "explain": "第 4 句：a dog had knocked him over。"},
+    {"q": "How was the dispute finally decided?", "options": ["By a court", "By a public vote", "By the lawyer", "By the dog owners"], "answer": 1, "explain": "第 8 句：a democratic solution: a public vote。"},
+    {"q": "What must owners do near the entrance now?", "options": ["Pay a fee", "Keep dogs on a leash", "Show a licence", "Leave their dogs outside"], "answer": 1, "explain": "第 10 句：owners must keep dogs on a leash near the entrance。"}
   ]
- },
- "questions": [
-  {
-   "q": "Why did the mood at the wedding suddenly change?",
-   "options": [
-    "The weather turned bad",
-    "The ring could not be found",
-    "The waiter refused to work",
-    "The couple had an argument"
-   ],
-   "answer": 1,
-   "explain": "第 3 句：the ring was missing, and the mood became intense。"
-  },
-  {
-   "q": "What did one guest claim without proof?",
-   "options": [
-    "That a waiter had taken the ring",
-    "That Tom had lost the ring on purpose",
-    "That Priya had hidden the ring",
-    "That the ring was fake"
-   ],
-   "answer": 0,
-   "explain": "第 6 句：One guest even alleged that a waiter had taken it。allege = 无证据地声称。"
-  },
-  {
-   "q": "Where was the ring found?",
-   "options": [
-    "In Tom's brother's pocket",
-    "In a flower pot",
-    "Under the gift table",
-    "In the kitchen"
-   ],
-   "answer": 2,
-   "explain": "第 9 句：exposed a small velvet box under the gift table。"
-  }
- ]
 };

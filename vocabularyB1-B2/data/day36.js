@@ -1,413 +1,554 @@
 // CELPIP CLB 7 每日词汇 · Day 36 内容数据（由 src/day36.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 36,
+  "uid": 22,
   "level": "B2",
-  "theme": "政治文化、冲突安全与组织统计 B2",
-  "themeEn": "Politics & Culture, Safety, Organisation & Statistics",
-  "subtitle": "第二层 · 场景 13：政治文化、冲突安全与组织统计 B2 全 10 词"
+  "theme": "思维、逻辑、观点与抽象概念 B2（1/3）",
+  "themeEn": "Thinking, Logic & Abstract Concepts (1/3)",
+  "subtitle": "第一层 · 场景 8：思维、逻辑、观点与抽象概念 B2（1/3） 全 13 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "priest",
+    "word": "consensus",
     "pos": "n.",
-    "ipa": "/priːst/",
-    "zh": "牧师、神父；祭司",
-    "en": "A person who leads religious services, especially in the Catholic Church.",
+    "ipa": "/kənˈsensəs/",
+    "zh": "共识、一致意见",
+    "en": "Agreement among all or most people in a group.",
     "collocations": [
-      "parish priest",
-      "Catholic priest"
+      "reach a consensus",
+      "general consensus",
+      "build consensus"
     ],
-    "example": "The parish priest also runs a free breakfast program for seniors.",
-    "exampleZh": "教区神父还为老人开办了免费早餐项目。",
-    "related": [
-      "priesthood (n.)"
-    ],
+    "example": "After two hours of discussion, the committee finally reached a consensus.",
+    "exampleZh": "讨论了两个小时后，委员会终于达成了共识。",
+    "related": [],
     "stems": [
-      "priest",
-      "priests",
-      "priestes",
-      "priested",
-      "priestd",
-      "priesting",
-      "priestly"
+      "consensus",
+      "consensuss",
+      "consensuses",
+      "consensused",
+      "consensusd",
+      "consensusing",
+      "consensusly"
     ],
-    "celpipNote": "天主教 priest（神父）；新教常说 minister / pastor。"
+    "celpipNote": "reach a consensus（达成共识）是会议、小组讨论题的高频搭配。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "10"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "secular",
-    "pos": "adj.",
-    "ipa": "/ˈsekjələr/",
-    "zh": "世俗的、非宗教的",
-    "en": "Not connected with religion.",
+    "word": "intent",
+    "pos": "n. / adj.",
+    "ipa": "/ɪnˈtent/",
+    "zh": "意图；专注的",
+    "en": "What someone plans or means to do; (adj.) giving all your attention to something.",
     "collocations": [
-      "secular society",
-      "secular school",
-      "secular holiday"
+      "with intent to",
+      "letter of intent",
+      "intent on"
     ],
-    "example": "Public schools in Canada are secular, but many celebrate different cultural holidays.",
-    "exampleZh": "加拿大的公立学校是非宗教的，但很多学校会庆祝不同的文化节日。",
+    "example": "She was so intent on her work that she did not hear the phone.",
+    "exampleZh": "她太专注于工作，连电话响都没听见。",
     "related": [
-      "secularism (n.)"
+      "intention (n.)",
+      "intend (v.)"
     ],
     "stems": [
-      "secular",
-      "seculars",
-      "seculares",
-      "seculared",
-      "seculard",
-      "secularing",
-      "secularly",
-      "secularred",
-      "secularring"
+      "intent",
+      "intents",
+      "intentes",
+      "intented",
+      "intentd",
+      "intenting",
+      "intently"
     ],
-    "celpipNote": "魁北克的公共机构强调 secularism（政教分离）。"
+    "celpipNote": "be intent on doing（一心要做）；letter of intent（意向书）。",
+    "freq": null
   },
   {
     "id": 3,
-    "word": "missionary",
-    "pos": "n. / adj.",
-    "ipa": "/ˈmɪʃəneri/",
-    "zh": "传教士；传教的",
-    "en": "A person sent to another country to spread a religion, often also teaching or giving medical help.",
+    "word": "stance",
+    "pos": "n.",
+    "ipa": "/stæns/",
+    "zh": "立场、态度；站姿",
+    "en": "A public opinion or attitude about something; the way someone stands.",
     "collocations": [
-      "missionary school",
-      "missionary work"
+      "take a stance",
+      "a firm stance",
+      "stance on"
     ],
-    "example": "The old hospital in the town was started by missionaries in 1890.",
-    "exampleZh": "镇上那家老医院是 1890 年由传教士创办的。",
-    "related": [
-      "mission (n.)"
-    ],
+    "example": "The school took a firm stance on bullying.",
+    "exampleZh": "学校对校园霸凌采取了坚决的立场。",
+    "related": [],
     "stems": [
-      "missionary",
-      "missionarys",
-      "missionaryes",
-      "missionaryed",
-      "missionaryd",
-      "missionarying",
-      "missionaryly",
-      "missionaries",
-      "missionaried",
-      "missionarily"
+      "stance",
+      "stances",
+      "stancees",
+      "stanceed",
+      "stanced",
+      "stanceing",
+      "stancely",
+      "stancing"
     ],
-    "celpipNote": "历史阅读里常见；也比喻热心推广某事的人：with missionary zeal。"
+    "celpipNote": "take a strong stance on…（对……持坚定立场）写议论文很好用。",
+    "freq": null
   },
   {
     "id": 4,
-    "word": "propaganda",
+    "word": "essence",
     "pos": "n.",
-    "ipa": "/ˌprɑːpəˈɡændə/",
-    "zh": "（政治）宣传",
-    "en": "Information, often false or one-sided, used to influence people's opinions.",
+    "ipa": "/ˈesns/",
+    "zh": "本质、精髓",
+    "en": "The most important quality of something, which makes it what it is.",
     "collocations": [
-      "political propaganda",
-      "war propaganda",
-      "pure propaganda"
+      "in essence",
+      "the essence of",
+      "time is of the essence"
     ],
-    "example": "The history class compared war propaganda posters from different countries.",
-    "exampleZh": "历史课上比较了不同国家的战时宣传海报。",
-    "related": [],
+    "example": "In essence, the new policy asks everyone to use less water.",
+    "exampleZh": "本质上，新政策就是让每个人少用水。",
+    "related": [
+      "essential (adj.)"
+    ],
     "stems": [
-      "propaganda",
-      "propagandas",
-      "propagandaes",
-      "propagandaed",
-      "propagandad",
-      "propagandaing",
-      "propagandaly"
+      "essence",
+      "essences",
+      "essencees",
+      "essenceed",
+      "essenced",
+      "essenceing",
+      "essencely",
+      "essencing"
     ],
-    "celpipNote": "带贬义，比 advertising / promotion 更负面。"
+    "celpipNote": "In essence, …（本质上/简而言之）可以用来总结观点；Time is of the essence（时间紧迫）。",
+    "freq": null
   },
   {
     "id": 5,
-    "word": "orchestra",
-    "pos": "n.",
-    "ipa": "/ˈɔːrkɪstrə/",
-    "zh": "管弦乐团",
-    "en": "A large group of musicians who play classical music together.",
+    "word": "presume",
+    "pos": "v.",
+    "ipa": "/prɪˈzuːm/",
+    "zh": "假定、推测；冒昧",
+    "en": "To think something is true without being certain; to do something you have no right to do.",
     "collocations": [
-      "symphony orchestra",
-      "school orchestra",
-      "play in an orchestra"
+      "I presume",
+      "be presumed innocent",
+      "presume to"
     ],
-    "example": "The Toronto Symphony Orchestra offers cheap tickets for students.",
-    "exampleZh": "多伦多交响乐团为学生提供廉价门票。",
+    "example": "I presume the meeting will start on time unless we hear otherwise.",
+    "exampleZh": "除非另有通知，我想会议会按时开始。",
     "related": [
-      "orchestral (adj.)"
+      "presumably (adv.)",
+      "presumption (n.)"
     ],
     "stems": [
-      "orchestra",
-      "orchestras",
-      "orchestraes",
-      "orchestraed",
-      "orchestrad",
-      "orchestraing",
-      "orchestraly"
+      "presume",
+      "presumes",
+      "presumees",
+      "presumeed",
+      "presumed",
+      "presumeing",
+      "presumely",
+      "presuming"
     ],
-    "celpipNote": "Toronto Symphony Orchestra 有学生特价票。"
+    "celpipNote": "礼貌推测：I presume you're the new manager?（我想您就是新经理吧？）",
+    "freq": null
   },
   {
     "id": 6,
-    "word": "legendary",
-    "pos": "adj.",
-    "ipa": "/ˈledʒənderi/",
-    "zh": "传奇的、极其著名的",
-    "en": "Very famous and admired; described in old stories.",
+    "word": "conceive",
+    "pos": "v.",
+    "ipa": "/kənˈsiːv/",
+    "zh": "构想、设想；怀孕",
+    "en": "To form an idea or plan in your mind; to imagine; to become pregnant.",
     "collocations": [
-      "a legendary player",
-      "legendary status",
-      "legendary hospitality"
+      "conceive of",
+      "conceive an idea",
+      "hard to conceive"
     ],
-    "example": "Wayne Gretzky is a legendary hockey player in Canada.",
-    "exampleZh": "韦恩·格雷茨基是加拿大的传奇冰球运动员。",
+    "example": "The idea for the community garden was conceived by a group of retired teachers.",
+    "exampleZh": "社区花园的点子是一群退休教师想出来的。",
     "related": [
-      "legend (n.)"
+      "concept (n.)",
+      "conception (n.)",
+      "inconceivable (adj.)"
     ],
     "stems": [
-      "legendary",
-      "legendarys",
-      "legendaryes",
-      "legendaryed",
-      "legendaryd",
-      "legendarying",
-      "legendaryly",
-      "legendaries",
-      "legendaried",
-      "legendarily"
+      "conceive",
+      "conceives",
+      "conceivees",
+      "conceiveed",
+      "conceived",
+      "conceiveing",
+      "conceively",
+      "conceiving"
     ],
-    "celpipNote": "口语夸张：Her cooking is legendary（她的厨艺是出了名的好）。"
+    "celpipNote": "It is hard to conceive of… = 很难想象……",
+    "freq": null
   },
   {
     "id": 7,
-    "word": "explosive",
-    "pos": "adj. / n.",
-    "ipa": "/ɪkˈsploʊsɪv/",
-    "zh": "爆炸性的；易激化的；炸药",
-    "en": "Able to explode; likely to cause strong anger or argument; a substance that explodes.",
+    "word": "justification",
+    "pos": "n.",
+    "ipa": "/ˌdʒʌstɪfɪˈkeɪʃn/",
+    "zh": "理由、正当的解释",
+    "en": "A good reason or explanation for something.",
     "collocations": [
-      "explosive device",
-      "an explosive issue",
-      "explosive growth"
+      "no justification for",
+      "provide justification",
+      "without justification"
     ],
-    "example": "Housing prices became an explosive issue at the town meeting.",
-    "exampleZh": "房价成了镇民大会上一个一点就着的话题。",
+    "example": "There is no justification for raising the fees without telling the tenants.",
+    "exampleZh": "不通知租户就涨费用，没有任何正当理由。",
     "related": [
-      "explode (v.)",
-      "explosion (n.)"
+      "justify (v.)",
+      "justified (adj.)"
     ],
     "stems": [
-      "explosive",
-      "explosives",
-      "explosivees",
-      "explosiveed",
-      "explosived",
-      "explosiveing",
-      "explosively",
-      "explosiving"
+      "justification",
+      "justifications",
+      "justificationes",
+      "justificationed",
+      "justificationd",
+      "justificationing",
+      "justificationly"
     ],
-    "celpipNote": "比喻：an explosive topic（容易引起争吵的话题）；explosive growth（爆发式增长）。"
+    "celpipNote": "投诉信：There is no justification for such a price increase.",
+    "freq": null
   },
   {
     "id": 8,
-    "word": "interim",
-    "pos": "adj. / n.",
-    "ipa": "/ˈɪntərɪm/",
-    "zh": "临时的、过渡期的",
-    "en": "Temporary, for the time until something permanent is done.",
+    "word": "hierarchy",
+    "pos": "n.",
+    "ipa": "/ˈhaɪərɑːrki/",
+    "zh": "等级制度、层级",
+    "en": "A system in which people or things are arranged by rank or importance.",
     "collocations": [
-      "interim manager",
-      "in the interim",
-      "interim report"
+      "company hierarchy",
+      "social hierarchy",
+      "a strict hierarchy"
     ],
-    "example": "An interim principal will lead the school until a new one is hired.",
-    "exampleZh": "在新校长到任前，将由一位临时校长管理学校。",
-    "related": [],
+    "example": "Many start-ups avoid a strict hierarchy so that everyone can share ideas.",
+    "exampleZh": "许多初创公司避免等级森严，好让每个人都能分享想法。",
+    "related": [
+      "hierarchical (adj.)"
+    ],
     "stems": [
-      "interim",
-      "interims",
-      "interimes",
-      "interimed",
-      "interimd",
-      "interiming",
-      "interimly",
-      "interimmed",
-      "interimming"
+      "hierarchy",
+      "hierarchys",
+      "hierarchyes",
+      "hierarchyed",
+      "hierarchyd",
+      "hierarchying",
+      "hierarchyly",
+      "hierarchies",
+      "hierarchied",
+      "hierarchily"
     ],
-    "celpipNote": "interim CEO（临时首席执行官）；in the interim（在此期间）。"
+    "celpipNote": "对比职场文化：flat structure（扁平）vs strict hierarchy（等级森严）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "10"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "conjunction",
+    "word": "paradigm",
     "pos": "n.",
-    "ipa": "/kənˈdʒʌŋkʃn/",
-    "zh": "连词；结合",
-    "en": "A word like \"and\" or \"but\" that joins parts of a sentence; the state of being joined.",
+    "ipa": "/ˈpærədaɪm/",
+    "zh": "范式、典型模式",
+    "en": "A model or typical way of thinking about or doing something.",
     "collocations": [
-      "in conjunction with",
-      "use conjunctions"
+      "paradigm shift",
+      "a new paradigm",
+      "paradigm of"
     ],
-    "example": "The festival is organized in conjunction with the public library.",
-    "exampleZh": "这个节日是与公共图书馆联合举办的。",
-    "related": [
-      "conjunctive (adj.)"
-    ],
+    "example": "Working from home has caused a paradigm shift in how companies use offices.",
+    "exampleZh": "居家办公让公司使用办公室的方式发生了根本转变。",
+    "related": [],
     "stems": [
-      "conjunction",
-      "conjunctions",
-      "conjunctiones",
-      "conjunctioned",
-      "conjunctiond",
-      "conjunctioning",
-      "conjunctionly"
+      "paradigm",
+      "paradigms",
+      "paradigmes",
+      "paradigmed",
+      "paradigmd",
+      "paradigming",
+      "paradigmly"
     ],
-    "celpipNote": "in conjunction with（与……一起）是活动通知常用语。写作中用好连词能提高连贯性分数。"
+    "celpipNote": "paradigm shift（思维模式的根本转变），讲远程办公、科技变化时常用。",
+    "freq": null
   },
   {
     "id": 10,
-    "word": "consecutive",
+    "word": "implicit",
     "pos": "adj.",
-    "ipa": "/kənˈsekjətɪv/",
-    "zh": "连续的",
-    "en": "Following one after another without a break.",
+    "ipa": "/ɪmˈplɪsɪt/",
+    "zh": "含蓄的、隐含的；绝对的",
+    "en": "Suggested but not said directly; complete and without doubt.",
     "collocations": [
-      "three consecutive days",
-      "consecutive wins",
-      "for the fifth consecutive year"
+      "implicit message",
+      "implicit trust",
+      "implicit bias"
     ],
-    "example": "It has snowed for four consecutive days.",
-    "exampleZh": "已经连续下了四天雪。",
+    "example": "There was an implicit message in her silence: she did not agree.",
+    "exampleZh": "她的沉默里有一层没说出口的意思：她不同意。",
     "related": [
-      "consecutively (adv.)"
+      "explicit (adj.) 明确的",
+      "implicitly (adv.)"
     ],
     "stems": [
-      "consecutive",
-      "consecutives",
-      "consecutivees",
-      "consecutiveed",
-      "consecutived",
-      "consecutiveing",
-      "consecutively",
-      "consecutiving"
+      "implicit",
+      "implicits",
+      "implicites",
+      "implicited",
+      "implicitd",
+      "impliciting",
+      "implicitly",
+      "implicitted",
+      "implicitting"
     ],
-    "celpipNote": "for the third consecutive year（连续第三年）在新闻和图表题中很常见。"
+    "celpipNote": "和 explicit（明说的）相对；implicit trust（完全信任）。",
+    "freq": null
+  },
+  {
+    "id": 11,
+    "word": "indirect",
+    "pos": "adj.",
+    "ipa": "/ˌɪndəˈrekt/",
+    "zh": "间接的；迂回的",
+    "en": "Not done or caused directly; not going the shortest way.",
+    "collocations": [
+      "indirect cost",
+      "an indirect route",
+      "indirect answer"
+    ],
+    "example": "Long commutes have indirect costs, such as less sleep and more stress.",
+    "exampleZh": "长时间通勤有间接成本，比如睡眠变少、压力变大。",
+    "related": [
+      "indirectly (adv.)"
+    ],
+    "stems": [
+      "indirect",
+      "indirects",
+      "indirectes",
+      "indirected",
+      "indirectd",
+      "indirecting",
+      "indirectly"
+    ],
+    "celpipNote": "indirect costs（间接成本）在理财、工作题里常见。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "7"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "word": "symbolic",
+    "pos": "adj.",
+    "ipa": "/sɪmˈbɑːlɪk/",
+    "zh": "象征性的",
+    "en": "Representing an idea or quality; important for its meaning rather than its practical effect.",
+    "collocations": [
+      "symbolic gesture",
+      "symbolic value",
+      "symbolic of"
+    ],
+    "example": "Planting a tree on Earth Day is a small but symbolic gesture.",
+    "exampleZh": "在地球日种一棵树，是个虽小却有象征意义的举动。",
+    "related": [
+      "symbol (n.)",
+      "symbolize (v.)"
+    ],
+    "stems": [
+      "symbolic",
+      "symbolics",
+      "symbolices",
+      "symboliced",
+      "symbolicd",
+      "symbolicing",
+      "symbolicly"
+    ],
+    "celpipNote": "a symbolic gesture（象征性的举动），例如种一棵树纪念某人。",
+    "freq": null
+  },
+  {
+    "id": 13,
+    "word": "denote",
+    "pos": "v.",
+    "ipa": "/dɪˈnoʊt/",
+    "zh": "表示、指代",
+    "en": "To be a sign of something; to mean something.",
+    "collocations": [
+      "denote a change",
+      "is used to denote",
+      "denote danger"
+    ],
+    "example": "On the map, the blue lines denote bike paths.",
+    "exampleZh": "地图上，蓝线表示自行车道。",
+    "related": [
+      "denotation (n.)"
+    ],
+    "stems": [
+      "denote",
+      "denotes",
+      "denotees",
+      "denoteed",
+      "denoted",
+      "denoteing",
+      "denotely",
+      "denoting"
+    ],
+    "celpipNote": "读图表、地图题：The red dots denote schools（红点表示学校）。",
+    "freq": null
   }
 ];
-const PASSAGE_TITLE = "A Winter Concert for the Food Bank";
-const PASSAGE_TITLE_ZH = "为食物银行举办的冬季音乐会";
+const PASSAGE_TITLE = "How Our Office Chose a New Schedule";
+const PASSAGE_TITLE_ZH = "我们办公室如何选定新的工作安排";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "For the third consecutive year, our town held a winter concert to raise money for the food bank.",
-    "zh": "我们镇连续第三年举办冬季音乐会，为食物银行筹款。",
+    "en": "Last spring, our manager asked the team to design a new work schedule, and she wanted a consensus, not a vote.",
+    "zh": "去年春天，经理让团队设计一个新的工作安排，她要的是共识，而不是投票。",
     "words": [
-      "consecutive"
+      "consensus"
     ]
   },
   {
     "id": 2,
-    "en": "It was organized in conjunction with the old stone church downtown, which was built by missionaries in the 1800s.",
-    "zh": "音乐会是和市中心的老石头教堂联合举办的，那座教堂是 1800 年代由传教士修建的。",
+    "en": "Her intent was clear: she wanted everyone to feel the plan belonged to them.",
+    "zh": "她的用意很清楚：她希望每个人都觉得这个方案属于自己。",
     "words": [
-      "missionary",
-      "conjunction"
+      "intent"
     ]
   },
   {
     "id": 3,
-    "en": "Some residents worried that a church concert would not feel welcoming in a secular town.",
-    "zh": "一些居民担心，在一个世俗的小镇里，在教堂办音乐会会让人觉得不够包容。",
+    "en": "In essence, we had to choose between four long days and five shorter ones.",
+    "zh": "本质上，我们要在“四天长班”和“五天短班”之间做选择。",
     "words": [
-      "secular"
+      "essence"
     ]
   },
   {
     "id": 4,
-    "en": "The priest answered that the doors were open to everyone, whatever their beliefs.",
-    "zh": "神父回应说，教堂的门向所有人敞开，无论信仰如何。",
+    "en": "At first, our company's strict hierarchy made junior staff afraid to speak.",
+    "zh": "一开始，公司严格的等级制度让年轻员工不敢发言。",
     "words": [
-      "priest"
+      "hierarchy"
     ]
   },
   {
     "id": 5,
-    "en": "The town's interim mayor, who had been in office for only two months, gave a short speech.",
-    "zh": "上任才两个月的临时镇长做了简短讲话。",
+    "en": "So the manager drew a simple chart where green boxes denoted ideas from junior staff and blue boxes denoted ideas from managers.",
+    "zh": "于是经理画了一张简单的图，绿框表示年轻员工的想法，蓝框表示经理们的想法。",
     "words": [
-      "interim"
+      "denote"
     ]
   },
   {
     "id": 6,
-    "en": "She avoided explosive topics like taxes and talked only about neighbours helping neighbours.",
-    "zh": "她避开了税收这样一点就着的话题，只谈邻里互助。",
+    "en": "The chart was symbolic, but it showed that every voice mattered.",
+    "zh": "这张图是象征性的，但它表明每个人的声音都很重要。",
     "words": [
-      "explosive"
+      "symbolic"
     ]
   },
   {
     "id": 7,
-    "en": "The local youth orchestra played, and a legendary jazz singer from Halifax surprised everyone by joining them.",
-    "zh": "本地青少年管弦乐团演出，一位来自哈利法克斯的传奇爵士歌手意外加入，让所有人惊喜。",
+    "en": "One colleague took a strong stance against long days because of the indirect costs for parents, such as extra child care.",
+    "zh": "一位同事坚决反对长班，因为对父母来说有间接成本，比如额外的托儿费用。",
     "words": [
-      "orchestra",
-      "legendary"
+      "stance",
+      "indirect"
     ]
   },
   {
     "id": 8,
-    "en": "Between songs, a history teacher showed old wartime propaganda posters that asked people to \"save food\".",
-    "zh": "歌曲间隙，一位历史老师展示了旧时战争宣传海报，上面号召人们“节约粮食”。",
+    "en": "Another presumed that a four-day week would improve productivity, but he had no data to support it.",
+    "zh": "另一位同事认为四天工作制会提高效率，但他没有数据支持。",
     "words": [
-      "propaganda"
+      "presume"
     ]
   },
   {
     "id": 9,
-    "en": "He said the message was the same today, but now we share food instead of saving it for soldiers.",
-    "zh": "他说，今天的信息还是一样，只是现在我们分享食物，而不是为士兵节省。",
-    "words": []
+    "en": "The manager asked each side to give a clear justification for its choice.",
+    "zh": "经理要求双方都给出选择的明确理由。",
+    "words": [
+      "justification"
+    ]
   },
   {
     "id": 10,
-    "en": "By the end of the evening, the concert had raised more than twelve thousand dollars.",
-    "zh": "到晚上结束时，音乐会筹到了一万两千多元。",
-    "words": []
+    "en": "In the end, someone conceived a mixed plan: each person could choose either schedule.",
+    "zh": "最后，有人想出了一个混合方案：每个人可以自选其中一种。",
+    "words": [
+      "conceive"
+    ]
+  },
+  {
+    "id": 11,
+    "en": "There was an implicit agreement that we would review it after three months.",
+    "zh": "大家心照不宣地同意三个月后再评估。",
+    "words": [
+      "implicit"
+    ]
+  },
+  {
+    "id": 12,
+    "en": "For a small office, it felt like a paradigm shift in how decisions were made.",
+    "zh": "对一个小办公室来说，这感觉像是决策方式的一次根本转变。",
+    "words": [
+      "paradigm"
+    ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. Why were some residents worried about the concert?",
+    "question": "1. What did the manager want from the team?",
     "options": [
-      "Tickets were too expensive",
-      "It was held in a church in a non-religious town",
-      "The orchestra was too young",
-      "The mayor was new"
+      "A quick vote",
+      "An agreement that most people shared",
+      "A decision made by senior managers",
+      "A schedule copied from another company"
     ],
     "answer": 1,
-    "explanation": "第 3 句：a church concert would not feel welcoming in a secular town。"
+    "explanation": "第 1 句：she wanted a consensus, not a vote。"
   },
   {
-    "question": "2. What did the interim mayor talk about?",
+    "question": "2. Why did one colleague oppose long work days?",
     "options": [
-      "Taxes",
-      "Neighbours helping each other",
-      "The history of the church",
-      "Wartime posters"
+      "They were less productive",
+      "They created hidden costs for parents",
+      "The manager disliked them",
+      "The office would be closed on Fridays"
     ],
     "answer": 1,
-    "explanation": "第 6 句：talked only about neighbours helping neighbours。"
+    "explanation": "第 7 句：because of the indirect costs for parents。"
   },
   {
-    "question": "3. What was surprising about the concert?",
+    "question": "3. What was the final decision?",
     "options": [
-      "A famous jazz singer joined the performers",
-      "The priest played the piano",
-      "No one came",
-      "It was cancelled because of snow"
+      "Everyone works four long days",
+      "Everyone works five short days",
+      "Each person chooses their own schedule",
+      "The decision was delayed for a year"
     ],
-    "answer": 0,
-    "explanation": "第 7 句：a legendary jazz singer… surprised everyone by joining them。"
+    "answer": 2,
+    "explanation": "第 10 句：each person could choose either schedule。"
   }
 ];

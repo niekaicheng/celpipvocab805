@@ -23,7 +23,7 @@ WL = json.load(open(f'{SRC}/wordlists/dontknow_latest_544.json'))
 GROUP = {w: g for g in ('b2', 'b1', 'ac', 'a', 'story') for w in WL[g]['all']}
 IDXV = json.load(open(f'{HOME}/work/idx_vocab.json'))
 IDXT = json.load(open(f'{HOME}/work/idx_tags.json'))
-NCH = 29 if LINE == 'tide' else 15
+NCH = (36 if LINE == 'tide' else 19) if os.environ.get('PART3', '1') == '1' else (29 if LINE == 'tide' else 15)
 PFX = 't' if LINE == 'tide' else 'c'
 NAME = 'Tide Harbour' if LINE == 'tide' else 'Clear Harbour'
 NAME_ZH = '潮港' if LINE == 'tide' else '晴港'
@@ -64,9 +64,9 @@ if missing: print('WARNING words never found', missing)
 # ---------- tags ----------
 TOPIC = {}
 if LINE == 'tide':
-    TOPIC_CH = {1:'D',2:'W',3:'P',4:'S',5:'G',6:'B',7:'G',8:'L',9:'G',10:'P',11:'G',12:'E',13:'D',14:'H',15:'L',16:'S',17:'S',18:'G',19:'P',20:'A',21:'T',22:'L',23:'G',24:'B',25:'B',26:'C',27:'L'}
+    TOPIC_CH = {1:'D',2:'W',3:'P',4:'S',5:'G',6:'B',7:'G',8:'L',9:'G',10:'P',11:'G',12:'E',13:'D',14:'H',15:'L',16:'S',17:'S',18:'G',19:'P',20:'A',21:'T',22:'L',23:'G',24:'B',25:'B',26:'C',27:'L',29:'B',30:'L',31:'D',32:'H',33:'S',34:'D',35:'G'}
 else:
-    TOPIC_CH = {1:'D',2:'E',3:'G',4:'P',5:'B',6:'B',7:'G',8:'P',9:'D',10:'E',11:'B',12:'A',13:'G'}
+    TOPIC_CH = {1:'D',2:'E',3:'G',4:'P',5:'B',6:'B',7:'G',8:'P',9:'D',10:'E',11:'B',12:'A',13:'G',15:'B',16:'E',17:'A',18:'G'}
 for n, ws in NEW.items():
     for w in ws: TOPIC.setdefault(w, TOPIC_CH.get(n, 'M'))
 POS = {'n': 'n', 'v': 'v', 'adj': 'a', 'adv': 'd', 'conj': 'o', 'prep': 'o', 'pron': 'o', 'int': 'o'}
@@ -124,7 +124,7 @@ for c in CH:
         v = {'word': w, 'meaning': MEAN.get(w, IDXV.get(w, {}).get('meaning', '')), 'ex': ex_for(w, n)}
         fs = sorted(forms[w] | {w}, key=len, reverse=True)
         v['forms'] = fs
-        vi = IDXV.get(w, {}).get('vimg') or f'image2/vocab/x_{w}.jpg'
+        vi = IDXV.get(w, {}).get('vimg') or f"image2/vocab/x_{w.replace(' ', '_')}.jpg"
         if vi: v['vimg'] = vi
         if w not in new: v['src'] = 'rev'
         vocab.append(v)
@@ -172,7 +172,7 @@ for c in CH:
         'vocab': vocab,
     })
 
-SHOTJ = json.load(open(f'{HOME}/work/sd/line_shots.json'))
+SHOTJ = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'line_shots2.json')))
 for p in PASS:
     ks = SHOTJ.get(p['id'])
     if ks: p['img'] = p['id']; p['shots'] = ks; p['shotImg'] = ks

@@ -1,0 +1,221 @@
+# c15 Re: The Bay
+c15|1|insert|c_office||an old fax machine in a small harbour office printing out a letter, morning light, no readable text
+c15|4|medium|c_office|L|the Latina woman in a small harbour office proudly holding a curling sheet of fax paper next to an old fax machine
+c15|5|medium||b|the confident woman with a sleek blonde bob smiling at her desk in a modern regional office, a map of the coast on the wall behind her
+c15|7|insert|c_office||a glossy small tourist booklet on a desk showing a glowing bay, fishing boats and a salt marsh, no readable text
+c15|9|medium|c_office|L,N|the Latina woman reading a letter carefully with narrowed eyes while the young man with glasses waits beside her desk
+c15|13|mwide|c_boathouse||a busy fish club workshop in summer, people packing smoked fish into boxes, many orders pinned on the wall
+c15|15|wide|c_hall||a public meeting in an old wooden school hall, rows of townspeople on folding chairs, a long table at the front
+c15|16|medium|c_town|b|the confident woman in a white blazer stepping out of a clean white car on a small seaside town street, smiling at everyone
+c15|21|medium|c_hall|h|the small scientist woman with a big canvas bag and muddy rubber boots standing at the front of a school hall, ready to speak
+c15|30|medium|c_hall|E|the old woman in the front row of a meeting raising one hand to ask a question, a small notebook on her knee
+c15|34|mwide|c_town|D|an old farm truck broken down on a hill road with boxes of smoked fish in the back, the old farmer standing beside it with his hands on his hips
+c15|37|medium|c_town|D|a tired mechanic in blue overalls wiping his hands on a rag beside an open truck engine, the old farmer listening to him
+c15|39|insert|c_office||hands drawing a simple table of numbers with a pen on paper in a harbour office, columns and lines, no readable text
+c15|44|medium|c_town|D|the old farmer pinning a sheet of paper to a wooden notice board outside a small shop
+c15|46|insert|c_town||a sheet of paper on a wooden notice board covered with many different handwritings in different coloured pens, no readable text
+c15|49|medium|c_town|M|the tall old man with a white beard reading a crowded notice board slowly, one hand in his coat pocket
+c15|52|wide|c_bay_night||a calm bay glowing softly at night, and far out at sea the lights of a very large ship moving along the horizon
+# c16 The Cod Come Back
+c16|1|wide|c_bay_day||a huge white ocean passenger ship anchored outside a small calm bay on a bright July morning, a small fishing town in the foreground
+c16|3|mwide|c_town||crowds of tourists with cameras walking up and down the small main street of a fishing town, small boats bringing more from a huge ship
+c16|5|medium||T|the broad-shouldered cook with a reddish-brown beard selling hot food from his harbour kitchen window to a long line of tourists
+c16|6|insert|c_office||a calculator and a notebook of numbers on a desk at night under a lamp, no readable text
+c16|8|mwide|c_marsh|h|the small scientist woman in a green field jacket walking through a salt marsh followed by a line of children in rubber boots
+c16|10|medium|c_marsh||a girl of ten running out of the water of a salt marsh holding up a net full of tiny silver fish, delighted
+c16|11|insert|c_marsh||hundreds of tiny silver young cod swimming in a narrow clear channel of a salt marsh
+c16|13|medium|c_farm_ext|D|the old farmer sitting on his porch steps holding an old notebook open, amazed
+c16|14|wide|c_marsh||a colony of hundreds of white sea birds nesting in the tall grass of a salt marsh
+c16|15|insert|c_marsh||small yellow flies collecting nectar from small purple marsh flowers in warm summer light
+c16|17|wide|c_bay_day||the water outside a bay turned muddy brown by a huge ship's engines, clear blue water inside the bay
+c16|18|medium||M|the tall old man in a small boat at dawn watching from a distance as a small boat from a huge ship pours grey water into the sea
+c16|20|insert|c_town||an old water tap on a stone well with a small sign hung on it, a few drops falling, dry summer, no readable text
+c16|23|medium|c_farm_ext|D|the old farmer on his front steps doing sums with a pen in a notebook, frowning
+c16|29|insert|c_boathouse||a hand holding coarse grey sea salt from a marsh beside a golden smoked fish on a wooden table
+c16|31|mwide|c_boathouse|O|the thin young teacher in a smoke house showing children how to spread salt evenly over fish by hand
+c16|35|medium|c_town|N|the young man with glasses pinning a page of numbers on a notice board next to an older sheet of paper
+c16|44|wide|c_marsh||hundreds of white birds flying back to a marsh at evening while far out at sea another huge passenger ship approaches
+# c17 The Festival
+c17|1|wide|c_beach||a small seaside town getting ready for a big summer festival, white tents, flags and bunting along the shore, a huge ship far out at sea
+c17|5|medium|c_kitchen|D,E|the old farmer at the kitchen table talking angrily, the old woman calmly pouring tea
+c17|7|mwide|c_town||street performers on every corner of a small seaside town: singers, dancers, and a man standing on his hands on a small boat in the harbour
+c17|8|medium|c_church||a magician in a black coat doing a trick for a crowd of laughing children outside a small white wooden church
+c17|9|mwide|c_beach||a comedian on a small stage by the water, a large crowd laughing until they cry
+c17|10|wide|c_bay_night||a huge white cloth screen hung between two fishing boats showing a bright animated film, children watching from the shore, the bay glowing underneath
+c17|12|mwide|c_harbour|b|a small ceremony on an old wooden landing, the confident woman in a white blazer making a speech, townspeople listening
+c17|14|insert|c_harbour||a small new sign with gold paint nailed to an old weathered wooden post on a landing, no readable text
+c17|16|mwide|c_town||a famous comedian signing autographs at a table, a long line of people stretching down a shore road
+c17|17|medium|c_town|M|a boy of about nine holding out a pen and a cap to the tall old man with a white beard, the old man delighted
+c17|21|medium|c_town|M,E|the tall old man stopping in the middle of telling a story, the old woman giving him one quiet look
+c17|22|wide|c_bay_day||a gigantic ocean passenger ship with six floors of windows outside a small bay, tourists on its decks
+c17|25|medium||M|the tall old man at night in a small boat taking a photo with a phone of a small boat dumping grey water into the sea
+c17|29|mwide|c_marsh||teenagers running a race along a marsh path, one swimming across a channel, another carrying a bag of salt on her shoulder
+c17|32|medium|c_marsh||a sixteen-year-old girl who came first in a race, out of breath, holding a prize and a small card
+c17|35|medium|c_marsh|h|the small scientist woman kneeling in a marsh counting young fish in a net, a notebook in her other hand
+c17|41|medium||N,b|inside a quiet hotel restaurant at night, the confident woman in a white blazer sliding a business card across the table to the young man with glasses
+c17|46|medium||N|the young man with glasses driving home alone at night on a dark country road, his face lit by the dashboard, troubled
+c17|51|medium|c_town|Y|the woman in a wheelchair watching a magician's hands very closely, fascinated
+c17|55|medium|c_kitchen|Y,N|the woman in the wheelchair asking the young man with glasses a quiet question at a kitchen table
+c17|57|insert|c_attic||a business card placed in a box under a bed, beneath a pile of old handwritten notebooks
+# c18 Departures
+c18|1|insert|c_office||a thick printed scientific report with charts of fish and birds on a desk, no readable text
+c18|3|insert|c_kitchen||a fancy invitation card with gold letters on a farmhouse kitchen table, no readable text
+c18|7|mwide|c_attic|N|the young man with glasses in an attic surrounded by forty old handwritten notebooks spread across the floor, some stained
+c18|9|medium|c_attic|N|the young man with glasses arranging old notebooks in a long row in order on a wooden table under a lamp, absorbed
+c18|14|medium|c_attic|D,N|the old farmer in the attic doorway watching the young man with glasses work, quietly proud
+c18|16|wide|c_bay_night||a coast guard patrol boat with a searchlight crossing a dark glowing bay at night
+c18|19|wide||| a busy reception in a large old county hall, tables of food, a man playing piano, a silent animated film on one wall, many people
+c18|23|medium||b,N|the confident woman in a white blazer at a door taking back a business card from the young man with glasses, surprised but polite
+c18|26|medium|c_hall|Y|the woman in a wheelchair speaking calmly at a public meeting, a microphone in front of her
+c18|29|medium|c_hall|N|the young man with glasses holding up an old notebook in front of a crowded hall, nervous but steady, a simple chart behind him
+c18|31|medium|c_hall|L|the Latina woman standing up at a meeting and putting a heavy box of papers on the table
+c18|34|mwide|c_hall||teenagers sitting in the back row of a crowded hall listening closely
+c18|39|wide|c_hall||a crowded hall voting by raising hands, tension and relief on faces
+c18|41|insert|c_kitchen||a newspaper page with an unflattering photo of an old woman with her mouth open and her hat crooked, pinned on a kitchen wall, no readable text
+c18|45|wide|c_bay_day||a huge white passenger ship sailing away from a small bay, a fishing town watching from the shore
+c18|49|mwide|c_shore_road|U,t|the Filipino-Canadian woman hugging her grown son at the door of a seaside house, his wife beside them holding a newborn baby
+c18|51|insert|c_kitchen||a huge pack of baby diapers on a farmhouse kitchen table next to a pile of old notebooks
+c18|54|medium|c_kitchen|D,N|the old farmer showing the young man with glasses how to slide the metal damper handle of an old fireplace, a small fire starting
+c18|57|mwide|c_kitchen|D,M,N|three men sitting by a fire in a farmhouse front room at night with a bottle of wine, the young man with glasses among them
+c18|66|insert|c_kitchen||two glowing green stones on a wooden table in firelight
+c18|71|insert|c_kitchen||an old hand writing one short line in a worn notebook by firelight, no readable text
+# t29 Help Wanted
+t29|1|wide|pier_road||a long harbour shore with a row of old houses and a building site starting, new timber stacked, spring morning, light fog
+t29|4|medium|bayline_office|L,N|the Latina woman in a charcoal blazer asking the young man with glasses something across a desk, he looks surprised
+t29|5|wide|library_hall||a long line of working people waiting inside an old library for a job fair
+t29|8|mwide|library_hall|N|the young man with glasses helping a fisherman write on paper at a long table by a window, more people waiting
+t29|9|insert|library_hall||a very short handwritten page on a library table next to a cook's apron, no readable text
+t29|11|medium|library_hall|I|the thin young man with a shaved head sitting nervously across a table in an almost empty library at the end of the day
+t29|15|insert|library_hall||a young hand holding a pen over a written page, hesitating, not crossing anything out, no readable text
+t29|16|medium|library_hall|f,I|the tall grey-haired older man with a neat moustache offering a handshake to the thin young man with a shaved head
+t29|18|mwide|library_hall||college teachers explaining work qualifications to a crowd of adults in a library, simple drawings of tools on a board
+t29|23|mwide|pier_road||three men in suits getting out of one grey car on a poor harbour street, each carrying a briefcase
+t29|26|insert|bayline_office||a cardboard box full of caps, bags and water bottles with a printed company design on a desk, no readable text
+t29|28|medium|bayline_office|L|the Latina woman listening politely to men in suits, then shaking her head firmly
+t29|31|insert|pier_road||the end of a fresh wooden beam with a number burned into it, sawdust around it
+t29|34|wide|pier_road||stacks of fresh pale lumber along a harbour street, workers carrying beams
+t29|38|medium|bayline_office|L|the Latina woman handing work contracts to a line of workers, serious and kind
+t29|43|medium|t_chapel|S|the lean man with long grey hair tied back showing workers simple beds in a room behind an old stone chapel
+t29|44|wide|pier_road||wooden scaffolding going up around a house on a harbour street in grey rain
+t29|45|medium|pier_road|T|the broad-shouldered cook with a flat cap at a building site gate early in the morning pouring coffee for workers
+t29|51|medium|pier_road|I|the thin young man with a shaved head standing on scaffolding measuring a wooden beam carefully with a tape
+t29|53|insert|bayline_office||a small printed brochure open at its last page showing a photo of a young man on scaffolding, no readable text
+# t30 The Trial
+t30|2|medium|courthouse|J|the tall man with silver temples in a dark suit, thinner and older, walking up the steps of a court building
+t30|4|medium|courtroom|Y|the woman in the sports wheelchair sitting at the back of a courtroom with her hands folded
+t30|6|wide|courthouse||protesters with blank signs outside a court building, a smaller group with other signs across the street, no readable text
+t30|10|medium|courthouse|T|the broad-shouldered cook carrying a big pot of soup across a street to a group of protesters from the other side
+t30|15|medium|courtroom|o|the sharp woman lawyer with short black hair and red lipstick speaking confidently to a jury
+t30|23|close|courtroom|u|the stern judge with very short grey hair looking over her glasses
+t30|24|medium|courtroom|o,N|the sharp woman lawyer holding up a single page in front of the young man with glasses in the witness box
+t30|29|insert|courtroom||two sheets of numbers side by side on a witness stand with one column circled, no readable text
+t30|31|medium|courtroom|N|the young man with glasses reading numbers aloud steadily in a full courtroom, not looking up
+t30|32|medium|courtroom|o|the sharp woman lawyer half standing up, then sitting down again without a word
+t30|39|close|courtroom|J|the tall man with silver temples looking coldly and critically at a witness
+t30|40|medium|courtroom|I|the thin young man with a shaved head in work boots sitting in a courtroom, staring straight back at someone
+t30|42|wide|courtroom||a jury standing to give its verdict in a quiet courtroom, families in the public seats holding hands
+t30|48|insert|ledger_newsroom||an old radio on a newsroom desk at night, a cup of tea beside it
+t30|52|insert|ledger_newsroom||a newspaper front page with a photo of a young man measuring a beam on scaffolding, no readable text
+t30|58|mwide|pier_road|L,N|the Latina woman and the young man with glasses standing high on wooden scaffolding looking at the grey sea, talking quietly
+# t31 North by Sea
+t31|1|insert|patel_lab||an invitation letter and a map of the Arctic on a lab bench, no readable text
+t31|3|wide|t_sea|M,P,I|an old wooden sailing boat leaving a harbour on a grey morning, three people aboard
+t31|6|insert|ship_cabin||a large old sea atlas open on a cabin table, pencil notes in every margin, an oil lamp, no readable text
+t31|7|medium|ship_cabin|M,P|the tall old man with a white beard showing a map in a small boat cabin to the Indian-Canadian woman with a long black braid
+t31|10|wide|t_fort||an old stone fort on a grassy point above the sea, sheep grazing, a small sailing boat passing below
+t31|11|medium|t_fort|I|the thin young man with a shaved head climbing an old stone fort wall, an old woman watching from a cottage door
+t31|13|insert|t_sea||an old boat engine smoking and dead, oily hands on it
+t31|15|wide|t_sea||a small old sailing boat with its sail up in rising wind on a grey sea
+t31|18|mwide|t_sea|I|a huge grey wave hitting a small sailing boat from the side, the thin young man falling overboard
+t31|20|medium|t_sea|M,I|the tall old man pulling the thin young man out of the sea over the side of a small boat with all his strength
+t31|21|medium|t_sea|M,I|the thin young man lying on the deck of a small boat coughing, the tall old man sitting beside him breathing hard
+t31|23|wide|t_island||a small sailing boat anchored in a calm bay behind a rocky island at evening, the storm clearing
+t31|25|mwide|t_island|M|two old fishermen brothers in a rowing boat beside a small sailing boat, talking with the tall old man with a white beard
+t31|29|mwide|ship_cabin|M,P,I|three people talking in a small lamp-lit boat cabin at night
+t31|45|wide|t_north_harbour||a huge white research ship in a small northern harbour, a small old sailing boat beside it
+t31|47|medium|t_north_harbour|M|the tall old man holding an old silver sailing trophy in both hands, moved
+t31|53|medium|t_sea|I|the thin young man sitting at the front of a small boat holding a rope with both hands, shouting a warning, waves ahead
+# t32 The Free Clinic
+t32|1|wide|t_chapel||an old stone chapel turned into a free clinic, benches pushed against the walls, people waiting, a doctor's table
+t32|4|medium|t_chapel|R|the small quick doctor examining an old man's back in a chapel clinic
+t32|7|insert|||a bundle of long handwritten letters with foreign stamps on a table, no readable text
+t32|8|wide|t_arctic||gigantic glowing translucent silver whale-like creatures flying above Arctic ice under a pale sky, a small white research ship below
+t32|12|insert|t_chapel||small bottles of a probiotic drink lined up on a clinic table beside a notebook of records
+t32|14|wide|t_arctic||a white bear on Arctic ice looking at a small figure in a red coat far away
+t32|17|medium|cottage_kitchen|R,E|the small doctor with her bag at a kitchen door, the sturdy old woman with silver hair pretending to be annoyed, letting her in
+t32|21|medium|tom_cottage|T|the broad-shouldered cook holding his jaw in pain in his kitchen
+t32|26|mwide|pier_road|F|the weathered fisherman at a fish market stall, people humming and laughing at him as they pass
+t32|28|close||F|the weathered fisherman blushing and looking down, mortified
+t32|30|mwide|pier_road|Y,F|the woman in the sports wheelchair sitting beside the fisherman's stall at a fish market, talking to him loudly and cheerfully
+t32|33|medium|t_chapel|F,R|the weathered fisherman asking the small doctor a question in a chapel clinic, hopeful
+t32|39|insert|t_chapel||an old sea atlas hanging open on the stone wall of a clinic, children's fingers tracing the coastline
+t32|49|medium|t_chapel|R,n|the small doctor gently piercing a twelve-year-old girl's ear in a clinic, the girl holding her breath
+t32|52|wide|t_chapel||a full chapel clinic at the end of summer, a long queue of patients of all ages
+t32|58|wide|pier_road||a line of people of all ages walking by the sea on a bright morning, a tall old man standing still watching boats
+# t33 The Match Factory
+t33|1|wide|pier_road||diggers at a building site on a harbour shore uncovering old brick walls under a layer of sand
+t33|3|insert|pier_road||a hand holding a small pale splinter of white aspen wood over dug earth
+t33|4|insert|pier_road||an old rusty metal box full of antique matchbooks with a picture of a ship on the covers, no readable text
+t33|6|mwide|library_hall|B,N|the quiet older woman in a green cardigan and the young man with glasses opening a dusty box of old papers in a library at night
+t33|7|insert|||antique matches with white heads striking on a rough stone wall, a small bright flame
+t33|10|wide|||sepia-toned historical scene from 1911: young women and girls in old work dresses on strike outside a brick match factory, arms folded
+t33|14|medium|library_hall|T|the broad-shouldered cook reading a name on an old list in a library, moved
+t33|15|medium|library_hall|R,B|the small doctor and the quiet older woman reading old medical notes together, angry and sad
+t33|25|insert|bayline_office||a computer screen showing a simple colourful picture of rain moving through layers of ground, no readable text
+t33|27|mwide|pier_road||workers in masks and gloves digging out dark soil into trucks at a building site
+t33|31|medium|pier_road|L|the Latina woman in a hard hat telling workers firmly about safety rules, masks in her hand
+t33|34|wide|library_hall||an exhibition in a library: old photos of women workers, letters in glass cases, old matchbooks, visitors looking
+t33|37|medium|library_hall||a school superintendent in a smart coat looking with interest at a glass case of old matches
+t33|43|medium|t_radio|V|the smooth man with neat grey hair speaking into a big microphone in a radio studio, sure of himself
+t33|46|insert|ledger_newsroom||a computer screen in a newsroom showing a website replaced by a picture of a burning match, no readable text
+t33|48|medium|ledger_newsroom|W|the Black Canadian woman with reading glasses pushed up typing fast at night in a newsroom, determined
+t33|50|insert|library_hall||an old cactus in a pot by an office window, sunlight
+t33|58|medium|library_hall|V|the smooth man with neat grey hair standing alone in front of a large old photo of young women workers, quiet
+t33|59|medium|library_hall|B,V|the quiet older woman talking softly with the smooth radio man in an empty library at closing time
+# t34 The Harvest Fair
+t34|1|wide|pier_road||a harvest fair on a harbour street, tables of vegetables and apples, bunting, people from everywhere
+t34|4|insert|pier_road||a garden fork turning a rich dark compost heap
+t34|5|insert|pier_road||a garden shed door with tools hanging inside
+t34|7|medium|tom_cottage|T|the broad-shouldered cook feeding six chickens behind his kitchen, holding a basket of eggs
+t34|10|medium|pier_road|T|the broad-shouldered cook rubbing a huge pot with a cloth until it shines at a fair table
+t34|12|wide|pier_road||cars from the hill blocking the bottom of a narrow harbour street, a bus stuck behind them
+t34|13|mwide|pier_road||a small fruit truck tipped over slowly onto grass beside a narrow street, apples spilling out
+t34|14|wide|pier_road||green apples rolling down a sloping street like a river, children chasing them
+t34|15|insert|pier_road||a cracked truck windshield and a dented hood, close detail
+t34|16|mwide|pier_road|I|young workers pushing an overturned truck back onto its wheels, the thin young man with a shaved head leading them
+t34|17|medium|pier_road|I|the thin young man with a shaved head pumping air into a truck wheel with a hand pump
+t34|20|mwide|pier_road||visitors standing in front of exhibition boards outside a library on a street, an old photo of women workers
+t34|28|wide|t_rink||a small new indoor ice rink full of people watching a skating show
+t34|30|medium|t_rink|l|the skating girl doing a flip high in the air above the ice
+t34|31|medium|t_rink|l|the skating girl laughing on the ice with her costume ripped from knee to ankle
+t34|33|medium|t_rink|l,B|the skating girl giving half of a bouquet of garden flowers to her grandmother in a green cardigan
+t34|37|medium|pier_road|Y|the woman in the sports wheelchair sitting in the middle of a street at a fair with a plate of apples on her knees, smiling
+t34|40|mwide|pier_road||people at a night street masquerade wearing masks made of newspaper, fish boxes and caps
+t34|42|insert|pier_road||coats hanging on coat hangers along a rope between two lamp posts at night
+t34|44|medium|pier_road|L|the Latina woman dancing salsa alone in the middle of a street at night, a mask in her hand, people starting to dance behind her
+t34|47|mwide|pier_road|B,N|the quiet older woman and the young man with glasses sitting on library steps at night, a cactus in a pot between them
+t34|55|insert|pier_road||an old hand striking an antique match at midnight, a small blue flame
+# t35 First Snow
+t35|2|wide|city_overview||empty snowy slopes above a reservoir on a hill, survey flags, a big billboard showing a happy new suburb, no readable text
+t35|3|insert|||a bus side advertisement with a picture of children on bicycles in front of new houses, no readable text
+t35|6|medium|t_cathedral|s|the polished man in a slim dark suit presenting a plan with a confident smile
+t35|10|insert|bayline_office||a map with a new road drawn in red cutting through the bottom of a harbour street, no readable text
+t35|13|wide|pier_road||first snow on a harbour street, cars stuck in a long line coming down from the hill, snow on their windshields
+t35|15|medium|pier_road|I|the thin young man with a shaved head brushing snow off a car hood and helping a driver
+t35|16|insert|pier_road||a compost heap covered with old sacks under fresh snow
+t35|17|insert|tom_cottage||chickens sitting in a warm kitchen during a snowstorm, a cook's apron on a chair
+t35|19|wide|t_cathedral||a huge public meeting inside an old cathedral, candles, rows of people in coats, clergy in black in the front rows
+t35|21|medium|t_cathedral|S|the lean man with long grey hair tied back sitting among clergy in black coats, the only one without one
+t35|23|medium|t_cathedral|Y,s|the woman in the sports wheelchair behind a half-open door overhearing the polished man talking in a stone corridor
+t35|26|medium|t_cathedral|s|the polished man smiling down at a group of working families, explaining slowly as if to children
+t35|29|medium|t_cathedral|Y|the woman in the sports wheelchair speaking without notes to a silent cathedral full of people, snow against the windows
+t35|35|wide|t_cathedral||hands raised in a vote inside a cathedral, clergy keeping their coats on
+t35|39|medium|villa_attic|N|the young man with glasses sitting in an attic at night, thinking hard, a letter in his hand
+t35|42|medium|cottage_kitchen|E,N|the sturdy old woman with silver hair talking firmly to the young man with glasses at a kitchen table
+t35|49|wide|city_overview||a few people standing still in silence on a snowy rooftop at night, gigantic glowing translucent silver whale-like creatures in the sky
+t35|52|wide|||a vision of a small clear sunny seaside town with no towers and no fog, a huge ship sailing away from its bay, an old man writing in a notebook on a front step
+t35|56|wide|t_rink||an ice rink with a curling game, people sweeping in front of a sliding granite stone
+t35|58|medium|t_rink|E|the sturdy old woman with silver hair pushing a curling stone hard across the ice, determined
+t35|62|mwide|tom_cottage|T|thirty children crammed into a small kitchen eating hot soup, wet coats on hangers by the door, the cook laughing
+t35|64|insert|tom_cottage||a cat curled up by a warm fire
+t35|70|wide|pier_road||snow falling at night on a harbour street with new stones, gardens and a shed, glowing silver creatures singing in the sky above

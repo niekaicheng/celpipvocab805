@@ -11,7 +11,7 @@ for p in P:
         if len(ls) == 1: book[ls[0]] = v['word']
 PL = json.load(open('D:/games/celpipvocab805/_source/clear/plan.json'))
 WORLD = {'fog', 'tide', 'dice', 'attic', 'tidelight', 'marsh', 'bay', 'glow', 'sailor', 'notebook', 'mud'}
-OKW = {'tired', 'wheelchair', 'councillor', 'grey', 'floodwall', 'shone', 'shine', 'downstair', 'downstairs', 'politic', 'saltgrass', 'raj', 'ours', 'third', 'martin'}
+OKW = {'tired', 'wheelchair', 'councillor', 'grey', 'floodwall', 'shone', 'shine', 'downstair', 'downstairs', 'politic', 'saltgrass', 'raj', 'ours', 'third', 'martin', 'eleanor'}
 O = '123N45'; NAME = {'1': 'A1–A2', '2': 'B1', '3': 'B2', 'N': 'Acad', '4': 'C1', '5': 'C2+'}
 ALLT = {w for v in PL['new'].values() for w in v}
 ALIAS = {'smoked': 'smoke', 'glowing': 'glow', 'accustomed': 'accustom', 'unified': 'unify', 'exaggerated': 'exaggerate', 'clung': 'cling', 'knitting': 'knit', 'mistook': 'mistake', 'sewn': 'sew', 'appal': 'appall', 'appalled': 'appall', 'antibodie': 'antibody', 'singe': 'sing', 'enzymes': 'enzyme'}

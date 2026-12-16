@@ -1,522 +1,787 @@
 // CELPIP CLB 7 每日词汇 · Day 14 内容数据（由 src/day14.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 14,
+  "uid": 47,
   "level": "B2",
-  "theme": "社区、社会关系与社会问题 B2（2/2）",
-  "themeEn": "Community, Society & Social Issues (2/2)",
-  "subtitle": "第一层 · 场景 4：社区、社会关系与社会问题 B2（2/2） 全 13 词"
+  "theme": "考试缺口词：健康、身体与情绪 B2",
+  "themeEn": "Test Gap Words: Health, Body & Feelings",
+  "subtitle": "第一层：考试缺口词：健康、身体与情绪 B2 全 18 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "inhabit",
-    "pos": "v.",
-    "ipa": "/ɪnˈhæbɪt/",
-    "zh": "居住于、栖息于",
-    "en": "To live in a particular place.",
+    "word": "spinal",
+    "pos": "adj.",
+    "ipa": "/ˈspaɪnl/",
+    "zh": "脊椎的，脊柱的",
+    "en": "Connected with the spine, the line of bones down the middle of your back.",
     "collocations": [
-      "inhabited by",
-      "inhabit the area",
-      "densely inhabited"
+      "spinal cord",
+      "spinal injury"
     ],
-    "example": "Beavers and herons inhabit the wetlands behind the school.",
-    "exampleZh": "学校后面的湿地里栖息着河狸和苍鹭。",
+    "example": "After the car accident, doctors checked him for a spinal injury.",
+    "exampleZh": "车祸后，医生给他检查有没有脊椎损伤。",
     "related": [
-      "inhabitant (n.)",
-      "uninhabited (adj.)"
+      "spine (n.)"
     ],
     "stems": [
-      "inhabit",
-      "inhabits",
-      "inhabites",
-      "inhabited",
-      "inhabitd",
-      "inhabiting",
-      "inhabitly",
-      "inhabitted",
-      "inhabitting"
+      "spinal",
+      "spinals",
+      "spinales",
+      "spinaled",
+      "spinald",
+      "spinaling",
+      "spinally"
     ],
-    "celpipNote": "inhabit 是及物动词，后面直接跟地点，不加 in：inhabit the island。"
+    "celpipNote": "spinal cord 脊髓；spine 脊柱。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "4",
+        "9"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "exile",
-    "pos": "n. / v.",
-    "ipa": "/ˈeksaɪl/",
-    "zh": "流亡、放逐；流亡者",
-    "en": "The state of being forced to live outside your own country; a person in this situation.",
+    "word": "arthritis",
+    "pos": "n.",
+    "ipa": "/ɑːrˈθraɪtɪs/",
+    "zh": "关节炎",
+    "en": "A disease that makes the joints of the body painful and stiff.",
     "collocations": [
-      "live in exile",
-      "go into exile",
-      "political exile"
+      "suffer from arthritis",
+      "arthritis in the knees"
     ],
-    "example": "The writer lived in exile in Montreal for twenty years before returning home.",
-    "exampleZh": "那位作家在蒙特利尔流亡了二十年，才回到祖国。",
-    "related": [],
+    "example": "My grandmother has arthritis in her hands, so she finds it hard to open jars.",
+    "exampleZh": "我奶奶手上有关节炎，所以很难拧开瓶罐。",
+    "related": [
+      "arthritic (adj.)"
+    ],
     "stems": [
-      "exile",
-      "exiles",
-      "exilees",
-      "exileed",
-      "exiled",
-      "exileing",
-      "exilely",
-      "exiling"
+      "arthritis",
+      "arthritiss",
+      "arthritises",
+      "arthritised",
+      "arthritisd",
+      "arthritising",
+      "arthritisly"
     ],
-    "celpipNote": "in exile（流亡中）常见于新闻和人物传记。"
+    "celpipNote": "老年健康话题常见；阅读出现过针灸治疗的话题。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "9"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "autonomy",
+    "word": "cavity",
     "pos": "n.",
-    "ipa": "/ɔːˈtɑːnəmi/",
-    "zh": "自主权；自治",
-    "en": "The freedom to make your own decisions; the right of a group to govern itself.",
+    "ipa": "/ˈkævəti/",
+    "zh": "蛀牙，龋洞；腔",
+    "en": "A hole in a tooth; an empty space inside something.",
     "collocations": [
-      "personal autonomy",
-      "more autonomy",
-      "autonomy at work"
+      "have a cavity",
+      "fill a cavity",
+      "nasal cavity"
     ],
-    "example": "Many workers say that having autonomy is more important than a higher salary.",
-    "exampleZh": "许多员工说，拥有自主权比更高的工资更重要。",
+    "example": "The dentist found two cavities and asked me to eat less candy.",
+    "exampleZh": "牙医发现我有两颗蛀牙，让我少吃糖。",
     "related": [
-      "autonomous (adj.)"
+      "tooth decay"
     ],
     "stems": [
-      "autonomy",
-      "autonomys",
-      "autonomyes",
-      "autonomyed",
-      "autonomyd",
-      "autonomying",
-      "autonomyly",
-      "autonomies",
-      "autonomied",
-      "autonomily"
+      "cavity",
+      "cavitys",
+      "cavityes",
+      "cavityed",
+      "cavityd",
+      "cavitying",
+      "cavityly",
+      "cavities",
+      "cavitied",
+      "cavitily"
     ],
-    "celpipNote": "职场话题：Employees want more autonomy（员工想要更多自主权）。"
+    "celpipNote": "看牙医：I have two cavities（两颗蛀牙）；fill a cavity 补牙。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "1"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "inclusion",
+    "word": "mastication",
     "pos": "n.",
-    "ipa": "/ɪnˈkluːʒn/",
-    "zh": "包容、接纳；包括",
-    "en": "The practice of making sure that everyone, including people from different backgrounds or with disabilities, can take part.",
+    "ipa": "/ˌmæstɪˈkeɪʃn/",
+    "zh": "咀嚼（学术用词）",
+    "en": "The scientific word for chewing.",
     "collocations": [
-      "diversity and inclusion",
-      "social inclusion",
-      "inclusion of"
+      "the act of mastication"
     ],
-    "example": "The community centre is working on the inclusion of seniors in its sports programs.",
-    "exampleZh": "社区中心正努力让老年人也能参与它的体育项目。",
+    "example": "Scientists studied whether mastication, or chewing, helps students stay alert.",
+    "exampleZh": "科学家研究了咀嚼是否能帮助学生保持清醒。",
     "related": [
-      "include (v.)",
-      "inclusive (adj.)"
+      "chew (v.)",
+      "masticate (v.)"
     ],
     "stems": [
-      "inclusion",
-      "inclusions",
-      "inclusiones",
-      "inclusioned",
-      "inclusiond",
-      "inclusioning",
-      "inclusionly"
+      "mastication",
+      "mastications",
+      "masticationes",
+      "masticationed",
+      "masticationd",
+      "masticationing",
+      "masticationly"
     ],
-    "celpipNote": "加拿大职场流行语：diversity, equity and inclusion（多元、公平与包容）。"
+    "celpipNote": "学术文章里 = chewing，日常一律说 chew；阅读出现过嚼口香糖的研究。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "1"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "hostility",
+    "word": "paramedic",
     "pos": "n.",
-    "ipa": "/hɑːˈstɪləti/",
-    "zh": "敌意、敌对",
-    "en": "Unfriendly or angry feelings or behaviour.",
+    "ipa": "/ˌpærəˈmedɪk/",
+    "zh": "（救护车上的）急救员",
+    "en": "A person trained to give medical help in an emergency, usually in an ambulance.",
     "collocations": [
-      "open hostility",
-      "hostility towards",
-      "face hostility"
+      "call the paramedics",
+      "paramedics arrived"
     ],
-    "example": "The new neighbours were surprised by the hostility of the man next door.",
-    "exampleZh": "新邻居对隔壁男人的敌意感到吃惊。",
+    "example": "Paramedics arrived within ten minutes and took him to the hospital.",
+    "exampleZh": "急救员十分钟内就赶到，把他送去了医院。",
     "related": [
-      "hostile (adj.)"
+      "ambulance (n.)"
     ],
     "stems": [
-      "hostility",
-      "hostilitys",
-      "hostilityes",
-      "hostilityed",
-      "hostilityd",
-      "hostilitying",
-      "hostilityly",
-      "hostilities",
-      "hostilitied",
-      "hostilitily"
+      "paramedic",
+      "paramedics",
+      "paramedices",
+      "paramediced",
+      "paramedicd",
+      "paramedicing",
+      "paramedicly"
     ],
-    "celpipNote": "hostile 的名词形式；a hostile work environment（敌对的工作环境）也常用。"
+    "celpipNote": "救护车上的急救员叫 paramedic，不是 doctor。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "2"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "aggression",
+    "word": "contagion",
     "pos": "n.",
-    "ipa": "/əˈɡreʃn/",
-    "zh": "攻击性；侵略",
-    "en": "Angry or violent behaviour towards another person; an attack by one country on another.",
+    "ipa": "/kənˈteɪdʒən/",
+    "zh": "传染；传染病",
+    "en": "The spreading of a disease from one person to another.",
     "collocations": [
-      "act of aggression",
-      "signs of aggression",
-      "road aggression"
+      "risk of contagion",
+      "fear of contagion"
     ],
-    "example": "The coach removed the player from the game because of his aggression.",
-    "exampleZh": "教练因为那名球员动作太凶，把他换下了场。",
+    "example": "Schools closed for a week to reduce the risk of contagion.",
+    "exampleZh": "学校停课一周，以降低传染的风险。",
     "related": [
-      "aggressive (adj.)",
-      "aggressor (n.)"
+      "contagious (adj.)"
     ],
     "stems": [
-      "aggression",
-      "aggressions",
-      "aggressiones",
-      "aggressioned",
-      "aggressiond",
-      "aggressioning",
-      "aggressionly"
+      "contagion",
+      "contagions",
+      "contagiones",
+      "contagioned",
+      "contagiond",
+      "contagioning",
+      "contagionly",
+      "contagious"
     ],
-    "celpipNote": "注意形容词 aggressive 在商业里可以是褒义：an aggressive sales plan（积极进取的销售计划）。"
+    "celpipNote": "形容词 contagious 更常用：The flu is very contagious。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "7"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "confrontation",
-    "pos": "n.",
-    "ipa": "/ˌkɑːnfrʌnˈteɪʃn/",
-    "zh": "对抗、冲突",
-    "en": "A situation in which people argue angrily or fight.",
+    "word": "contract",
+    "pos": "v.",
+    "ipa": "/kənˈtrækt/",
+    "zh": "感染（疾病）；收缩",
+    "en": "To catch an illness; to become smaller or tighter.",
     "collocations": [
-      "avoid confrontation",
-      "a direct confrontation",
-      "confrontation with"
+      "contract a disease",
+      "contract a virus"
     ],
-    "example": "She wanted to avoid a confrontation, so she wrote the landlord a polite email.",
-    "exampleZh": "她想避免正面冲突，所以给房东写了一封礼貌的邮件。",
+    "example": "Travellers can contract malaria if they do not take the right medicine.",
+    "exampleZh": "旅行者如果不吃对的药，就可能感染疟疾。",
     "related": [
-      "confront (v.)",
-      "confrontational (adj.)"
+      "contract (n.) /ˈkɑːntrækt/ 合同"
     ],
     "stems": [
-      "confrontation",
-      "confrontations",
-      "confrontationes",
-      "confrontationed",
-      "confrontationd",
-      "confrontationing",
-      "confrontationly"
+      "contract",
+      "contracts",
+      "contractes",
+      "contracted",
+      "contractd",
+      "contracting",
+      "contractly"
     ],
-    "celpipNote": "I try to avoid confrontation（我尽量避免正面冲突）——口语题谈性格时可用。"
+    "celpipNote": "动词“感染”重音在后：contract a disease；名词“合同”重音在前。阅读出现过 contracting diseases。",
+    "freq": {
+      "tests": 6,
+      "n": 17,
+      "which": [
+        "2",
+        "4",
+        "5",
+        "7",
+        "10",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "restraint",
-    "pos": "n.",
-    "ipa": "/rɪˈstreɪnt/",
-    "zh": "克制、节制；限制",
-    "en": "Calm control of your feelings or actions; a rule or limit.",
+    "word": "relieve",
+    "pos": "v.",
+    "ipa": "/rɪˈliːv/",
+    "zh": "减轻，缓解；使放心",
+    "en": "To make pain, worry or a problem less bad.",
     "collocations": [
-      "show restraint",
-      "with restraint",
-      "spending restraint"
+      "relieve pain",
+      "relieve stress",
+      "be relieved"
     ],
-    "example": "The bus driver showed great restraint when a passenger started shouting at him.",
-    "exampleZh": "一名乘客开始冲他大喊时，公交司机表现得非常克制。",
+    "example": "A warm bath can help relieve muscle pain after exercise.",
+    "exampleZh": "运动后泡个热水澡能缓解肌肉酸痛。",
     "related": [
-      "restrain (v.)"
+      "relief (n.)",
+      "relieved (adj.)"
     ],
     "stems": [
-      "restraint",
-      "restraints",
-      "restraintes",
-      "restrainted",
-      "restraintd",
-      "restrainting",
-      "restraintly"
+      "relieve",
+      "relieves",
+      "relievees",
+      "relieveed",
+      "relieved",
+      "relieveing",
+      "relievely",
+      "relieving",
+      "relief"
     ],
-    "celpipNote": "show great restraint（表现出极大克制）常用于形容冷静处理冲突的人。"
+    "celpipNote": "I was relieved to hear… 听到……我松了一口气。",
+    "freq": {
+      "tests": 5,
+      "n": 7,
+      "which": [
+        "3",
+        "4",
+        "10",
+        "Set 13-1",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "parental",
-    "pos": "adj.",
-    "ipa": "/pəˈrentl/",
-    "zh": "父母的",
-    "en": "Related to parents or being a parent.",
+    "word": "cope",
+    "pos": "v.",
+    "ipa": "/koʊp/",
+    "zh": "应付，处理",
+    "en": "To deal successfully with a difficult situation.",
     "collocations": [
-      "parental leave",
-      "parental consent",
-      "parental controls"
+      "cope with stress",
+      "learn to cope",
+      "cope with change"
     ],
-    "example": "He took six months of parental leave after his daughter was born.",
-    "exampleZh": "女儿出生后，他休了六个月的育儿假。",
-    "related": [
-      "parent (n.)",
-      "parenting (n.)"
-    ],
+    "example": "Many newcomers find it hard to cope with the long, dark winters.",
+    "exampleZh": "很多新移民觉得很难熬过漫长而昏暗的冬天。",
+    "related": [],
     "stems": [
-      "parental",
-      "parentals",
-      "parentales",
-      "parentaled",
-      "parentald",
-      "parentaling",
-      "parentally"
+      "cope",
+      "copes",
+      "copees",
+      "copeed",
+      "coped",
+      "copeing",
+      "copely",
+      "coping"
     ],
-    "celpipNote": "加拿大 parental leave（育儿假）最长可达 18 个月，是职场高频词。"
+    "celpipNote": "必接 with：cope with pressure / change。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "10"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "maternal",
-    "pos": "adj.",
-    "ipa": "/məˈtɜːrnl/",
-    "zh": "母亲的；母系的",
-    "en": "Related to a mother or being a mother; related through the mother's side of the family.",
+    "word": "ordeal",
+    "pos": "n.",
+    "ipa": "/ɔːrˈdiːl/",
+    "zh": "痛苦的经历，折磨",
+    "en": "A very unpleasant and difficult experience.",
     "collocations": [
-      "maternal grandmother",
-      "maternal health",
-      "maternal instinct"
+      "a terrible ordeal",
+      "go through an ordeal"
     ],
-    "example": "My maternal grandmother taught me how to make dumplings.",
-    "exampleZh": "我外婆教会了我包饺子。",
-    "related": [
-      "maternity (n.)",
-      "paternal (adj.) 父亲的"
-    ],
+    "example": "Waiting fourteen hours in the emergency room was a real ordeal.",
+    "exampleZh": "在急诊室等十四个小时，真是一场折磨。",
+    "related": [],
     "stems": [
-      "maternal",
-      "maternals",
-      "maternales",
-      "maternaled",
-      "maternald",
-      "maternaling",
-      "maternally"
+      "ordeal",
+      "ordeals",
+      "ordeales",
+      "ordealed",
+      "ordeald",
+      "ordealing",
+      "ordeally"
     ],
-    "celpipNote": "maternal grandmother = 外婆；paternal grandmother = 奶奶。maternity leave = 产假。"
+    "celpipNote": "常用于“熬过一场磨难”：After the ordeal, she needed a long rest.",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "7"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "sacred",
-    "pos": "adj.",
-    "ipa": "/ˈseɪkrɪd/",
-    "zh": "神圣的；不可侵犯的",
-    "en": "Connected with God or religion; very important and treated with great respect.",
+    "word": "blush",
+    "pos": "v.",
+    "ipa": "/blʌʃ/",
+    "zh": "脸红",
+    "en": "To become red in the face because you feel shy or embarrassed.",
     "collocations": [
-      "sacred site",
-      "sacred to",
-      "nothing is sacred"
+      "blush with embarrassment",
+      "make someone blush"
     ],
-    "example": "The hill is a sacred site for the local First Nation.",
-    "exampleZh": "这座山是当地原住民族的圣地。",
+    "example": "He blushed when the teacher read his poem aloud to the class.",
+    "exampleZh": "老师在全班面前朗读他的诗时，他脸红了。",
     "related": [],
     "stems": [
-      "sacred",
-      "sacreds",
-      "sacredes",
-      "sacreded",
-      "sacredd",
-      "sacreding",
-      "sacredly",
-      "sacredded",
-      "sacredding"
+      "blush",
+      "blushs",
+      "blushes",
+      "blushed",
+      "blushd",
+      "blushing",
+      "blushly"
     ],
-    "celpipNote": "原住民语境：sacred land / sacred sites（圣地）；也可比喻：Sunday dinner is sacred in our family。"
+    "celpipNote": "听力出现过紧张时的表现：start to blush, palms get sweaty。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "9"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "cult",
-    "pos": "n. / adj.",
-    "ipa": "/kʌlt/",
-    "zh": "邪教；狂热崇拜；（作品）小众热门的",
-    "en": "A small religious group with extreme beliefs; also something very popular with a particular group of fans.",
+    "word": "mortify",
+    "pos": "v.",
+    "ipa": "/ˈmɔːrtɪfaɪ/",
+    "zh": "使难堪，使羞愧",
+    "en": "To make someone feel very embarrassed or ashamed.",
     "collocations": [
-      "cult following",
-      "cult film",
-      "religious cult"
+      "be mortified",
+      "absolutely mortified"
     ],
-    "example": "The small café has a cult following among university students.",
-    "exampleZh": "这家小咖啡馆在大学生里有一批死忠粉。",
-    "related": [],
+    "example": "I was mortified when my phone rang during the job interview.",
+    "exampleZh": "面试时我的手机响了，我窘得要命。",
+    "related": [
+      "mortifying (adj.)"
+    ],
     "stems": [
-      "cult",
-      "cults",
-      "cultes",
-      "culted",
-      "cultd",
-      "culting",
-      "cultly"
+      "mortify",
+      "mortifys",
+      "mortifyes",
+      "mortifyed",
+      "mortifyd",
+      "mortifying",
+      "mortifyly",
+      "mortifies",
+      "mortified",
+      "mortifily"
     ],
-    "celpipNote": "cult following（一批狂热粉丝）、cult classic（小众经典）是中性甚至褒义的用法。"
+    "celpipNote": "比 embarrassed 强烈得多，常用 I was mortified（我窘死了）。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "10"
+      ]
+    }
   },
   {
     "id": 13,
-    "word": "worship",
-    "pos": "v. / n.",
-    "ipa": "/ˈwɜːrʃɪp/",
-    "zh": "礼拜、崇拜；敬仰",
-    "en": "To show respect and love for a god; to admire someone very much.",
+    "word": "tease",
+    "pos": "v.",
+    "ipa": "/tiːz/",
+    "zh": "取笑，逗弄",
+    "en": "To laugh at someone or say funny or unkind things about them.",
     "collocations": [
-      "place of worship",
-      "freedom of worship",
-      "worship someone"
+      "tease someone about",
+      "gentle teasing"
     ],
-    "example": "Our street has three places of worship: a church, a mosque and a temple.",
-    "exampleZh": "我们这条街上有三处礼拜场所：一座教堂、一座清真寺和一座寺庙。",
+    "example": "His friends teased him about his new haircut.",
+    "exampleZh": "朋友们拿他的新发型取笑他。",
+    "related": [],
+    "stems": [
+      "tease",
+      "teases",
+      "teasees",
+      "teaseed",
+      "teased",
+      "teaseing",
+      "teasely",
+      "teasing"
+    ],
+    "celpipNote": "朋友间开玩笑：Don't tease your sister about her haircut.",
+    "freq": {
+      "tests": 3,
+      "n": 4,
+      "which": [
+        "3",
+        "Set 12-1",
+        "Set 12-2"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "word": "spite",
+    "pos": "n.",
+    "ipa": "/spaɪt/",
+    "zh": "恶意；(in spite of) 尽管",
+    "en": "A wish to hurt or annoy someone; (in spite of) without being stopped by.",
+    "collocations": [
+      "in spite of",
+      "out of spite"
+    ],
+    "example": "In spite of the heavy rain, the outdoor concert went ahead.",
+    "exampleZh": "尽管下着大雨，露天音乐会还是照常举行了。",
     "related": [
-      "worshipper (n.)"
+      "despite (prep.)"
     ],
     "stems": [
-      "worship",
-      "worships",
-      "worshipes",
-      "worshiped",
-      "worshipd",
-      "worshiping",
-      "worshiply",
-      "worshipped",
-      "worshipping"
+      "spite",
+      "spites",
+      "spitees",
+      "spiteed",
+      "spited",
+      "spiteing",
+      "spitely",
+      "spiting"
     ],
-    "celpipNote": "place of worship（礼拜场所）是对教堂、清真寺、寺庙等的统称。"
+    "celpipNote": "in spite of = despite（后接名词或 doing）；out of spite 出于恶意。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "4"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "word": "mercy",
+    "pos": "n.",
+    "ipa": "/ˈmɜːrsi/",
+    "zh": "仁慈；(at the mercy of) 任凭……摆布",
+    "en": "Kindness to someone you could punish; (at the mercy of) unable to protect yourself from.",
+    "collocations": [
+      "at the mercy of",
+      "show mercy"
+    ],
+    "example": "Small boats are at the mercy of the weather on the open sea.",
+    "exampleZh": "在开阔的海上，小船只能听天由命。",
+    "related": [
+      "merciful (adj.)"
+    ],
+    "stems": [
+      "mercy",
+      "mercys",
+      "mercyes",
+      "mercyed",
+      "mercyd",
+      "mercying",
+      "mercyly",
+      "mercies",
+      "mercied",
+      "mercily"
+    ],
+    "celpipNote": "阅读出现过：novice paddlers are often at the mercy of strong currents。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "2"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "word": "alienation",
+    "pos": "n.",
+    "ipa": "/ˌeɪliəˈneɪʃn/",
+    "zh": "疏离感，隔阂",
+    "en": "The feeling that you do not belong or are not part of a group.",
+    "collocations": [
+      "a sense of alienation",
+      "feelings of alienation"
+    ],
+    "example": "Some newcomers feel a sense of alienation in their first year.",
+    "exampleZh": "有些新移民在第一年会有一种疏离感。",
+    "related": [
+      "alienate (v.)"
+    ],
+    "stems": [
+      "alienation",
+      "alienations",
+      "alienationes",
+      "alienationed",
+      "alienationd",
+      "alienationing",
+      "alienationly",
+      "alienate"
+    ],
+    "celpipNote": "社会话题：remote work can lead to a sense of alienation。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "9"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "word": "distraction",
+    "pos": "n.",
+    "ipa": "/dɪˈstrækʃn/",
+    "zh": "使人分心的事",
+    "en": "Something that takes your attention away from what you are doing.",
+    "collocations": [
+      "a big distraction",
+      "driver distraction"
+    ],
+    "example": "Phones are the biggest distraction for students during class.",
+    "exampleZh": "手机是学生上课时最大的干扰。",
+    "related": [
+      "distract (v.)",
+      "distracting (adj.)"
+    ],
+    "stems": [
+      "distraction",
+      "distractions",
+      "distractiones",
+      "distractioned",
+      "distractiond",
+      "distractioning",
+      "distractionly",
+      "distract",
+      "distracting"
+    ],
+    "celpipNote": "阅读出现过：the sign is highly distracting（让司机分心）。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "6"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "word": "dedication",
+    "pos": "n.",
+    "ipa": "/ˌdedɪˈkeɪʃn/",
+    "zh": "奉献，投入",
+    "en": "Hard work and effort that you give to something you care about.",
+    "collocations": [
+      "hard work and dedication",
+      "dedication to"
+    ],
+    "example": "The nurses were thanked for their dedication during the pandemic.",
+    "exampleZh": "护士们在疫情期间的奉献得到了感谢。",
+    "related": [
+      "dedicate (v.)",
+      "dedicated (adj.)"
+    ],
+    "stems": [
+      "dedication",
+      "dedications",
+      "dedicationes",
+      "dedicationed",
+      "dedicationd",
+      "dedicationing",
+      "dedicationly"
+    ],
+    "celpipNote": "感谢信常用：Thank you for your hard work and dedication.",
+    "freq": {
+      "tests": 3,
+      "n": 3,
+      "which": [
+        "4",
+        "10",
+        "Set 12-2"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "A Neighbourhood Learns to Share Space";
-const PASSAGE_TITLE_ZH = "一个社区学会共享空间";
+const PASSAGE_TITLE = "A Long Night in the ER";
+const PASSAGE_TITLE_ZH = "急诊室的漫长一夜";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Over the last ten years, families from more than forty countries have come to inhabit our small neighbourhood.",
-    "zh": "过去十年里，来自四十多个国家的家庭陆续住进了我们这个小社区。",
+    "en": "Last winter my father slipped on the ice, and we were afraid he had a spinal injury.",
+    "zh": "去年冬天，我父亲在冰上滑倒了，我们担心他伤到了脊椎。",
     "words": [
-      "inhabit"
+      "spinal"
     ]
   },
   {
     "id": 2,
-    "en": "Some came for work, while others arrived after years in exile from their home countries.",
-    "zh": "有的人为工作而来，有的则是在流亡多年之后才来到这里。",
+    "en": "The paramedics arrived quickly, but the wait at the hospital became a real ordeal.",
+    "zh": "急救员很快就到了，可在医院的等待成了一场真正的折磨。",
     "words": [
-      "exile"
+      "paramedic",
+      "ordeal"
     ]
   },
   {
     "id": 3,
-    "en": "Our street now has four places of worship, and each one feels sacred to the people who use it.",
-    "zh": "我们这条街现在有四处礼拜场所，每一处对使用它的人来说都是神圣的。",
+    "en": "The emergency room was full of people who had contracted the flu, and the staff worked hard to limit the risk of contagion.",
+    "zh": "急诊室里挤满了得流感的人，医护人员尽力降低传染风险。",
     "words": [
-      "sacred",
-      "worship"
+      "contagion",
+      "contract"
     ]
   },
   {
     "id": 4,
-    "en": "Last year, a plan to build a parking lot next to one temple led to open hostility at a public meeting.",
-    "zh": "去年，一个在某座寺庙旁修停车场的计划，在一次公开会议上引发了公开的敌意。",
+    "en": "In spite of the long wait, my father joked with the nurses and teased me about my messy hair.",
+    "zh": "尽管等了很久，父亲还跟护士开玩笑，拿我乱糟糟的头发取笑我。",
     "words": [
-      "hostility"
+      "tease",
+      "spite"
     ]
   },
   {
     "id": 5,
-    "en": "One man accused the temple of acting like a cult, and the meeting almost turned into a confrontation.",
-    "zh": "一个男人指责那座寺庙像个邪教，会议差点演变成正面冲突。",
+    "en": "He has had arthritis in his knees for years, so he has learned to cope with pain.",
+    "zh": "他膝盖有关节炎很多年了，早就学会了忍痛。",
     "words": [
-      "confrontation",
-      "cult"
+      "arthritis",
+      "cope"
     ]
   },
   {
     "id": 6,
-    "en": "The chair showed great restraint; she stopped the meeting and asked everyone to come back a week later.",
-    "zh": "主持人表现得非常克制；她暂停了会议，请大家一周后再来。",
+    "en": "A nurse gave him medicine to relieve the pain, and he thanked her for her dedication.",
+    "zh": "一位护士给他止痛药，他感谢她的尽心尽力。",
     "words": [
-      "restraint"
+      "relieve",
+      "dedication"
     ]
   },
   {
     "id": 7,
-    "en": "At the second meeting, the city introduced a new inclusion program for local groups.",
-    "zh": "第二次会议上，市政府推出了一个面向本地团体的新包容计划。",
+    "en": "Next to us sat a teenager with a painful cavity, who used his phone as a distraction.",
+    "zh": "我们旁边坐着一个蛀牙疼的少年，他靠玩手机分散注意力。",
     "words": [
-      "inclusion"
+      "cavity",
+      "distraction"
     ]
   },
   {
     "id": 8,
-    "en": "Each group was given more autonomy to plan events, as long as they shared the community hall fairly.",
-    "zh": "只要公平共用社区礼堂，每个团体在策划活动时都有了更大的自主权。",
+    "en": "When his mother told him to stop chewing gum, my father, a retired science teacher, explained that mastication is just the scientific word for chewing.",
+    "zh": "他妈妈让他别嚼口香糖了，我父亲是退休的科学老师，解释说 mastication 不过是“咀嚼”的学术说法。",
     "words": [
-      "autonomy"
+      "mastication"
     ]
   },
   {
     "id": 9,
-    "en": "A group of mothers started a weekly playgroup, and parental volunteers took turns running it.",
-    "zh": "一群母亲开办了每周一次的游戏小组，由家长志愿者轮流负责。",
+    "en": "The boy blushed and his mother looked mortified, but then everyone laughed.",
+    "zh": "男孩脸红了，他妈妈也窘得不行，但随后大家都笑了。",
     "words": [
-      "parental"
+      "blush",
+      "mortify"
     ]
   },
   {
     "id": 10,
-    "en": "Many of the children learned their first English words there, often with a maternal grandmother sitting nearby.",
-    "zh": "许多孩子在那里学会了最早的几个英语单词，旁边常常坐着他们的外婆。",
+    "en": "For a moment, the feeling of alienation in that cold waiting room disappeared.",
+    "zh": "那一刻，冰冷候诊室里的疏离感消失了。",
     "words": [
-      "maternal"
+      "alienation"
     ]
   },
   {
     "id": 11,
-    "en": "Police reports of aggression in the neighbourhood dropped by half the next year.",
-    "zh": "第二年，社区里的攻击性事件报警数量下降了一半。",
+    "en": "At 4 a.m. the X-ray showed nothing serious, and we drove home, no longer at the mercy of the hospital clock.",
+    "zh": "凌晨四点，X 光显示没什么大碍，我们开车回家，终于不用再被医院的时钟摆布了。",
     "words": [
-      "aggression"
+      "mercy"
     ]
-  },
-  {
-    "id": 12,
-    "en": "The man who had shouted at the meeting now volunteers at the playgroup every Saturday.",
-    "zh": "当初在会上大喊的那个男人，现在每周六都在游戏小组做志愿者。",
-    "words": []
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What caused the open hostility at the first meeting?",
+    "question": "1. Why did the family go to the hospital?",
     "options": [
-      "A plan to build a parking lot beside a temple",
-      "A new playgroup for children",
-      "A rise in police reports",
-      "A plan to close the community hall"
-    ],
-    "answer": 0,
-    "explanation": "第 4 句：a plan to build a parking lot next to one temple led to open hostility…"
-  },
-  {
-    "question": "2. How did the chair handle the angry meeting?",
-    "options": [
-      "She called the police",
-      "She stayed calm and postponed the meeting",
-      "She agreed with the man who was shouting",
-      "She cancelled the parking lot plan immediately"
+      "The father had the flu",
+      "The father slipped and might have hurt his spine",
+      "The writer had a cavity",
+      "The father's arthritis got worse"
     ],
     "answer": 1,
-    "explanation": "第 6 句：she stopped the meeting and asked everyone to come back a week later。"
+    "explanation": "第 1 句：my father slipped on the ice, and we were afraid he had a spinal injury。"
   },
   {
-    "question": "3. What does the last sentence suggest?",
+    "question": "2. Why was there a risk of contagion in the emergency room?",
     "options": [
-      "The man moved away from the neighbourhood",
-      "The man still does not trust the temple",
-      "The man's attitude changed over time",
-      "The playgroup was closed because of him"
+      "A nurse was sick",
+      "Many people there had the flu",
+      "The room was cold",
+      "The teenager had a cavity"
+    ],
+    "answer": 1,
+    "explanation": "第 3 句：full of people who had contracted the flu。"
+  },
+  {
+    "question": "3. What did the X-ray show?",
+    "options": [
+      "A spinal injury",
+      "A broken knee",
+      "Nothing serious",
+      "Arthritis in the back"
     ],
     "answer": 2,
-    "explanation": "当初大喊的人现在每周去做志愿者，说明他的态度改变了。"
+    "explanation": "最后一句：the X-ray showed nothing serious。"
   }
 ];

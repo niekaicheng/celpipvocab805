@@ -1,542 +1,697 @@
 // CELPIP CLB 7 每日词汇 · Day 21 内容数据（由 src/day21.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 21,
+  "uid": 49,
   "level": "B2",
-  "theme": "人际关系、情感与个人行为 B2（3/3）",
-  "themeEn": "Relationships, Emotions & Behaviour (3/3)",
-  "subtitle": "第一层 · 场景 7：人际关系、情感与个人行为 B2（3/3） 全 14 词"
+  "theme": "考试缺口词：描述与评价（形容词、副词） B2",
+  "themeEn": "Test Gap Words: Describing & Judging",
+  "subtitle": "第一层：考试缺口词：描述与评价（形容词、副词） B2 全 15 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "utterance",
-    "pos": "n.",
-    "ipa": "/ˈʌtərəns/",
-    "zh": "话语、言辞；说话",
-    "en": "Something that someone says; the act of speaking.",
+    "word": "genuine",
+    "pos": "adj.",
+    "ipa": "/ˈdʒenjuɪn/",
+    "zh": "真正的；真诚的",
+    "en": "Real, not fake; sincere and honest.",
     "collocations": [
-      "a single utterance",
-      "public utterances",
-      "every utterance"
+      "genuine leather",
+      "a genuine interest",
+      "genuine concern"
     ],
-    "example": "The baby's first utterance was something that sounded like \"dog\".",
-    "exampleZh": "宝宝说出的第一个词听起来像 “dog”。",
+    "example": "He showed a genuine interest in helping new employees.",
+    "exampleZh": "他是真心愿意帮助新员工。",
     "related": [
-      "utter (v.)"
+      "genuinely (adv.)"
     ],
     "stems": [
-      "utterance",
-      "utterances",
-      "utterancees",
-      "utteranceed",
-      "utteranced",
-      "utteranceing",
-      "utterancely",
-      "utterancing"
+      "genuine",
+      "genuines",
+      "genuinees",
+      "genuineed",
+      "genuined",
+      "genuineing",
+      "genuinely",
+      "genuining"
     ],
-    "celpipNote": "较书面，语言学和新闻里常见，指“说出口的一句话”。"
+    "celpipNote": "读音 /ˈdʒenjuɪn/，结尾不读 \"line\"。",
+    "freq": {
+      "tests": 4,
+      "n": 7,
+      "which": [
+        "2",
+        "3",
+        "4",
+        "10"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "shrug",
-    "pos": "v. / n.",
-    "ipa": "/ʃrʌɡ/",
-    "zh": "耸肩",
-    "en": "To raise your shoulders to show that you do not know or do not care.",
+    "word": "desirable",
+    "pos": "adj.",
+    "ipa": "/dɪˈzaɪərəbl/",
+    "zh": "令人向往的；理想的，有加分的",
+    "en": "Wanted by many people; good to have.",
     "collocations": [
-      "shrug your shoulders",
-      "shrug it off",
-      "with a shrug"
+      "a desirable neighbourhood",
+      "highly desirable",
+      "desirable skills"
     ],
-    "example": "When I asked where the manager was, the cashier just shrugged.",
-    "exampleZh": "我问经理在哪儿，收银员只是耸了耸肩。",
-    "related": [],
+    "example": "Experience with Excel is desirable but not required for this job.",
+    "exampleZh": "这份工作会用 Excel 是加分项，但不是必需的。",
+    "related": [
+      "desire (n. / v.)"
+    ],
     "stems": [
-      "shrug",
-      "shrugs",
-      "shruges",
-      "shruged",
-      "shrugd",
-      "shruging",
-      "shrugly",
-      "shrugged",
-      "shrugging"
+      "desirable",
+      "desirables",
+      "desirablees",
+      "desirableed",
+      "desirabled",
+      "desirableing",
+      "desirablely",
+      "desirabling"
     ],
-    "celpipNote": "shrug off（不当回事、甩掉）：She shrugged off the criticism。"
+    "celpipNote": "招聘：French is desirable but not required（会法语加分，但不强制）。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "5",
+        "10"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "toss",
-    "pos": "v. / n.",
-    "ipa": "/tɔːs/",
-    "zh": "扔、抛；（翻来覆去）",
-    "en": "To throw something lightly; to move around restlessly; to throw a coin to decide something.",
+    "word": "akin",
+    "pos": "adj.",
+    "ipa": "/əˈkɪn/",
+    "zh": "类似的",
+    "en": "(akin to) similar to.",
     "collocations": [
-      "toss a coin",
-      "toss and turn",
-      "toss a salad"
+      "akin to"
     ],
-    "example": "I tossed and turned all night because of the noise next door.",
-    "exampleZh": "隔壁太吵，我整晚辗转反侧。",
-    "related": [],
+    "example": "For many newcomers, the first Canadian winter is akin to living on another planet.",
+    "exampleZh": "对很多新移民来说，第一个加拿大冬天就像住在另一个星球上。",
+    "related": [
+      "similar to"
+    ],
     "stems": [
-      "toss",
-      "tosss",
-      "tosses",
-      "tossed",
-      "tossd",
-      "tossing",
-      "tossly"
+      "akin",
+      "akins",
+      "akines",
+      "akined",
+      "akind",
+      "akining",
+      "akinly",
+      "akinned",
+      "akinning"
     ],
-    "celpipNote": "toss and turn（辗转反侧）描述失眠；toss a salad（拌沙拉）。"
+    "celpipNote": "只用 be akin to = be similar to，偏正式。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "9"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "slam",
-    "pos": "v. / n.",
-    "ipa": "/slæm/",
-    "zh": "砰地关上；猛摔；猛烈抨击",
-    "en": "To shut something loudly and with force; to criticize strongly.",
+    "word": "stern",
+    "pos": "adj. / n.",
+    "ipa": "/stɜːrn/",
+    "zh": "严厉的；船尾",
+    "en": "Serious and strict; (noun) the back part of a ship.",
     "collocations": [
-      "slam the door",
-      "slam on the brakes",
-      "slam a decision"
+      "a stern warning",
+      "a stern look",
+      "the stern of the boat"
     ],
-    "example": "He was so angry that he slammed the door on his way out.",
-    "exampleZh": "他气坏了，出门时砰地摔上了门。",
-    "related": [],
+    "example": "The principal gave the students a stern warning about using phones in class.",
+    "exampleZh": "校长严厉警告学生不许在课上用手机。",
+    "related": [
+      "strict (adj.)"
+    ],
     "stems": [
-      "slam",
-      "slams",
-      "slames",
-      "slamed",
-      "slamd",
-      "slaming",
-      "slamly",
-      "slammed",
-      "slamming"
+      "stern",
+      "sterns",
+      "sternes",
+      "sterned",
+      "sternd",
+      "sterning",
+      "sternly"
     ],
-    "celpipNote": "新闻标题常用 slam 表示“抨击”：Residents slam new parking fees。"
+    "celpipNote": "阅读出现过 a stern letter（措辞严厉的信）；名词 stern = 船尾（bow 船头）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "5"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "scramble",
-    "pos": "v. / n.",
-    "ipa": "/ˈskræmbl/",
-    "zh": "争抢；仓促行动；（手脚并用地）爬",
-    "en": "To move or act quickly and in a disorganized way; to compete for something; to climb using hands and feet.",
+    "word": "scarce",
+    "pos": "adj.",
+    "ipa": "/skers/",
+    "zh": "稀少的，缺乏的",
+    "en": "Not available in large amounts; hard to find.",
     "collocations": [
-      "scramble for",
-      "a last-minute scramble",
-      "scrambled eggs"
+      "scarce resources",
+      "water is scarce"
     ],
-    "example": "There was a last-minute scramble to find tickets before the show.",
-    "exampleZh": "演出前，大家在最后一刻手忙脚乱地找票。",
-    "related": [],
+    "example": "Affordable apartments are becoming scarce in big cities.",
+    "exampleZh": "大城市里便宜的公寓越来越少了。",
+    "related": [
+      "scarcity (n.)",
+      "scarcely (adv.)"
+    ],
     "stems": [
-      "scramble",
-      "scrambles",
-      "scramblees",
-      "scrambleed",
-      "scrambled",
-      "scrambleing",
-      "scramblely",
-      "scrambling"
+      "scarce",
+      "scarces",
+      "scarcees",
+      "scarceed",
+      "scarced",
+      "scarceing",
+      "scarcely",
+      "scarcing",
+      "scarcer",
+      "scarcity"
     ],
-    "celpipNote": "scrambled eggs（炒蛋）就来自这个词；a scramble for seats（抢座位）。"
+    "celpipNote": "阅读出现过 As crude oil becomes scarcer…；比较级 scarcer。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "4"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "stagger",
-    "pos": "v.",
-    "ipa": "/ˈstæɡər/",
-    "zh": "蹒跚、摇晃；使震惊；错开（时间）",
-    "en": "To walk with difficulty, almost falling; to shock someone; to arrange things so they do not happen at the same time.",
+    "word": "critically",
+    "pos": "adv.",
+    "ipa": "/ˈkrɪtɪkli/",
+    "zh": "批判性地；严重地",
+    "en": "In a way that judges carefully; very seriously.",
     "collocations": [
-      "stagger home",
-      "staggered start times",
-      "a staggering amount"
+      "think critically",
+      "critically ill",
+      "critically important"
     ],
-    "example": "The school staggered lunch times so the cafeteria would not be too crowded.",
-    "exampleZh": "学校错开了午饭时间，免得食堂太挤。",
+    "example": "Good students learn to think critically about what they read online.",
+    "exampleZh": "好学生会学着批判性地看待网上读到的东西。",
     "related": [
-      "staggering (adj.) 惊人的"
+      "critical (adj.)",
+      "criticize (v.)"
     ],
     "stems": [
-      "stagger",
-      "staggers",
-      "staggeres",
-      "staggered",
-      "staggerd",
-      "staggering",
-      "staggerly",
-      "staggerred",
-      "staggerring"
+      "critically",
+      "criticallys",
+      "criticallyes",
+      "criticallyed",
+      "criticallyd",
+      "criticallying",
+      "criticallyly",
+      "criticallies",
+      "criticallied",
+      "criticallily",
+      "critical"
     ],
-    "celpipNote": "职场常见：staggered shifts（错峰排班）；a staggering number（惊人的数字）。"
+    "celpipNote": "两个义：think critically（批判性思考）；critically ill（病危）。",
+    "freq": {
+      "tests": 1,
+      "n": 3,
+      "which": [
+        "10"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "parade",
-    "pos": "n. / v.",
-    "ipa": "/pəˈreɪd/",
-    "zh": "游行；炫耀",
-    "en": "A public celebration where people walk or ride through the streets; to show something off proudly.",
+    "word": "drastically",
+    "pos": "adv.",
+    "ipa": "/ˈdræstɪkli/",
+    "zh": "大幅度地，剧烈地",
+    "en": "In a sudden and very big way.",
     "collocations": [
-      "Santa Claus Parade",
-      "a parade of",
-      "parade around"
+      "change drastically",
+      "drastically reduce"
     ],
-    "example": "Thousands of families lined the street to watch the Canada Day parade.",
-    "exampleZh": "成千上万的家庭排在街边观看加拿大国庆游行。",
-    "related": [],
+    "example": "The number of tourists dropped drastically after the bridge closed.",
+    "exampleZh": "桥关闭后，游客数量大幅下降。",
+    "related": [
+      "drastic (adj.)"
+    ],
     "stems": [
-      "parade",
-      "parades",
-      "paradees",
-      "paradeed",
-      "paraded",
-      "paradeing",
-      "paradely",
-      "parading"
+      "drastically",
+      "drasticallys",
+      "drasticallyes",
+      "drasticallyed",
+      "drasticallyd",
+      "drasticallying",
+      "drasticallyly",
+      "drasticallies",
+      "drasticallied",
+      "drasticallily",
+      "drastic"
     ],
-    "celpipNote": "多伦多 Santa Claus Parade 是每年十一月的大型活动。"
+    "celpipNote": "描述数据变化：Prices rose drastically.",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "6"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "stroll",
-    "pos": "v. / n.",
-    "ipa": "/stroʊl/",
-    "zh": "散步、溜达",
-    "en": "To walk in a slow, relaxed way.",
+    "word": "marginally",
+    "pos": "adv.",
+    "ipa": "/ˈmɑːrdʒɪnəli/",
+    "zh": "稍微，略微",
+    "en": "By a very small amount.",
     "collocations": [
-      "go for a stroll",
-      "stroll along",
-      "a short stroll"
+      "marginally better",
+      "marginally higher"
     ],
-    "example": "After dinner, we strolled along the waterfront and watched the sunset.",
-    "exampleZh": "晚饭后，我们沿着水边散步，看日落。",
+    "example": "The new phone is only marginally faster than the old one.",
+    "exampleZh": "新手机只比旧的快一点点。",
     "related": [
-      "stroller (n.) 婴儿车"
+      "marginal (adj.)"
     ],
     "stems": [
-      "stroll",
-      "strolls",
-      "strolles",
-      "strolled",
-      "strolld",
-      "strolling",
-      "strollly"
+      "marginally",
+      "marginallys",
+      "marginallyes",
+      "marginallyed",
+      "marginallyd",
+      "marginallying",
+      "marginallyly",
+      "marginallies",
+      "marginallied",
+      "marginallily"
     ],
-    "celpipNote": "派生词 stroller（婴儿推车）在加拿大非常常用。"
+    "celpipNote": "和 drastically 相反：变化很小。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "2",
+        "5"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "chant",
-    "pos": "v. / n.",
-    "ipa": "/tʃænt/",
-    "zh": "反复喊；吟唱",
-    "en": "To repeat words or a phrase again and again, often loudly in a group.",
+    "word": "practically",
+    "pos": "adv.",
+    "ipa": "/ˈpræktɪkli/",
+    "zh": "几乎；实际上",
+    "en": "Almost; in a practical way.",
     "collocations": [
-      "chant slogans",
-      "the crowd chanted",
-      "a loud chant"
+      "practically empty",
+      "practically impossible"
     ],
-    "example": "The fans chanted the team's name until the players came back on the ice.",
-    "exampleZh": "球迷们不停地喊着球队的名字，直到球员回到冰场上。",
-    "related": [],
+    "example": "By the time we arrived, the bakery was practically empty.",
+    "exampleZh": "等我们到的时候，面包店几乎卖空了。",
+    "related": [
+      "practical (adj.)"
+    ],
     "stems": [
-      "chant",
-      "chants",
-      "chantes",
-      "chanted",
-      "chantd",
-      "chanting",
-      "chantly"
+      "practically",
+      "practicallys",
+      "practicallyes",
+      "practicallyed",
+      "practicallyd",
+      "practicallying",
+      "practicallyly",
+      "practicallies",
+      "practicallied",
+      "practicallily"
     ],
-    "celpipNote": "球迷和抗议人群常 chant；宗教场合也有 chanting。"
+    "celpipNote": "口语 practically = almost：The store was practically empty.",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "10"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "preach",
-    "pos": "v.",
-    "ipa": "/priːtʃ/",
-    "zh": "布道；说教",
-    "en": "To give a religious talk; to give moral advice in an annoying way.",
+    "word": "promptly",
+    "pos": "adv.",
+    "ipa": "/ˈprɑːmptli/",
+    "zh": "迅速地；准时地",
+    "en": "Quickly and without delay; exactly at the right time.",
     "collocations": [
-      "preach to",
-      "practise what you preach",
-      "stop preaching"
+      "respond promptly",
+      "start promptly at 9"
     ],
-    "example": "My father always told us to practise what we preach.",
-    "exampleZh": "我父亲总告诉我们要言行一致。",
+    "example": "Thank you for responding so promptly to my complaint.",
+    "exampleZh": "感谢您这么快回复我的投诉。",
     "related": [
-      "preacher (n.)"
+      "prompt (adj.)"
     ],
     "stems": [
-      "preach",
-      "preachs",
-      "preaches",
-      "preached",
-      "preachd",
-      "preaching",
-      "preachly"
+      "promptly",
+      "promptlys",
+      "promptlyes",
+      "promptlyed",
+      "promptlyd",
+      "promptlying",
+      "promptlyly",
+      "promptlies",
+      "promptlied",
+      "promptlily"
     ],
-    "celpipNote": "Practise what you preach（言行一致）是常用俗语。"
+    "celpipNote": "投诉信常用：I would appreciate it if you could deal with this promptly.",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "4"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "evoke",
-    "pos": "v.",
-    "ipa": "/ɪˈvoʊk/",
-    "zh": "唤起、引起（感情、回忆）",
-    "en": "To bring a feeling, memory or image into someone's mind.",
+    "word": "readily",
+    "pos": "adv.",
+    "ipa": "/ˈredɪli/",
+    "zh": "容易地；乐意地",
+    "en": "Easily, without difficulty; quickly and willingly.",
     "collocations": [
-      "evoke memories",
-      "evoke feelings",
-      "evoke a sense of"
+      "readily available",
+      "readily agree",
+      "readily admit"
     ],
-    "example": "The smell of fresh bread evokes memories of my grandmother's kitchen.",
-    "exampleZh": "新鲜面包的香味唤起了我对外婆厨房的回忆。",
+    "example": "Fresh vegetables are not readily available in northern communities.",
+    "exampleZh": "北方社区不容易买到新鲜蔬菜。",
     "related": [
-      "evocative (adj.)"
+      "ready (adj.)"
     ],
     "stems": [
-      "evoke",
-      "evokes",
-      "evokees",
-      "evokeed",
-      "evoked",
-      "evokeing",
-      "evokely",
-      "evoking"
+      "readily",
+      "readilys",
+      "readilyes",
+      "readilyed",
+      "readilyd",
+      "readilying",
+      "readilyly",
+      "readilies",
+      "readilied",
+      "readilily"
     ],
-    "celpipNote": "描述音乐、气味、照片时很好用：The smell evokes memories of my childhood。"
+    "celpipNote": "阅读出现过：hangers are more readily available than twigs（更容易得到）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "3"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "proclaim",
-    "pos": "v.",
-    "ipa": "/prəˈkleɪm/",
-    "zh": "宣布、宣告",
-    "en": "To say something publicly and officially, or with great confidence.",
+    "word": "remarkably",
+    "pos": "adv.",
+    "ipa": "/rɪˈmɑːrkəbli/",
+    "zh": "非常，出奇地",
+    "en": "In a way that is unusual or surprising.",
     "collocations": [
-      "proclaim a holiday",
-      "proudly proclaim",
-      "be proclaimed"
+      "remarkably well",
+      "remarkably similar"
     ],
-    "example": "The mayor proclaimed the first week of June \"Clean Streets Week\".",
-    "exampleZh": "市长宣布六月的第一周为“清洁街道周”。",
+    "example": "The old car still runs remarkably well.",
+    "exampleZh": "这辆旧车跑起来依然出奇地好。",
     "related": [
-      "proclamation (n.)"
+      "remarkable (adj.)"
     ],
     "stems": [
-      "proclaim",
-      "proclaims",
-      "proclaimes",
-      "proclaimed",
-      "proclaimd",
-      "proclaiming",
-      "proclaimly"
+      "remarkably",
+      "remarkablys",
+      "remarkablyes",
+      "remarkablyed",
+      "remarkablyd",
+      "remarkablying",
+      "remarkablyly",
+      "remarkablies",
+      "remarkablied",
+      "remarkablily"
     ],
-    "celpipNote": "政府可以 proclaim 某天为纪念日；也可夸张地说 He proclaimed himself the best cook。"
+    "celpipNote": "remarkably ≈ surprisingly + very。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "5"
+      ]
+    }
   },
   {
     "id": 13,
-    "word": "appall",
-    "pos": "v.",
-    "ipa": "/əˈpɔːl/",
-    "zh": "使震惊、使惊骇",
-    "en": "To make someone feel shocked and upset because something is very bad.",
+    "word": "vigorously",
+    "pos": "adv.",
+    "ipa": "/ˈvɪɡərəsli/",
+    "zh": "用力地；积极地，强烈地",
+    "en": "With a lot of energy or force.",
     "collocations": [
-      "be appalled by",
-      "appalling conditions",
-      "appalled at"
+      "exercise vigorously",
+      "vigorously oppose",
+      "shake vigorously"
     ],
-    "example": "Visitors were appalled by the amount of garbage left on the beach.",
-    "exampleZh": "游客们对海滩上留下的大量垃圾感到震惊。",
+    "example": "Stir the soup vigorously so that it does not stick to the pot.",
+    "exampleZh": "用力搅拌汤，免得粘锅。",
     "related": [
-      "appalling (adj.)"
+      "vigorous (adj.)"
     ],
     "stems": [
-      "appall",
-      "appalls",
-      "appalles",
-      "appalled",
-      "appalld",
-      "appalling",
-      "appallly",
-      "appal"
+      "vigorously",
+      "vigorouslys",
+      "vigorouslyes",
+      "vigorouslyed",
+      "vigorouslyd",
+      "vigorouslying",
+      "vigorouslyly",
+      "vigorouslies",
+      "vigorouslied",
+      "vigorouslily"
     ],
-    "celpipNote": "英式拼作 appal；最常用的是形容词 appalling（骇人的、极差的）。"
+    "celpipNote": "vigorous exercise 剧烈运动；vigorously oppose 强烈反对。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "10"
+      ]
+    }
   },
   {
     "id": 14,
-    "word": "stun",
-    "pos": "v.",
-    "ipa": "/stʌn/",
-    "zh": "使震惊；使昏迷",
-    "en": "To shock or surprise someone very much; to make someone unconscious for a short time.",
+    "word": "flawlessly",
+    "pos": "adv.",
+    "ipa": "/ˈflɔːləsli/",
+    "zh": "完美地，毫无差错地",
+    "en": "Without any mistakes or problems.",
     "collocations": [
-      "be stunned by",
-      "stunning view",
-      "stunned silence"
+      "work flawlessly",
+      "perform flawlessly"
     ],
-    "example": "The whole town was stunned when the old factory suddenly closed.",
-    "exampleZh": "老工厂突然关闭，全镇都惊呆了。",
+    "example": "The new software worked flawlessly on the first day.",
+    "exampleZh": "新软件第一天就运行得完美无缺。",
     "related": [
-      "stunning (adj.) 极美的"
+      "flaw (n.)",
+      "flawless (adj.)"
     ],
     "stems": [
-      "stun",
-      "stuns",
-      "stunes",
-      "stuned",
-      "stund",
-      "stuning",
-      "stunly",
-      "stunned",
-      "stunning"
+      "flawlessly",
+      "flawlesslys",
+      "flawlesslyes",
+      "flawlesslyed",
+      "flawlesslyd",
+      "flawlesslying",
+      "flawlesslyly",
+      "flawlesslies",
+      "flawlesslied",
+      "flawlesslily",
+      "flawless"
     ],
-    "celpipNote": "stunning 是夸景色、人很美的高频词：a stunning view。"
+    "celpipNote": "flaw = 缺陷；flawless 完美无缺。",
+    "freq": {
+      "tests": 1,
+      "n": 3,
+      "which": [
+        "5"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "word": "independently",
+    "pos": "adv.",
+    "ipa": "/ˌɪndɪˈpendəntli/",
+    "zh": "独立地",
+    "en": "Without help or control from other people.",
+    "collocations": [
+      "work independently",
+      "live independently"
+    ],
+    "example": "The job requires someone who can work independently with little supervision.",
+    "exampleZh": "这份工作需要能在很少监督下独立工作的人。",
+    "related": [
+      "independent (adj.)"
+    ],
+    "stems": [
+      "independently",
+      "independentlys",
+      "independentlyes",
+      "independentlyed",
+      "independentlyd",
+      "independentlying",
+      "independentlyly",
+      "independentlies",
+      "independentlied",
+      "independentlily"
+    ],
+    "celpipNote": "招聘常见：able to work independently and as part of a team。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "5"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "The Day the Parade Was Cancelled";
-const PASSAGE_TITLE_ZH = "游行取消的那一天";
+const PASSAGE_TITLE = "My Year-End Review";
+const PASSAGE_TITLE_ZH = "我的年终考评";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Every year, our town holds a summer parade, and the mayor proudly proclaims it the best day of the year.",
-    "zh": "每年我们镇都会举办夏日游行，镇长总会自豪地宣布这是一年中最好的一天。",
-    "words": [
-      "parade",
-      "proclaim"
-    ]
+    "en": "Every December, my manager writes a short review for each person on our team.",
+    "zh": "每年十二月，经理都会给团队里的每个人写一份简短的考评。",
+    "words": []
   },
   {
     "id": 2,
-    "en": "This year, the night before the parade, I tossed and turned, worried about the storm on the forecast.",
-    "zh": "今年游行前一晚，我辗转反侧，担心天气预报里的暴风雨。",
+    "en": "This year she said my work was remarkably good, but my reports were only marginally better than last year.",
+    "zh": "今年她说我的工作出奇地好，但报告只比去年稍好一点。",
     "words": [
-      "toss",
-      "parade"
+      "marginally",
+      "remarkably"
     ]
   },
   {
     "id": 3,
-    "en": "In the morning, the organizers stunned everyone by cancelling the parade one hour before it began.",
-    "zh": "早上，组织者在游行开始前一小时宣布取消，所有人都惊呆了。",
+    "en": "She noticed that I respond to customers promptly and can work independently, which is highly desirable in our office.",
+    "zh": "她注意到我回复客户很及时，也能独立工作，这在我们办公室是非常难得的。",
     "words": [
-      "parade",
-      "stun"
+      "desirable",
+      "promptly",
+      "independently"
     ]
   },
   {
     "id": 4,
-    "en": "There was a scramble as families with folding chairs tried to find out what was happening.",
-    "zh": "带着折叠椅的家庭们乱作一团，想弄清楚到底怎么回事。",
+    "en": "However, she gave me a stern reminder that I sometimes miss small details.",
+    "zh": "不过，她也严肃地提醒我，有时会漏掉小细节。",
     "words": [
-      "scramble"
+      "stern"
     ]
   },
   {
     "id": 5,
-    "en": "One angry man slammed his car door and said the decision was ridiculous.",
-    "zh": "一个生气的男人砰地关上车门，说这个决定太荒唐了。",
+    "en": "She also wants me to think more critically about the numbers before I send them.",
+    "zh": "她还希望我在发出数据前，更认真地推敲一下。",
     "words": [
-      "slam"
+      "critically"
     ]
   },
   {
     "id": 6,
-    "en": "Some parents were appalled that nobody had sent a message to the families who had travelled from far away.",
-    "zh": "一些家长很震惊：竟然没有人给从远道而来的家庭发个消息。",
+    "en": "Our workload has changed drastically since two people left, and experienced staff are scarce in our field.",
+    "zh": "自从走了两个人，我们的工作量大幅增加，而这一行有经验的人又很少。",
     "words": [
-      "appall"
+      "scarce",
+      "drastically"
     ]
   },
   {
     "id": 7,
-    "en": "When a reporter asked the organizer why, she shrugged and pointed at the dark clouds.",
-    "zh": "记者问组织者为什么时，她耸了耸肩，指了指天上的乌云。",
+    "en": "She said our situation was akin to running a restaurant with half the cooks.",
+    "zh": "她说我们的处境就像一家餐馆只剩一半厨师还要照常营业。",
     "words": [
-      "shrug"
+      "akin"
     ]
   },
   {
     "id": 8,
-    "en": "Her only utterance was, \"Safety first.\"",
-    "zh": "她只说了一句：“安全第一。”",
+    "en": "To be fair, she readily admitted that nobody could expect everything to run flawlessly.",
+    "zh": "说句公道话，她也爽快地承认，谁也不能指望事事都完美无缺。",
     "words": [
-      "utterance"
+      "readily",
+      "flawlessly"
     ]
   },
   {
     "id": 9,
-    "en": "Twenty minutes later, a huge wind staggered the tents in the park, and people ran for shelter.",
-    "zh": "二十分钟后，一阵狂风把公园里的帐篷吹得东倒西歪，人们跑去躲避。",
+    "en": "I could tell she had a genuine wish to help, not just to criticize.",
+    "zh": "我看得出来，她是真心想帮忙，而不只是挑毛病。",
     "words": [
-      "stagger"
+      "genuine"
     ]
   },
   {
     "id": 10,
-    "en": "Suddenly, everyone understood, and a group of children began to chant, \"Safety first! Safety first!\"",
-    "zh": "大家一下子都明白了，一群孩子开始反复喊：“安全第一！安全第一！”",
+    "en": "At the end she shook my hand vigorously and said the review was practically finished; only my signature was missing.",
+    "zh": "最后，她用力握了握我的手，说考评差不多完成了，只差我签字。",
     "words": [
-      "chant"
-    ]
-  },
-  {
-    "id": 11,
-    "en": "In the evening, when the sky cleared, people strolled through the wet streets, and the music from the bandstand evoked the feeling of an old summer fair.",
-    "zh": "傍晚天放晴后，人们在湿漉漉的街上散步，乐台上的音乐让人想起旧时的夏日集市。",
-    "words": [
-      "stroll",
-      "evoke"
-    ]
-  },
-  {
-    "id": 12,
-    "en": "The organizer did not preach or say \"I told you so\"; she simply thanked everyone for being patient.",
-    "zh": "组织者没有说教，也没说“我早就说过”；她只是感谢大家的耐心。",
-    "words": [
-      "preach"
+      "practically",
+      "vigorously"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. Why were some parents upset about the cancellation?",
+    "question": "1. What did the manager praise?",
     "options": [
-      "The parade route was changed",
-      "No one warned families who had come from far away",
-      "The mayor did not attend",
-      "The tickets were too expensive"
+      "The writer's reports",
+      "Responding quickly and working independently",
+      "Attention to small details",
+      "Training new staff"
     ],
     "answer": 1,
-    "explanation": "第 6 句：nobody had sent a message to the families who had travelled from far away。"
+    "explanation": "第 3 句：I respond to customers promptly and can work independently。"
   },
   {
-    "question": "2. What made people understand the organizer's decision?",
+    "question": "2. What does the manager want the writer to improve?",
     "options": [
-      "A message from the mayor",
-      "A strong wind that shook the tents",
-      "A report on the radio",
-      "A speech by the organizer"
+      "Speed",
+      "Checking the numbers more carefully",
+      "Talking to customers",
+      "Coming to work on time"
     ],
     "answer": 1,
-    "explanation": "第 9–10 句：a huge wind staggered the tents… everyone understood。"
+    "explanation": "第 4–5 句：miss small details… think more critically about the numbers。"
   },
   {
-    "question": "3. How did the organizer behave in the evening?",
+    "question": "3. Why has the team's workload changed?",
     "options": [
-      "She criticized the angry man",
-      "She said she had been right all along",
-      "She thanked people for their patience",
-      "She announced a new parade date"
+      "The company opened a restaurant",
+      "Two people left the team",
+      "The manager is new",
+      "Customers complained"
     ],
-    "answer": 2,
-    "explanation": "最后一句：she simply thanked everyone for being patient。"
+    "answer": 1,
+    "explanation": "第 6 句：since two people left。"
   }
 ];

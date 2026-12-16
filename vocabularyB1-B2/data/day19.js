@@ -1,553 +1,565 @@
 // CELPIP CLB 7 每日词汇 · Day 19 内容数据（由 src/day19.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 19,
+  "uid": 50,
   "level": "B2",
-  "theme": "人际关系、情感与个人行为 B2（1/3）",
-  "themeEn": "Relationships, Emotions & Behaviour (1/3)",
-  "subtitle": "第一层 · 场景 7：人际关系、情感与个人行为 B2（1/3） 全 14 词"
+  "theme": "考试缺口词：变化、经历与反应 B2",
+  "themeEn": "Test Gap Words: Change, Experience & Reactions",
+  "subtitle": "第一层：考试缺口词：变化、经历与反应 B2 全 12 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "consent",
-    "pos": "n. / v.",
-    "ipa": "/kənˈsent/",
-    "zh": "同意、准许",
-    "en": "Permission for something to happen; to agree to something.",
+    "word": "advent",
+    "pos": "n.",
+    "ipa": "/ˈædvent/",
+    "zh": "出现，到来",
+    "en": "The arrival or start of something important.",
     "collocations": [
-      "give consent",
-      "without consent",
-      "parental consent",
-      "consent form"
+      "the advent of",
+      "with the advent of"
     ],
-    "example": "Students need a signed consent form from a parent before the field trip.",
-    "exampleZh": "学生参加实地考察前，需要一份家长签字的同意书。",
+    "example": "With the advent of online shopping, many small stores closed.",
+    "exampleZh": "随着网购的出现，许多小店关门了。",
     "related": [
-      "consensual (adj.)"
+      "arrival (n.)"
     ],
     "stems": [
-      "consent",
-      "consents",
-      "consentes",
-      "consented",
-      "consentd",
-      "consenting",
-      "consently"
+      "advent",
+      "advents",
+      "adventes",
+      "advented",
+      "adventd",
+      "adventing",
+      "advently"
     ],
-    "celpipNote": "学校活动常要 parental consent form（家长同意书）。"
+    "celpipNote": "固定用 the advent of + 新事物：the advent of smartphones。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "1"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "sympathy",
+    "word": "downfall",
     "pos": "n.",
-    "ipa": "/ˈsɪmpəθi/",
-    "zh": "同情；慰问；赞同",
-    "en": "Understanding of and care for someone who is suffering; support for an idea.",
+    "ipa": "/ˈdaʊnfɔːl/",
+    "zh": "垮台；败因",
+    "en": "The loss of success or power; the thing that causes this.",
     "collocations": [
-      "have sympathy for",
-      "express sympathy",
-      "sympathy card"
+      "lead to the downfall of",
+      "be someone's downfall"
     ],
-    "example": "We sent a sympathy card to our neighbour after her husband passed away.",
-    "exampleZh": "邻居的丈夫去世后，我们给她寄了一张慰问卡。",
+    "example": "Too much debt was the downfall of the family business.",
+    "exampleZh": "负债太多让这家家族企业垮了。",
     "related": [
-      "sympathetic (adj.)",
-      "sympathize (v.)"
+      "collapse (n.)"
     ],
     "stems": [
-      "sympathy",
-      "sympathys",
-      "sympathyes",
-      "sympathyed",
-      "sympathyd",
-      "sympathying",
-      "sympathyly",
-      "sympathies",
-      "sympathied",
-      "sympathily"
+      "downfall",
+      "downfalls",
+      "downfalles",
+      "downfalled",
+      "downfalld",
+      "downfalling",
+      "downfallly"
     ],
-    "celpipNote": "注意 sympathetic 是“同情的、支持的”，不是“有同感的”。"
+    "celpipNote": "\"…was his downfall\" = ……毁了他。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "9"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "sentiment",
-    "pos": "n.",
-    "ipa": "/ˈsentɪmənt/",
-    "zh": "情绪、看法；情感",
-    "en": "A feeling or opinion, especially one shared by many people; gentle feelings like love or sadness.",
+    "word": "subside",
+    "pos": "v.",
+    "ipa": "/səbˈsaɪd/",
+    "zh": "平息，消退",
+    "en": "To become less strong, loud or high.",
     "collocations": [
-      "public sentiment",
-      "share the sentiment",
-      "a kind sentiment"
+      "the pain subsided",
+      "the floodwater subsided",
+      "the storm subsided"
     ],
-    "example": "Public sentiment turned against the plan after the trees were cut down.",
-    "exampleZh": "树被砍掉之后，公众情绪转为反对这个计划。",
-    "related": [
-      "sentimental (adj.)"
-    ],
+    "example": "We waited in the car until the storm subsided.",
+    "exampleZh": "我们在车里一直等到暴风雨减弱。",
+    "related": [],
     "stems": [
-      "sentiment",
-      "sentiments",
-      "sentimentes",
-      "sentimented",
-      "sentimentd",
-      "sentimenting",
-      "sentimently"
+      "subside",
+      "subsides",
+      "subsidees",
+      "subsideed",
+      "subsided",
+      "subsideing",
+      "subsidely",
+      "subsiding"
     ],
-    "celpipNote": "I share your sentiment（我和你感受相同）；sentimental value（情感价值）也常用。"
+    "celpipNote": "天气、疼痛、洪水“消退”都用 subside。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "2"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "intimate",
-    "pos": "adj.",
-    "ipa": "/ˈɪntɪmət/",
-    "zh": "亲密的；私密的；（地方）温馨小巧的",
-    "en": "Having a very close relationship; private and personal; small and cosy.",
+    "word": "foresee",
+    "pos": "v.",
+    "ipa": "/fɔːrˈsiː/",
+    "zh": "预见",
+    "en": "To know that something will happen before it happens.",
     "collocations": [
-      "intimate friends",
-      "an intimate setting",
-      "intimate knowledge"
+      "foresee problems",
+      "could not foresee"
     ],
-    "example": "They chose a small, intimate restaurant for their anniversary dinner.",
-    "exampleZh": "他们为周年纪念晚餐选了一家小而温馨的餐厅。",
+    "example": "Nobody could foresee how quickly prices would rise.",
+    "exampleZh": "谁也没预见到物价会涨得这么快。",
     "related": [
-      "intimacy (n.)"
+      "foresight (n.)",
+      "unforeseen (adj.)"
     ],
     "stems": [
-      "intimate",
-      "intimates",
-      "intimatees",
-      "intimateed",
-      "intimated",
-      "intimateing",
-      "intimately",
-      "intimating"
+      "foresee",
+      "foresees",
+      "foreseees",
+      "foreseeed",
+      "foreseed",
+      "foreseeing",
+      "foreseely",
+      "foreseing",
+      "foresaw",
+      "foreseen",
+      "unforeseen"
     ],
-    "celpipNote": "形容场所：an intimate restaurant（小而温馨的餐厅），婚宴、聚会常用。"
+    "celpipNote": "不规则：foresee – foresaw – foreseen；unforeseen circumstances（不可预见的情况）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "9"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "dilemma",
-    "pos": "n.",
-    "ipa": "/dɪˈlemə/",
-    "zh": "两难、困境",
-    "en": "A situation in which you have to choose between two difficult options.",
+    "word": "overhear",
+    "pos": "v.",
+    "ipa": "/ˌoʊvərˈhɪr/",
+    "zh": "无意中听到",
+    "en": "To hear what other people are saying without them knowing.",
     "collocations": [
-      "face a dilemma",
-      "a moral dilemma",
-      "be in a dilemma"
+      "overhear a conversation",
+      "couldn't help overhearing"
     ],
-    "example": "She faced a dilemma: take the higher-paying job or stay near her parents.",
-    "exampleZh": "她面临两难：接受薪水更高的工作，还是留在父母身边。",
+    "example": "I overheard two coworkers talking about the new manager.",
+    "exampleZh": "我无意中听到两个同事在谈论新经理。",
     "related": [],
     "stems": [
-      "dilemma",
-      "dilemmas",
-      "dilemmaes",
-      "dilemmaed",
-      "dilemmad",
-      "dilemmaing",
-      "dilemmaly"
+      "overhear",
+      "overhears",
+      "overheares",
+      "overheared",
+      "overheard",
+      "overhearing",
+      "overhearly"
     ],
-    "celpipNote": "口语题常考两难选择：I faced a real dilemma: …"
+    "celpipNote": "过去式 overheard；礼貌插话：Sorry, I couldn't help overhearing…",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "2"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "dignity",
-    "pos": "n.",
-    "ipa": "/ˈdɪɡnəti/",
-    "zh": "尊严",
-    "en": "The quality of being respected; calm and serious behaviour that earns respect.",
+    "word": "pierce",
+    "pos": "v.",
+    "ipa": "/pɪrs/",
+    "zh": "刺穿；穿（耳洞）",
+    "en": "To make a hole in something with a sharp point.",
     "collocations": [
-      "treat with dignity",
-      "with dignity",
-      "human dignity"
+      "pierce your ears",
+      "pierced ears",
+      "a piercing sound"
     ],
-    "example": "Good care homes treat every resident with dignity and respect.",
-    "exampleZh": "好的养老院会有尊严、有礼貌地对待每一位住户。",
+    "example": "A nail pierced the tire, and we had to stop at the side of the road.",
+    "exampleZh": "一根钉子扎破了轮胎，我们只好停在路边。",
     "related": [
-      "dignified (adj.)"
+      "piercing (adj. / n.)"
     ],
     "stems": [
-      "dignity",
-      "dignitys",
-      "dignityes",
-      "dignityed",
-      "dignityd",
-      "dignitying",
-      "dignityly",
-      "dignities",
-      "dignitied",
-      "dignitily"
+      "pierce",
+      "pierces",
+      "piercees",
+      "pierceed",
+      "pierced",
+      "pierceing",
+      "piercely",
+      "piercing"
     ],
-    "celpipNote": "养老、医疗话题：treat seniors with dignity（有尊严地对待老人）。"
+    "celpipNote": "piercing 也形容声音尖锐：a piercing scream。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "9"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "courtesy",
-    "pos": "n.",
-    "ipa": "/ˈkɜːrtəsi/",
-    "zh": "礼貌；好意、提供的方便",
-    "en": "Polite behaviour that shows respect; something provided free as a kind service.",
+    "word": "patronize",
+    "pos": "v.",
+    "ipa": "/ˈpeɪtrənaɪz/",
+    "zh": "居高临下地对待；光顾（商店）",
+    "en": "To talk to someone as if they were less intelligent than you; (formal) to be a regular customer of a shop.",
     "collocations": [
-      "common courtesy",
-      "courtesy call",
-      "courtesy of"
+      "don't patronize me",
+      "patronize local businesses"
     ],
-    "example": "It is a common courtesy to hold the door for the person behind you.",
-    "exampleZh": "为后面的人扶门是基本礼貌。",
+    "example": "Please don't patronize me; I understand the problem perfectly well.",
+    "exampleZh": "请别用那种语气跟我说话，这个问题我完全明白。",
     "related": [
-      "courteous (adj.)"
+      "patron (n.)",
+      "patronizing (adj.)"
     ],
     "stems": [
-      "courtesy",
-      "courtesys",
-      "courtesyes",
-      "courtesyed",
-      "courtesyd",
-      "courtesying",
-      "courtesyly",
-      "courtesies",
-      "courtesied",
-      "courtesily"
+      "patronize",
+      "patronizes",
+      "patronizees",
+      "patronizeed",
+      "patronized",
+      "patronizeing",
+      "patronizely",
+      "patronizing",
+      "patronise"
     ],
-    "celpipNote": "常用：a courtesy shuttle（免费接驳车）、photo courtesy of…（照片由……提供）。"
+    "celpipNote": "两个义：用居高临下的语气说话（常用）；正式的“光顾”。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "9"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "boast",
-    "pos": "v. / n.",
-    "ipa": "/boʊst/",
-    "zh": "吹嘘、自夸；（地方）拥有（值得骄傲的东西）",
-    "en": "To talk too proudly about yourself; to have something good that others admire.",
+    "word": "undertaking",
+    "pos": "n.",
+    "ipa": "/ˌʌndərˈteɪkɪŋ/",
+    "zh": "大事，任务，工程",
+    "en": "A big or difficult job or project.",
     "collocations": [
-      "boast about",
-      "the city boasts",
-      "an empty boast"
+      "a major undertaking",
+      "a huge undertaking"
     ],
-    "example": "He likes to boast about his new car to anyone who will listen.",
-    "exampleZh": "他喜欢向任何愿意听的人炫耀他的新车。",
+    "example": "Moving across the country with three children is a major undertaking.",
+    "exampleZh": "带着三个孩子横跨全国搬家，可是件大事。",
     "related": [
-      "boastful (adj.)"
+      "undertake (v.)"
     ],
     "stems": [
-      "boast",
-      "boasts",
-      "boastes",
-      "boasted",
-      "boastd",
-      "boasting",
-      "boastly"
+      "undertaking",
+      "undertakings",
+      "undertakinges",
+      "undertakinged",
+      "undertakingd",
+      "undertakinging",
+      "undertakingly",
+      "undertake"
     ],
-    "celpipNote": "旅游介绍里的褒义用法：The town boasts three beautiful beaches（拥有三处美丽海滩）。"
+    "celpipNote": "a major undertaking = 一项大工程，常形容搬家、装修。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "8"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "gossip",
-    "pos": "n. / v.",
-    "ipa": "/ˈɡɑːsɪp/",
-    "zh": "流言蜚语；闲聊、说闲话",
-    "en": "Talk about other people's private lives, often unkind or untrue; to talk in this way.",
+    "word": "encounter",
+    "pos": "v. / n.",
+    "ipa": "/ɪnˈkaʊntər/",
+    "zh": "遇到；邂逅",
+    "en": "To meet or experience something, often a problem, unexpectedly.",
     "collocations": [
-      "office gossip",
-      "spread gossip",
-      "gossip about"
+      "encounter problems",
+      "a chance encounter",
+      "encounter wildlife"
     ],
-    "example": "Office gossip spread quickly after the manager suddenly left.",
-    "exampleZh": "经理突然离职后，办公室里的八卦很快传开了。",
-    "related": [],
+    "example": "If you encounter any problems with the app, please contact our support team.",
+    "exampleZh": "如果使用应用时遇到任何问题，请联系我们的支持团队。",
+    "related": [
+      "meet (v.)",
+      "face (v.)"
+    ],
     "stems": [
-      "gossip",
-      "gossips",
-      "gossipes",
-      "gossiped",
-      "gossipd",
-      "gossiping",
-      "gossiply",
-      "gossipped",
-      "gossipping"
+      "encounter",
+      "encounters",
+      "encounteres",
+      "encountered",
+      "encounterd",
+      "encountering",
+      "encounterly",
+      "encounterred",
+      "encounterring"
     ],
-    "celpipNote": "职场题：I avoid office gossip（我不参与办公室八卦）。"
+    "celpipNote": "正式版 meet / face：If you encounter any problems, please contact us.",
+    "freq": {
+      "tests": 4,
+      "n": 4,
+      "which": [
+        "3",
+        "6",
+        "7",
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "compliment",
-    "pos": "n. / v.",
-    "ipa": "n. /ˈkɑːmplɪmənt/  v. /ˈkɑːmplɪment/",
-    "zh": "赞美、恭维；称赞",
-    "en": "Something nice you say to praise someone; to praise someone.",
+    "word": "immerse",
+    "pos": "v.",
+    "ipa": "/ɪˈmɜːrs/",
+    "zh": "沉浸；浸入",
+    "en": "To become completely involved in something; to put something completely under water.",
     "collocations": [
-      "pay a compliment",
-      "take it as a compliment",
-      "compliment someone on"
+      "immerse yourself in",
+      "be immersed in",
+      "French immersion"
     ],
-    "example": "My manager complimented me on the way I handled the angry customer.",
-    "exampleZh": "经理称赞我处理那位愤怒顾客的方式。",
+    "example": "The best way to learn a language is to immerse yourself in it.",
+    "exampleZh": "学语言最好的办法是让自己沉浸其中。",
     "related": [
-      "complimentary (adj.) 免费的；赞美的"
+      "immersion (n.)"
     ],
     "stems": [
-      "compliment",
-      "compliments",
-      "complimentes",
-      "complimented",
-      "complimentd",
-      "complimenting",
-      "complimently"
+      "immerse",
+      "immerses",
+      "immersees",
+      "immerseed",
+      "immersed",
+      "immerseing",
+      "immersely",
+      "immersing",
+      "immersion"
     ],
-    "celpipNote": "别和 complement（补充）混淆。complimentary 还表示“免费赠送的”：complimentary breakfast。"
+    "celpipNote": "加拿大学校的 French immersion（法语沉浸式教育）很常见。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "admiration",
-    "pos": "n.",
-    "ipa": "/ˌædməˈreɪʃn/",
-    "zh": "钦佩、赞赏",
-    "en": "A feeling of respect and approval for someone or something.",
+    "word": "stimulate",
+    "pos": "v.",
+    "ipa": "/ˈstɪmjuleɪt/",
+    "zh": "刺激，激发",
+    "en": "To make something more active; to make someone interested or excited.",
     "collocations": [
-      "great admiration",
-      "admiration for",
-      "in admiration"
+      "stimulate the economy",
+      "stimulate interest",
+      "stimulate the brain"
     ],
-    "example": "I have great admiration for nurses who work night shifts.",
-    "exampleZh": "我非常钦佩上夜班的护士们。",
+    "example": "Puzzles and games can stimulate the brain in older adults.",
+    "exampleZh": "拼图和游戏能刺激老年人的大脑。",
     "related": [
-      "admire (v.)",
-      "admirable (adj.)"
+      "stimulation (n.)",
+      "stimulus (n.)"
     ],
     "stems": [
-      "admiration",
-      "admirations",
-      "admirationes",
-      "admirationed",
-      "admirationd",
-      "admirationing",
-      "admirationly"
+      "stimulate",
+      "stimulates",
+      "stimulatees",
+      "stimulateed",
+      "stimulated",
+      "stimulateing",
+      "stimulately",
+      "stimulating",
+      "stimulation"
     ],
-    "celpipNote": "I have great admiration for… 是口语题描述榜样人物的好开头。"
+    "celpipNote": "经济话题：lower interest rates can stimulate the economy。",
+    "freq": {
+      "tests": 2,
+      "n": 4,
+      "which": [
+        "9",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "obsession",
-    "pos": "n.",
-    "ipa": "/əbˈseʃn/",
-    "zh": "痴迷、执念",
-    "en": "An idea or interest that fills someone's mind all the time.",
-    "collocations": [
-      "an obsession with",
-      "become an obsession",
-      "national obsession"
-    ],
-    "example": "His obsession with his phone made family dinners very quiet.",
-    "exampleZh": "他对手机的痴迷让家庭晚餐变得很安静。",
-    "related": [
-      "obsess (v.)",
-      "obsessive (adj.)"
-    ],
-    "stems": [
-      "obsession",
-      "obsessions",
-      "obsessiones",
-      "obsessioned",
-      "obsessiond",
-      "obsessioning",
-      "obsessionly"
-    ],
-    "celpipNote": "加拿大人常开玩笑说 Hockey is a national obsession。"
-  },
-  {
-    "id": 13,
-    "word": "impulse",
-    "pos": "n.",
-    "ipa": "/ˈɪmpʌls/",
-    "zh": "冲动",
-    "en": "A sudden strong wish to do something without thinking first.",
-    "collocations": [
-      "impulse buy",
-      "on impulse",
-      "resist the impulse"
-    ],
-    "example": "The chocolate bars near the checkout are designed for impulse buying.",
-    "exampleZh": "收银台旁边的巧克力就是为冲动消费设计的。",
-    "related": [
-      "impulsive (adj.)"
-    ],
-    "stems": [
-      "impulse",
-      "impulses",
-      "impulsees",
-      "impulseed",
-      "impulsed",
-      "impulseing",
-      "impulsely",
-      "impulsing"
-    ],
-    "celpipNote": "impulse buying（冲动消费）是理财话题高频词。"
-  },
-  {
-    "id": 14,
-    "word": "bizarre",
+    "word": "everlasting",
     "pos": "adj.",
-    "ipa": "/bɪˈzɑːr/",
-    "zh": "古怪的、离奇的",
-    "en": "Very strange and unusual.",
+    "ipa": "/ˌevərˈlæstɪŋ/",
+    "zh": "永久的，永恒的",
+    "en": "Lasting forever or for a very long time.",
     "collocations": [
-      "a bizarre story",
-      "bizarre behaviour",
-      "it seems bizarre"
+      "everlasting love",
+      "everlasting friendship"
     ],
-    "example": "It was bizarre to see snow falling in the middle of May.",
-    "exampleZh": "五月中旬下雪，真是怪事。",
+    "example": "The two old friends promised each other everlasting friendship.",
+    "exampleZh": "两位老朋友彼此许诺永远的友谊。",
     "related": [
-      "bizarrely (adv.)"
+      "long-lasting (adj.)"
     ],
     "stems": [
-      "bizarre",
-      "bizarres",
-      "bizarrees",
-      "bizarreed",
-      "bizarred",
-      "bizarreing",
-      "bizarrely",
-      "bizarring"
+      "everlasting",
+      "everlastings",
+      "everlastinges",
+      "everlastinged",
+      "everlastingd",
+      "everlastinging",
+      "everlastingly"
     ],
-    "celpipNote": "语气比 strange 更强；口语里常说 That's so bizarre!"
+    "celpipNote": "多见于文学和祝福语；日常说 long-lasting（持久的）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "10"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "The Neighbour Who Knew Everything";
-const PASSAGE_TITLE_ZH = "什么都知道的邻居";
+const PASSAGE_TITLE = "The Last Video Store";
+const PASSAGE_TITLE_ZH = "最后一家录像带店";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "When we moved into our building, an older neighbour named Gloria welcomed us with cookies and a lot of gossip.",
-    "zh": "我们搬进这栋楼时，一位名叫 Gloria 的老邻居送来饼干，还带来了一大堆八卦。",
+    "en": "When I was a teen, our town had a small video store that the whole neighbourhood patronized.",
+    "zh": "我十几岁的时候，镇上有一家小录像带店，整个街区的人都去光顾。",
     "words": [
-      "gossip"
+      "patronize"
     ]
   },
   {
     "id": 2,
-    "en": "Within ten minutes, she told us which tenants were fighting and which couple had a bizarre habit of singing at midnight.",
-    "zh": "不到十分钟，她就告诉我们哪些租户在吵架，哪对夫妻有半夜唱歌的怪癖。",
+    "en": "Nobody could foresee that the advent of streaming would lead to its downfall.",
+    "zh": "谁也没料到，流媒体的出现会让它走向衰落。",
     "words": [
-      "bizarre"
+      "advent",
+      "downfall",
+      "foresee"
     ]
   },
   {
     "id": 3,
-    "en": "My wife and I faced a small dilemma: we liked her kindness, but we did not want to be part of her stories.",
-    "zh": "我和妻子有点两难：我们喜欢她的热心，却不想成为她故事里的人。",
+    "en": "One day I overheard the owner telling a customer that sales had fallen by half.",
+    "zh": "有一天，我无意中听到老板跟一位顾客说，销量掉了一半。",
     "words": [
-      "dilemma"
+      "overhear"
     ]
   },
   {
     "id": 4,
-    "en": "Gloria loved to boast about her grandson, and she complimented my wife on her cooking every time they met.",
-    "zh": "Gloria 喜欢夸她的孙子，每次见到我妻子都称赞她的厨艺。",
+    "en": "Instead of giving up, she started an ambitious undertaking: turning the store into a film club for kids.",
+    "zh": "她没有放弃，而是开始了一项雄心勃勃的计划：把店改成儿童电影俱乐部。",
     "words": [
-      "boast",
-      "compliment"
+      "undertaking"
     ]
   },
   {
     "id": 5,
-    "en": "Her real obsession, however, was the building's garden.",
-    "zh": "不过，她真正痴迷的是楼里的花园。",
+    "en": "She wanted to stimulate their interest in old movies and help them immerse themselves in other cultures.",
+    "zh": "她想激发孩子们对老电影的兴趣，帮他们沉浸到别的文化里去。",
     "words": [
-      "obsession"
+      "immerse",
+      "stimulate"
     ]
   },
   {
     "id": 6,
-    "en": "One morning, on an impulse, she pulled out the tomatoes that another tenant had planted, without his consent.",
-    "zh": "一天早上，她一时冲动，在没经过同意的情况下，把另一位租户种的番茄拔了。",
+    "en": "Some adults patronized her, saying that children only cared about their phones.",
+    "zh": "有些大人用居高临下的口气对她说，孩子们只在乎手机。",
     "words": [
-      "consent",
-      "impulse"
+      "patronize"
     ]
   },
   {
     "id": 7,
-    "en": "Public sentiment in the building turned against her, and people stopped saying hello.",
-    "zh": "楼里的人对她的态度一下子变了，大家不再和她打招呼。",
+    "en": "But the kids loved it, and their excitement did not subside after the first month.",
+    "zh": "可孩子们很喜欢，第一个月过去了，热情也没有减退。",
     "words": [
-      "sentiment"
+      "subside"
     ]
   },
   {
     "id": 8,
-    "en": "I had some sympathy for her; she was lonely, and the garden was her whole world.",
-    "zh": "我有点同情她：她很孤独，那个花园就是她的全部。",
+    "en": "Of course, she encountered problems: the roof leaked, and a sharp piece of the old sign fell and pierced a window.",
+    "zh": "当然，她也遇到了麻烦：屋顶漏水，旧招牌的一块尖角掉下来，扎穿了一扇窗户。",
     "words": [
-      "sympathy"
+      "pierce",
+      "encounter"
     ]
   },
   {
     "id": 9,
-    "en": "At a small, intimate meeting in our living room, she apologized to the tenant and offered to plant new tomatoes.",
-    "zh": "在我们家客厅里一个小小的私下聚会上，她向那位租户道了歉，并提出重新种上番茄。",
-    "words": [
-      "intimate"
-    ]
+    "en": "Still, the club survived, and every Friday the small room filled with laughter.",
+    "zh": "但俱乐部还是撑了下来，每个星期五，小屋里都充满笑声。",
+    "words": []
   },
   {
     "id": 10,
-    "en": "She handled the situation with real dignity, even though her voice was shaking.",
-    "zh": "尽管声音在发抖，她还是很有尊严地处理了这件事。",
+    "en": "Twenty years later, I still remember those evenings; my love of film may not be everlasting, but it is very strong.",
+    "zh": "二十年后，我依然记得那些夜晚；我对电影的爱也许不会永恒，但一直很深。",
     "words": [
-      "dignity"
-    ]
-  },
-  {
-    "id": 11,
-    "en": "The tenant accepted, and as a courtesy, he invited her to share the garden with him.",
-    "zh": "那位租户接受了，并出于礼貌邀请她和他一起打理花园。",
-    "words": [
-      "courtesy"
-    ]
-  },
-  {
-    "id": 12,
-    "en": "Now they grow vegetables together, and I watch them with quiet admiration.",
-    "zh": "现在他们一起种菜，我在一旁默默地佩服。",
-    "words": [
-      "admiration"
+      "everlasting"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What dilemma did the writer and his wife face?",
+    "question": "1. What caused the video store's sales to fall?",
     "options": [
-      "Whether to move to another building",
-      "Whether to stay friendly with Gloria without joining her gossip",
-      "Whether to start a garden",
-      "Whether to complain to the landlord"
+      "A new store opened nearby",
+      "The arrival of streaming",
+      "The owner raised prices",
+      "The roof leaked"
     ],
     "answer": 1,
-    "explanation": "第 3 句：we liked her kindness, but we did not want to be part of her stories。"
+    "explanation": "第 2 句：the advent of streaming would lead to its downfall。"
   },
   {
-    "question": "2. Why did people in the building stop greeting Gloria?",
+    "question": "2. What did the owner do instead of closing?",
     "options": [
-      "She sang loudly at midnight",
-      "She removed another tenant's plants without asking",
-      "She boasted too much about her grandson",
-      "She refused to share her cookies"
+      "She sold the store",
+      "She opened a film club for kids",
+      "She started selling phones",
+      "She moved to another town"
     ],
     "answer": 1,
-    "explanation": "第 6–7 句：she pulled out the tomatoes… without his consent。"
+    "explanation": "第 4 句：turning the store into a film club for kids。"
   },
   {
-    "question": "3. How did the situation end?",
+    "question": "3. How did some adults react to her plan?",
     "options": [
-      "Gloria moved out",
-      "The tenant called the police",
-      "Gloria and the tenant now garden together",
-      "The garden was closed"
+      "They helped fix the roof",
+      "They spoke to her as if she was naive",
+      "They joined the club",
+      "They gave her money"
     ],
-    "answer": 2,
-    "explanation": "最后一句：Now they grow vegetables together。"
+    "answer": 1,
+    "explanation": "第 6 句：Some adults patronized her, saying that children only cared about their phones。"
   }
 ];

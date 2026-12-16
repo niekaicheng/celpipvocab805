@@ -1,660 +1,860 @@
 // CELPIP CLB 7 每日词汇 · Day 12 内容数据（由 src/day12.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 12,
+  "uid": 44,
   "level": "B2",
-  "theme": "经济、金融与消费 B2",
-  "themeEn": "Economics, Finance & Consumption",
-  "subtitle": "第一层 · 场景 3：经济、金融与消费 B2 全 18 词"
+  "theme": "考试缺口词：求职、职场与生意 B2",
+  "themeEn": "Test Gap Words: Jobs, Work & Business",
+  "subtitle": "第一层：考试缺口词：求职、职场与生意 B2 全 19 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "distribution",
-    "pos": "n.",
-    "ipa": "/ˌdɪstrɪˈbjuːʃn/",
-    "zh": "分配、分发；分布",
-    "en": "The way something is shared or spread out; the act of delivering goods to shops or people.",
+    "word": "resume",
+    "pos": "n. / v.",
+    "ipa": "/ˈrezəmeɪ/ (n.)  /rɪˈzuːm/ (v.)",
+    "zh": "简历；继续、恢复",
+    "en": "A document listing your education and work experience (also written résumé); (verb) to start again after a pause.",
     "collocations": [
-      "distribution centre",
-      "income distribution",
-      "food distribution"
+      "update your resume",
+      "send a resume",
+      "resume work"
     ],
-    "example": "He works night shifts at a distribution centre near the airport.",
-    "exampleZh": "他在机场附近的一个配送中心上夜班。",
+    "example": "Please send your resume and a cover letter before Friday.",
+    "exampleZh": "请在星期五之前发送你的简历和求职信。",
     "related": [
-      "distribute (v.)",
-      "distributor (n.)"
+      "CV (英式)",
+      "resumption (n.)"
     ],
     "stems": [
-      "distribution",
-      "distributions",
-      "distributiones",
-      "distributioned",
-      "distributiond",
-      "distributioning",
-      "distributionly"
+      "resume",
+      "resumes",
+      "resumees",
+      "resumeed",
+      "resumed",
+      "resumeing",
+      "resumely",
+      "resuming",
+      "résumé"
     ],
-    "celpipNote": "distribution centre（配送中心）是仓储物流工作的常见地点。"
+    "celpipNote": "名词“简历”读 /ˈrezəmeɪ/，动词“继续”读 /rɪˈzuːm/，重音不同。",
+    "freq": {
+      "tests": 3,
+      "n": 9,
+      "which": [
+        "2",
+        "7",
+        "8"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "fiscal",
-    "pos": "adj.",
-    "ipa": "/ˈfɪskl/",
-    "zh": "财政的",
-    "en": "Related to government or company money, especially taxes and spending.",
+    "word": "qualification",
+    "pos": "n.",
+    "ipa": "/ˌkwɑːlɪfɪˈkeɪʃn/",
+    "zh": "资格；学历证书",
+    "en": "An exam you have passed or a course you have finished; a skill needed for a job.",
     "collocations": [
-      "fiscal year",
-      "fiscal policy",
-      "fiscal responsibility"
+      "academic qualifications",
+      "meet the qualifications",
+      "job qualifications"
     ],
-    "example": "The city must balance its budget before the end of the fiscal year.",
-    "exampleZh": "市政府必须在财政年度结束前平衡预算。",
+    "example": "Her nursing qualifications from the Philippines had to be assessed before she could work in Ontario.",
+    "exampleZh": "她在菲律宾取得的护理资格得先经过评估，才能在安省工作。",
     "related": [
-      "fiscally (adv.)"
+      "qualify (v.)",
+      "qualified (adj.)"
     ],
     "stems": [
-      "fiscal",
-      "fiscals",
-      "fiscales",
-      "fiscaled",
-      "fiscald",
-      "fiscaling",
-      "fiscally"
+      "qualification",
+      "qualifications",
+      "qualificationes",
+      "qualificationed",
+      "qualificationd",
+      "qualificationing",
+      "qualificationly",
+      "qualified",
+      "qualify"
     ],
-    "celpipNote": "加拿大联邦政府的 fiscal year（财政年度）从 4 月 1 日开始。"
+    "celpipNote": "招聘启事里 Qualifications 列出职位要求；海外学历要做 credential assessment（认证）。",
+    "freq": {
+      "tests": 3,
+      "n": 4,
+      "which": [
+        "7",
+        "Set 13-1",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "recession",
-    "pos": "n.",
-    "ipa": "/rɪˈseʃn/",
-    "zh": "经济衰退",
-    "en": "A period when the economy does badly and many people lose jobs.",
+    "word": "prospective",
+    "pos": "adj.",
+    "ipa": "/prəˈspektɪv/",
+    "zh": "潜在的，未来的",
+    "en": "Likely to become something soon, such as a buyer, a student or an employer.",
     "collocations": [
-      "go into recession",
-      "during the recession",
-      "a deep recession"
+      "prospective employer",
+      "prospective students",
+      "prospective buyers"
     ],
-    "example": "Many families cut back on travel during the recession.",
-    "exampleZh": "经济衰退期间，许多家庭减少了旅行。",
+    "example": "The real estate agent showed the house to three prospective buyers on Sunday.",
+    "exampleZh": "星期天，房产经纪人带三位潜在买家看了房子。",
     "related": [
-      "recede (v.)"
+      "prospect (n.)"
     ],
     "stems": [
-      "recession",
-      "recessions",
-      "recessiones",
-      "recessioned",
-      "recessiond",
-      "recessioning",
-      "recessionly"
+      "prospective",
+      "prospectives",
+      "prospectivees",
+      "prospectiveed",
+      "prospectived",
+      "prospectiveing",
+      "prospectively",
+      "prospectiving"
     ],
-    "celpipNote": "比 slump 更正式、更长期；depression 是更严重的“大萧条”。"
+    "celpipNote": "prospective buyers 潜在买家；求职信里写 my prospective employer。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "4",
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "gross",
-    "pos": "adj. / v.",
-    "ipa": "/ɡroʊs/",
-    "zh": "总的、毛的（未扣除）；（口语）恶心的",
-    "en": "Total, before taxes or costs are taken away; also very unpleasant.",
+    "word": "faculty",
+    "pos": "n.",
+    "ipa": "/ˈfæklti/",
+    "zh": "（大学）院系；全体教员",
+    "en": "A department of a university; all the teachers in a school or university.",
     "collocations": [
-      "gross income",
-      "gross pay",
-      "that's gross"
+      "faculty of engineering",
+      "faculty members",
+      "faculty and staff"
     ],
-    "example": "Her gross pay is three thousand dollars a month, but she takes home much less.",
-    "exampleZh": "她每月税前工资三千元，但到手的少得多。",
-    "related": [
-      "net (adj.) 净的"
-    ],
+    "example": "The faculty voted to offer more evening classes for working adults.",
+    "exampleZh": "全体教员投票决定，为在职成年人开设更多晚间课程。",
+    "related": [],
     "stems": [
-      "gross",
-      "grosss",
-      "grosses",
-      "grossed",
-      "grossd",
-      "grossing",
-      "grossly"
+      "faculty",
+      "facultys",
+      "facultyes",
+      "facultyed",
+      "facultyd",
+      "facultying",
+      "facultyly",
+      "faculties",
+      "facultied",
+      "facultily"
     ],
-    "celpipNote": "工资单：gross pay（税前工资）vs net pay（实发工资）。口语 That's gross! = 好恶心！"
+    "celpipNote": "北美大学里 faculty 常指“全体教师”，faculty and staff = 教职员工。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "1"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "dividend",
+    "word": "coordinator",
     "pos": "n.",
-    "ipa": "/ˈdɪvɪdend/",
-    "zh": "股息、红利；回报",
-    "en": "A share of a company's profit paid to its shareholders; a benefit that comes later.",
+    "ipa": "/koʊˈɔːrdɪneɪtər/",
+    "zh": "协调人，统筹",
+    "en": "A person who organizes people or activities so they work well together.",
     "collocations": [
-      "pay a dividend",
-      "dividend income",
-      "pay dividends"
+      "volunteer coordinator",
+      "event coordinator",
+      "marketing coordinator"
     ],
-    "example": "Studying a little every day will pay dividends on test day.",
-    "exampleZh": "每天学一点，考试那天就会有回报。",
-    "related": [],
+    "example": "Please contact our volunteer coordinator if you would like to help at the food bank.",
+    "exampleZh": "如果你想在食物银行帮忙，请联系我们的志愿者协调人。",
+    "related": [
+      "coordinate (v.)",
+      "coordination (n.)"
+    ],
     "stems": [
-      "dividend",
-      "dividends",
-      "dividendes",
-      "dividended",
-      "dividendd",
-      "dividending",
-      "dividendly"
+      "coordinator",
+      "coordinators",
+      "coordinatores",
+      "coordinatored",
+      "coordinatord",
+      "coordinatoring",
+      "coordinatorly",
+      "coordinatorred",
+      "coordinatorring",
+      "coordinate"
     ],
-    "celpipNote": "比喻：Learning English early will pay dividends（早学英语以后会有回报）。"
+    "celpipNote": "阅读出现过 marketing coordinator；社区工作常见 volunteer coordinator。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "2"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "par",
-    "pos": "n.",
-    "ipa": "/pɑːr/",
-    "zh": "平均水平、标准；同等",
-    "en": "The usual or expected level or standard.",
+    "word": "corporate",
+    "pos": "adj.",
+    "ipa": "/ˈkɔːrpərət/",
+    "zh": "公司的，企业的",
+    "en": "Connected with a large company.",
     "collocations": [
-      "on a par with",
-      "below par",
-      "up to par"
+      "corporate office",
+      "corporate event",
+      "corporate culture"
     ],
-    "example": "The service at the new branch is not yet up to par with the main store.",
-    "exampleZh": "新分店的服务还没达到总店的水平。",
-    "related": [],
+    "example": "The decision came from the corporate office in Toronto, not from our store manager.",
+    "exampleZh": "这个决定来自多伦多的公司总部，而不是我们店长。",
+    "related": [
+      "corporation (n.)"
+    ],
     "stems": [
-      "par",
-      "pars",
-      "pares",
-      "pared",
-      "pard",
-      "paring",
-      "parly",
-      "parred",
-      "parring"
+      "corporate",
+      "corporates",
+      "corporatees",
+      "corporateed",
+      "corporated",
+      "corporateing",
+      "corporately",
+      "corporating",
+      "corporation"
     ],
-    "celpipNote": "三个固定说法：on a par with（与……同等）、below par（低于标准）、up to par（达到标准）。"
+    "celpipNote": "corporate head office 公司总部；corporate culture 企业文化。",
+    "freq": {
+      "tests": 3,
+      "n": 7,
+      "which": [
+        "4",
+        "6",
+        "10"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "speculation",
+    "word": "sector",
     "pos": "n.",
-    "ipa": "/ˌspekjuˈleɪʃn/",
-    "zh": "投机；猜测",
-    "en": "Buying things hoping to sell them later for a profit; also guessing without enough information.",
+    "ipa": "/ˈsektər/",
+    "zh": "行业；部门",
+    "en": "One part of a country's economy or of an activity.",
     "collocations": [
-      "housing speculation",
-      "pure speculation",
-      "speculation about"
+      "public sector",
+      "private sector",
+      "the tech sector"
     ],
-    "example": "Some people blame housing speculation for the high price of homes in Vancouver.",
-    "exampleZh": "有人把温哥华房价高归咎于炒房。",
-    "related": [
-      "speculate (v.)",
-      "speculator (n.)"
-    ],
+    "example": "Many new jobs this year were created in the health care sector.",
+    "exampleZh": "今年很多新工作出现在医疗保健行业。",
+    "related": [],
     "stems": [
-      "speculation",
-      "speculations",
-      "speculationes",
-      "speculationed",
-      "speculationd",
-      "speculationing",
-      "speculationly"
+      "sector",
+      "sectors",
+      "sectores",
+      "sectored",
+      "sectord",
+      "sectoring",
+      "sectorly",
+      "sectorred",
+      "sectorring"
     ],
-    "celpipNote": "两个义都常考：housing speculation（炒房）；That's just speculation（那只是猜测）。"
+    "celpipNote": "public sector 公共部门（政府、医院、学校）；private sector 私营部门。",
+    "freq": {
+      "tests": 4,
+      "n": 4,
+      "which": [
+        "2",
+        "6",
+        "Set 12-2",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "subsidy",
-    "pos": "n.",
-    "ipa": "/ˈsʌbsədi/",
-    "zh": "补贴、津贴",
-    "en": "Money given by the government to help pay for something.",
+    "word": "sponsor",
+    "pos": "v. / n.",
+    "ipa": "/ˈspɑːnsər/",
+    "zh": "赞助（人）；担保（人）",
+    "en": "To pay for an event in return for advertising; to take legal responsibility for someone, for example an immigrant.",
     "collocations": [
-      "government subsidy",
-      "child care subsidy",
-      "housing subsidy"
+      "sponsor an event",
+      "corporate sponsor",
+      "sponsor your parents"
     ],
-    "example": "The province offers a child care subsidy to low-income families.",
-    "exampleZh": "省政府为低收入家庭提供托儿补贴。",
+    "example": "A local bank agreed to sponsor the children's soccer tournament.",
+    "exampleZh": "一家本地银行同意赞助儿童足球赛。",
     "related": [
-      "subsidize (v.)"
+      "sponsorship (n.)"
     ],
     "stems": [
-      "subsidy",
-      "subsidys",
-      "subsidyes",
-      "subsidyed",
-      "subsidyd",
-      "subsidying",
-      "subsidyly",
-      "subsidies",
-      "subsidied",
-      "subsidily"
+      "sponsor",
+      "sponsors",
+      "sponsores",
+      "sponsored",
+      "sponsord",
+      "sponsoring",
+      "sponsorly",
+      "sponsorred",
+      "sponsorring",
+      "sponsorship"
     ],
-    "celpipNote": "加拿大生活：child care subsidy（托儿补贴）、transit subsidy（交通补贴）。"
+    "celpipNote": "移民话题：sponsor your parents（担保父母移民）；活动赞助商也叫 sponsor。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "2"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "prosperity",
-    "pos": "n.",
-    "ipa": "/prɑːˈsperəti/",
-    "zh": "繁荣、兴旺",
-    "en": "The state of being successful and having a lot of money.",
+    "word": "pitch",
+    "pos": "n. / v.",
+    "ipa": "/pɪtʃ/",
+    "zh": "推销（说辞）；推介；（帐篷）搭",
+    "en": "A short talk to persuade someone to buy or support something; to present an idea this way.",
     "collocations": [
-      "economic prosperity",
-      "a time of prosperity",
-      "bring prosperity"
+      "sales pitch",
+      "pitch an idea",
+      "pitch a tent"
     ],
-    "example": "The new mine brought jobs and prosperity to the small northern town.",
-    "exampleZh": "新矿给这个北方小镇带来了工作和繁荣。",
-    "related": [
-      "prosper (v.)",
-      "prosperous (adj.)"
-    ],
+    "example": "She had five minutes to pitch her business idea to the investors.",
+    "exampleZh": "她有五分钟时间向投资人推介自己的创业想法。",
+    "related": [],
     "stems": [
-      "prosperity",
-      "prosperitys",
-      "prosperityes",
-      "prosperityed",
-      "prosperityd",
-      "prosperitying",
-      "prosperityly",
-      "prosperities",
-      "prosperitied",
-      "prosperitily"
+      "pitch",
+      "pitchs",
+      "pitches",
+      "pitched",
+      "pitchd",
+      "pitching",
+      "pitchly"
     ],
-    "celpipNote": "春节祝福“恭喜发财”常翻译成 Wishing you prosperity。"
+    "celpipNote": "听力出现过 We do all the sales pitches（推销讲解）；pitch a tent = 搭帐篷。",
+    "freq": {
+      "tests": 1,
+      "n": 3,
+      "which": [
+        "9"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "disposal",
-    "pos": "n.",
-    "ipa": "/dɪˈspoʊzl/",
-    "zh": "处理、处置；（随意）使用",
-    "en": "The act of getting rid of something; being available to use.",
+    "word": "premium",
+    "pos": "n. / adj.",
+    "ipa": "/ˈpriːmiəm/",
+    "zh": "保险费；溢价；优质的",
+    "en": "The money you pay for insurance; an extra amount paid; (adj.) of high quality and price.",
     "collocations": [
-      "waste disposal",
-      "garbage disposal",
-      "at your disposal"
+      "insurance premium",
+      "charge a premium",
+      "premium service"
     ],
-    "example": "The city has special rules for the disposal of old paint and batteries.",
-    "exampleZh": "市政府对旧油漆和电池的处理有专门的规定。",
-    "related": [
-      "dispose (v.)",
-      "disposable (adj.)"
-    ],
+    "example": "Our car insurance premium went up after the accident.",
+    "exampleZh": "出了那次事故后，我们的车险保费上涨了。",
+    "related": [],
     "stems": [
-      "disposal",
-      "disposals",
-      "disposales",
-      "disposaled",
-      "disposald",
-      "disposaling",
-      "disposally"
+      "premium",
+      "premiums",
+      "premiumes",
+      "premiumed",
+      "premiumd",
+      "premiuming",
+      "premiumly"
     ],
-    "celpipNote": "at your disposal（供你随意使用）在酒店和服务行业很常用。"
+    "celpipNote": "保险费叫 premium（不是 fee）；加油站的 premium 是高标号汽油。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "7"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "incur",
-    "pos": "v.",
-    "ipa": "/ɪnˈkɜːr/",
-    "zh": "招致；产生（费用、损失）",
-    "en": "To experience something unpleasant, especially to have to pay costs, because of your actions.",
+    "word": "merchandise",
+    "pos": "n.",
+    "ipa": "/ˈmɜːrtʃəndaɪs/",
+    "zh": "商品，货物",
+    "en": "Goods that are bought and sold.",
     "collocations": [
-      "incur a fee",
-      "incur costs",
-      "incur debt"
+      "return merchandise",
+      "sale merchandise",
+      "official merchandise"
     ],
-    "example": "Customers who cancel less than 24 hours before the appointment will incur a fee.",
-    "exampleZh": "预约前不足 24 小时取消的顾客将被收取费用。",
-    "related": [],
+    "example": "Damaged merchandise can be returned within thirty days with a receipt.",
+    "exampleZh": "有损坏的商品可凭收据在三十天内退货。",
+    "related": [
+      "merchant (n.)"
+    ],
     "stems": [
-      "incur",
-      "incurs",
-      "incures",
-      "incured",
-      "incurd",
-      "incuring",
-      "incurly",
-      "incurred",
-      "incurring"
+      "merchandise",
+      "merchandises",
+      "merchandisees",
+      "merchandiseed",
+      "merchandised",
+      "merchandiseing",
+      "merchandisely",
+      "merchandising"
     ],
-    "celpipNote": "银行和合同常见：Late payments will incur a $25 fee（逾期付款将产生 25 元费用）。"
+    "celpipNote": "不可数名词；商店规定：Merchandise may be returned within 30 days.",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "8"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "bundle",
-    "pos": "n. / v.",
-    "ipa": "/ˈbʌndl/",
-    "zh": "一捆、一组；套餐；捆绑",
-    "en": "A number of things tied or sold together; to sell several products as one package.",
+    "word": "manufacture",
+    "pos": "v. / n.",
+    "ipa": "/ˌmænjuˈfæktʃər/",
+    "zh": "制造，生产",
+    "en": "To make goods in large numbers, usually in a factory.",
     "collocations": [
-      "internet and TV bundle",
-      "a bundle of",
-      "bundle up (穿暖和)"
+      "manufacture cars",
+      "be manufactured in",
+      "manufacturing jobs"
     ],
-    "example": "We saved money by switching to an internet and phone bundle.",
-    "exampleZh": "我们换成网络加电话的套餐后省了钱。",
-    "related": [],
+    "example": "The company manufactures parts for electric cars in a plant near Windsor.",
+    "exampleZh": "这家公司在温莎附近的工厂生产电动车零件。",
+    "related": [
+      "manufacturer (n.)",
+      "manufacturing (n.)"
+    ],
     "stems": [
-      "bundle",
-      "bundles",
-      "bundlees",
-      "bundleed",
-      "bundled",
-      "bundleing",
-      "bundlely",
-      "bundling"
+      "manufacture",
+      "manufactures",
+      "manufacturees",
+      "manufactureed",
+      "manufactured",
+      "manufactureing",
+      "manufacturely",
+      "manufacturing",
+      "manufacturer"
     ],
-    "celpipNote": "电信公司常推 bundle（捆绑套餐）；冬天家长常说 Bundle up!（穿暖和点！）"
+    "celpipNote": "安省汽车制造业常考：auto manufacturing jobs。",
+    "freq": {
+      "tests": 4,
+      "n": 5,
+      "which": [
+        "5",
+        "7",
+        "8",
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 13,
-    "word": "modest",
-    "pos": "adj.",
-    "ipa": "/ˈmɑːdɪst/",
-    "zh": "不大的、适度的；谦虚的",
-    "en": "Not very large or expensive; not talking much about your own abilities.",
+    "word": "contractor",
+    "pos": "n.",
+    "ipa": "/ˈkɑːntræktər/",
+    "zh": "承包商，包工头",
+    "en": "A person or company paid to do building or repair work.",
     "collocations": [
-      "a modest increase",
-      "modest income",
-      "be modest about"
+      "hire a contractor",
+      "general contractor",
+      "licensed contractor"
     ],
-    "example": "The store announced a modest price increase on fresh fruit.",
-    "exampleZh": "商店宣布新鲜水果小幅涨价。",
+    "example": "We hired a contractor to build a new deck behind the house.",
+    "exampleZh": "我们请了承包商在屋后新建一个木平台。",
     "related": [
-      "modesty (n.)",
-      "modestly (adv.)"
+      "contract (n.)"
     ],
     "stems": [
-      "modest",
-      "modests",
-      "modestes",
-      "modested",
-      "modestd",
-      "modesting",
-      "modestly"
+      "contractor",
+      "contractors",
+      "contractores",
+      "contractored",
+      "contractord",
+      "contractoring",
+      "contractorly",
+      "contractorred",
+      "contractorring"
     ],
-    "celpipNote": "经济新闻：a modest increase（小幅上涨）。"
+    "celpipNote": "装修找 contractor；要求对方 licensed and insured（有执照、有保险）。",
+    "freq": {
+      "tests": 2,
+      "n": 3,
+      "which": [
+        "3",
+        "5"
+      ]
+    }
   },
   {
     "id": 14,
-    "word": "compact",
-    "pos": "adj. / n.",
-    "ipa": "adj. /kəmˈpækt/  n. /ˈkɑːmpækt/",
-    "zh": "紧凑的、小巧的；协议；小型车",
-    "en": "Small and using little space; also a formal agreement.",
+    "word": "carpenter",
+    "pos": "n.",
+    "ipa": "/ˈkɑːrpəntər/",
+    "zh": "木匠",
+    "en": "A person whose job is making and repairing wooden things.",
     "collocations": [
-      "compact car",
-      "compact apartment",
-      "a compact design"
+      "hire a carpenter",
+      "a skilled carpenter"
     ],
-    "example": "We rented a compact car because it was cheaper and easier to park.",
-    "exampleZh": "我们租了一辆紧凑型小车，因为它更便宜，也更好停。",
-    "related": [],
+    "example": "The carpenter built new shelves for the library in two days.",
+    "exampleZh": "木匠两天就给图书馆做好了新书架。",
+    "related": [
+      "carpentry (n.)"
+    ],
     "stems": [
-      "compact",
-      "compacts",
-      "compactes",
-      "compacted",
-      "compactd",
-      "compacting",
-      "compactly"
+      "carpenter",
+      "carpenters",
+      "carpenteres",
+      "carpentered",
+      "carpenterd",
+      "carpentering",
+      "carpenterly",
+      "carpenterred",
+      "carpenterring",
+      "carpentry"
     ],
-    "celpipNote": "租车时 compact car（紧凑型小车）是最便宜的一档。"
+    "celpipNote": "技工话题：carpenter（木匠）、plumber（水管工）、electrician（电工）。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "5"
+      ]
+    }
   },
   {
     "id": 15,
-    "word": "subscription",
+    "word": "lumber",
     "pos": "n.",
-    "ipa": "/səbˈskrɪpʃn/",
-    "zh": "订阅、订购费；会员",
-    "en": "An amount of money paid regularly to receive a service or product.",
+    "ipa": "/ˈlʌmbər/",
+    "zh": "木材，木料",
+    "en": "Wood that has been cut into boards for building.",
     "collocations": [
-      "monthly subscription",
-      "cancel a subscription",
-      "free trial subscription"
+      "lumber prices",
+      "a lumber yard",
+      "buy lumber"
     ],
-    "example": "I cancelled two streaming subscriptions that I had forgotten about.",
-    "exampleZh": "我取消了两个早就忘了的流媒体订阅。",
+    "example": "Lumber prices rose sharply, so many people delayed their home projects.",
+    "exampleZh": "木材价格大涨，很多人推迟了家里的装修工程。",
     "related": [
-      "subscribe (v.)",
-      "subscriber (n.)"
+      "timber (英式)",
+      "wood (n.)"
     ],
     "stems": [
-      "subscription",
-      "subscriptions",
-      "subscriptiones",
-      "subscriptioned",
-      "subscriptiond",
-      "subscriptioning",
-      "subscriptionly"
+      "lumber",
+      "lumbers",
+      "lumberes",
+      "lumbered",
+      "lumberd",
+      "lumbering",
+      "lumberly",
+      "lumberred",
+      "lumberring"
     ],
-    "celpipNote": "理财话题：忘记取消的 subscription 是很多人的隐形开销。"
+    "celpipNote": "北美说 lumber，英式说 timber；BC 省的 lumber industry 很有名。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "5"
+      ]
+    }
   },
   {
     "id": 16,
-    "word": "receipt",
-    "pos": "n.",
-    "ipa": "/rɪˈsiːt/",
-    "zh": "收据、发票；收到",
-    "en": "A piece of paper showing that you have paid for something; the act of receiving.",
+    "word": "serial",
+    "pos": "adj. / n.",
+    "ipa": "/ˈsɪriəl/",
+    "zh": "连续的；序列（号）",
+    "en": "Happening one after another; (serial number) the number that identifies one product.",
     "collocations": [
-      "keep the receipt",
-      "gift receipt",
-      "upon receipt of"
+      "serial number",
+      "a TV serial"
     ],
-    "example": "Keep your receipt in case you need to return the jacket.",
-    "exampleZh": "保留好收据，以防你需要退这件夹克。",
+    "example": "Write down the serial number of your laptop in case it is stolen.",
+    "exampleZh": "把笔记本电脑的序列号记下来，以防被偷。",
     "related": [
-      "receive (v.)"
+      "series (n.)"
     ],
     "stems": [
-      "receipt",
-      "receipts",
-      "receiptes",
-      "receipted",
-      "receiptd",
-      "receipting",
-      "receiptly"
+      "serial",
+      "serials",
+      "seriales",
+      "serialed",
+      "seriald",
+      "serialing",
+      "serially"
     ],
-    "celpipNote": "注意 p 不发音：/rɪˈsiːt/。退货、报税都要 keep your receipts。"
+    "celpipNote": "听力出现过：the serial number on the printer（序列号）；保修、报失时都要提供。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "8"
+      ]
+    }
   },
   {
     "id": 17,
-    "word": "hedge",
-    "pos": "n. / v.",
-    "ipa": "/hedʒ/",
-    "zh": "对冲、规避风险的手段；树篱；含糊其辞",
-    "en": "A way of protecting yourself against financial loss; a row of bushes; to avoid giving a clear answer.",
+    "word": "brochure",
+    "pos": "n.",
+    "ipa": "/broʊˈʃʊr/",
+    "zh": "宣传册，小册子",
+    "en": "A small magazine with pictures and information about a product, a place or a service.",
     "collocations": [
-      "a hedge against inflation",
-      "hedge your bets",
-      "trim the hedge"
+      "travel brochure",
+      "pick up a brochure",
+      "product brochure"
     ],
-    "example": "Some people buy gold as a hedge against rising prices.",
-    "exampleZh": "有些人买黄金，作为抵御物价上涨的手段。",
-    "related": [],
+    "example": "The hotel brochure promised a pool, but it was closed for repairs.",
+    "exampleZh": "酒店宣传册上说有游泳池，可它正关门维修。",
+    "related": [
+      "pamphlet (n.)",
+      "flyer (n.)"
+    ],
     "stems": [
-      "hedge",
-      "hedges",
-      "hedgees",
-      "hedgeed",
-      "hedged",
-      "hedgeing",
-      "hedgely",
-      "hedging"
+      "brochure",
+      "brochures",
+      "brochurees",
+      "brochureed",
+      "brochured",
+      "brochureing",
+      "brochurely",
+      "brochuring"
     ],
-    "celpipNote": "hedge your bets（两边下注、留后路）是常用俗语。"
+    "celpipNote": "读音 /broʊˈʃʊr/，重音在后。",
+    "freq": {
+      "tests": 5,
+      "n": 7,
+      "which": [
+        "1",
+        "7",
+        "9",
+        "Set 12-2",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 18,
-    "word": "slump",
-    "pos": "n. / v.",
-    "ipa": "/slʌmp/",
-    "zh": "（价格、销量）暴跌、衰退；（身体）瘫坐",
-    "en": "A sudden fall in prices, sales or value; to fall suddenly; to sit with your body bent forward from tiredness.",
+    "word": "deduction",
+    "pos": "n.",
+    "ipa": "/dɪˈdʌkʃn/",
+    "zh": "扣除（额）；推断",
+    "en": "An amount taken away from a total, such as tax from pay; a conclusion you reach by thinking.",
     "collocations": [
-      "sales slump",
-      "housing slump",
-      "slump into a chair"
+      "tax deduction",
+      "payroll deductions",
+      "claim a deduction"
     ],
-    "example": "Car sales slumped after interest rates went up.",
-    "exampleZh": "利率上调后，汽车销量骤降。",
-    "related": [],
+    "example": "After deductions for tax and pension, my pay was much smaller than I expected.",
+    "exampleZh": "扣掉税和养老金之后，我的工资比预想的少很多。",
+    "related": [
+      "deduct (v.)",
+      "deductible (adj.)"
+    ],
     "stems": [
-      "slump",
-      "slumps",
-      "slumpes",
-      "slumped",
-      "slumpd",
-      "slumping",
-      "slumply"
+      "deduction",
+      "deductions",
+      "deductiones",
+      "deductioned",
+      "deductiond",
+      "deductioning",
+      "deductionly",
+      "deduct",
+      "deducted"
     ],
-    "celpipNote": "动词也可以描述人：He slumped onto the sofa（他瘫坐在沙发上）。"
+    "celpipNote": "工资单上的 deductions 包括税、CPP、EI；也有“推断”的意思。",
+    "freq": {
+      "tests": 1,
+      "n": 4,
+      "which": [
+        "9"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "word": "discretionary",
+    "pos": "adj.",
+    "ipa": "/dɪˈskreʃəneri/",
+    "zh": "可自行决定的；非必需的",
+    "en": "Decided by a person's own judgment; (of spending) not necessary.",
+    "collocations": [
+      "discretionary spending",
+      "discretionary income"
+    ],
+    "example": "When money is tight, families cut discretionary spending like eating out.",
+    "exampleZh": "手头紧时，家庭会削减外出吃饭这类非必需开支。",
+    "related": [
+      "discretion (n.)"
+    ],
+    "stems": [
+      "discretionary",
+      "discretionarys",
+      "discretionaryes",
+      "discretionaryed",
+      "discretionaryd",
+      "discretionarying",
+      "discretionaryly",
+      "discretionaries",
+      "discretionaried",
+      "discretionarily"
+    ],
+    "celpipNote": "discretionary spending = 非必需开支（外出吃饭、娱乐），区别于房租等固定开支。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "4"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "How One Family Survived a Hard Year";
-const PASSAGE_TITLE_ZH = "一个家庭如何熬过艰难的一年";
+const PASSAGE_TITLE = "Ana's Second Career";
+const PASSAGE_TITLE_ZH = "Ana 的第二份事业";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "When the recession hit last year, sales slumped at the furniture store where Linh worked.",
-    "zh": "去年经济衰退来临时，Linh 工作的家具店销量骤降。",
+    "en": "After ten years in the public sector, Ana lost her job when her government office closed.",
+    "zh": "在公共部门工作十年后，Ana 所在的政府办公室关闭，她失业了。",
     "words": [
-      "recession",
-      "slump"
+      "sector"
     ]
   },
   {
     "id": 2,
-    "en": "Her hours were cut, and her gross pay fell by almost a third.",
-    "zh": "她的工时被削减，税前工资几乎少了三分之一。",
+    "en": "At first she updated her resume and applied for corporate jobs, but every prospective employer wanted different qualifications.",
+    "zh": "起初她更新了简历，申请公司职位，可每个潜在雇主要求的资质都不一样。",
     "words": [
-      "gross"
+      "resume",
+      "qualification",
+      "prospective",
+      "corporate"
     ]
   },
   {
     "id": 3,
-    "en": "Her husband kept his job at a distribution centre, but his raise was only a modest one.",
-    "zh": "她丈夫保住了在配送中心的工作，但加薪幅度很小。",
+    "en": "So she took evening courses at a college, where the faculty included a carpenter who had run his own shop for decades.",
+    "zh": "于是她去一所学院上夜校，那里的老师中有一位木匠，自己开店几十年了。",
     "words": [
-      "distribution",
-      "modest"
+      "faculty",
+      "carpenter"
     ]
   },
   {
     "id": 4,
-    "en": "They sat down with every receipt from the past three months and looked for hidden costs.",
-    "zh": "他们把过去三个月的每一张收据都拿出来，寻找隐藏的开销。",
+    "en": "With his advice, she began to manufacture simple tables in her garage.",
+    "zh": "在他的建议下，她开始在车库里制作简单的桌子。",
     "words": [
-      "receipt"
+      "manufacture"
     ]
   },
   {
     "id": 5,
-    "en": "They found four subscriptions they never used and a phone bundle that cost far more than they needed.",
-    "zh": "他们发现了四个从来没用过的订阅，还有一个远超所需的电话套餐。",
+    "en": "Because lumber prices were high, she asked a contractor to sell her the wood left over from his building projects.",
+    "zh": "因为木材价格高，她请一位承包商把他工地上剩下的木料卖给她。",
     "words": [
-      "bundle",
-      "subscription"
+      "contractor",
+      "lumber"
     ]
   },
   {
     "id": 6,
-    "en": "They also sold their large SUV and bought a compact car, which made parking much easier.",
-    "zh": "他们还卖掉了那辆大型 SUV，买了一辆紧凑型小车，停车也方便多了。",
+    "en": "She printed a small brochure and practised a short sales pitch for the weekend market.",
+    "zh": "她印了一本小宣传册，还为周末市集练习了一段简短的推销说辞。",
     "words": [
-      "compact"
+      "pitch",
+      "brochure"
     ]
   },
   {
     "id": 7,
-    "en": "The old car's disposal was simple, but cancelling one contract early meant they incurred a small fee.",
-    "zh": "处理旧车很简单，但提前取消一份合同让他们付了一小笔费用。",
+    "en": "A coordinator at the market helped her find a good spot, and a local café agreed to sponsor her stand.",
+    "zh": "市集的一位协调人帮她找到好摊位，一家本地咖啡馆同意赞助她的摊子。",
     "words": [
-      "disposal",
-      "incur"
+      "coordinator",
+      "sponsor"
     ]
   },
   {
     "id": 8,
-    "en": "Linh applied for a provincial child care subsidy, which covered half the cost of daycare.",
-    "zh": "Linh 申请了省里的托儿补贴，覆盖了日托一半的费用。",
+    "en": "She charged a premium for tables made from old barn wood, and that merchandise sold out first.",
+    "zh": "用旧谷仓木做的桌子她卖得更贵，可这批货最先卖光。",
     "words": [
-      "subsidy"
+      "premium",
+      "merchandise"
     ]
   },
   {
     "id": 9,
-    "en": "On the news, experts argued about fiscal policy and whether speculation had pushed housing prices too high.",
-    "zh": "新闻里，专家们在争论财政政策，以及炒房是否把房价推得太高。",
+    "en": "Each table has a serial number burned into the wood, so customers can register it for free repairs.",
+    "zh": "每张桌子的木头上都烙了序列号，顾客可以登记享受免费维修。",
     "words": [
-      "fiscal",
-      "speculation"
+      "serial"
     ]
   },
   {
     "id": 10,
-    "en": "Linh's father, who had lived through a worse slump, told them to keep a little savings as a hedge against bad news.",
-    "zh": "Linh 的父亲经历过更严重的衰退，他让他们存一点钱，以防坏消息。",
+    "en": "At tax time, her accountant explained which costs she could claim as deductions.",
+    "zh": "报税时，会计向她解释了哪些开支可以抵扣。",
     "words": [
-      "hedge",
-      "slump"
+      "deduction"
     ]
   },
   {
     "id": 11,
-    "en": "\"Your spending does not need to be on a par with your neighbours',\" he said. \"It needs to match your income.\"",
-    "zh": "“你们的花销不必和邻居们看齐，”他说，“它得和你们的收入相配。”",
+    "en": "Ana still keeps her discretionary spending low, but for the first time in years, she loves her work.",
+    "zh": "Ana 依然把非必需开支压得很低，但多年来第一次，她爱上了自己的工作。",
     "words": [
-      "par"
-    ]
-  },
-  {
-    "id": 12,
-    "en": "A year later, prosperity has not exactly returned, but the family's careful habits are already paying dividends.",
-    "zh": "一年后，繁荣并没有完全回来，但这个家庭精打细算的习惯已经开始带来回报。",
-    "words": [
-      "dividend",
-      "prosperity"
+      "discretionary"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What happened to Linh's income during the recession?",
+    "question": "1. Why did Ana start her own business?",
     "options": [
-      "It went up slightly",
-      "Her pay before tax dropped by nearly one third",
-      "It stayed the same because of a subsidy",
-      "She lost her job completely"
+      "She won some money",
+      "Her government office closed and she lost her job",
+      "Her teacher asked her to",
+      "She wanted to move to the countryside"
     ],
     "answer": 1,
-    "explanation": "第 2 句：her gross pay fell by almost a third。"
+    "explanation": "第 1 句：Ana lost her job when her government office closed。"
   },
   {
-    "question": "2. Why did the family pay a small fee?",
+    "question": "2. How did Ana get cheaper wood?",
     "options": [
-      "They returned the compact car",
-      "They ended a contract before it was finished",
-      "They paid for daycare late",
-      "They kept too many receipts"
-    ],
-    "answer": 1,
-    "explanation": "第 7 句：cancelling one contract early meant they incurred a small fee。"
-  },
-  {
-    "question": "3. What was the father's main advice?",
-    "options": [
-      "Buy a bigger house before prices rise",
-      "Spend the same amount as your neighbours",
-      "Keep some savings and spend according to your income",
-      "Invest all your money in shares"
+      "From a lumber yard sale",
+      "From her teacher's shop",
+      "From a contractor's leftover wood",
+      "From the café owner"
     ],
     "answer": 2,
-    "explanation": "第 10–11 句：keep a little savings… It needs to match your income."
+    "explanation": "第 5 句：asked a contractor to sell her the wood left over from his building projects。"
+  },
+  {
+    "question": "3. What is the serial number on each table for?",
+    "options": [
+      "To show the price",
+      "To register the table for free repairs",
+      "To pay less tax",
+      "To show the wood is old"
+    ],
+    "answer": 1,
+    "explanation": "第 9 句：so customers can register it for free repairs。"
   }
 ];

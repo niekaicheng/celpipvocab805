@@ -1,551 +1,716 @@
 // CELPIP CLB 7 每日词汇 · Day 20 内容数据（由 src/day20.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 20,
+  "uid": 34,
   "level": "B2",
-  "theme": "人际关系、情感与个人行为 B2（2/3）",
-  "themeEn": "Relationships, Emotions & Behaviour (2/3)",
-  "subtitle": "第一层 · 场景 7：人际关系、情感与个人行为 B2（2/3） 全 14 词"
+  "theme": "B2 补充：社会、工作与表达 B2（1/2）",
+  "themeEn": "B2 Extra: Society, Work & Expression (1/2)",
+  "subtitle": "第一层：B2 补充：社会、工作与表达 B2（1/2） 全 17 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "nasty",
-    "pos": "adj.",
-    "ipa": "/ˈnæsti/",
-    "zh": "令人不快的；恶劣的；严重的",
-    "en": "Very unpleasant; unkind; (of an injury or illness) serious.",
+    "word": "behalf",
+    "pos": "n.",
+    "ipa": "/bɪˈhæf/",
+    "zh": "代表（on behalf of）",
+    "en": "Used in \"on behalf of\": for, or instead of, someone.",
     "collocations": [
-      "a nasty cold",
-      "nasty weather",
-      "a nasty comment"
+      "on behalf of",
+      "on my behalf",
+      "on behalf of the team"
     ],
-    "example": "I caught a nasty cold after waiting for the bus in the freezing rain.",
-    "exampleZh": "在冻雨里等公交之后，我得了重感冒。",
+    "example": "I am writing on behalf of all the parents in Room 12.",
+    "exampleZh": "我代表 12 班所有家长写这封信。",
     "related": [],
     "stems": [
-      "nasty",
-      "nastys",
-      "nastyes",
-      "nastyed",
-      "nastyd",
-      "nastying",
-      "nastyly",
-      "nasties",
-      "nastied",
-      "nastily"
+      "behalf",
+      "behalfs",
+      "behalfes",
+      "behalfed",
+      "behalfd",
+      "behalfing",
+      "behalfly"
     ],
-    "celpipNote": "口语里形容病很重：I have a nasty cold（重感冒）。"
+    "celpipNote": "正式邮件开头：I am writing on behalf of the tenants' association（我代表租户协会写信）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "3",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "peculiar",
+    "word": "prominent",
     "pos": "adj.",
-    "ipa": "/pɪˈkjuːliər/",
-    "zh": "奇怪的；特有的",
-    "en": "Strange or unusual, often in a slightly worrying way; belonging only to a particular person or place.",
+    "ipa": "/ˈprɑːmɪnənt/",
+    "zh": "著名的、重要的；显眼的",
+    "en": "Important and well known; easy to see.",
     "collocations": [
-      "a peculiar smell",
-      "peculiar to",
-      "feel peculiar"
+      "a prominent role",
+      "prominent figure",
+      "in a prominent place"
     ],
-    "example": "There was a peculiar smell in the kitchen, so we called the gas company.",
-    "exampleZh": "厨房里有一股怪味，所以我们给燃气公司打了电话。",
+    "example": "A prominent local chef agreed to cook at the charity dinner.",
+    "exampleZh": "一位本地知名厨师答应在慈善晚宴上掌勺。",
     "related": [
-      "peculiarity (n.)"
+      "prominence (n.)",
+      "prominently (adv.)"
     ],
     "stems": [
-      "peculiar",
-      "peculiars",
-      "peculiares",
-      "peculiared",
-      "peculiard",
-      "peculiaring",
-      "peculiarly"
+      "prominent",
+      "prominents",
+      "prominentes",
+      "prominented",
+      "prominentd",
+      "prominenting",
+      "prominently"
     ],
-    "celpipNote": "peculiar to（……特有的）：This custom is peculiar to the Maritimes。"
+    "celpipNote": "play a prominent role in…（在……中扮演重要角色）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "2",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "dreadful",
-    "pos": "adj.",
-    "ipa": "/ˈdredfl/",
-    "zh": "糟糕透顶的、可怕的",
-    "en": "Very bad or unpleasant.",
+    "word": "nominate",
+    "pos": "v.",
+    "ipa": "/ˈnɑːmɪneɪt/",
+    "zh": "提名、推荐；任命",
+    "en": "To officially suggest someone for a job, prize or position.",
     "collocations": [
-      "dreadful weather",
-      "a dreadful mistake",
-      "feel dreadful"
+      "nominate someone for",
+      "be nominated as",
+      "nominate a candidate"
     ],
-    "example": "The service at the restaurant was dreadful, so we wrote a review.",
-    "exampleZh": "那家餐厅的服务糟透了，所以我们写了一条评价。",
+    "example": "Our team nominated Maria for the Employee of the Month award.",
+    "exampleZh": "我们团队提名 Maria 为月度最佳员工。",
     "related": [
-      "dread (v./n.)",
-      "dreadfully (adv.)"
+      "nomination (n.)",
+      "nominee (n.)"
     ],
     "stems": [
-      "dreadful",
-      "dreadfuls",
-      "dreadfules",
-      "dreadfuled",
-      "dreadfuld",
-      "dreadfuling",
-      "dreadfully"
+      "nominate",
+      "nominates",
+      "nominatees",
+      "nominateed",
+      "nominated",
+      "nominateing",
+      "nominately",
+      "nominating"
     ],
-    "celpipNote": "略带英式口吻，语气比 bad 强得多。"
+    "celpipNote": "I would like to nominate… 是推荐信、提名表的开头句。",
+    "freq": null
   },
   {
     "id": 4,
-    "word": "superb",
+    "word": "electoral",
     "pos": "adj.",
-    "ipa": "/suːˈpɜːrb/",
-    "zh": "极好的、一流的",
-    "en": "Of very high quality; excellent.",
+    "ipa": "/ɪˈlektərəl/",
+    "zh": "选举的",
+    "en": "Related to elections.",
     "collocations": [
-      "superb view",
-      "superb food",
-      "in superb condition"
+      "electoral district",
+      "electoral system",
+      "electoral reform"
     ],
-    "example": "The view from the top of the mountain was superb.",
-    "exampleZh": "山顶的景色好极了。",
+    "example": "The new electoral map gives our town its own representative.",
+    "exampleZh": "新的选区地图让我们镇有了自己的代表。",
     "related": [
-      "superbly (adv.)"
+      "election (n.)",
+      "elect (v.)"
     ],
     "stems": [
-      "superb",
-      "superbs",
-      "superbes",
-      "superbed",
-      "superbd",
-      "superbing",
-      "superbly"
+      "electoral",
+      "electorals",
+      "electorales",
+      "electoraled",
+      "electorald",
+      "electoraling",
+      "electorally"
     ],
-    "celpipNote": "写评价、推荐信时可以替换 very good：The service was superb。"
+    "celpipNote": "加拿大联邦选区正式叫 electoral district（俗称 riding）。",
+    "freq": null
   },
   {
     "id": 5,
-    "word": "splendid",
-    "pos": "adj.",
-    "ipa": "/ˈsplendɪd/",
-    "zh": "壮丽的；极好的",
-    "en": "Very beautiful or impressive; excellent.",
+    "word": "bureaucracy",
+    "pos": "n.",
+    "ipa": "/bjʊˈrɑːkrəsi/",
+    "zh": "官僚作风；繁琐手续；官僚机构",
+    "en": "A system with many complicated rules and slow processes; the officials who run a government.",
     "collocations": [
-      "a splendid view",
-      "splendid idea",
-      "splendid weather"
+      "cut through the bureaucracy",
+      "too much bureaucracy",
+      "government bureaucracy"
     ],
-    "example": "The old hotel has a splendid dining room with high ceilings.",
-    "exampleZh": "这家老酒店有一个天花板很高的壮丽餐厅。",
+    "example": "Getting a simple building permit involved a surprising amount of bureaucracy.",
+    "exampleZh": "办一张简单的建筑许可证，竟然要走那么多繁琐手续。",
     "related": [
-      "splendour (n.)"
+      "bureaucrat (n.)",
+      "bureaucratic (adj.)"
     ],
     "stems": [
-      "splendid",
-      "splendids",
-      "splendides",
-      "splendided",
-      "splendidd",
-      "splendiding",
-      "splendidly",
-      "splendidded",
-      "splendidding"
+      "bureaucracy",
+      "bureaucracys",
+      "bureaucracyes",
+      "bureaucracyed",
+      "bureaucracyd",
+      "bureaucracying",
+      "bureaucracyly",
+      "bureaucracies",
+      "bureaucracied",
+      "bureaucracily"
     ],
-    "celpipNote": "略正式、偏英式；也可用来表示赞同：Splendid!（太好了！）"
+    "celpipNote": "抱怨手续繁琐：There is too much bureaucracy（手续太多）。",
+    "freq": null
   },
   {
     "id": 6,
-    "word": "fabulous",
+    "word": "mandatory",
     "pos": "adj.",
-    "ipa": "/ˈfæbjələs/",
-    "zh": "极好的、绝妙的",
-    "en": "Extremely good or impressive.",
+    "ipa": "/ˈmændətɔːri/",
+    "zh": "强制的、必须的",
+    "en": "Required by a law or rule.",
     "collocations": [
-      "a fabulous time",
-      "look fabulous",
-      "fabulous food"
+      "mandatory training",
+      "mandatory for all",
+      "mandatory retirement"
     ],
-    "example": "We had a fabulous time at the music festival last weekend.",
-    "exampleZh": "上周末我们在音乐节玩得特别开心。",
+    "example": "Safety training is mandatory for all new employees.",
+    "exampleZh": "所有新员工都必须参加安全培训。",
     "related": [
-      "fabulously (adv.)"
+      "mandate (n./v.)"
     ],
     "stems": [
-      "fabulous",
-      "fabulouss",
-      "fabulouses",
-      "fabuloused",
-      "fabulousd",
-      "fabulousing",
-      "fabulously"
+      "mandatory",
+      "mandatorys",
+      "mandatoryes",
+      "mandatoryed",
+      "mandatoryd",
+      "mandatorying",
+      "mandatoryly",
+      "mandatories",
+      "mandatoried",
+      "mandatorily"
     ],
-    "celpipNote": "口语热情夸赞：You look fabulous! We had a fabulous time!"
+    "celpipNote": "职场：Safety training is mandatory for all staff（全员必须参加）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "1",
+        "9"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "absurd",
-    "pos": "adj.",
-    "ipa": "/əbˈsɜːrd/",
-    "zh": "荒谬的、可笑的",
-    "en": "Completely unreasonable or silly.",
+    "word": "advisory",
+    "pos": "adj. / n.",
+    "ipa": "/ədˈvaɪzəri/",
+    "zh": "咨询的、顾问的；（官方）警告、通告",
+    "en": "Giving advice; an official warning.",
     "collocations": [
-      "an absurd idea",
-      "it is absurd that",
-      "absurdly expensive"
+      "advisory committee",
+      "weather advisory",
+      "travel advisory"
     ],
-    "example": "It is absurd to pay twelve dollars for a cup of coffee.",
-    "exampleZh": "花十二块钱买一杯咖啡太荒唐了。",
+    "example": "Environment Canada issued a fog advisory for the morning commute.",
+    "exampleZh": "加拿大环境部针对早高峰发布了大雾预警。",
     "related": [
-      "absurdity (n.)",
-      "absurdly (adv.)"
+      "advise (v.)",
+      "adviser (n.)"
     ],
     "stems": [
-      "absurd",
-      "absurds",
-      "absurdes",
-      "absurded",
-      "absurdd",
-      "absurding",
-      "absurdly"
+      "advisory",
+      "advisorys",
+      "advisoryes",
+      "advisoryed",
+      "advisoryd",
+      "advisorying",
+      "advisoryly",
+      "advisories",
+      "advisoried",
+      "advisorily"
     ],
-    "celpipNote": "投诉、议论时语气很强：It is absurd that tenants have to wait six months."
+    "celpipNote": "加拿大天气通告：a special weather statement / weather advisory。",
+    "freq": null
   },
   {
     "id": 8,
-    "word": "brutal",
-    "pos": "adj.",
-    "ipa": "/ˈbruːtl/",
-    "zh": "残忍的；（天气、事实）极其严酷的",
-    "en": "Very cruel and violent; very unpleasant and difficult.",
+    "word": "submission",
+    "pos": "n.",
+    "ipa": "/səbˈmɪʃn/",
+    "zh": "提交（物）；屈服",
+    "en": "The act of giving a document for judgment; something submitted; accepting someone else's power.",
     "collocations": [
-      "brutal winter",
-      "brutal honesty",
-      "a brutal attack"
+      "submission deadline",
+      "online submission",
+      "in submission"
     ],
-    "example": "Last winter was brutal, with three weeks of minus thirty degrees.",
-    "exampleZh": "去年冬天冷得要命，零下三十度持续了三周。",
+    "example": "The deadline for all scholarship submissions is March 31.",
+    "exampleZh": "所有奖学金申请材料的提交截止日期是 3 月 31 日。",
     "related": [
-      "brutally (adv.)"
+      "submit (v.)"
     ],
     "stems": [
-      "brutal",
-      "brutals",
-      "brutales",
-      "brutaled",
-      "brutald",
-      "brutaling",
-      "brutally"
+      "submission",
+      "submissions",
+      "submissiones",
+      "submissioned",
+      "submissiond",
+      "submissioning",
+      "submissionly"
     ],
-    "celpipNote": "加拿大人常说 The winter was brutal（冬天冷得要命）；brutally honest（直白到残酷）。"
+    "celpipNote": "申请材料：The deadline for submissions is Friday（截止日周五）。",
+    "freq": null
   },
   {
     "id": 9,
-    "word": "grim",
-    "pos": "adj.",
-    "ipa": "/ɡrɪm/",
-    "zh": "严峻的、令人沮丧的；严肃的",
-    "en": "Very serious, worrying or unpleasant; looking serious and unfriendly.",
+    "word": "commentator",
+    "pos": "n.",
+    "ipa": "/ˈkɑːmənteɪtər/",
+    "zh": "评论员；解说员",
+    "en": "A person who discusses news or describes a sports event on TV or radio.",
     "collocations": [
-      "grim news",
-      "a grim situation",
-      "look grim"
+      "sports commentator",
+      "political commentator",
+      "TV commentator"
     ],
-    "example": "The doctor's face was grim when she gave us the test results.",
-    "exampleZh": "医生告诉我们检查结果时，脸色很凝重。",
+    "example": "The hockey commentator spoke so fast that I missed half the words.",
+    "exampleZh": "冰球解说员说得太快，我漏听了一半的词。",
     "related": [
-      "grimly (adv.)"
+      "commentary (n.)",
+      "comment (v./n.)"
     ],
     "stems": [
-      "grim",
-      "grims",
-      "grimes",
-      "grimed",
-      "grimd",
-      "griming",
-      "grimly",
-      "grimmed",
-      "grimming"
+      "commentator",
+      "commentators",
+      "commentatores",
+      "commentatored",
+      "commentatord",
+      "commentatoring",
+      "commentatorly",
+      "commentatorred",
+      "commentatorring"
     ],
-    "celpipNote": "The future looks grim（前景堪忧）是新闻常见句。"
+    "celpipNote": "冰球赛解说员 hockey commentator 语速极快，是练听力的好材料。",
+    "freq": null
   },
   {
     "id": 10,
-    "word": "freak",
-    "pos": "n. / adj.",
-    "ipa": "/friːk/",
-    "zh": "怪人；狂热爱好者；反常的",
-    "en": "A person who is very interested in one thing; a very unusual event; an unkind word for a strange person.",
+    "word": "vocal",
+    "pos": "adj.",
+    "ipa": "/ˈvoʊkl/",
+    "zh": "直言的、大声表达意见的；声音的",
+    "en": "Expressing opinions loudly and often; related to the voice.",
     "collocations": [
-      "a fitness freak",
-      "a freak accident",
-      "freak weather"
+      "a vocal critic",
+      "be vocal about",
+      "vocal cords"
     ],
-    "example": "He broke his arm in a freak accident involving a shopping cart.",
-    "exampleZh": "他在一次和购物车有关的离奇事故中摔断了胳膊。",
+    "example": "Several residents were very vocal about the noise from the new bar.",
+    "exampleZh": "几位居民对新酒吧的噪音直言不讳地表达不满。",
     "related": [
-      "freaky (adj.)",
-      "freak out (v.)"
+      "voice (n.)",
+      "vocalist (n.)"
     ],
     "stems": [
-      "freak",
-      "freaks",
-      "freakes",
-      "freaked",
-      "freakd",
-      "freaking",
-      "freakly"
+      "vocal",
+      "vocals",
+      "vocales",
+      "vocaled",
+      "vocald",
+      "vocaling",
+      "vocally"
     ],
-    "celpipNote": "常用：a freak accident（离奇事故）、a control freak（控制狂）、freak out（吓坏、抓狂）。"
+    "celpipNote": "She is very vocal about…（她对……直言不讳）。",
+    "freq": null
   },
   {
     "id": 11,
-    "word": "wit",
+    "word": "tribute",
     "pos": "n.",
-    "ipa": "/wɪt/",
-    "zh": "机智、风趣；理智",
-    "en": "The ability to say clever and funny things; also the ability to think quickly.",
+    "ipa": "/ˈtrɪbjuːt/",
+    "zh": "致敬、颂词；贡品",
+    "en": "Something said or done to show respect or admiration.",
     "collocations": [
-      "quick wit",
-      "keep your wits about you",
-      "at your wits' end"
+      "pay tribute to",
+      "a tribute concert",
+      "a fitting tribute"
     ],
-    "example": "Her quick wit made everyone at the meeting laugh.",
-    "exampleZh": "她的机智风趣让会上每个人都笑了。",
-    "related": [
-      "witty (adj.)"
-    ],
+    "example": "The school held a concert as a tribute to its retiring music teacher.",
+    "exampleZh": "学校举办了一场音乐会，向即将退休的音乐老师致敬。",
+    "related": [],
     "stems": [
-      "wit",
-      "wits",
-      "wites",
-      "wited",
-      "witd",
-      "witing",
-      "witly",
-      "witted",
-      "witting"
+      "tribute",
+      "tributes",
+      "tributees",
+      "tributeed",
+      "tributed",
+      "tributeing",
+      "tributely",
+      "tributing"
     ],
-    "celpipNote": "at my wits' end（我已经无计可施了）是口语抱怨的好表达。"
+    "celpipNote": "pay tribute to someone（向某人致敬）是写人物、纪念活动的常用说法。",
+    "freq": null
   },
   {
     "id": 12,
-    "word": "lad",
+    "word": "momentum",
     "pos": "n.",
-    "ipa": "/læd/",
-    "zh": "小伙子",
-    "en": "An informal word for a boy or young man.",
+    "ipa": "/moʊˈmentəm/",
+    "zh": "势头、动力",
+    "en": "The force or energy that keeps something moving or developing.",
     "collocations": [
-      "a young lad",
-      "the lads",
-      "a nice lad"
+      "gain momentum",
+      "lose momentum",
+      "keep the momentum going"
     ],
-    "example": "The old fisherman called every young worker \"lad\".",
-    "exampleZh": "那位老渔夫把每个年轻工人都叫“小伙子”。",
+    "example": "The campaign for a new park gained momentum after the newspaper story.",
+    "exampleZh": "报纸报道后，建新公园的呼声越来越高。",
     "related": [],
     "stems": [
-      "lad",
-      "lads",
-      "lades",
-      "laded",
-      "ladd",
-      "lading",
-      "ladly",
-      "ladded",
-      "ladding"
+      "momentum",
+      "momentums",
+      "momentumes",
+      "momentumed",
+      "momentumd",
+      "momentuming",
+      "momentumly",
+      "momentummed",
+      "momentumming"
     ],
-    "celpipNote": "偏英式、口语，年长的人常这样称呼年轻男子。"
+    "celpipNote": "The campaign is gaining momentum（活动势头越来越强）。",
+    "freq": null
   },
   {
     "id": 13,
-    "word": "chap",
+    "word": "optimism",
     "pos": "n.",
-    "ipa": "/tʃæp/",
-    "zh": "家伙、伙计（英式口语）",
-    "en": "An informal British word for a man.",
+    "ipa": "/ˈɑːptɪmɪzəm/",
+    "zh": "乐观",
+    "en": "The feeling that good things will happen.",
     "collocations": [
-      "a nice chap",
-      "old chap",
-      "the chap next door"
+      "cautious optimism",
+      "a sense of optimism",
+      "full of optimism"
     ],
-    "example": "The chap at the hardware store helped me find the right screws.",
-    "exampleZh": "五金店那个伙计帮我找到了合适的螺丝。",
-    "related": [],
+    "example": "There is cautious optimism that the new clinic will shorten wait times.",
+    "exampleZh": "人们谨慎乐观地认为，新诊所能缩短等待时间。",
+    "related": [
+      "optimistic (adj.)",
+      "pessimism (n.) 悲观"
+    ],
     "stems": [
-      "chap",
-      "chaps",
-      "chapes",
-      "chaped",
-      "chapd",
-      "chaping",
-      "chaply",
-      "chapped",
-      "chapping"
+      "optimism",
+      "optimisms",
+      "optimismes",
+      "optimismed",
+      "optimismd",
+      "optimisming",
+      "optimismly"
     ],
-    "celpipNote": "英式口语，相当于 guy；听力里英国口音人物会用。"
+    "celpipNote": "cautious optimism（谨慎乐观）是新闻和讨论题里很地道的表达。",
+    "freq": null
   },
   {
     "id": 14,
-    "word": "utter",
-    "pos": "v. / adj.",
-    "ipa": "/ˈʌtər/",
-    "zh": "说出、发出（声音）；完全的、彻底的",
-    "en": "To say something or make a sound; as an adjective, complete (used for emphasis).",
+    "word": "creator",
+    "pos": "n.",
+    "ipa": "/kriˈeɪtər/",
+    "zh": "创造者、创作者",
+    "en": "A person who makes something new.",
     "collocations": [
-      "utter a word",
-      "utter nonsense",
-      "in utter silence"
+      "content creator",
+      "the creator of",
+      "game creator"
     ],
-    "example": "He was so shocked that he could not utter a single word.",
-    "exampleZh": "他惊得一个字也说不出来。",
+    "example": "My nephew wants to become a full-time content creator.",
+    "exampleZh": "我侄子想成为全职内容创作者。",
     "related": [
-      "utterly (adv.)",
-      "utterance (n.)"
+      "create (v.)",
+      "creative (adj.)"
     ],
     "stems": [
-      "utter",
-      "utters",
-      "utteres",
-      "uttered",
-      "utterd",
-      "uttering",
-      "utterly",
-      "utterred",
-      "utterring"
+      "creator",
+      "creators",
+      "creatores",
+      "creatored",
+      "creatord",
+      "creatoring",
+      "creatorly",
+      "creatorred",
+      "creatorring"
     ],
-    "celpipNote": "形容词常和负面词搭配：utter nonsense（一派胡言）、utter chaos（一片混乱）。"
+    "celpipNote": "content creator（内容创作者）是当下常见职业。",
+    "freq": null
+  },
+  {
+    "id": 15,
+    "word": "specialty",
+    "pos": "n.",
+    "ipa": "/ˈspeʃəlti/",
+    "zh": "专长；特色菜、特产",
+    "en": "A skill or subject someone knows a lot about; a food a place is famous for.",
+    "collocations": [
+      "house specialty",
+      "local specialty",
+      "medical specialty"
+    ],
+    "example": "Butter tarts are a specialty of this small Ontario bakery.",
+    "exampleZh": "黄油挞是这家安大略小面包店的招牌。",
+    "related": [
+      "speciality (英式)",
+      "specialist (n.)"
+    ],
+    "stems": [
+      "specialty",
+      "specialtys",
+      "specialtyes",
+      "specialtyed",
+      "specialtyd",
+      "specialtying",
+      "specialtyly",
+      "specialties",
+      "specialtied",
+      "specialtily",
+      "speciality"
+    ],
+    "celpipNote": "餐厅：What is the house specialty?（招牌菜是什么？）",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "9"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "word": "instrumental",
+    "pos": "adj.",
+    "ipa": "/ˌɪnstrəˈmentl/",
+    "zh": "起重要作用的；（音乐）器乐的",
+    "en": "Very important in making something happen; (of music) played by instruments only.",
+    "collocations": [
+      "be instrumental in",
+      "instrumental music",
+      "an instrumental role"
+    ],
+    "example": "Our coach was instrumental in getting funding for the new field.",
+    "exampleZh": "我们教练在争取新球场资金这件事上起了关键作用。",
+    "related": [
+      "instrument (n.)"
+    ],
+    "stems": [
+      "instrumental",
+      "instrumentals",
+      "instrumentales",
+      "instrumentaled",
+      "instrumentald",
+      "instrumentaling",
+      "instrumentally"
+    ],
+    "celpipNote": "She was instrumental in…（她在……中起了关键作用）写推荐信超好用。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 13-1"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "word": "exaggerate",
+    "pos": "v.",
+    "ipa": "/ɪɡˈzædʒəreɪt/",
+    "zh": "夸大、夸张",
+    "en": "To make something seem larger, better or worse than it really is.",
+    "collocations": [
+      "greatly exaggerated",
+      "don't exaggerate",
+      "exaggerate the problem"
+    ],
+    "example": "He tends to exaggerate how long his commute is.",
+    "exampleZh": "他总爱夸大自己的通勤时间。",
+    "related": [
+      "exaggeration (n.)"
+    ],
+    "stems": [
+      "exaggerate",
+      "exaggerates",
+      "exaggeratees",
+      "exaggerateed",
+      "exaggerated",
+      "exaggerateing",
+      "exaggerately",
+      "exaggerating"
+    ],
+    "celpipNote": "注意拼写：双 g。I'm not exaggerating!（我没夸张！）",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "Set 12-2"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "A Trip Review: Two Days in Old Quebec";
-const PASSAGE_TITLE_ZH = "旅行点评：魁北克古城两日";
+const PASSAGE_TITLE = "A Letter to the Town Council";
+const PASSAGE_TITLE_ZH = "致镇议会的一封信";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Our weekend in Quebec City started badly: the train was late and the weather was dreadful.",
-    "zh": "我们在魁北克城的周末开头很糟：火车晚点，天气也糟透了。",
+    "en": "Dear Councillors, I am writing on behalf of the Riverside Parents' Association about the plan for a new playground.",
+    "zh": "尊敬的议员们：我代表河畔家长协会，就新游乐场的计划写信给各位。",
     "words": [
-      "dreadful"
+      "behalf"
     ]
   },
   {
     "id": 2,
-    "en": "It was a brutal February day, and my husband had a nasty cold.",
-    "zh": "那是二月里冷得要命的一天，我丈夫还得了重感冒。",
+    "en": "Our campaign has gained real momentum, and more than six hundred families have signed our petition.",
+    "zh": "我们的倡议势头强劲，已有六百多个家庭在请愿书上签名。",
     "words": [
-      "nasty",
-      "brutal"
+      "momentum"
     ]
   },
   {
     "id": 3,
-    "en": "At the hotel, there was a peculiar smell in our room, and the man at the desk said it was \"just old wood\".",
-    "zh": "酒店房间里有一股怪味，前台的男人说那“只是老木头的味道”。",
+    "en": "A prominent local architect, the creator of the award-winning library garden, has offered to design it for free.",
+    "zh": "一位知名本地建筑师——那座获奖图书馆花园的设计者——主动提出免费设计。",
     "words": [
-      "peculiar"
+      "prominent",
+      "creator"
     ]
   },
   {
     "id": 4,
-    "en": "My husband thought this was absurd, but he was too sick to utter a complaint.",
-    "zh": "我丈夫觉得这很荒唐，可他病得连句抱怨都说不出口。",
+    "en": "Her specialty is play spaces for children with disabilities.",
+    "zh": "她的专长是为残障儿童设计游乐空间。",
     "words": [
-      "absurd",
-      "utter"
+      "specialty"
     ]
   },
   {
     "id": 5,
-    "en": "Things looked grim until a friendly chap from the hotel moved us to a room with a superb view of the river.",
-    "zh": "情况看起来很糟，直到酒店一位友善的伙计把我们换到一间能看到河景的好房间。",
+    "en": "We are aware that a safety review is mandatory, and our submission includes all the required documents.",
+    "zh": "我们知道安全审查是必须的，我们提交的材料包含了所有必需文件。",
     "words": [
-      "superb",
-      "grim",
-      "chap"
+      "mandatory",
+      "submission"
     ]
   },
   {
     "id": 6,
-    "en": "He was a young lad from Montreal with a quick wit, and he made us laugh all evening.",
-    "zh": "他是个来自蒙特利尔的小伙子，机智风趣，逗得我们整晚都在笑。",
+    "en": "However, we are worried that bureaucracy could delay the project for another year.",
+    "zh": "不过，我们担心繁琐手续会让项目再拖一年。",
     "words": [
-      "wit",
-      "lad"
+      "bureaucracy"
     ]
   },
   {
     "id": 7,
-    "en": "He recommended a small restaurant where the onion soup was fabulous.",
-    "zh": "他推荐了一家小餐馆，那里的洋葱汤棒极了。",
+    "en": "The parks advisory committee has already supported the plan.",
+    "zh": "公园咨询委员会已经支持了这个计划。",
     "words": [
-      "fabulous"
+      "advisory"
     ]
   },
   {
     "id": 8,
-    "en": "The next morning, the sun came out and the old city looked splendid under fresh snow.",
-    "zh": "第二天早上，太阳出来了，新雪覆盖下的古城看起来壮丽极了。",
+    "en": "Some residents have been vocal critics, but we believe they exaggerate the risk of noise.",
+    "zh": "一些居民一直直言反对，但我们认为他们夸大了噪音的风险。",
     "words": [
-      "splendid"
+      "vocal",
+      "exaggerate"
     ]
   },
   {
     "id": 9,
-    "en": "We watched a fitness freak run up the famous stairs three times while we struggled to climb them once.",
-    "zh": "我们看着一个健身狂人把那段著名的台阶跑了三个来回，而我们爬一次都很吃力。",
+    "en": "A local radio commentator even called the playground \"the best idea this town has had in years\".",
+    "zh": "本地一位电台评论员甚至称这个游乐场是“小镇多年来最好的主意”。",
     "words": [
-      "freak"
+      "commentator"
     ]
   },
   {
     "id": 10,
-    "en": "Overall, we would give the trip four stars out of five.",
-    "zh": "总的来说，我们给这次旅行打四星（满分五星）。",
-    "words": []
+    "en": "Our former school principal was instrumental in starting this project before she passed away.",
+    "zh": "我们已故的老校长生前在发起这个项目上起了关键作用。",
+    "words": [
+      "instrumental"
+    ]
   },
   {
     "id": 11,
-    "en": "The weather was out of anyone's control, but the staff turned a bad start into a fabulous weekend.",
-    "zh": "天气谁也控制不了，但工作人员把一个糟糕的开头变成了一个美妙的周末。",
+    "en": "We would like the playground to be named after her, as a tribute to her years of service.",
+    "zh": "我们希望用她的名字为游乐场命名，以纪念她多年的付出。",
     "words": [
-      "fabulous"
+      "tribute"
     ]
   },
   {
     "id": 12,
-    "en": "Our advice: bring warm boots, and do not judge a hotel by its smell.",
-    "zh": "我们的建议：带上保暖靴子，别凭气味评判一家酒店。",
-    "words": []
+    "en": "With the next election coming, we hope every councillor will see that this is good for the whole electoral district.",
+    "zh": "下一次选举即将到来，我们希望每位议员都能看到这对整个选区都有好处。",
+    "words": [
+      "electoral"
+    ]
+  },
+  {
+    "id": 13,
+    "en": "We remain full of optimism and would be glad to nominate two parents to join the planning team.",
+    "zh": "我们依然充满乐观，并乐意推荐两位家长加入规划小组。",
+    "words": [
+      "nominate",
+      "optimism"
+    ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. Why didn't the writer's husband complain about the smell?",
+    "question": "1. Who is the writer representing?",
     "options": [
-      "He liked the smell of old wood",
-      "He was too ill to speak up",
-      "He did not notice it",
-      "The hotel was already full"
-    ],
-    "answer": 1,
-    "explanation": "第 4 句：he was too sick to utter a complaint。"
-  },
-  {
-    "question": "2. What changed the couple's experience?",
-    "options": [
-      "A helpful hotel worker",
-      "A cheaper train ticket",
-      "A visit to a museum",
-      "A doctor in Quebec City"
-    ],
-    "answer": 0,
-    "explanation": "第 5–6 句：a friendly chap from the hotel moved us to a room with a superb view…"
-  },
-  {
-    "question": "3. What does the writer suggest in the final advice?",
-    "options": [
-      "Avoid Quebec City in winter",
-      "Always complain about hotel rooms",
-      "Dress warmly and don't judge too quickly",
-      "Choose hotels by their restaurants"
+      "The town council",
+      "A local architect",
+      "A parents' association",
+      "A radio station"
     ],
     "answer": 2,
-    "explanation": "最后一句：bring warm boots, and do not judge a hotel by its smell。"
+    "explanation": "第 1 句：on behalf of the Riverside Parents' Association。"
+  },
+  {
+    "question": "2. What is the writer worried about?",
+    "options": [
+      "The cost of the design",
+      "Slow official procedures delaying the project",
+      "The architect leaving town",
+      "Too few families signing"
+    ],
+    "answer": 1,
+    "explanation": "第 6 句：bureaucracy could delay the project for another year。"
+  },
+  {
+    "question": "3. Why do the parents want the playground named after the former principal?",
+    "options": [
+      "She paid for it",
+      "She designed it",
+      "To honour her role and years of service",
+      "She lived next to the park"
+    ],
+    "answer": 2,
+    "explanation": "第 10–11 句：instrumental in starting this project… as a tribute to her years of service。"
   }
 ];

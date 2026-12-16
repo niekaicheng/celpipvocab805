@@ -1,522 +1,791 @@
 // CELPIP CLB 7 每日词汇 · Day 23 内容数据（由 src/day23.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 23,
+  "uid": 52,
   "level": "B2",
-  "theme": "思维、逻辑、观点与抽象概念 B2（2/3）",
-  "themeEn": "Thinking, Logic & Abstract Concepts (2/3)",
-  "subtitle": "第一层 · 场景 8：思维、逻辑、观点与抽象概念 B2（2/3） 全 13 词"
+  "theme": "考试缺口词：健康、科学与自然 B2",
+  "themeEn": "Test Gap Words: Health, Science & Nature",
+  "subtitle": "第一层：考试缺口词：健康、科学与自然 B2 全 18 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "differentiate",
-    "pos": "v.",
-    "ipa": "/ˌdɪfəˈrenʃieɪt/",
-    "zh": "区分、辨别；使不同",
-    "en": "To see or show the difference between things; to make something different.",
+    "word": "microbiome",
+    "pos": "n.",
+    "ipa": "/ˌmaɪkroʊˈbaɪoʊm/",
+    "zh": "微生物群（尤指肠道菌群）",
+    "en": "All the tiny living things, such as bacteria, that live in a place, especially in the human gut.",
     "collocations": [
-      "differentiate between",
-      "differentiate A from B",
-      "help differentiate"
+      "gut microbiome"
     ],
-    "example": "Good readers can differentiate between facts and opinions.",
-    "exampleZh": "好的读者能区分事实和观点。",
+    "example": "Scientists say a healthy gut microbiome needs a variety of plant foods.",
+    "exampleZh": "科学家说，健康的肠道菌群需要多样的植物性食物。",
     "related": [
-      "difference (n.)",
-      "different (adj.)"
+      "microbe (n.)",
+      "bacteria (n.)"
     ],
     "stems": [
-      "differentiate",
-      "differentiates",
-      "differentiatees",
-      "differentiateed",
-      "differentiated",
-      "differentiateing",
-      "differentiately",
-      "differentiating"
+      "microbiome",
+      "microbiomes",
+      "microbiomees",
+      "microbiomeed",
+      "microbiomed",
+      "microbiomeing",
+      "microbiomely",
+      "microbioming"
     ],
-    "celpipNote": "differentiate between fact and opinion（区分事实与观点）是阅读题核心能力。"
+    "celpipNote": "健康阅读热词：gut microbiome 肠道菌群。",
+    "freq": {
+      "tests": 1,
+      "n": 7,
+      "which": [
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "overlap",
-    "pos": "v. / n.",
-    "ipa": "v. /ˌoʊvərˈlæp/  n. /ˈoʊvərlæp/",
-    "zh": "重叠、部分相同",
-    "en": "To cover part of the same area or time as something else; a shared part.",
+    "word": "probiotic",
+    "pos": "n. / adj.",
+    "ipa": "/ˌproʊbaɪˈɑːtɪk/",
+    "zh": "益生菌（的）",
+    "en": "Good bacteria that help digestion, found in foods like yogurt.",
     "collocations": [
-      "overlap with",
-      "some overlap",
-      "overlapping shifts"
+      "probiotic yogurt",
+      "take probiotics"
     ],
-    "example": "My two evening classes overlap by half an hour, so I must change one.",
-    "exampleZh": "我晚上两门课的时间重叠了半小时，所以必须换一门。",
-    "related": [],
+    "example": "Some people eat probiotic yogurt after taking antibiotics.",
+    "exampleZh": "有些人吃完抗生素后会喝益生菌酸奶。",
+    "related": [
+      "antibiotic (n.)"
+    ],
     "stems": [
-      "overlap",
-      "overlaps",
-      "overlapes",
-      "overlaped",
-      "overlapd",
-      "overlaping",
-      "overlaply",
-      "overlapped",
-      "overlapping"
+      "probiotic",
+      "probiotics",
+      "probiotices",
+      "probioticed",
+      "probioticd",
+      "probioticing",
+      "probioticly"
     ],
-    "celpipNote": "My two classes overlap（我的两门课时间冲突）。"
+    "celpipNote": "antibiotic 抗生素杀菌；probiotic 补充有益菌。",
+    "freq": {
+      "tests": 1,
+      "n": 3,
+      "which": [
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "entail",
-    "pos": "v.",
-    "ipa": "/ɪnˈteɪl/",
-    "zh": "需要、牵涉；必然带来",
-    "en": "To involve something as a necessary part or result.",
+    "word": "phosphorus",
+    "pos": "n.",
+    "ipa": "/ˈfɑːsfərəs/",
+    "zh": "磷",
+    "en": "A chemical element used in fertilizer and needed by plants and animals.",
     "collocations": [
-      "what does it entail",
-      "entail risks",
-      "entail a lot of work"
+      "phosphorus levels",
+      "phosphorus in fertilizer"
     ],
-    "example": "Before I accept, could you explain what the job entails?",
-    "exampleZh": "在我接受之前，你能讲讲这份工作具体要做哪些事吗？",
-    "related": [],
+    "example": "Too much phosphorus from farm fertilizer can cause algae to grow in lakes.",
+    "exampleZh": "农田化肥里的磷太多，会让湖里长满藻类。",
+    "related": [
+      "phosphate (n.)"
+    ],
     "stems": [
-      "entail",
-      "entails",
-      "entailes",
-      "entailed",
-      "entaild",
-      "entailing",
-      "entailly"
+      "phosphorus",
+      "phosphoruss",
+      "phosphoruses",
+      "phosphorused",
+      "phosphorusd",
+      "phosphorusing",
+      "phosphorusly"
     ],
-    "celpipNote": "面试常问：What does the job entail?（这份工作具体要做什么？）"
+    "celpipNote": "环境阅读：化肥里的 phosphorus 流入湖泊会导致藻类泛滥（algae blooms）。",
+    "freq": {
+      "tests": 1,
+      "n": 7,
+      "which": [
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "magnitude",
+    "word": "sulphur",
     "pos": "n.",
-    "ipa": "/ˈmæɡnɪtuːd/",
-    "zh": "规模、重要性；（地震）震级",
-    "en": "The great size or importance of something; the strength of an earthquake.",
+    "ipa": "/ˈsʌlfər/",
+    "zh": "硫（磺）",
+    "en": "A yellow chemical element that smells like rotten eggs when it burns.",
     "collocations": [
-      "the magnitude of the problem",
-      "of this magnitude",
-      "magnitude 6 earthquake"
+      "sulphur dioxide",
+      "sulphuric acid",
+      "the smell of sulphur"
     ],
-    "example": "Nobody understood the magnitude of the problem until the basement flooded.",
-    "exampleZh": "直到地下室被淹，大家才明白问题有多严重。",
-    "related": [],
+    "example": "The hot spring smelled strongly of sulphur, like rotten eggs.",
+    "exampleZh": "温泉的硫磺味很重，像臭鸡蛋。",
+    "related": [
+      "sulphuric (adj.)",
+      "sulfur (美式)"
+    ],
     "stems": [
-      "magnitude",
-      "magnitudes",
-      "magnitudees",
-      "magnitudeed",
-      "magnituded",
-      "magnitudeing",
-      "magnitudely",
-      "magnituding"
+      "sulphur",
+      "sulphurs",
+      "sulphures",
+      "sulphured",
+      "sulphurd",
+      "sulphuring",
+      "sulphurly",
+      "sulphurred",
+      "sulphurring",
+      "sulphuric",
+      "sulfur",
+      "sulfuric"
     ],
-    "celpipNote": "We did not realize the magnitude of the problem（我们没意识到问题有多严重）。"
+    "celpipNote": "加拿大 / 英式拼 sulphur，美式 sulfur；sulphuric acid 硫酸。",
+    "freq": {
+      "tests": 1,
+      "n": 3,
+      "which": [
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "precision",
-    "pos": "n.",
-    "ipa": "/prɪˈsɪʒn/",
-    "zh": "精确、精准",
-    "en": "The quality of being exact and accurate.",
+    "word": "contaminate",
+    "pos": "v.",
+    "ipa": "/kənˈtæmɪneɪt/",
+    "zh": "污染",
+    "en": "To make something dirty or harmful by adding a dangerous substance.",
     "collocations": [
-      "with precision",
-      "precision tools",
-      "great precision"
+      "contaminated water",
+      "contaminate food"
     ],
-    "example": "Pharmacists must measure medicine with great precision.",
-    "exampleZh": "药剂师必须非常精确地称量药物。",
+    "example": "Heavy rain can wash chemicals into rivers and contaminate drinking water.",
+    "exampleZh": "大雨会把化学物质冲进河里，污染饮用水。",
     "related": [
-      "precise (adj.)",
-      "precisely (adv.)"
+      "contaminant (n.)",
+      "contamination (n.)"
     ],
     "stems": [
-      "precision",
-      "precisions",
-      "precisiones",
-      "precisioned",
-      "precisiond",
-      "precisioning",
-      "precisionly"
+      "contaminate",
+      "contaminates",
+      "contaminatees",
+      "contaminateed",
+      "contaminated",
+      "contaminateing",
+      "contaminately",
+      "contaminating",
+      "contamination",
+      "contaminant",
+      "contaminants"
     ],
-    "celpipNote": "描述技术工作：work with great precision。"
+    "celpipNote": "contaminant = 污染物；水被污染时会发 boil-water advisory（煮沸饮用通知）。",
+    "freq": {
+      "tests": 1,
+      "n": 4,
+      "which": [
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "clarity",
+    "word": "susceptibility",
     "pos": "n.",
-    "ipa": "/ˈklærəti/",
-    "zh": "清晰、清楚",
-    "en": "The quality of being clear and easy to understand or see.",
+    "ipa": "/səˌseptəˈbɪləti/",
+    "zh": "易感性",
+    "en": "How easily you are affected by something, especially an illness.",
     "collocations": [
-      "for clarity",
-      "lack of clarity",
-      "clarity of thought"
+      "susceptibility to disease",
+      "increased susceptibility"
     ],
-    "example": "Examiners value clarity more than long, complicated sentences.",
-    "exampleZh": "考官更看重表达清晰，而不是又长又复杂的句子。",
+    "example": "Lack of sleep increases your susceptibility to colds.",
+    "exampleZh": "缺觉会让你更容易感冒。",
     "related": [
-      "clear (adj.)",
-      "clarify (v.)"
+      "susceptible (adj.)"
     ],
     "stems": [
-      "clarity",
-      "claritys",
-      "clarityes",
-      "clarityed",
-      "clarityd",
-      "claritying",
-      "clarityly",
-      "clarities",
-      "claritied",
-      "claritily"
+      "susceptibility",
+      "susceptibilitys",
+      "susceptibilityes",
+      "susceptibilityed",
+      "susceptibilityd",
+      "susceptibilitying",
+      "susceptibilityly",
+      "susceptibilities",
+      "susceptibilitied",
+      "susceptibilitily",
+      "susceptible"
     ],
-    "celpipNote": "写作评分看重 clarity：观点清楚比用难词更重要。"
+    "celpipNote": "形容词 be susceptible to = 容易受……影响 / 感染。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "scrutiny",
+    "word": "deterioration",
     "pos": "n.",
-    "ipa": "/ˈskruːtəni/",
-    "zh": "仔细审查、严密监督",
-    "en": "Careful and detailed examination.",
+    "ipa": "/dɪˌtɪriəˈreɪʃn/",
+    "zh": "恶化，变坏",
+    "en": "The process of becoming worse.",
     "collocations": [
-      "under scrutiny",
-      "public scrutiny",
-      "close scrutiny"
+      "deterioration in health",
+      "rapid deterioration"
     ],
-    "example": "The company's safety record came under public scrutiny after the accident.",
-    "exampleZh": "事故发生后，这家公司的安全记录受到了公众的严格审视。",
+    "example": "The report warned about the deterioration of old bridges in the province.",
+    "exampleZh": "报告就全省旧桥的老化问题发出了警告。",
     "related": [
-      "scrutinize (v.)"
+      "deteriorate (v.)"
     ],
     "stems": [
-      "scrutiny",
-      "scrutinys",
-      "scrutinyes",
-      "scrutinyed",
-      "scrutinyd",
-      "scrutinying",
-      "scrutinyly",
-      "scrutinies",
-      "scrutinied",
-      "scrutinily"
+      "deterioration",
+      "deteriorations",
+      "deteriorationes",
+      "deteriorationed",
+      "deteriorationd",
+      "deteriorationing",
+      "deteriorationly",
+      "deteriorate",
+      "deteriorated"
     ],
-    "celpipNote": "come under scrutiny（受到审查）常用于政府、公司被调查。"
+    "celpipNote": "动词 deteriorate 恶化：His health deteriorated quickly。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "whatsoever",
+    "word": "adversely",
     "pos": "adv.",
-    "ipa": "/ˌwʌtsoʊˈevər/",
-    "zh": "（用于否定）丝毫、任何",
-    "en": "At all; used after \"no\" or \"nothing\" for emphasis.",
+    "ipa": "/ədˈvɜːrsli/",
+    "zh": "不利地",
+    "en": "In a harmful or negative way.",
     "collocations": [
-      "no … whatsoever",
-      "nothing whatsoever",
-      "none whatsoever"
+      "adversely affect",
+      "adversely impact"
     ],
-    "example": "There was no reason whatsoever to cancel the trip.",
-    "exampleZh": "根本没有任何理由取消这次旅行。",
+    "example": "Long hours on screens can adversely affect children's sleep.",
+    "exampleZh": "长时间看屏幕会影响孩子的睡眠。",
     "related": [
-      "whatever"
+      "adverse (adj.)"
     ],
     "stems": [
-      "whatsoever",
-      "whatsoevers",
-      "whatsoeveres",
-      "whatsoevered",
-      "whatsoeverd",
-      "whatsoevering",
-      "whatsoeverly",
-      "whatsoeverred",
-      "whatsoeverring"
+      "adversely",
+      "adverselys",
+      "adverselyes",
+      "adverselyed",
+      "adverselyd",
+      "adverselying",
+      "adverselyly",
+      "adverselies",
+      "adverselied",
+      "adverselily",
+      "adverse"
     ],
-    "celpipNote": "放在否定名词后加强语气：I have no idea whatsoever（我一点都不知道）。"
+    "celpipNote": "固定搭配 adversely affect；药品说明里的 adverse effects = 不良反应。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "albeit",
-    "pos": "conj.",
-    "ipa": "/ˌɔːlˈbiːɪt/",
-    "zh": "尽管、虽然",
-    "en": "Although; used before a short phrase that adds a limitation.",
+    "word": "ineffective",
+    "pos": "adj.",
+    "ipa": "/ˌɪnɪˈfektɪv/",
+    "zh": "无效的，不起作用的",
+    "en": "Not producing the result you want.",
     "collocations": [
-      "albeit slowly",
-      "albeit small",
-      "albeit briefly"
+      "ineffective treatment",
+      "prove ineffective"
     ],
-    "example": "The new bus route is faster, albeit a little more expensive.",
-    "exampleZh": "新公交线路更快，尽管贵了一点。",
+    "example": "The old cough medicine was ineffective, so the doctor gave me a new one.",
+    "exampleZh": "旧的止咳药不管用，医生给我换了新药。",
     "related": [
-      "although"
+      "effective (adj.)"
     ],
     "stems": [
-      "albeit",
-      "albeits",
-      "albeites",
-      "albeited",
-      "albeitd",
-      "albeiting",
-      "albeitly"
+      "ineffective",
+      "ineffectives",
+      "ineffectivees",
+      "ineffectiveed",
+      "ineffectived",
+      "ineffectiveing",
+      "ineffectively",
+      "ineffectiving"
     ],
-    "celpipNote": "比 although 更紧凑正式：The plan worked, albeit slowly。"
+    "celpipNote": "反义 effective；写作：The current policy has proved ineffective.",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "Set 12-1",
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "amid",
-    "pos": "prep.",
-    "ipa": "/əˈmɪd/",
-    "zh": "在……之中；在……期间",
-    "en": "In the middle of or during something, especially something difficult or noisy.",
+    "word": "simulation",
+    "pos": "n.",
+    "ipa": "/ˌsɪmjuˈleɪʃn/",
+    "zh": "模拟",
+    "en": "A model of a real situation, often made on a computer, used for testing or training.",
     "collocations": [
-      "amid concerns",
-      "amid the noise",
-      "amid rising prices"
+      "computer simulation",
+      "flight simulation"
     ],
-    "example": "Amid rising food prices, more families are visiting food banks.",
-    "exampleZh": "在食品价格上涨之际，越来越多的家庭去食物银行。",
+    "example": "Nursing students practise on a computer simulation before they treat real patients.",
+    "exampleZh": "护理学生先在电脑模拟上练习，再去护理真正的病人。",
     "related": [
-      "amidst"
+      "simulate (v.)",
+      "simulator (n.)"
     ],
     "stems": [
-      "amid",
-      "amids",
-      "amides",
-      "amided",
-      "amidd",
-      "amiding",
-      "amidly",
-      "amidded",
-      "amidding"
+      "simulation",
+      "simulations",
+      "simulationes",
+      "simulationed",
+      "simulationd",
+      "simulationing",
+      "simulationly",
+      "simulate"
     ],
-    "celpipNote": "新闻标题高频：Prices rise amid supply problems。"
+    "celpipNote": "flight simulator 飞行模拟器。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "interestingly",
-    "pos": "adv.",
-    "ipa": "/ˈɪntrəstɪŋli/",
-    "zh": "有趣的是",
-    "en": "Used to introduce a fact that is surprising or interesting.",
+    "word": "terminology",
+    "pos": "n.",
+    "ipa": "/ˌtɜːrmɪˈnɑːlədʒi/",
+    "zh": "术语",
+    "en": "The special words used in a subject or a job.",
     "collocations": [
-      "interestingly enough",
-      "interestingly, …"
+      "medical terminology",
+      "technical terminology"
     ],
-    "example": "Interestingly, the survey found that older drivers had fewer accidents.",
-    "exampleZh": "有趣的是，调查发现年长司机的事故更少。",
+    "example": "The doctor used so much medical terminology that I could not follow her.",
+    "exampleZh": "医生用了太多医学术语，我根本听不懂。",
     "related": [
-      "interesting (adj.)"
+      "term (n.)"
     ],
     "stems": [
-      "interestingly",
-      "interestinglys",
-      "interestinglyes",
-      "interestinglyed",
-      "interestinglyd",
-      "interestinglying",
-      "interestinglyly",
-      "interestinglies",
-      "interestinglied",
-      "interestinglily"
+      "terminology",
+      "terminologys",
+      "terminologyes",
+      "terminologyed",
+      "terminologyd",
+      "terminologying",
+      "terminologyly",
+      "terminologies",
+      "terminologied",
+      "terminologily"
     ],
-    "celpipNote": "口语、写作中引出意外发现：Interestingly, …"
+    "celpipNote": "= 专业用语；Please avoid technical terminology 请少用术语。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "thoroughly",
-    "pos": "adv.",
-    "ipa": "/ˈθɜːroʊli/",
-    "zh": "彻底地、仔细地；完全地",
-    "en": "Carefully and completely; very much.",
+    "word": "profound",
+    "pos": "adj.",
+    "ipa": "/prəˈfaʊnd/",
+    "zh": "深远的；深刻的",
+    "en": "Very great or strong; showing deep understanding.",
     "collocations": [
-      "thoroughly clean",
-      "thoroughly enjoy",
-      "read thoroughly"
+      "a profound effect",
+      "profound changes"
     ],
-    "example": "Please read the contract thoroughly before you sign it.",
-    "exampleZh": "签合同之前请仔细通读。",
+    "example": "Moving to a new country had a profound effect on my life.",
+    "exampleZh": "移居新的国家对我的人生影响深远。",
     "related": [
-      "thorough (adj.)"
+      "profoundly (adv.)"
     ],
     "stems": [
-      "thoroughly",
-      "thoroughlys",
-      "thoroughlyes",
-      "thoroughlyed",
-      "thoroughlyd",
-      "thoroughlying",
-      "thoroughlyly",
-      "thoroughlies",
-      "thoroughlied",
-      "thoroughlily"
+      "profound",
+      "profounds",
+      "profoundes",
+      "profounded",
+      "profoundd",
+      "profounding",
+      "profoundly"
     ],
-    "celpipNote": "I thoroughly enjoyed it（我非常喜欢）是口语里常见的强调说法。"
+    "celpipNote": "a profound effect / impact = 深远影响，写作好词。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 13,
-    "word": "partially",
-    "pos": "adv.",
-    "ipa": "/ˈpɑːrʃəli/",
-    "zh": "部分地",
-    "en": "Not completely; to some degree.",
+    "word": "cactus",
+    "pos": "n.",
+    "ipa": "/ˈkæktəs/",
+    "zh": "仙人掌",
+    "en": "A desert plant with thick stems and sharp needles.",
     "collocations": [
-      "partially agree",
-      "partially blind",
-      "partially funded"
+      "a small cactus"
     ],
-    "example": "I partially agree with the plan, but I worry about the cost.",
-    "exampleZh": "我部分同意这个计划，但我担心费用。",
+    "example": "A small cactus is a good plant for people who forget to water.",
+    "exampleZh": "小仙人掌很适合总忘记浇水的人。",
     "related": [
-      "partial (adj.)",
-      "partly (adv.)"
+      "cacti (pl.)"
     ],
     "stems": [
-      "partially",
-      "partiallys",
-      "partiallyes",
-      "partiallyed",
-      "partiallyd",
-      "partiallying",
-      "partiallyly",
-      "partiallies",
-      "partiallied",
-      "partiallily"
+      "cactus",
+      "cactuss",
+      "cactuses",
+      "cactused",
+      "cactusd",
+      "cactusing",
+      "cactusly",
+      "cacti"
     ],
-    "celpipNote": "I partially agree（我部分同意）是讨论题里很好用的让步表达。"
+    "celpipNote": "复数 cacti 或 cactuses。",
+    "freq": {
+      "tests": 1,
+      "n": 8,
+      "which": [
+        "Set 13-1"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "word": "aspen",
+    "pos": "n.",
+    "ipa": "/ˈæspən/",
+    "zh": "白杨树",
+    "en": "A tall thin tree with leaves that move in the slightest wind.",
+    "collocations": [
+      "aspen trees",
+      "aspen forest"
+    ],
+    "example": "In autumn, the aspen trees on the hills turn bright yellow.",
+    "exampleZh": "秋天，山上的白杨树变成一片金黄。",
+    "related": [
+      "poplar (n.)"
+    ],
+    "stems": [
+      "aspen",
+      "aspens",
+      "aspenes",
+      "aspened",
+      "aspend",
+      "aspening",
+      "aspenly",
+      "aspenned",
+      "aspenning"
+    ],
+    "celpipNote": "加拿大北方和草原省份常见的树，秋天叶子变成金黄色。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "Set 12-1"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "word": "ignite",
+    "pos": "v.",
+    "ipa": "/ɪɡˈnaɪt/",
+    "zh": "点燃；激起",
+    "en": "To start burning or make something start burning; to start a strong feeling or a debate.",
+    "collocations": [
+      "ignite a fire",
+      "ignite a debate"
+    ],
+    "example": "A single spark can ignite dry grass in the summer.",
+    "exampleZh": "夏天，一个火星就能点燃干草。",
+    "related": [
+      "ignition (n.)"
+    ],
+    "stems": [
+      "ignite",
+      "ignites",
+      "ignitees",
+      "igniteed",
+      "ignited",
+      "igniteing",
+      "ignitely",
+      "igniting",
+      "ignition"
+    ],
+    "celpipNote": "汽车 ignition = 点火开关；比喻 ignite a debate 引发争论。",
+    "freq": {
+      "tests": 1,
+      "n": 2,
+      "which": [
+        "Set 12-1"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "word": "splinter",
+    "pos": "n.",
+    "ipa": "/ˈsplɪntər/",
+    "zh": "（木头的）刺；碎片",
+    "en": "A small sharp piece of wood that can go into your skin.",
+    "collocations": [
+      "get a splinter",
+      "splinter group"
+    ],
+    "example": "I got a splinter in my finger from the old wooden railing.",
+    "exampleZh": "我的手指被旧木栏杆扎了一根刺。",
+    "related": [],
+    "stems": [
+      "splinter",
+      "splinters",
+      "splinteres",
+      "splintered",
+      "splinterd",
+      "splintering",
+      "splinterly",
+      "splinterred",
+      "splinterring"
+    ],
+    "celpipNote": "手被木刺扎了：I got a splinter in my finger。",
+    "freq": {
+      "tests": 1,
+      "n": 3,
+      "which": [
+        "Set 12-1"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "word": "outlive",
+    "pos": "v.",
+    "ipa": "/ˌaʊtˈlɪv/",
+    "zh": "比……活得长；比……更持久",
+    "en": "To live or last longer than someone or something.",
+    "collocations": [
+      "outlive your savings",
+      "outlive its usefulness"
+    ],
+    "example": "Many seniors worry that they will outlive their savings.",
+    "exampleZh": "很多老人担心自己活得比积蓄还久。",
+    "related": [],
+    "stems": [
+      "outlive",
+      "outlives",
+      "outlivees",
+      "outliveed",
+      "outlived",
+      "outliveing",
+      "outlively",
+      "outliving"
+    ],
+    "celpipNote": "养老话题：Many seniors worry about outliving their savings。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 13-2"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "word": "outgrow",
+    "pos": "v.",
+    "ipa": "/ˌaʊtˈɡroʊ/",
+    "zh": "长大穿不下；（长大后）不再需要",
+    "en": "To grow too big for something; to stop doing something as you get older.",
+    "collocations": [
+      "outgrow clothes",
+      "outgrow a habit"
+    ],
+    "example": "Children outgrow their winter boots almost every year.",
+    "exampleZh": "孩子们几乎每年都会穿不下冬靴。",
+    "related": [],
+    "stems": [
+      "outgrow",
+      "outgrows",
+      "outgrowes",
+      "outgrowed",
+      "outgrowd",
+      "outgrowing",
+      "outgrowly",
+      "outgrew",
+      "outgrown"
+    ],
+    "celpipNote": "孩子 outgrow their shoes（鞋小了）；公司 outgrow its office（办公室不够用了）。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "Set 12-1",
+        "Set 13-1"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "Fact or Opinion? A Lesson at the Library";
-const PASSAGE_TITLE_ZH = "事实还是观点？图书馆里的一堂课";
+const PASSAGE_TITLE = "The Science Fair";
+const PASSAGE_TITLE_ZH = "科学展";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "Amid all the news on our phones, it is harder than ever to know what to believe.",
-    "zh": "在手机上铺天盖地的新闻之中，要判断该相信什么比以往任何时候都难。",
+    "en": "At this year's science fair, my nephew's project was about the gut microbiome.",
+    "zh": "在今年的科学展上，我外甥的项目是关于肠道菌群的。",
     "words": [
-      "amid"
+      "microbiome"
     ]
   },
   {
     "id": 2,
-    "en": "Last week, our public library offered a free workshop on how to differentiate between facts and opinions.",
-    "zh": "上周，我们的公共图书馆开了一个免费工作坊，讲怎样区分事实和观点。",
+    "en": "He explained, without too much terminology, that probiotic foods like yogurt add good bacteria to the body.",
+    "zh": "他没用太多术语，解释了酸奶之类的益生菌食品能给身体补充有益菌。",
     "words": [
-      "differentiate"
+      "probiotic",
+      "terminology"
     ]
   },
   {
     "id": 3,
-    "en": "The librarian explained what good research entails: checking the source, the date and the evidence.",
-    "zh": "图书馆员解释了好的调查需要哪些步骤：核查来源、日期和证据。",
+    "en": "He also showed how stress and poor sleep can adversely affect these bacteria and increase our susceptibility to illness.",
+    "zh": "他还展示了压力和睡眠不好会怎样损害这些细菌，让我们更容易生病。",
     "words": [
-      "entail"
+      "susceptibility",
+      "adversely"
     ]
   },
   {
     "id": 4,
-    "en": "She showed us two articles about the same storm, and their stories only partially overlapped.",
-    "zh": "她给我们看了两篇关于同一场风暴的文章，内容只有部分重叠。",
+    "en": "The girl next to him studied a nearby lake that had been contaminated by phosphorus from farm fertilizer.",
+    "zh": "他旁边的女孩研究了附近一个被农田化肥里的磷污染的湖。",
     "words": [
-      "overlap",
-      "partially"
+      "phosphorus",
+      "contaminate"
     ]
   },
   {
     "id": 5,
-    "en": "One article had no evidence whatsoever for its claim that the city had ignored warnings.",
-    "zh": "其中一篇说市政府无视了预警，却没有任何证据。",
+    "en": "She said the town's first clean-up plan had been ineffective, and the deterioration of the water had continued for years.",
+    "zh": "她说镇上第一次的治理计划不起作用，湖水的恶化持续了好几年。",
     "words": [
-      "whatsoever"
+      "deterioration",
+      "ineffective"
     ]
   },
   {
     "id": 6,
-    "en": "The other described the magnitude of the damage with great precision, using official numbers.",
-    "zh": "另一篇用官方数字，非常精确地描述了损失的规模。",
+    "en": "Another student built a computer simulation of a forest fire.",
+    "zh": "另一个学生做了一个森林火灾的电脑模拟。",
     "words": [
-      "magnitude",
-      "precision"
+      "simulation"
     ]
   },
   {
     "id": 7,
-    "en": "Interestingly, the first article had been shared ten times more often than the second.",
-    "zh": "有趣的是，第一篇被转发的次数是第二篇的十倍。",
+    "en": "In his model, one spark could ignite the dry grass under the aspen trees within seconds.",
+    "zh": "在他的模型里，一个火星几秒钟就能点燃白杨树下的干草。",
     "words": [
-      "interestingly"
+      "aspen",
+      "ignite"
     ]
   },
   {
     "id": 8,
-    "en": "The librarian said that clarity and calm language are often signs of careful reporting.",
-    "zh": "图书馆员说，清晰、冷静的语言往往是严谨报道的标志。",
+    "en": "A younger boy brought a cactus and a box of rocks; one rock smelled of sulphur, and the judges laughed.",
+    "zh": "一个小一点的男孩带来一盆仙人掌和一盒石头，其中一块有硫磺味，把评委们逗笑了。",
     "words": [
-      "clarity"
+      "sulphur",
+      "cactus"
     ]
   },
   {
     "id": 9,
-    "en": "She asked us to read each article thoroughly and to underline every fact we could check.",
-    "zh": "她让我们仔细读每篇文章，把每个能核实的事实都划出来。",
+    "en": "The judges' tables were made of old wood, and one judge got a splinter in her thumb.",
+    "zh": "评委的桌子是旧木头做的，一位评委的大拇指扎了根刺。",
     "words": [
-      "thoroughly"
+      "splinter"
     ]
   },
   {
     "id": 10,
-    "en": "Under close scrutiny, the popular article fell apart, albeit slowly, as we checked each claim.",
-    "zh": "经过仔细审查，随着我们逐条核对，那篇热门文章虽然慢慢地，但还是站不住脚了。",
+    "en": "My nephew has already outgrown the lab coat we bought him last year.",
+    "zh": "我外甥已经穿不下我们去年给他买的实验服了。",
     "words": [
-      "scrutiny",
-      "albeit"
+      "outgrow"
     ]
   },
   {
     "id": 11,
-    "en": "By the end, most of us felt more confident about the news we read every day.",
-    "zh": "到最后，我们大多数人对每天读到的新闻都更有把握了。",
-    "words": []
+    "en": "Watching these kids, I felt that a science fair can have a profound effect on young people, an effect that may outlive any prize.",
+    "zh": "看着这些孩子，我觉得科学展对年轻人的影响可能很深远，比任何奖项都更持久。",
+    "words": [
+      "profound",
+      "outlive"
+    ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What was the workshop mainly about?",
+    "question": "1. What polluted the lake in the girl's project?",
     "options": [
-      "How to write a news article",
-      "How to tell facts from opinions",
-      "How to use library computers",
-      "How storms damage cities"
+      "Oil from boats",
+      "Phosphorus from farm fertilizer",
+      "Sulphur from a hot spring",
+      "Garbage from a dump"
     ],
     "answer": 1,
-    "explanation": "第 2 句：how to differentiate between facts and opinions。"
+    "explanation": "第 4 句：contaminated by phosphorus from farm fertilizer。"
   },
   {
-    "question": "2. What was surprising about the first article?",
+    "question": "2. What did the computer simulation show?",
     "options": [
-      "It used official numbers",
-      "It was shared much more widely",
-      "It was written by the librarian",
-      "It described the storm precisely"
+      "How bacteria grow",
+      "How a forest fire can start and spread",
+      "How a lake gets cleaner",
+      "How cactus plants survive"
     ],
     "answer": 1,
-    "explanation": "第 7 句：Interestingly, the first article had been shared ten times more often。"
+    "explanation": "第 6–7 句：a computer simulation of a forest fire… one spark could ignite the dry grass。"
   },
   {
-    "question": "3. What happened when the group examined the popular article carefully?",
+    "question": "3. What was the nephew's project about?",
     "options": [
-      "They found it was accurate",
-      "They could not find the article again",
-      "Its claims did not hold up",
-      "They decided to share it"
+      "The gut microbiome",
+      "Forest fires",
+      "Lake pollution",
+      "Rocks and minerals"
     ],
-    "answer": 2,
-    "explanation": "第 10 句：Under close scrutiny, the popular article fell apart。"
+    "answer": 0,
+    "explanation": "第 1 句：my nephew's project was about the gut microbiome。"
   }
 ];

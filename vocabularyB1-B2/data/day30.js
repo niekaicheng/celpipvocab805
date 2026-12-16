@@ -1,485 +1,602 @@
 // CELPIP CLB 7 每日词汇 · Day 30 内容数据（由 src/day30.js 生成，页面功能在 engine/day.js）
 window.DAY_META = {
   "day": 30,
+  "uid": 54,
   "level": "B2",
-  "theme": "自然、地理、农业与环境 B2（2/2）",
-  "themeEn": "Nature, Geography & Environment (2/2)",
-  "subtitle": "第一层 · 场景 11：自然、地理、农业与环境 B2（2/2） 全 13 词"
+  "theme": "考试缺口词：情感、态度与性格 B2",
+  "themeEn": "Test Gap Words: Feelings, Attitudes & Character",
+  "subtitle": "第一层：考试缺口词：情感、态度与性格 B2 全 13 词"
 };
 const VOCAB_DATA = [
   {
     "id": 1,
-    "word": "fusion",
-    "pos": "n.",
-    "ipa": "/ˈfjuːʒn/",
-    "zh": "融合；聚变",
-    "en": "The joining of two or more things into one; the joining of atoms that produces energy.",
+    "word": "entice",
+    "pos": "v.",
+    "ipa": "/ɪnˈtaɪs/",
+    "zh": "诱使，吸引",
+    "en": "To persuade someone to do something by offering something nice.",
     "collocations": [
-      "fusion cuisine",
-      "a fusion of",
-      "nuclear fusion"
+      "entice customers",
+      "entice someone to"
     ],
-    "example": "The restaurant serves Korean-Mexican fusion tacos.",
-    "exampleZh": "这家餐厅供应韩墨融合风味的塔可。",
+    "example": "The store offered free coffee to entice customers inside.",
+    "exampleZh": "商店提供免费咖啡，吸引顾客进门。",
     "related": [
-      "fuse (v.)"
+      "enticing (adj.)"
     ],
     "stems": [
-      "fusion",
-      "fusions",
-      "fusiones",
-      "fusioned",
-      "fusiond",
-      "fusioning",
-      "fusionly"
+      "entice",
+      "entices",
+      "enticees",
+      "enticeed",
+      "enticed",
+      "enticeing",
+      "enticely",
+      "enticing"
     ],
-    "celpipNote": "fusion food（融合菜）在多元文化城市很常见。"
+    "celpipNote": "商家营销：free samples entice customers into the store。",
+    "freq": {
+      "tests": 2,
+      "n": 2,
+      "which": [
+        "Set 13-1",
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 2,
-    "word": "streak",
-    "pos": "n. / v.",
-    "ipa": "/striːk/",
-    "zh": "条纹；连续（胜/败）；（性格）一面",
-    "en": "A thin line of colour; a period of continuous wins or losses; a part of someone's character.",
+    "word": "adore",
+    "pos": "v.",
+    "ipa": "/əˈdɔːr/",
+    "zh": "非常喜爱",
+    "en": "To love someone or something very much.",
     "collocations": [
-      "winning streak",
-      "a streak of grey",
-      "a stubborn streak"
+      "adore children",
+      "I adore it"
     ],
-    "example": "Our hockey team is on a five-game winning streak.",
-    "exampleZh": "我们的冰球队正在五连胜。",
-    "related": [],
+    "example": "My kids adore their grandmother's cooking.",
+    "exampleZh": "我的孩子们特别爱吃奶奶做的饭。",
+    "related": [
+      "adorable (adj.)"
+    ],
     "stems": [
-      "streak",
-      "streaks",
-      "streakes",
-      "streaked",
-      "streakd",
-      "streaking",
-      "streakly"
+      "adore",
+      "adores",
+      "adorees",
+      "adoreed",
+      "adored",
+      "adoreing",
+      "adorely",
+      "adoring",
+      "adorable"
     ],
-    "celpipNote": "on a winning streak（连胜中）；a streak of light（一道光）。"
+    "celpipNote": "比 love 更强、更口语化；adorable 可爱的。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 3,
-    "word": "rod",
-    "pos": "n.",
-    "ipa": "/rɑːd/",
-    "zh": "杆、棒",
-    "en": "A long, thin, straight piece of wood or metal.",
+    "word": "agonize",
+    "pos": "v.",
+    "ipa": "/ˈæɡənaɪz/",
+    "zh": "苦苦思索，纠结",
+    "en": "To spend a long time worrying about a decision.",
     "collocations": [
-      "fishing rod",
-      "curtain rod",
-      "metal rod"
+      "agonize over a decision"
     ],
-    "example": "My grandfather gave me his old fishing rod.",
-    "exampleZh": "爷爷把他的旧鱼竿送给了我。",
-    "related": [],
+    "example": "I agonized for weeks over whether to accept the job offer.",
+    "exampleZh": "要不要接受这份工作，我纠结了好几个星期。",
+    "related": [
+      "agony (n.)",
+      "agonizing (adj.)"
+    ],
     "stems": [
-      "rod",
-      "rods",
-      "rodes",
-      "roded",
-      "rodd",
-      "roding",
-      "rodly",
-      "rodded",
-      "rodding"
+      "agonize",
+      "agonizes",
+      "agonizees",
+      "agonizeed",
+      "agonized",
+      "agonizeing",
+      "agonizely",
+      "agonizing",
+      "agonise"
     ],
-    "celpipNote": "fishing rod（钓鱼竿）、curtain rod（窗帘杆）。"
+    "celpipNote": "agonize over / about = 为……纠结很久。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 4,
-    "word": "shaft",
-    "pos": "n.",
-    "ipa": "/ʃæft/",
-    "zh": "竖井；轴；（光）束",
-    "en": "A long vertical passage, for example for an elevator or mine; a long thin part of a tool; a beam of light.",
+    "word": "indulge",
+    "pos": "v.",
+    "ipa": "/ɪnˈdʌldʒ/",
+    "zh": "纵容；放纵（享受）",
+    "en": "To allow yourself or someone else to have something enjoyable, especially more than is good.",
     "collocations": [
-      "elevator shaft",
-      "mine shaft",
-      "a shaft of light"
+      "indulge in",
+      "indulge yourself"
     ],
-    "example": "A shaft of sunlight came through the clouds over the lake.",
-    "exampleZh": "一束阳光穿过云层照在湖面上。",
-    "related": [],
+    "example": "On my birthday, I indulge in a big piece of chocolate cake.",
+    "exampleZh": "过生日时，我会犒劳自己一大块巧克力蛋糕。",
+    "related": [
+      "indulgence (n.)"
+    ],
     "stems": [
-      "shaft",
-      "shafts",
-      "shaftes",
-      "shafted",
-      "shaftd",
-      "shafting",
-      "shaftly"
+      "indulge",
+      "indulges",
+      "indulgees",
+      "indulgeed",
+      "indulged",
+      "indulgeing",
+      "indulgely",
+      "indulging",
+      "indulgence"
     ],
-    "celpipNote": "a shaft of sunlight（一束阳光）描写场景很美。"
+    "celpipNote": "indulge in a dessert = 犒劳自己吃甜点。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 5,
-    "word": "slate",
-    "pos": "n. / v.",
-    "ipa": "/sleɪt/",
-    "zh": "板岩；候选名单；安排",
-    "en": "A dark grey stone that splits into thin layers; a list of candidates; to plan for a time.",
+    "word": "instill",
+    "pos": "v.",
+    "ipa": "/ɪnˈstɪl/",
+    "zh": "逐渐灌输，培养",
+    "en": "To slowly make someone have a feeling, an idea or a habit.",
     "collocations": [
-      "slate roof",
-      "a clean slate",
-      "be slated for"
+      "instill confidence",
+      "instill values in"
     ],
-    "example": "The new library is slated to open next spring.",
-    "exampleZh": "新图书馆定于明年春天开放。",
+    "example": "Good coaches instill confidence in young players.",
+    "exampleZh": "好教练会慢慢培养年轻球员的自信。",
     "related": [],
     "stems": [
-      "slate",
-      "slates",
-      "slatees",
-      "slateed",
-      "slated",
-      "slateing",
-      "slately",
-      "slating"
+      "instill",
+      "instills",
+      "instilles",
+      "instilled",
+      "instilld",
+      "instilling",
+      "instillly",
+      "instil"
     ],
-    "celpipNote": "start with a clean slate（重新开始）；The opening is slated for May（定于五月开幕）。"
+    "celpipNote": "英式拼 instil；instill good habits in children。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 13-2"
+      ]
+    }
   },
   {
     "id": 6,
-    "word": "shard",
-    "pos": "n.",
-    "ipa": "/ʃɑːrd/",
-    "zh": "（玻璃、陶器的）碎片",
-    "en": "A sharp broken piece of glass, pottery or metal.",
+    "word": "opinionated",
+    "pos": "adj.",
+    "ipa": "/əˈpɪnjəneɪtɪd/",
+    "zh": "固执己见的",
+    "en": "Having strong opinions and believing you are always right.",
     "collocations": [
-      "shards of glass",
-      "pottery shards"
+      "very opinionated"
     ],
-    "example": "Be careful: there are shards of glass on the beach.",
-    "exampleZh": "小心，海滩上有玻璃碎片。",
-    "related": [],
+    "example": "My uncle is so opinionated that family dinners often turn into arguments.",
+    "exampleZh": "我叔叔太固执己见，家庭聚餐常常变成争吵。",
+    "related": [
+      "opinion (n.)"
+    ],
     "stems": [
-      "shard",
-      "shards",
-      "shardes",
-      "sharded",
-      "shardd",
-      "sharding",
-      "shardly"
+      "opinionated",
+      "opinionateds",
+      "opinionatedes",
+      "opinionateded",
+      "opinionatedd",
+      "opinionateding",
+      "opinionatedly",
+      "opinionatedded",
+      "opinionatedding"
     ],
-    "celpipNote": "海滩上被海水磨圆的玻璃碎片叫 sea glass。"
+    "celpipNote": "贬义：总认为自己的观点对。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 7,
-    "word": "wreckage",
-    "pos": "n.",
-    "ipa": "/ˈrekɪdʒ/",
-    "zh": "残骸、废墟",
-    "en": "The broken parts left after something has been badly damaged.",
+    "word": "weary",
+    "pos": "adj.",
+    "ipa": "/ˈwɪri/",
+    "zh": "疲倦的；厌倦的",
+    "en": "Very tired; (weary of) no longer interested in something.",
     "collocations": [
-      "the wreckage of",
-      "pulled from the wreckage",
-      "search the wreckage"
+      "weary of",
+      "travel-weary"
     ],
-    "example": "Divers found the wreckage of an old ship near the island.",
-    "exampleZh": "潜水员在岛附近发现了一艘旧船的残骸。",
+    "example": "After a twelve-hour shift, the nurses looked weary.",
+    "exampleZh": "上完十二小时的班，护士们看起来很疲惫。",
     "related": [
-      "wreck (n./v.)"
+      "tired (adj.)"
     ],
     "stems": [
-      "wreckage",
-      "wreckages",
-      "wreckagees",
-      "wreckageed",
-      "wreckaged",
-      "wreckageing",
-      "wreckagely",
-      "wreckaging"
+      "weary",
+      "wearys",
+      "wearyes",
+      "wearyed",
+      "wearyd",
+      "wearying",
+      "wearyly",
+      "wearies",
+      "wearied",
+      "wearily"
     ],
-    "celpipNote": "不可数名词；事故新闻常见。"
+    "celpipNote": "weary of = 厌倦：weary of the long winter。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 8,
-    "word": "reef",
-    "pos": "n.",
-    "ipa": "/riːf/",
-    "zh": "礁、暗礁",
-    "en": "A line of rocks or coral near the surface of the sea.",
+    "word": "yearn",
+    "pos": "v.",
+    "ipa": "/jɜːrn/",
+    "zh": "渴望",
+    "en": "To want something very much, especially something you cannot easily have.",
     "collocations": [
-      "coral reef",
-      "hit a reef",
-      "reef fish"
+      "yearn for",
+      "yearn to"
     ],
-    "example": "The ship hit a hidden reef and began to sink.",
-    "exampleZh": "那艘船撞上了一块暗礁，开始下沉。",
-    "related": [],
+    "example": "After years abroad, she yearned for her mother's cooking.",
+    "exampleZh": "在国外多年后，她很想念妈妈做的饭。",
+    "related": [
+      "long for"
+    ],
     "stems": [
-      "reef",
-      "reefs",
-      "reefes",
-      "reefed",
-      "reefd",
-      "reefing",
-      "reefly"
+      "yearn",
+      "yearns",
+      "yearnes",
+      "yearned",
+      "yearnd",
+      "yearning",
+      "yearnly"
     ],
-    "celpipNote": "coral reef（珊瑚礁）是环保话题常见词。"
+    "celpipNote": "文学色彩：yearn for home 思乡。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 9,
-    "word": "heron",
+    "word": "exaggeration",
     "pos": "n.",
-    "ipa": "/ˈherən/",
-    "zh": "苍鹭",
-    "en": "A large bird with long legs and a long neck that lives near water.",
+    "ipa": "/ɪɡˌzædʒəˈreɪʃn/",
+    "zh": "夸张",
+    "en": "Saying that something is bigger, better or worse than it really is.",
     "collocations": [
-      "great blue heron",
-      "a heron fishing"
+      "it is no exaggeration to say",
+      "a bit of an exaggeration"
     ],
-    "example": "A great blue heron stood perfectly still in the shallow water.",
-    "exampleZh": "一只大蓝鹭一动不动地站在浅水里。",
-    "related": [],
+    "example": "It is no exaggeration to say that the new bridge changed our town.",
+    "exampleZh": "毫不夸张地说，新桥改变了我们的小镇。",
+    "related": [
+      "exaggerate (v.)"
+    ],
     "stems": [
-      "heron",
-      "herons",
-      "herones",
-      "heroned",
-      "herond",
-      "heroning",
-      "heronly",
-      "heronned",
-      "heronning"
+      "exaggeration",
+      "exaggerations",
+      "exaggerationes",
+      "exaggerationed",
+      "exaggerationd",
+      "exaggerationing",
+      "exaggerationly",
+      "exaggerate",
+      "exaggerated"
     ],
-    "celpipNote": "加拿大常见 great blue heron（大蓝鹭）。"
+    "celpipNote": "写作好句：It is no exaggeration to say that…",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 13-1"
+      ]
+    }
   },
   {
     "id": 10,
-    "word": "camel",
-    "pos": "n.",
-    "ipa": "/ˈkæml/",
-    "zh": "骆驼；驼色",
-    "en": "A large desert animal with one or two humps on its back; a light brown colour.",
+    "word": "unwittingly",
+    "pos": "adv.",
+    "ipa": "/ʌnˈwɪtɪŋli/",
+    "zh": "不知不觉地，无意中",
+    "en": "Without knowing or planning it.",
     "collocations": [
-      "camel ride",
-      "camel coat"
+      "unwittingly help"
     ],
-    "example": "She bought a camel coat for the cold Toronto winter.",
-    "exampleZh": "她为多伦多寒冷的冬天买了一件驼色大衣。",
-    "related": [],
+    "example": "I unwittingly parked in a spot reserved for doctors.",
+    "exampleZh": "我无意中把车停在了医生专用车位上。",
+    "related": [
+      "unwitting (adj.)",
+      "unknowingly (adv.)"
+    ],
     "stems": [
-      "camel",
-      "camels",
-      "cameles",
-      "cameled",
-      "cameld",
-      "cameling",
-      "camelly"
+      "unwittingly",
+      "unwittinglys",
+      "unwittinglyes",
+      "unwittinglyed",
+      "unwittinglyd",
+      "unwittinglying",
+      "unwittinglyly",
+      "unwittinglies",
+      "unwittinglied",
+      "unwittinglily"
     ],
-    "celpipNote": "a camel coat（驼色大衣）是常见服装描述。"
+    "celpipNote": "= without knowing it。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-2"
+      ]
+    }
   },
   {
     "id": 11,
-    "word": "fig",
-    "pos": "n.",
-    "ipa": "/fɪɡ/",
-    "zh": "无花果",
-    "en": "A soft sweet fruit with many small seeds, or the tree it grows on.",
+    "word": "aptly",
+    "pos": "adv.",
+    "ipa": "/ˈæptli/",
+    "zh": "恰当地",
+    "en": "In a way that is suitable or right.",
     "collocations": [
-      "fig tree",
-      "dried figs",
-      "fig jam"
+      "aptly named",
+      "as aptly put"
     ],
-    "example": "Our Italian neighbour wraps his fig tree in blankets every winter.",
-    "exampleZh": "我们的意大利邻居每年冬天都用毯子把他的无花果树裹起来。",
-    "related": [],
+    "example": "The café is aptly named \"The Quiet Corner\"; nobody talks loudly there.",
+    "exampleZh": "这家咖啡馆叫“安静角落”，名副其实，没人大声说话。",
+    "related": [
+      "apt (adj.)"
+    ],
     "stems": [
-      "fig",
-      "figs",
-      "figes",
-      "figed",
-      "figd",
-      "figing",
-      "figly",
-      "figged",
-      "figging"
+      "aptly",
+      "aptlys",
+      "aptlyes",
+      "aptlyed",
+      "aptlyd",
+      "aptlying",
+      "aptlyly",
+      "aptlies",
+      "aptlied",
+      "aptlily"
     ],
-    "celpipNote": "加拿大冬天太冷，很多意大利裔家庭会把 fig tree 包起来过冬。"
+    "celpipNote": "aptly named = 名副其实：The town is aptly named Windy Point。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 12,
-    "word": "flour",
-    "pos": "n.",
-    "ipa": "/ˈflaʊər/",
-    "zh": "面粉",
-    "en": "A fine powder made from grain, used for baking.",
+    "word": "vigorous",
+    "pos": "adj.",
+    "ipa": "/ˈvɪɡərəs/",
+    "zh": "剧烈的；有力的",
+    "en": "Using a lot of energy and strength.",
     "collocations": [
-      "all-purpose flour",
-      "whole wheat flour",
-      "a bag of flour"
+      "vigorous exercise",
+      "a vigorous debate"
     ],
-    "example": "You need two cups of flour to make this bread.",
-    "exampleZh": "做这个面包需要两杯面粉。",
-    "related": [],
+    "example": "Doctors recommend some vigorous exercise every week, such as running or swimming.",
+    "exampleZh": "医生建议每周做些剧烈运动，比如跑步或游泳。",
+    "related": [
+      "vigorously (adv.)",
+      "vigour (n.)"
+    ],
     "stems": [
-      "flour",
-      "flours",
-      "floures",
-      "floured",
-      "flourd",
-      "flouring",
-      "flourly"
+      "vigorous",
+      "vigorouss",
+      "vigorouses",
+      "vigoroused",
+      "vigorousd",
+      "vigorousing",
+      "vigorously"
     ],
-    "celpipNote": "发音同 flower。all-purpose flour（中筋/通用面粉）。"
+    "celpipNote": "健康建议：150 minutes of moderate or vigorous exercise a week。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-1"
+      ]
+    }
   },
   {
     "id": 13,
-    "word": "pint",
-    "pos": "n.",
-    "ipa": "/paɪnt/",
-    "zh": "品脱（容量单位）",
-    "en": "A unit for measuring liquid, about half a litre; a glass of beer.",
+    "word": "converse",
+    "pos": "v.",
+    "ipa": "/kənˈvɜːrs/",
+    "zh": "交谈",
+    "en": "To have a conversation with someone.",
     "collocations": [
-      "a pint of milk",
-      "a pint of beer",
-      "by the pint"
+      "converse with",
+      "converse in French"
     ],
-    "example": "After the hike, we shared a pint at the pub by the harbour.",
-    "exampleZh": "徒步之后，我们在港口边的酒吧喝了一杯啤酒。",
-    "related": [],
+    "example": "At the language café, people converse in French over coffee.",
+    "exampleZh": "在语言咖啡馆，大家边喝咖啡边用法语交谈。",
+    "related": [
+      "conversation (n.)"
+    ],
     "stems": [
-      "pint",
-      "pints",
-      "pintes",
-      "pinted",
-      "pintd",
-      "pinting",
-      "pintly"
+      "converse",
+      "converses",
+      "conversees",
+      "converseed",
+      "conversed",
+      "converseing",
+      "conversely",
+      "conversing"
     ],
-    "celpipNote": "加拿大酒吧点啤酒常说 a pint；超市牛奶也有 pint 装。"
+    "celpipNote": "正式用词 = talk。",
+    "freq": {
+      "tests": 1,
+      "n": 1,
+      "which": [
+        "Set 12-1"
+      ]
+    }
   }
 ];
-const PASSAGE_TITLE = "A Weekend on the Bay of Fundy";
-const PASSAGE_TITLE_ZH = "芬迪湾的周末";
+const PASSAGE_TITLE = "Grandpa's Spring Visit";
+const PASSAGE_TITLE_ZH = "爷爷春天的来访";
 const PASSAGE_DATA = [
   {
     "id": 1,
-    "en": "In August, my friends and I spent a weekend on the Bay of Fundy, famous for the highest tides in the world.",
-    "zh": "八月，我和朋友们在芬迪湾度过了一个周末，那里以世界最大潮差闻名。",
+    "en": "Last spring my grandfather came from overseas to stay with us for three months.",
+    "zh": "去年春天，爷爷从国外来我们家住了三个月。",
     "words": []
   },
   {
     "id": 2,
-    "en": "On the first morning, a shaft of sunlight broke through the fog as we walked on the sea floor at low tide.",
-    "zh": "第一天早上，退潮时我们走在海床上，一束阳光穿透了雾气。",
+    "en": "He is a little opinionated, but my kids adore him.",
+    "zh": "他有点固执己见，可我的孩子们特别喜欢他。",
     "words": [
-      "shaft"
+      "adore",
+      "opinionated"
     ]
   },
   {
     "id": 3,
-    "en": "The cliffs had streaks of red and grey, and our guide explained that the grey layers were slate.",
-    "zh": "悬崖上有红色和灰色的条纹，导游解释说灰色那层是板岩。",
+    "en": "He had spent weeks agonizing over whether to take such a long flight at his age.",
+    "zh": "这么大年纪要不要坐这么久的飞机，他纠结了好几个星期。",
     "words": [
-      "streak",
-      "slate"
+      "agonize"
     ]
   },
   {
     "id": 4,
-    "en": "Near the rocks, a heron was fishing, completely still, like a statue.",
-    "zh": "礁石附近，一只苍鹭在捕鱼，一动不动，像一座雕像。",
+    "en": "When he arrived he was weary, but after two days he was out on his vigorous morning walks again.",
+    "zh": "刚到时他很疲惫，可两天后又开始每天早上快走锻炼了。",
     "words": [
-      "heron"
+      "weary",
+      "vigorous"
     ]
   },
   {
     "id": 5,
-    "en": "The guide warned us about a reef that had sunk many ships in the past.",
-    "zh": "导游提醒我们注意一处暗礁，过去曾让很多船沉没。",
+    "en": "He does not speak English, so he could only converse with the neighbours through smiles and hand signals.",
+    "zh": "他不会说英语，只能靠微笑和手势跟邻居交流。",
     "words": [
-      "reef"
+      "converse"
     ]
   },
   {
     "id": 6,
-    "en": "In a small museum, we saw wreckage from an old sailing ship and shards of blue glass from its cargo.",
-    "zh": "在一座小博物馆里，我们看到了一艘老帆船的残骸，还有它货物中的蓝色玻璃碎片。",
+    "en": "Still, he unwittingly became famous on our street because he fed the birds every morning.",
+    "zh": "不过，他每天早上喂鸟，不知不觉在我们这条街上出了名。",
     "words": [
-      "shard",
-      "wreckage"
+      "unwittingly"
     ]
   },
   {
     "id": 7,
-    "en": "In the afternoon, my friend tried fishing with a borrowed rod but caught only seaweed.",
-    "zh": "下午，我朋友借了一根鱼竿去钓鱼，结果只钓到了海藻。",
+    "en": "The neighbours called him \"the bird man\", which was aptly chosen.",
+    "zh": "邻居们叫他“鸟人爷爷”，这个外号起得很贴切。",
     "words": [
-      "rod"
+      "aptly"
     ]
   },
   {
     "id": 8,
-    "en": "That evening, we ate at a restaurant that served East Coast and Moroccan fusion food.",
-    "zh": "那天晚上，我们在一家供应东海岸与摩洛哥融合菜的餐厅吃饭。",
+    "en": "He tried to instill good habits in my children, such as writing a diary every evening.",
+    "zh": "他想培养孩子们的好习惯，比如每天晚上写日记。",
     "words": [
-      "fusion"
+      "instill"
     ]
   },
   {
     "id": 9,
-    "en": "The chef made bread from local flour and served it with fig jam and lobster.",
-    "zh": "厨师用本地面粉做了面包，配上无花果酱和龙虾。",
+    "en": "Sometimes he indulged them with sweets after dinner, which I pretended not to see.",
+    "zh": "有时他饭后偷偷给孩子们糖吃，我就假装没看见。",
     "words": [
-      "fig",
-      "flour"
+      "indulge"
     ]
   },
   {
     "id": 10,
-    "en": "The menu even had a cartoon camel on it, because the owner grew up in Morocco.",
-    "zh": "菜单上甚至画着一只卡通骆驼，因为老板是在摩洛哥长大的。",
+    "en": "Local bakeries tried to entice him with Canadian pastries, but he yearned for the steamed buns from home.",
+    "zh": "本地面包店想用加拿大糕点吸引他，可他心心念念的还是家乡的包子。",
     "words": [
-      "camel"
+      "entice",
+      "yearn"
     ]
   },
   {
     "id": 11,
-    "en": "We finished the night with a pint of local beer and plans to come back next year.",
-    "zh": "我们用一品脱本地啤酒结束了这一晚，并计划明年再来。",
+    "en": "It is no exaggeration to say that those three months were the happiest of our year.",
+    "zh": "毫不夸张地说，那三个月是我们这一年最快乐的时光。",
     "words": [
-      "pint"
+      "exaggeration"
     ]
   }
 ];
 const READING_QUIZ = [
   {
-    "question": "1. What did the guide say about the grey layers in the cliffs?",
+    "question": "1. How did the grandfather communicate with the neighbours?",
     "options": [
-      "They were made of slate",
-      "They were made of glass",
-      "They were from a shipwreck",
-      "They were painted"
+      "In simple English",
+      "Through his grandchildren",
+      "With smiles and hand signals",
+      "By writing notes"
+    ],
+    "answer": 2,
+    "explanation": "第 5 句：converse with the neighbours through smiles and hand signals。"
+  },
+  {
+    "question": "2. Why did he become famous on the street?",
+    "options": [
+      "He fed the birds every morning",
+      "He baked bread for everyone",
+      "He walked very fast",
+      "He told funny stories"
     ],
     "answer": 0,
-    "explanation": "第 3 句：the grey layers were slate。"
+    "explanation": "第 6 句：because he fed the birds every morning。"
   },
   {
-    "question": "2. What did the museum display?",
+    "question": "3. What food did he miss?",
     "options": [
-      "A live heron",
-      "Parts of an old ship and broken glass",
-      "Fishing rods for sale",
-      "Paintings of camels"
+      "Canadian pastries",
+      "Chocolate cake",
+      "Steamed buns from home",
+      "His wife's soup"
     ],
-    "answer": 1,
-    "explanation": "第 6 句：wreckage from an old sailing ship and shards of blue glass。"
-  },
-  {
-    "question": "3. Why was there a camel on the menu?",
-    "options": [
-      "Camel meat was served",
-      "The owner grew up in Morocco",
-      "It was a children's menu",
-      "The restaurant was in a desert"
-    ],
-    "answer": 1,
-    "explanation": "第 10 句：because the owner grew up in Morocco。"
+    "answer": 2,
+    "explanation": "第 10 句：he yearned for the steamed buns from home。"
   }
 ];

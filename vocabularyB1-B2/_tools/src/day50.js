@@ -1,0 +1,36 @@
+window.DAY_DATA = {
+  day: 50, level: 'B2+', theme: '数学、科学与技术（1/2）', themeEn: 'Science, Mathematics & Technology (1/2)',
+  words: [
+    { word: 'particle', pos: 'n.', ipa: '/ˈpɑːrtɪkl/', zh: '微粒、颗粒；粒子', def: 'A very small piece of something; a tiny part of an atom.', col: ['dust particles', 'fine particles', 'particle physics'], rel: [], tip: '空气质量报告：fine particles（细颗粒物，PM2.5）。', ex: 'Wildfire smoke contains fine particles that are bad for your lungs.', exZh: '山火烟雾含有对肺有害的细颗粒物。', forms: ['particles'] },
+    { word: 'spectrum', pos: 'n.', ipa: '/ˈspektrəm/', zh: '光谱；范围、系列', def: 'The range of colours in light; a full range of different ideas or types.', col: ['a wide spectrum of', 'across the political spectrum', 'autism spectrum'], rel: ['spectra (pl.)'], tip: 'a wide spectrum of opinions（各种各样的观点）。', ex: 'The meeting brought together people from across the political spectrum.', exZh: '这次会议汇集了政治光谱上各个立场的人。' },
+    { word: 'circuit', pos: 'n.', ipa: '/ˈsɜːrkɪt/', zh: '电路；环线；巡回', def: 'The complete path of an electric current; a route that goes round; a series of events.', col: ['electrical circuit', 'short circuit', 'circuit breaker'], rel: [], tip: '家里跳闸：The circuit breaker tripped。', ex: 'When we used the heater and the microwave together, the circuit breaker tripped.', exZh: '我们同时用取暖器和微波炉时，电闸跳了。' },
+    { word: 'diameter', pos: 'n.', ipa: '/daɪˈæmɪtər/', zh: '直径', def: 'A straight line through the centre of a circle from one side to the other.', col: ['in diameter', 'the diameter of'], rel: ['radius (n.) 半径'], tip: '读法：The pizza is 30 centimetres in diameter（直径 30 厘米）。', ex: 'The new water pipe is about one metre in diameter.', exZh: '新水管的直径大约一米。' },
+    { word: 'variant', pos: 'n.', ipa: '/ˈveriənt/', zh: '变体、变种', def: 'A form of something that is slightly different from other forms.', col: ['a new variant', 'spelling variant', 'virus variant'], rel: ['vary (v.)', 'variation (n.)'], tip: '"colour" 是 "color" 的拼写变体（spelling variant）。', ex: '"Colour" is the Canadian spelling variant of "color".', exZh: '“colour” 是 “color” 在加拿大的拼写变体。', forms: ['variants'] },
+    { word: 'numerical', pos: 'adj.', ipa: '/nuːˈmerɪkl/', zh: '数字的、数值的', def: 'Expressed in numbers; related to numbers.', col: ['numerical order', 'numerical data', 'numerical skills'], rel: ['number (n.)', 'numeric (adj.)'], tip: 'in numerical order（按数字顺序排列）。', ex: 'Please put the files in numerical order.', exZh: '请把文件按数字顺序排好。' },
+    { word: 'coefficient', pos: 'n.', ipa: '/ˌkoʊɪˈfɪʃnt/', zh: '系数', def: 'A number that multiplies a variable, or a number that measures a property.', col: ['correlation coefficient'], rel: [], tip: '学术词，理解即可：3x 中的 3 就是系数。', ex: 'In the expression 3x, the coefficient is 3.', exZh: '在表达式 3x 中，系数是 3。' },
+    { word: 'regression', pos: 'n.', ipa: '/rɪˈɡreʃn/', zh: '倒退；回归（统计）', def: 'A return to an earlier, worse state; a statistical method for finding relationships.', col: ['regression analysis', 'linear regression'], rel: ['regress (v.)'], tip: '学术统计词；软件里 regression bug（回归错误）指改动后旧功能出问题。', ex: 'The analyst used regression to see how weather affects bus delays.', exZh: '分析员用回归分析来研究天气如何影响公交延误。' },
+    { word: 'variance', pos: 'n.', ipa: '/ˈveriəns/', zh: '差异、变化幅度；方差', def: 'The amount by which something changes or differs; (statistics) a measure of spread.', col: ['budget variance', 'at variance with'], rel: ['vary (v.)'], tip: 'be at variance with（与……不一致）是正式表达。', ex: 'There was a large variance between the expected cost and the real cost.', exZh: '预计成本和实际成本之间差异很大。' },
+    { word: 'mutation', pos: 'n.', ipa: '/mjuːˈteɪʃn/', zh: '突变、变异', def: 'A change in the genes of a living thing.', col: ['genetic mutation', 'a rare mutation'], rel: ['mutate (v.)', 'mutant (n.)'], tip: '生物学术词，理解即可。', ex: 'A small mutation can make a virus spread more easily.', exZh: '一个小小的突变就可能让病毒传播得更容易。', forms: ['mutations'] },
+    { word: 'neuron', pos: 'n.', ipa: '/ˈnʊrɑːn/', zh: '神经元', def: 'A cell that carries messages in the brain and nerves.', col: ['brain neurons', 'motor neuron'], rel: ['neural (adj.)'], tip: '学术词，理解即可。', ex: 'Learning a new language creates new connections between neurons.', exZh: '学习一门新语言会在神经元之间建立新的连接。', forms: ['neurons'] },
+    { word: 'neural', pos: 'adj.', ipa: '/ˈnʊrəl/', zh: '神经的', def: 'Related to nerves or the brain.', col: ['neural network', 'neural pathways'], rel: ['neuron (n.)'], tip: 'neural network（神经网络）是 AI 话题常见词。', ex: 'Many AI tools are built on neural networks that copy how the brain learns.', exZh: '许多人工智能工具建立在模仿大脑学习方式的神经网络之上。' }
+  ],
+  passage: { title: 'The Science of Learning a Language', titleZh: '学习语言的科学', sentences: [
+    { en: 'Last month, a university professor gave a free public talk on how the brain learns a new language.', zh: '上个月，一位大学教授做了一场免费公开讲座，讲大脑如何学习新语言。' },
+    { en: 'She explained that every time we practise a word, the neurons involved build stronger connections.', zh: '她解释说，每次我们练习一个单词，相关的神经元就会建立更牢固的连接。' },
+    { en: 'These neural pathways work like an electrical circuit: the more you use them, the faster the signal travels.', zh: '这些神经通路就像电路：用得越多，信号传得越快。' },
+    { en: 'She showed a chart in which learners were listed in numerical order by their weekly study time.', zh: '她展示了一张图表，学习者按每周学习时间的数字顺序排列。' },
+    { en: 'Using regression, her team found that daily practice mattered more than long weekend sessions.', zh: '她的团队用回归分析发现，每天练习比周末长时间学习更重要。' },
+    { en: 'The coefficient for daily practice was almost twice as large as the one for total hours.', zh: '每日练习的系数几乎是总学时系数的两倍。' },
+    { en: 'However, there was a lot of variance between learners, so no single method works for everyone.', zh: '不过，学习者之间差异很大，所以没有一种方法适合所有人。' },
+    { en: 'Her students come from a wide spectrum of backgrounds, from teenagers to retirees.', zh: '她的学生背景各异，从青少年到退休人士都有。' },
+    { en: 'She joked that there is no genetic mutation that makes someone "bad at languages".', zh: '她开玩笑说，并不存在让人“没有语言天赋”的基因突变。' },
+    { en: 'Accent, she said, is just a variant of the language, not a mistake.', zh: '她说，口音只是语言的一种变体，并不是错误。' },
+    { en: 'At the end, she held up a coin about two centimetres in diameter and said, "Learn this many new words a day, and you will be fine."', zh: '最后，她举起一枚直径约两厘米的硬币说：“每天学这么多新词，你就会没问题。”' },
+    { en: 'Everyone laughed, but the message was clear: small particles of effort add up.', zh: '大家都笑了，但道理很清楚：点滴的努力会积少成多。' }
+  ]},
+  questions: [
+    { q: 'What did the professor\'s research find?', options: ['Weekend study is most effective', 'Daily practice matters more than long sessions', 'Teenagers learn fastest', 'Only some people can learn languages'], answer: 1, explain: '第 5 句：daily practice mattered more than long weekend sessions。' },
+    { q: 'Why does no single method work for everyone?', options: ['Because of large differences between learners', 'Because of genetic mutations', 'Because the brain cannot change', 'Because of accents'], answer: 0, explain: '第 7 句：there was a lot of variance between learners。' },
+    { q: 'What did the professor say about accents?', options: ['They are serious mistakes', 'They are just a different form of the language', 'They disappear after one year', 'They are caused by neurons'], answer: 1, explain: '第 10 句：Accent… is just a variant of the language, not a mistake。' }
+  ]
+};

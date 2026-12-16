@@ -171,3 +171,22 @@
 - 旧页面和旧全文备份在 `_to_delete/`。
 - **配图（2026-12-13）：** `sd/prompts_lines.json`（215 张：潮港线 153 张、晴港线 62 张），运行 `sd/22_tide_clear.bat` 生成到 `image2/story_t{章}_s{句}.jpg`、`story_c{章}_s{句}.jpg`。镜头表在 `_source/lines/shots_tide.txt`、`shots_clear.txt`（格式：章节|句号|镜头|地点底图|人物代码|画面），改完运行 `make_prompts.py` 重新生成提示词、`build_line.py` 重新生成页面。晴港线用"晴天小镇、无塔楼、无雾"的画风，不用潮光线的城市底图。
 - **词卡配图：** `sd/prompts_lines_vocab.json`（495 个新词，每词一张日常场景图）→ `image2/vocab/x_<word>.jpg`，运行 `sd/23_tide_clear_words.bat`。场景描述在 `_source/lines/words1-3.txt`（词|画面）。晴港线里 165 个旧词直接用主故事已有的图。
+
+## 7. 2026-12-15 更新（Claude）：第三部正文
+
+- **晴港线第三部**：第 15–18 章（`_source/clear/ch/c15–c18.py`），76 个 B1 词（Day 41–43 + Day 51）。主线：跨洋邮轮想在海湾停靠，“我”第一次被收买；结局是不建新码头，大船走了，鳕鱼留下了。新角色：地区代表 Carla Benn、盐沼专家 Hanna Berg 博士、Santos 太太的儿子 Tiago。
+- **潮港线第三部**：第 29–35 章（`_source/tide/ch/c29–c35.py`），184 个词（Day 44–50 + Day 52–55）。主线：招工、Hale 受审、北上航行、免费诊所、火柴厂、秋收节、初雪。新角色：Lily（Abara 太太的孙女）、Crestview Heights。站读只在第 35 章（Maya 看见晴港）。
+- 词义一律按真题里的用法（contract=合同，pitch=推销，hydro=电费 …），释义写在各线 `meanings2.py`。
+- 分级检查全部通过：晴港 ≤B1，潮港 ≤B2；每个新词至少两次（下一章复习，最后一章本章内两次）。`tide/chk.py` 的 ALIAS 加了 `'quo': 'status quo'`（多词目标）；OKW 加了 lily、crestview；`clear/chk.py` OKW 加了 eleanor。
+- `build_line.py`：章节数改为 tide 36、clear 19（环境变量 `PART3=0` 可回到旧章数）；TOPIC_CH 加了新章节。`bible_tide.py` / `bible_clear.py` 加了新章节标题、人物、线索。
+- 页面重新生成后，镜头列表按 image2 里实际存在的图过滤（同 `lines2_pick.py apply` 的规则），CELPIP 考频表合并了 `freq_story.json` 和 `vocabularyB1-B2/_tools/freq.json`。
+- **还没做：** 新章节的故事插图和 260 个新词的词卡图（页面里暂时没有图）。
+- 旧页面、旧全文、旧 plan/meanings/chk 备份在 `_to_delete/before_part3_text/`。
+- 2026-12-15 晚：运行了 `_source/tmp/add_tidelight_targets.js`，把只出现在 Tidelight 正文里的 51 个每日词汇补标成 Tidelight 目标词（64 个词条，带 `extra: 'dailyNN'`，只改了 index.html 的 PASSAGES，没改正文）。**注意：** 这一步没有同步到 `_source/story/passages_new.json` 和 `vocab_index.html`；以后如果用 wall_page.py 重新生成 index.html，要重新跑一次这个脚本。备份：`_to_delete/index_before_add51.html`。index.html 的 CELPIP_FREQ 也换成了故事词表 + 每日词表的合并版（补上了 scarce）。
+- **第三部配图（2026-12-15 准备好，未出图）：**
+  - 故事插图：镜头表追加在 `_source/lines/shots_clear2.txt`、`shots_tide2.txt`（原文 `_source/lines/shots_part3.txt`），210 张，每张 3 个候选（g/h/i）。`make_prompts2.py` 新增角色代码 b(Carla Benn) h(Hanna Berg) t(Tiago) f(Leo 父亲) l(Lily) n(Finn 妹妹) o(Hale 的律师) u(法官) s(Crestview 发言人)，新地点 t_sea/t_fort/t_island/t_north_harbour/t_arctic（不画城市）、t_rink；第 4 轮可只出指定章节：`python make_prompts2.py <项目> 3 4 c15,...,t35` → `sd/prompts_lines2_r4.json`。
+  - 词卡图：`_source/lines/words4.txt`（311 个：第三部 260 个 + Tidelight 补标的 51 个）→ `make_word_prompts3.py` → `sd/prompts_lines3_vocab.json` → `image2/vocab/x_<word>.jpg`（多词用下划线，如 x_status_quo.jpg；build_line.py 已同步）。index.html 里那 51 个词的词条已加 vimg。
+  - 运行：`sd/29a_part3_pilot.bat`（试跑，8 个词 + 6 张插图）→ `sd/29b_part3_pictures.bat`（全部，约 4 小时）。之后用 `lines2_pick.py` 出联系表、挑图、apply，再 `18_compress_for_site.bat`。
+  - 重新生成两条线页面：`~/work/rebuild.sh`（VM 里；含镜头过滤和考频表合并）。
+- **每日词汇 Day 56–60（2026-12-15）：** 用户筛出的 189 个高/中频不会词里，有 88 个只在故事里、不在每日词汇；去重合并后 86 个，按主题分成 Day 56–60（态度评价 / 工作项目 / 法律政府 / 自然健康 / 城市房产）。源文件 `_tools/src/day56–60.js`，curriculum 和 freq.json 已加；词形改为原形的：designate、restore、erect、implement；fed 按考题改为 feds（联邦政府）。备份在 `_to_delete/before_day56/`。复习页面的出处已包含 Day 56–60。
+- **Day 5–60 重新编号（2026-12-15，用户要求按学习优先顺序）：** Day 1–4 不动。排序：先按这一天里有几个“用户筛出的不会的高/中频词”（unknown189），再按考频。新旧对照（旧→新）：5→13 | 6→29 | 7→58 | 8→51 | 9→34 | 10→24 | 11→17 | 12→45 | 13→37 | 14→32 | 15→55 | 16→54 | 17→16 | 18→31 | 19→26 | 20→47 | 21→46 | 22→36 | 23→53 | 24→52 | 25→48 | 26→49 | 27→56 | 28→25 | 29→35 | 30→57 | 31→27 | 32→38 | 33→59 | 34→20 | 35→33 | 36→39 | 37→50 | 38→40 | 39→60 | 40→41 | 41→11 | 42→18 | 43→28 | 44→12 | 45→10 | 46→15 | 47→14 | 48→22 | 49→21 | 50→19 | 51→43 | 52→23 | 53→44 | 54→30 | 55→42 | 56→6 | 57→9 | 58→5 | 59→7 | 60→8。对照表在 `vocabularyB1-B2/_tools/reorder_map.json`，curriculum 里每天有 `uid`（原来的天数），`engine/day.js` 的学习进度键用 uid，所以旧进度不会丢。目录页分组改为：基础 Day 1–4 / 优先 1（Day 5–9）/ 优先 2（Day 10–41）/ 优先 3（Day 42–60）。旧文件备份在 `_to_delete/before_reorder/`。**注意：** 本文件和两份大纲里更早写的 “Day 41–55” 等都是旧编号。
