@@ -23,7 +23,7 @@ WL = json.load(open(f'{SRC}/wordlists/dontknow_latest_544.json'))
 GROUP = {w: g for g in ('b2', 'b1', 'ac', 'a', 'story') for w in WL[g]['all']}
 IDXV = json.load(open(f'{HOME}/work/idx_vocab.json'))
 IDXT = json.load(open(f'{HOME}/work/idx_tags.json'))
-NCH = (36 if LINE == 'tide' else 19) if os.environ.get('PART3', '1') == '1' else (29 if LINE == 'tide' else 15)
+NCH = (31 if LINE == 'tide' else 19) if os.environ.get('PART3', '1') == '1' else (29 if LINE == 'tide' else 15)
 PFX = 't' if LINE == 'tide' else 'c'
 NAME = 'Tide Harbour' if LINE == 'tide' else 'Clear Harbour'
 NAME_ZH = '潮港' if LINE == 'tide' else '晴港'
@@ -64,7 +64,7 @@ if missing: print('WARNING words never found', missing)
 # ---------- tags ----------
 TOPIC = {}
 if LINE == 'tide':
-    TOPIC_CH = {1:'D',2:'W',3:'P',4:'S',5:'G',6:'B',7:'G',8:'L',9:'G',10:'P',11:'G',12:'E',13:'D',14:'H',15:'L',16:'S',17:'S',18:'G',19:'P',20:'A',21:'T',22:'L',23:'G',24:'B',25:'B',26:'C',27:'L',29:'B',30:'L',31:'D',32:'H',33:'S',34:'D',35:'G'}
+    TOPIC_CH = {1:'D',2:'W',3:'P',4:'S',5:'G',6:'B',7:'G',8:'L',9:'G',10:'P',11:'G',12:'E',13:'H',14:'B',15:'L',16:'S',17:'P',18:'G',19:'G',20:'A',21:'S',22:'L',23:'P',24:'G',25:'B',26:'P',27:'L',28:'P',29:'H',30:'D'}
 else:
     TOPIC_CH = {1:'D',2:'E',3:'G',4:'P',5:'B',6:'B',7:'G',8:'P',9:'D',10:'E',11:'B',12:'A',13:'G',15:'B',16:'E',17:'A',18:'G'}
 for n, ws in NEW.items():
@@ -107,7 +107,7 @@ PASS, ZHV = [], {}
 PART = {}
 for i, (tz, te, ids, *_rest) in enumerate(B.PARTS):
     for cid in ids: PART[cid] = i
-ACTZ = ['起', '承', '转', '合']; ACTE = ['Act I', 'Act II', 'Act III', 'Act IV']
+ACTZ = ['起', '承', '转', '合', '余']; ACTE = ['Act I', 'Act II', 'Act III', 'Act IV', 'Act V']
 for c in CH:
     n, cid = c['n'], c['id']
     new = NEW.get(n, []) if n else []
@@ -213,10 +213,10 @@ def parts(lang):
                     'chs': [[i, B.TITLES[i][2] if lang == 'zh' else B.TITLES[i][3]] for i in ids]})
     return out
 if LINE == 'tide':
-    wimg = [f"image2/story_{x}.jpg" for x in ['t1_s1', 't21_s9', 't13_s1', 't15_s20', 't12_s1', 't4_s6', 't3_s10', 't14_s13', 't15_s26', 't20_s10']]
+    wimg = [f"image2/story_{x}.jpg" for x in ['t1_s1', 't2_s1', 't3_s1', 't12_s2', 't4_s10', 't11_s5', 't0_s8', 't10_s13', 't11_s12', 't12_s10']]
     hero = "image2/story_t1_s1.jpg"; dimg = ["image2/story_t0_s4.jpg"]
 else:
-    wimg = [f"image2/story_{x}.jpg" for x in ['c1_s1', 'c2_s1', 'c3_s9', 'c3_s23', 'c11_s25', 'c10_s16', 'c4_s8', 'c12_s13', 'c13_s10']]
+    wimg = [f"image2/story_{x}.jpg" for x in ['c1_s1', 'c2_s1', 'c3_s9', 'c3_s23', 'c10_s16', 'c4_s8', 'c0_s7', 'c5_s10', 'c9_s2', 'c8_s3']]
     hero = "image2/story_c1_s1.jpg"; dimg = ["image2/story_c0_s5.jpg"]
 assert len(wimg) == len(B.WORLD), 'one world image per WORLD entry'
 BIBLE = {

@@ -1129,3889 +1129,2447 @@ That night I had the old dream: I was a boy on a stone in the middle of a river,
 
 ## Ch. 13 · After the Water｜第 13 章 · 水退之后（January）
 
-The water left Pier Road slowly, the way a guest leaves who knows he is not welcome.  
-海水慢慢退出码头路，就像一个知道自己不受欢迎的客人。
+After the storm I had the old dream again: I was still standing on the stone in the middle of the river.  
+风暴过后，我又做了那个旧梦：我还站在河中央的那块石头上。
 
-When it was gone, the street was brown to the height of a man's knee, and everything smelled of salt and wet wood.  
-水退之后，整条街齐膝高的地方都成了褐色，到处是盐和湿木头的气味。
+All around me, on the other stones, stood people, and every one of them was saying the same thing: "Don't move. It's dangerous ahead."  
+四周的石头上都站着人，每个人都在说同一句话：“别动。前面危险。”
+
+Their voices were kind, and I was grateful, and I did not move.  
+他们的声音很温和，我很感激，于是我没有动。
+
+Then the water rose a little, and I looked closer, and every one of them had the same face.  
+后来水涨了一点，我凑近一看，他们每个人都长着同一张脸。
+
+
+The water left Pier Road slowly, the way a guest leaves who knows he is not welcome.  
+水慢慢地退出码头路，就像一个知道自己不受欢迎的客人。
 
 There was not a single **casualty**, and the radio said it again and again, as if nobody could quite believe it.  
-没有一个人伤亡，电台一遍又一遍地播报，好像谁都不太敢相信。
+没有一个人伤亡，电台一遍又一遍地说，好像谁都不太敢相信。
 
 But forty houses were **severely** damaged, and in some of them the water had stood for two days.  
-可是有四十栋房子严重受损，有几栋里，水足足站了两天。
+可是有四十栋房子严重受损，有些房子里的水积了整整两天。
 
 The **restoration** of Pier Road began on the first Monday of the year, in a cold rain.  
-码头路的修复在新年的第一个星期一开始，那天下着冷雨。
-
+码头路的修复在新年的第一个星期一开始，下着冷雨。
 
 Every morning a line of **lorries** came down the hill to **haul** away what the sea had ruined: sofas, beds, doors, photographs.  
-每天早上，一排卡车从山上开下来，把海水毁掉的东西拖走：沙发、床、门、照片。
+每天早上，一排卡车从山上开下来，把海水毁掉的东西拉走：沙发、床、门、照片。
 
 Tom called it the **disposal** line, and he stood at the end of it with a notebook, so that every family could say goodbye to their things.  
-Tom 管这叫“清运队”；他拿着本子站在队尾，好让每家人都能跟自己的东西告个别。
+Tom 管这叫“清运队”，他拿着本子站在队尾，好让每家人都能跟自己的东西道个别。
 
-Leo said the old floors were made of good **timber** and could be saved if they dried slowly.  
-Leo 说那些老地板是好木料，只要慢慢晾干，就还能保住。
+Leo said the old floors were made of good **timber** and could be saved, but the kitchen **tiles** came up in our hands like old teeth.  
+Leo 说，老地板是好木料做的，还能救；可厨房的瓷砖一碰就掉，像老人的牙。
 
-The kitchen **tiles** were another story: they came up in our hands like old teeth.  
-厨房的瓷砖就是另一回事了：我们一碰，它们就像老牙一样掉下来。
+Martin, who had been a **naval** officer for thirty years, carried sand and bread up and down the street as if it were a ship.  
+Martin 当了三十年海军军官，他在街上来回搬沙袋和面包，好像那是一条船。
 
-I learned to tell good wood from bad, and I learned that a wet house is heavier than you think.  
-我学会了分辨好木头和坏木头，也学会了一件事：泡过水的房子比你想的沉得多。
-
-
-Martin, who had been a **naval** officer for thirty years, could not sit still while there was work on the water.  
-Martin 当了三十年海军军官，海上有活儿的时候，他根本坐不住。
-
-He borrowed a **coastal** boat from an old friend and went **aboard** every morning before light.  
-他从一位老朋友那里借了一条近海小船，每天天不亮就上船。
-
-His **cargo** was bags of sand, bread, dry blankets and, once, a very angry cat.  
-他运的货是一袋袋沙子、面包、干毯子，有一次还有一只非常生气的猫。
-
-"A ship is a ship," he said, "even if it only goes from the pier to Tom's back door."  
-“船就是船，”他说，“哪怕它只是从码头开到 Tom 家后门。”
-
-
-Eleanor turned her kitchen into a canteen.  
-Eleanor 把她的厨房变成了食堂。
-
-She used so much **flour** that the shop on the corner ran out twice in one week.  
-她用了太多面粉，街角那家店一个星期断货两次。
+Eleanor turned her kitchen into a canteen; she used so much **flour** that the shop on the corner ran out twice in one week.  
+Eleanor 把她的厨房改成了食堂；她用的面粉多到街角的小店一个星期断货两次。
 
 Every day at noon she carried a **tray** of hot bread down to Pier Road, and a pot of tomato **sauce** that she would not explain.  
-每天中午，她端着一托盘热面包走到码头路，还有一锅番茄酱，配方她不肯说。
-
-"Frank's mother's **sauce**," was all she would say; "it fixes everything except floors."  
-“Frank 他妈妈的酱，”她只肯说这么一句，“除了地板，它什么都能治。”
-
-Workers from the hill came down to eat it, and for an hour each day nobody asked who lived where.  
-山上的工人也下来吃，每天有一个小时，没有人问谁住在哪儿。
+每天中午，她端着一托盘热面包走下码头路，还有一锅番茄酱，她不肯说是怎么做的。
 
 
-The city council met in an emergency session and voted a **subsidy** for every family on the street.  
-市议会召开紧急会议，投票通过给这条街上每户人家一笔补贴。
+Not everyone came through the water well.  
+不是每个人都平平安安地熬过了这场水。
 
-It was not much, but it came quickly, and for Lower Harbour that was new.  
-钱不多，但来得快；对下港来说，这是头一回。
+Dr Rose's small clinic at the bottom of the hill was full from the first morning.  
+山脚下 Rose 医生的小诊所，从第一天早上起就挤满了人。
 
-Three days later Julian Hale announced his **resignation** from the council.  
-三天后，Julian Hale 宣布辞去市议会的职务。
+There were cuts from broken glass, a **sore** back for every man who had carried a sofa, and children with a cough that would not go away.  
+有被碎玻璃割伤的，每个搬过沙发的男人都腰酸背痛，还有咳个不停的孩子。
 
-He said he wanted to give his time to his family and his business, and that the city needed fresh faces.  
-他说他想把时间留给家人和生意，还说这座城需要新面孔。
+By the second week there was a small **outbreak** of flu, and the **incidence** of chest infections on Pier Road was twice the city's.  
+到了第二个星期，这里爆发了一场小规模流感，码头路的胸部感染发病率是全市的两倍。
 
-Nora read his statement to us in the Ledger office and laughed so hard that she had to sit down.  
-Nora 在《Ledger》报社里把他的声明念出来，笑得不得不坐下。
+Ben, a fisherman, fell from his roof and hurt a **limb** so badly that he could not work for months.  
+渔民 Ben 从屋顶上摔了下来，伤了一条腿，伤得很重，好几个月都不能干活。
 
-"Fresh faces," she said; "he means somebody who will do what he says without being seen with him."  
-“新面孔，”她说，“他的意思是：一个照他说的做、又不会被人看见跟他在一起的人。”
+Rose took a **specimen** from every child who coughed, gave **antibiotics** where she had to, and told the parents that the **onset** of the cough was the cold and the damp, not a new disease.  
+Rose 给每个咳嗽的孩子都取了样本，该用抗生素的地方用了，她告诉家长，咳嗽的开始是因为又冷又潮，不是什么新病。
 
-Until a by-election in the summer, an **interim** councillor would sit in his chair, a quiet woman named Mrs Abara who had run the library for twenty years.  
-在夏天补选之前，他的位子由一位临时议员坐，一位安静的女士，叫 Abara 太太，管了二十年图书馆。
+One old man had an **acute** chest infection and was taken up the hill to the hospital; it was not **fatal**, but it was close.  
+有个老人得了急性胸部感染，被送上山去了医院；没有致命，但很险。
 
+I spent my evenings at the clinic with a laptop, making a table of every family: what they had lost, what they needed, and whether they meant to stay.  
+我每天晚上带着笔记本电脑待在诊所里，给每一户做表：丢了什么，缺什么，还打不打算留下。
 
-Leo and I worked on the new **layout** for the street: the houses would be raised, and the ground floors would be made for water, not for sleeping.  
-Leo 和我一起做这条街的新布局：房子要垫高，一楼要设计成给水走的，而不是给人睡的。
-
-When I showed the drawing to the families, there was a **scramble** for the best places, and then, slowly, an agreement.  
-我把图纸拿给住户们看，大家先是争抢最好的位置，然后，慢慢地，达成了一致。
-
-Tom said he would keep his kitchen where it was, water or no water.  
-Tom 说他的厨房就留在原地，管它有水没水。
-
-Elena came down from the office in a **cab** every afternoon, in boots that were not made for mud, and nobody laughed at her boots.  
-Elena 每天下午坐出租车从公司下来，穿着一双不是给泥地准备的靴子，可没有人笑她的靴子。
+I wrote the first notes by hand, in a small notebook, because the clinic's internet failed every afternoon.  
+最早的记录我是在一个小本子上手写的，因为诊所的网每天下午都会断。
 
 
-Maya came to the street in her chair on the last Friday of January, when the road was dry enough.  
-一月的最后一个星期五，路面够干了，Maya 坐着轮椅来到这条街。
+A young man called Finn sat in the clinic for three hours one day, with his hand wrapped in a towel.  
+有一天，一个叫 Finn 的年轻人在诊所里坐了三个小时，手上裹着一条毛巾。
 
-She looked at the houses for a long time, and then at the sky.  
-她看着那些房子看了很久，然后又看向天空。
+On the night of the storm he had been in a fight on the pier, and now he had to do community service for the city, carrying things in the **disposal** line.  
+风暴那夜，他在码头上跟人打了一架，现在得给市里做社区服务，在清运队里搬东西。
 
-"They are quiet," she said of the creatures; "they were quiet at Christmas too, but this is a different quiet."  
-“它们很安静，”她说的是那些生物，“圣诞节时它们也安静，可这是另一种安静。”
+He said it was a **dreadful** way to start a year, and I said it was a **grim** way to start one for everyone.  
+他说这样开始一年太糟糕了，我说，对谁来说这个开头都很惨淡。
 
-I asked her what the difference was, and she said she did not know yet.  
-我问她有什么不同，她说她还不知道。
-
-At the end of the street, where the old pump well went down under the pier, there was a smell that the sea had not brought.  
-街的尽头，旧抽水井一直通到码头下面，那里有一股气味，不是海水带来的。
-
-It was sweet and cold, like metal left in the rain, and it disappeared **instantly** when you turned your head.  
-那气味又甜又冷，像淋过雨的金属，你一转头，它就立刻不见了。
-
-Tom said it had always been there; Maya said it had not.  
-Tom 说它一直都在；Maya 说不是。
+"For you it's a job," he said. "For us it's a **headache** that doesn't stop."  
+“对你来说这是份工作，”他说，“对我们来说，这是一场停不下来的头痛。”
 
 
-**新词：** casualty（n. 伤亡人员；受害者），severely（adv. 严重地），restoration（n. 修复，恢复），lorry（n. 卡车（英式）），haul（v. 拖运，拉），disposal（n. 处理，清除），timber（n. 木材，木料），tile（n. 瓷砖；瓦片），naval（adj. 海军的），coastal（adj. 沿海的，近海的），aboard（adv./prep. 在船（车、飞机）上），cargo（n. 货物），flour（n. 面粉），tray（n. 托盘），sauce（n. 酱，调味汁），subsidy（n. 补贴，补助金），resignation（n. 辞职；听任），interim（adj. 临时的，过渡的），layout（n. 布局，设计），scramble（v./n. 争抢；匆忙地爬），cab（n. 出租车；驾驶室），instantly（adv. 立即，马上）
+In the second week of January, Julian Hale resigned from the city council.  
+一月的第二个星期，Julian Hale 辞去了市议员的职位。
+
+His **resignation** letter was short: he wanted to spend more time with his family, and he thanked the city for its trust.  
+他的辞职信很短：他想多陪陪家人，感谢这座城市对他的信任。
+
+The council named an **interim** councillor for his seat, Mrs Abara from the library, and the radio talked about nothing else for a day.  
+议会给他的席位指定了一位临时议员，图书馆的 Abara 太太，电台为这件事整整说了一天。
+
+Then, at the end of the month, Hale came down to Tom's kitchen, where the whole street ate at noon.  
+到了月底，Hale 来到了 Tom 的厨房，整条街的人中午都在那里吃饭。
+
+He shook every hand, and then he stopped in front of me and said, loud enough for everyone to hear: "Your table saved this street. I read it twice."  
+他跟每个人握了手，然后停在我面前，用所有人都听得见的声音说：“你的表救了这条街。我读了两遍。”
+
+Everyone turned to look at me, and I felt my face go hot, and for a moment I forgot that I had never liked him.  
+所有人都转过来看我，我觉得脸发烫，有那么一瞬间，我忘了自己从来就不喜欢他。
+
+
+The next morning every house on Pier Road found a white envelope under its door.  
+第二天早上，码头路的每户人家门下都多了一个白信封。
+
+It was from the city: a flood-zone buyout plan, with a **subsidy** for anyone who agreed to sell their house and move away from the water.  
+信是市里寄来的：一个洪水区收购计划，任何同意卖房、搬离水边的人都能拿到一笔补贴。
+
+The insurance companies had already written to say that they would not pay for flood damage.  
+保险公司早就来过信，说洪水造成的损失不赔。
+
+By evening people were **scrambling** to read the small print, and nobody could explain who had written the plan, or who would own the street when everyone had gone.  
+到了晚上，大家都在抢着看那些小字，可谁也说不清这个计划是谁写的，也说不清等大家都走了，这条街会归谁。
+
+I put my envelope in my notebook, and the notebook in my bag, and I went to bed early, and I **instantly** fell asleep.  
+我把信封夹进笔记本，又把笔记本放进包里，早早上了床，马上就睡着了。
+
+
+**新词：** casualty（n. 伤亡人员；受害者），severely（adv. 严重地），restoration（n. 修复，恢复），lorry（n. 卡车（英式）），haul（v. 拖运，拉），disposal（n. 处理，清除），timber（n. 木材，木料），tile（n. 瓷砖；瓦片），naval（adj. 海军的），flour（n. 面粉），tray（n. 托盘），sauce（n. 酱，调味汁），sore（adj. 酸痛的，疼痛的），outbreak（n. （疾病、战争的）爆发），incidence（n. 发生率），limb（n. 四肢之一，肢体），specimen（n. 样本，标本），antibiotic（n. 抗生素），onset（n. （疾病等的）开始，发作），acute（adj. 急性的；剧烈的；敏锐的），fatal（adj. 致命的；灾难性的），dreadful（adj. 糟糕透顶的，可怕的），grim（adj. 严峻的，沉重的），headache（n. 头痛；麻烦事），resignation（n. 辞职；听任），interim（adj. 临时的，过渡的），subsidy（n. 补贴，补助金），scramble（v./n. 争抢；匆忙地爬），instantly（adv. 立即，马上）
 
 ---
 
-## Ch. 14 · The Headaches｜第 14 章 · 头痛（February）
+## Ch. 14 · The Offer｜第 14 章 · 那份工作（February）
 
-In February the people of Pier Road began to get **headaches**.  
-二月，码头路的人开始头痛。
+In February the city held its first public meeting on the buyout plan, in the old library on the hill.  
+二月，市里在山上的老图书馆召开了收购计划的第一次公众会议。
 
-At first nobody thought much of it: it was winter, the houses were still damp, and everyone was tired.  
-起初谁也没当回事：那是冬天，房子还潮着，大家都累。
+The plan had grown since January: it now had an **advisory** board, a small **bureau** in City Hall, and a list of streets where building would become **mandatory** to stop after the buyout.  
+从一月到现在，计划变大了：它现在有了一个顾问委员会，在市政厅有了一个小小的办事处，还有一张街道名单，收购之后，名单上的街道一律强制停止建房。
 
-But the **headaches** came at the same hour, just after the evening tide, and they did not go away with tea or sleep.  
-可是头痛总在同一个钟点来，就在傍晚涨潮之后，喝茶、睡觉都赶不走。
+An **aide** from the mayor's office read it out in a flat voice, and it sounded fair, which was the worst thing about it.  
+市长办公室的一位助理用平平的语调念了出来，听起来很公平，这才是最糟的地方。
 
-Tom had one so bad that he dropped a pot of soup, and Tom had never dropped anything in his life.  
-Tom 有一次疼得把一锅汤都打翻了，而 Tom 这辈子从没失手掉过东西。
+Each street had a **quota**: if enough families sold, the rest would be moved "for their own safety".  
+每条街都有一个配额：只要卖房的人家够多，剩下的人就会“为了他们自己的安全”被迁走。
 
+A man from the **municipal** planning office called the houses of Pier Road **substandard**, and Eleanor stood up and asked him when he had last been inside one.  
+市政规划办公室的一个人说码头路的房子不合格，Eleanor 站起来问他，他上一次走进其中一栋是什么时候。
 
-The harbour clinic was run by a doctor everyone called Dr Rose, a small, fast woman who wore running shoes under her white coat.  
-港口诊所由一位大家都叫她 Rose 医生的大夫负责，她个子小、动作快，白大褂下面穿着一双跑鞋。
-
-By the second week she had twenty patients with the same story: a sudden **onset** after the tide, a pain behind the eyes, and **sore** arms and legs by morning.  
-到第二个星期，她已经有二十个病人说着同样的经历：涨潮后突然发作，眼睛后面疼，到了早上胳膊和腿都酸痛。
-
-Some said their **limbs** felt heavy, as if they had been walking in water all night.  
-有人说自己的四肢很沉，好像一整夜都在水里走路。
-
-"It is not the flu," Dr Rose said; "the flu does not read the tide tables."  
-“这不是流感，”Rose 医生说，“流感可不看潮汐表。”
+He said he had read the reports, and she said that was what she thought.  
+他说他看过报告，她说，她猜也是这样。
 
 
-She tried **antibiotics** first, because that is what doctors try, and they did nothing at all.  
-她先试了抗生素，因为医生总是先试这个，结果毫无作用。
+By February the **restoration** of Pier Road was half done; the **lorries** still came down the hill every morning to **haul** away wet **timber** and broken **tile**.  
+到了二月，码头路的修复完成了一半；卡车每天早上还是从山上开下来，把湿木料和碎瓷砖拉走。
 
-She took blood from every patient and sent the **specimens** to the university, and she asked them to look for **antibodies**.  
-她从每个病人身上抽了血，把样本送到大学，请他们查抗体。
+Martin's **naval** habits had not changed, and Eleanor's kitchen still used more **flour** than the corner shop could sell.  
+Martin 那些海军习惯一点没改，Eleanor 的厨房用的面粉还是比街角小店卖得还多。
 
-If the body was fighting something, there would be **antibodies**; there were none.  
-如果身体在跟什么东西作战，就会有抗体；可一个都没有。
+At the clinic the **outbreak** of flu was over; the **incidence** of coughs had fallen, and Rose kept every **specimen** in a box with a date on it.  
+诊所里，流感的爆发过去了；咳嗽的发病率降了下来，Rose 把每个样本都放在一个写着日期的盒子里。
 
-"Whatever it is," she told me, "the body does not know it is there."  
-“不管它是什么，”她对我说，“身体都不知道它在那儿。”
+The old man with the **acute** chest infection came home from the hospital, and Rose said that without **antibiotics** it might have been **fatal**.  
+那位急性胸部感染的老人从医院回来了，Rose 说，要是没有抗生素，那可能是致命的。
 
+Ben's injured **limb** was still in a cast and his back was so **sore** that he could not sit for long; he said the **onset** of spring could not come soon enough.  
+Ben 受伤的腿还打着石膏，背疼得坐不了多久；他说，春天的到来越快越好。
 
-The pain was **acute** for an hour and then faded, and so far nobody had been seriously hurt.  
-疼痛剧烈地持续一个小时，然后慢慢退去；到目前为止，还没有人真的受重伤。
+Nobody had been a **casualty** of the storm, but some people were a casualty of the months after it, which were **grim** and **dreadful** in their own slow way.  
+风暴里没有人伤亡，可有些人成了风暴之后那几个月的受害者，那几个月用它自己慢吞吞的方式，又惨淡又糟糕。
 
-"It is not **fatal**," Dr Rose said, "and I want to keep it that way."  
-“它不致命，”Rose 医生说，“我希望一直如此。”
+Hale's **resignation** was still a **headache** for the council, which had not yet decided who would pay the **subsidy** in the buyout plan.  
+Hale 的辞职还是让议会头痛，议会还没定下来收购计划里的补贴由谁出。
 
-Then a fisherman named Ben stopped sleeping, and began to hear something singing under the floor of his house.  
-后来，一个叫 Ben 的渔民睡不着了，开始听见他家地板下面有东西在唱歌。
-
-His wife took him up the hill to a **psychiatric** ward, and the doctors there wrote 'stress after the storm' and sent him home.  
-他妻子带他上山去了精神科病房，那里的医生写下“风暴后的压力反应”，就把他打发回家了。
-
-When Maya heard about the singing, she went very still.  
-Maya 听说了唱歌的事，整个人一动不动。
+Every family whose house had been **severely** damaged was **scrambling** to decide, and some of them, I knew from my table, would sign **instantly** if the price was right.  
+每一户房子严重受损的人家都在慌忙做决定；我从我的表上知道，只要价钱合适，有些人家会马上签字。
 
 
-Dr Rose needed numbers, not stories, and that is how she found me.  
-Rose 医生需要的是数字，不是故事；她就是这样找到我的。
+Leo spoke next, with a drawing: a housing cooperative, where the families would own the street together and rebuild it themselves, on raised floors behind the green wall.  
+接着 Leo 发言，他拿着一张图：成立一个住房合作社，各家一起拥有这条街，自己动手重建，房子架高，建在绿墙后面。
 
-"You keep a log," she said; "Eleanor told me; I need someone who counts things for a living."  
-“你记日志，”她说，“Eleanor 告诉我的；我需要一个靠数数吃饭的人。”
+There was a lot of **bureaucracy** in the way, he said, but the city's own rules allowed it, if enough families agreed by the end of the year.  
+他说，中间有很多官僚手续，可市里自己的规定是允许的，只要年底前有足够多的人家同意。
 
-We built a table: every house on the street, how many people lived there, who was sick, and when.  
-我们做了一张表：这条街上的每一栋房子，住几个人，谁病了，什么时候病的。
-
-The **quantitative** picture was clear in a way the stories were not.  
-这些定量的画面很清楚，故事却不是。
-
-The **incidence** of new cases was highest at the pier end of the street and fell with every house towards the hill.  
-新病例的发生率在街的码头那一头最高，越往山那边，每过一栋房子就低一点。
-
-By the end of the month, the **prevalence** of the **syndrome** on Pier Road was one person in four; on Eleanor's street it was one in fifty.  
-到月底，这种综合征在码头路的患病率是四个人里有一个；在 Eleanor 那条街，是五十个人里有一个。
-
-There was a lot of **variance** from house to house, but the **numerical** trend was hard to argue with.  
-每栋房子之间差异很大，可那种数字上的趋势很难反驳。
+Nobody laughed at him, which was more than he had hoped for.  
+没人笑话他，这已经比他期望的要好了。
 
 
-Lower Harbour has never needed numbers to make a story, and the **gossip** moved faster than any illness.  
-下港编故事从来不需要数字；闲话传得比任何病都快。
+After the meeting Hale was waiting for me outside, in a coat that cost more than my year's rent.  
+会后，Hale 在外面等我，身上那件大衣比我一年的房租还贵。
 
-Some said the creatures were angry because the wall had been built without asking them.  
-有人说那些生物生气了，因为墙没问过它们就建起来了。
+He had started a company, he said, to help **coastal** cities plan for the next storm, and he needed someone who understood numbers.  
+他说，他开了一家公司，帮沿海城市为下一场风暴做规划，他需要一个懂数字的人。
 
-Others said the hill had put something in the water to finish what the storm had started.  
-还有人说，山上往水里放了东西，要把风暴没干完的事干完。
+He had read my **resume**, which I had never sent him, and he said my **qualifications** were not the point: "Degrees are for people who can't do the work. You can."  
+他看过我的简历，可我从没寄给过他；他说我的资历不是重点：“学位是给那些干不了活的人的。你干得了。”
 
-A man on the radio called it an **epidemic**, and by the next morning half the city had stopped buying fish from the pier.  
-电台里有个人管它叫流行病，到第二天早上，半座城都不买码头的鱼了。
-
-The fishermen lost a week of money, and nobody on the radio said sorry.  
-渔民们丢了一个星期的收入，电台里没有一个人说抱歉。
+He paid me a **compliment** I have never forgotten, because it was exactly the one I needed: that I saw what other people missed.  
+他给了我一句我永远忘不了的赞美，因为那正是我需要的那一句：我能看见别人看漏的东西。
 
 
-Dr Rose was **appalled**.  
-Rose 医生惊呆了。
+The pay was double what Bayline paid, with a **premium** for every month I stayed, and no **deduction** for the time I spent on Pier Road.  
+薪水是 Bayline 的两倍，每多待一个月还有一笔额外奖金，我花在码头路上的时间一分都不扣。
 
-"Twenty-eight sick people is not an **outbreak** of anything yet," she said; "it is a question, and the radio is selling the answer before anyone knows it."  
-“二十八个病人，还算不上任何东西的爆发，”她说，“这只是一个问题，电台却在所有人知道答案之前就把答案卖出去了。”
+He would find me better **accommodation**, too, he said, somewhere warmer than an attic.  
+他说，他还会给我找个更好的住处，总比阁楼暖和。
 
-She went on the radio herself the next day and asked people to stop guessing, and the **gossip** simply moved to another station.  
-第二天她亲自上了电台，请大家别再瞎猜；闲话只是换了个台接着传。
+"**Discretionary**," he said, when I asked about a small fund in the **contract**: "money you can use however you think best. I trust you."  
+我问起合同里一小笔经费，他说：“可自行支配的，你觉得怎么用最好就怎么用。我信你。”
 
-Eleanor said it was the most **dreadful** February she could remember, and she had lived through sixty of them.  
-Eleanor 说，这是她记忆里最糟糕的一个二月，而她已经过了六十个二月。
+His company had **sponsors** in every **sector**, from banks to builders, and the **corporate** world, he said, would soon need people like me more than the city did.  
+他的公司在各个行业都有赞助商，从银行到建筑商；他说，企业界很快会比这座城市更需要我这样的人。
 
-
-At the end of the month Dr Rose and I sat in her office with the table between us and a cold cup of coffee each.  
-月底，Rose 医生和我坐在她的办公室里，表格摊在我们中间，每人面前一杯凉掉的咖啡。
-
-"Something is coming out of the pier end of the street," she said, "and it comes with the tide."  
-“有东西从街的码头那一头出来，”她说，“而且是跟着潮水来的。”
-
-Her face was **grim**, but her voice was calm, like a captain reading the weather.  
-她的脸色很沉重，声音却很平静，像一位在看天气的船长。
-
-I thought of the sweet, cold smell near the old pump well, and I said nothing yet, because I did not have a number for a smell.  
-我想起旧抽水井旁边那股又甜又冷的气味，可我还什么都没说，因为气味我没法给它一个数字。
-
-That night the **headaches** came again at the turn of the tide, and on the far side of the street someone was singing very quietly.  
-那天夜里，潮水一转，头痛又来了；街的另一头，有人在轻轻地唱歌。
+It was a good **pitch**, and I knew it was a pitch, and I still felt warm all the way home.  
+这是一番漂亮的推销，我知道这是推销，可回家的一路上我还是觉得心里暖暖的。
 
 
-**新词：** headache（n. 头痛；麻烦事），onset（n. （疾病等的）开始，发作），sore（adj. 酸痛的，疼痛的），limb（n. 四肢之一，肢体），antibiotic（n. 抗生素），specimen（n. 样本，标本），antibody（n. 抗体），acute（adj. 急性的；剧烈的；敏锐的），fatal（adj. 致命的；灾难性的），psychiatric（adj. 精神病学的，精神科的），quantitative（adj. 定量的，数量的），incidence（n. 发生率），prevalence（n. 流行程度，患病率），syndrome（n. 综合征），variance（n. 差异，变化；方差），numerical（adj. 数字的，数值的），gossip（n./v. 闲话，八卦），epidemic（n. 流行病；（坏事的）盛行），appall（v. 使震惊，使惊骇（加拿大多拼作 appal）），outbreak（n. （疾病、战争的）爆发），dreadful（adj. 糟糕透顶的，可怕的），grim（adj. 严峻的，沉重的）
+He gave me one more thing before I left: a new leather bag, for the new job, because, he said, my old canvas one was falling apart.  
+临走前他又给了我一样东西：一个新皮包，算是新工作的礼物，因为他说，我那个旧帆布包快散架了。
+
+Then, as if it were nothing, he said: "Elena will tell you bad things about me. She was my wife once; you know that, don't you? She has never forgiven me."  
+接着，他好像随口一提似的说：“Elena 会跟你说我的坏话。她以前是我太太，你知道的吧？她从来没原谅过我。”
+
+I did not know it, and I did not know what to say, so I said nothing, and he smiled as if I had agreed.  
+我不知道这件事，也不知道该说什么，就什么也没说；他笑了笑，好像我已经同意了。
+
+
+At home Eleanor asked who the **prospective** employer was, and I told her.  
+回到家，Eleanor 问我那个可能的新老板是谁，我告诉了她。
+
+She said Hale had a **splendid** way with words, and that a man with that much **wit** usually needed it for something.  
+她说 Hale 的嘴确实厉害，一个人有这么多机灵劲，通常是要拿来干点什么的。
+
+I said he had shown me nothing but **courtesy**, and she said that was what she meant.  
+我说他对我除了客气什么都没有，她说，她指的就是这个。
+
+I said she did not know him, and it was the first time I had ever spoken to her in that voice.  
+我说她不了解他，这是我第一次用那种口气跟她说话。
+
+
+The next morning Elena called me into her office at Bayline.  
+第二天早上，Elena 把我叫进她在 Bayline 的办公室。
+
+She did not say a bad word about Hale; she only said that she had **admiration** for my work and would hold my job open until the summer, if I changed my mind.  
+她没说 Hale 一句坏话；她只说，她很欣赏我的工作，会把我的位子留到夏天，万一我改了主意。
+
+I thought she was being clever, the way Hale had warned me, and I thanked her coldly.  
+我以为她在耍心眼，就像 Hale 提醒过我的那样，于是冷冷地谢了她。
+
+On Monday I started at Hale's company with my new bag; the old one, with everything in it, went to the bottom of the **wardrobe**, and for a month everything ran **flawlessly**.  
+星期一，我背着新包去 Hale 的公司上班；旧包连同里面的东西，被我塞到了衣柜最底下。一个月里，一切都运转得完美无缺。
+
+He took me to lunch twice a week, told me my ideas were **fabulous**, and introduced me to bankers as "the only **authentic** mind in this city".  
+他一周请我吃两次午饭，说我的点子好极了，跟银行家介绍我时说我是“这座城里唯一一个真材实料的脑子”。
+
+I had never been worth more than a **dime** to anyone important, and now I was worth this much, and I did not ask why.  
+对任何重要的人来说，我从来都一毛钱不值，现在却值这么多，我没有问为什么。
+
+
+**新词：** advisory（adj. 顾问的，咨询的），bureau（n. 局，处），mandatory（adj. 强制性的），aide（n. 助手，助理），quota（n. 配额，定额），municipal（adj. 市政的），substandard（adj. 不合格的，低于标准的），bureaucracy（n. 官僚体制；繁文缛节），resume（n. 简历；继续、恢复），qualification（n. 资格；学历证书），compliment（n./v. 赞美，恭维），premium（n. 保险费；溢价 adj. 优质的），deduction（n. 扣除（额）；推断），accommodation（n. 住处，住宿；（特殊需要的）便利安排），discretionary（adj. 可自行决定的；非必需的），contract（n. 合同；v. 感染（疾病）），sponsor（v. 赞助（人）；担保（人）），sector（n. 行业；部门），corporate（adj. 公司的，企业的），pitch（n. 推销（说辞）；（球场）场地），prospective（adj. 潜在的，未来的），splendid（adj. 壮丽的，极好的），wit（n. 机智，风趣），courtesy（n. 礼貌，礼遇），admiration（n. 欣赏，钦佩），flawlessly（adv. 完美地，毫无差错地），fabulous（adj. 极好的，棒极了的），authentic（adj. 真实的，真正的），dime（n. 一角硬币；(not a dime) 一分钱也不）
+
+**复习：** restoration, lorry, haul, timber, tile, naval, flour, outbreak, incidence, specimen, acute, antibiotic, fatal, limb, sore, onset, casualty, grim, dreadful, resignation, headache, subsidy, severely, scramble, instantly, coastal, wardrobe
 
 ---
 
-## Ch. 15 · The Inquiry｜第 15 章 · 调查（March）
+## Ch. 15 · The Standing Reading｜第 15 章 · 站读（March）
 
-In March the province opened an inquiry into Saltgrass and the houses it had bought on Pier Road before the storm.  
-三月，省里对 Saltgrass 公司以及它在风暴前买下的码头路房子展开调查。
+In March Cho held the first standing reading since the storm, in her basement under the **faculty** of arts.  
+三月，Cho 在文学院楼下她的地下室里，主持了风暴之后的第一次站读。
 
-It was not a **trial**, the newspapers explained, but a **judicial** inquiry: a judge would ask questions, and anyone who knew something could make a **submission**.  
-报纸解释说，这不是审判，而是一次司法调查：由一位法官提问，任何知道情况的人都可以提交陈述材料。
+Maya asked me to come, and I almost said no, because I was busy; then I went, because I had always gone.  
+Maya 叫我去，我差点就说不去了，因为我很忙；后来我还是去了，因为我一直都去。
 
-Nora said it was the first time in ten years that the hill had been under real **scrutiny**.  
-Nora 说，这是十年来山上头一回受到真正的审查。
+The room was **dim** and smelled of old books, candles and the **peculiar** **scent** of the sea, though the sea was a mile away.  
+屋里光线昏暗，有一股旧书和蜡烛的味道，还有一股奇怪的海的气味，尽管海在一英里以外。
 
-Since Hale's **resignation**, his name had been missing from the council list, but not from the papers that mattered.  
-自从 Hale 辞职，市议会的名单上就没了他的名字，可那些要紧的文件上还有。
-
-The **subsidy** for Pier Road had been paid, the **casualty** list from the storm was still empty, and the city wanted to forget.  
-码头路的补贴已经发了，风暴的伤亡名单依然是空的，这座城想把事情忘掉。
-
-The **headaches** did not let it: twelve more people were **severely** ill by the middle of the month.  
-可头痛不答应：到月中，又有十二个人病得很重。
-
-"Under **scrutiny** is not the same as in trouble," Elena said, "but it is a start."  
-“受审查不等于惹上麻烦，”Elena 说，“但总算是个开始。”
+Since the storm, Maya could no longer see the future; she said it was like a radio that had lost its station.  
+风暴之后，Maya 再也看不见未来了；她说，就像一台收音机丢了台。
 
 
-Elena hired a **solicitor** for the families, a young man named Adebayo who had grown up three streets from the pier.  
-Elena 替这些住户请了一位律师，一个叫 Adebayo 的年轻人，就在离码头三条街的地方长大。
+A month into the new job, my **resume** looked like someone else's: a **corporate** title, a **premium** for staying, and **accommodation** that Hale had promised and not yet found.  
+新工作干了一个月，我的简历看起来像别人的：一个企业头衔，一笔留任的额外奖金，还有 Hale 答应了却还没找到的住处。
 
-He explained the law to us in Tom's kitchen, over a **tray** of Eleanor's bread.  
-他在 Tom 的厨房里给我们讲法律，桌上放着一托盘Eleanor 烤的面包。
+He paid me **compliments** every day, with great **courtesy** and **wit**, and I began to believe that my lack of **qualifications** had never mattered.  
+他每天都夸我，客客气气，又很机灵；我开始相信，我缺的那些资历从来都不重要。
 
-There was a **statute**, he said, from the old flood years, that made a company **liable** if it knew about a danger to a street and bought houses there without telling the owners.  
-他说，有一条洪水年代留下的法规：如果一家公司知道某条街有危险，却瞒着房主在那里买房，公司就要承担责任。
+**Prospective** clients from every **sector** came to the office, and each of them was a **sponsor** of something: a bridge, a park, a hospital wing.  
+各个行业的潜在客户都来过办公室，每个人都是某样东西的赞助商：一座桥、一个公园、一栋医院侧楼。
 
-"It is a **statutory** duty," Adebayo said; "they do not have to be kind, but they have to tell."  
-“这是法定的义务，”Adebayo 说，“他们不必心善，但必须告知。”
+Nobody asked about **deductions** or **discretionary** funds; the money ran **flawlessly**, and I did not count a **dime** of it.  
+没人问起扣款或者可自行支配的经费；钱的事运转得完美无缺，我一毛钱也没数过。
 
-"And if they did not tell?" Tom asked; "then the province can **prosecute**," he said, "if somebody can prove what they knew."  
-“要是他们没告知呢？”Tom 问；“那省里就可以起诉，”他说，“前提是有人能证明他们当时知道什么。”
+Meanwhile the **municipal** **bureau** for the buyout had opened in City Hall, and its **bureaucracy** was **splendid**: forms, **quotas**, and a **mandatory** meeting for every family whose house was called **substandard**.  
+与此同时，收购计划的市政办事处在市政厅开张了，它的官僚手续精彩极了：表格、配额，还有给每一户房子被叫作不合格的人家开的强制会议。
 
-
-Proving what Saltgrass knew became my job.  
-证明 Saltgrass 当时知道什么，成了我的活儿。
-
-Nora and I spent three weeks in the city **archive**, in a cold room under the library where Mrs Abara, the **interim** councillor, still kept the keys.  
-Nora 和我在城市档案馆里泡了三个星期；那是图书馆底下一间冷冰冰的屋子，钥匙还在临时议员 Abara 太太手里。
-
-We **compiled** every paper with the name Saltgrass on it: sales, letters, plans, **receipts**.  
-我们把每一份带着 Saltgrass 名字的文件都汇编起来：买卖记录、信件、图纸、收据。
-
-Saltgrass, we learned, was not one company but a small family of them.  
-我们发现，Saltgrass 不是一家公司，而是一小串公司。
-
-It had a **subsidiary** that owned the houses, an **affiliate** in another province that owned the subsidiary, and a **trustee** who signed for all of them.  
-它有一家持有房子的子公司，一家在外省、持有这家子公司的关联公司，还有一位替它们全体签字的受托人。
-
-The **trustee** was a lawyer on the hill, and his office was in the same building as Hale's.  
-那位受托人是山上的一个律师，他的办公室跟 Hale 的在同一栋楼里。
-
-The **purchaser** on every sale was the **subsidiary**, and the money always came from somewhere else.  
-每一笔买卖上的买方都是那家子公司，而钱总是从别的地方来。
+Hale said my first report was **fabulous** and **authentic**, and I glowed with **admiration** for the man who could see it.  
+Hale 说我的第一份报告好极了，真材实料；对这个能看出这一点的人，我满心钦佩。
 
 
-Then, on a Thursday, Nora found an **invoice** that did not belong with the others.  
-后来，一个星期四，Nora 找到一张发票，它跟别的文件对不上。
+Before we began, Cho did something she had never done: she explained the rules.  
+开始之前，Cho 做了一件她从来没做过的事：她把规则讲清楚了。
 
-It was from a company called Greyline **Disposal**, and it was addressed to the **subsidiary**.  
-它出自一家叫 Greyline 清运的公司，抬头是那家子公司。
+"A reading is not a **sacred** thing," she said. "It is closer to a **secular** tool, and like any tool it can be used badly."  
+“站读不是什么神圣的东西，”她说，“它更像一件世俗的工具，跟所有工具一样，也会被用坏。”
 
-"For the removal of engine water," it said, "forty **lorry** loads, to the Pier Road pump well."  
-上面写着：“清运引擎废水，四十卡车，运至码头路抽水井。”
+Her best **analogy** was a group of radios in different rooms: each of us is a radio, and each one stands for something, a person, a street, the sea, or someone in another city.  
+她最好的一个比方是：几台放在不同房间里的收音机。我们每个人就是一台收音机，各自代表一样东西：一个人、一条街、大海，或者另一座城里的某个人。
 
-It was dated two years before the storm.  
-日期是风暴的两年前。
+"First rule: what we see from the other cities does not arrive in order. A picture may be their past or their future."  
+“第一条规则：从另外两座城传来的画面不按顺序到。一幅画面可能是那边的过去，也可能是那边的将来。”
 
-**Clipped** to it was a short **memo**, one line long, without a name: "Low tide only. No trucks after dark."  
-上面别着一张简短的备忘录，只有一行字，没有署名：“只在低潮时。天黑后不许有车。”
+"So we always write down the height of the tide when a picture comes; it is our clock. Two pictures without a time mean nothing."  
+“所以每来一幅画面，我们都要记下当时的潮高，那就是我们的钟。没有时间的两幅画面，什么也说明不了。”
 
-I read it four times and then went outside to breathe.  
-我读了四遍，然后走到外面透气。
+"Second rule: the person who stands for something can bend what we see. If one person leads and everyone follows, that is the most dangerous reading of all."  
+“第二条规则：代表某样东西的那个人，会把我们看到的东西掰弯。要是一个人带头、所有人跟着，那是最危险的一种站读。”
 
+"Third: one reading proves nothing. We ask the same question with different people standing, at least three times, and we believe only what most of them agree on."  
+“第三条：一次站读什么也证明不了。同一个问题，换不同的人站，至少问三次，大多数人都对得上的，我们才信。”
 
-The inquiry met in a hearing room on the hill, with wooden walls and a very large clock.  
-调查会在山上的一间听证室里开，木墙，墙上一座很大的钟。
+"Fourth: what is written down is safer than what is said. Words can be changed in the air; ink cannot."  
+“第四条：写下来的比说出来的可靠。话在空中可以被改，墨水不行。”
 
-Hale did not come; he sent a **solicitor** of his own, a tall woman who smiled at everyone as if they had all been to school together.  
-Hale 没来；他派了自己的律师，一个高个子女人，对谁都笑，好像大家都是老同学。
+"And fifth: most of us stand for other people. Only when you are very clear can you stand for yourself."  
+“还有第五条：我们大多数时候代表别人。只有心里非常清楚的时候，你才能代表你自己。”
 
-She said that Saltgrass had bought the houses for **restoration**, to help a poor street, and that the low prices were simply the market.  
-她说 Saltgrass 买那些房子是为了修复，为了帮一条穷街，价格低只是市场行情而已。
-
-She said that the **invoice** was **allegedly** from Greyline, but that Greyline had closed years ago and nobody could ask it anything.  
-她说那张发票据称出自 Greyline，可 Greyline 好多年前就关门了，谁也没法问它什么。
-
-"My client has no knowledge of any **conspiracy**," she said, "and frankly, I do not think there is one."  
-“我的委托人对任何阴谋都毫不知情，”她说，“坦白说，我认为根本就没有阴谋。”
+It sounded more like a **doctrine** than a set of rules, and I said so, and Cho said every doctrine starts as a list of mistakes somebody made.  
+这听起来更像一套教义，而不是几条规则，我这么说了，Cho 说，每一套教义一开始都是一张别人犯过的错误清单。
 
 
-Then the judge asked whether anyone from the families wished to speak, and Adebayo looked at me.  
-接着法官问，住户这边有没有人想发言；Adebayo 看向了我。
+Then the reading began, and for a long time there was not a single **utterance**; nobody **uttered** a word.  
+接着站读开始了，很长时间里没有一句话语，没有人说出一个字。
 
-For most of my life I had written things down so that I would not have to say them.  
-我这辈子大部分时间都在把事情写下来，这样就不必把它们说出口。
+Leo stood for the wall, Maya stood for the creatures, and I stood, as I always did, for the record.  
+Leo 代表墙，Maya 代表天上的生物，我像往常一样，代表记录。
 
-My hands were wet, and my voice, when it came, sounded like someone else's.  
-我的手心全是汗；声音出来的时候，听着像别人的。
+The room seemed to turn slowly, as if it had found an **axis**, and then it came to a kind of **equilibrium**, and I saw the other cities.  
+屋子好像慢慢转了起来，像是找到了一根轴，然后它停在了某种平衡里，我看见了另外两座城。
 
-I did not make a speech; I gave the judge my table from Dr Rose's clinic, and I put the **invoice** next to it.  
-我没有发表演讲；我把在 Rose 医生诊所做的那张表交给法官，又把那张发票放在旁边。
+In the first, a man with my face stood at the top of a glass tower, with his back to the room, looking down at a city in fog.  
+在第一座城里，一个长着我的脸的人站在一座玻璃塔的顶上，背对着屋里，俯视着雾里的城。
 
-"The houses that are sick," I said, "are the houses nearest the well that this paper says was filled with engine water."  
-“生病的房子，”我说，“就是离那口井最近的房子，而这张纸上说，那口井被灌满了引擎废水。”
+In the second, a man with my face sat on the wooden steps of a house by a quiet bay, cutting vegetables into a bowl, and laughing at something someone said inside.  
+在第二座城里，一个长着我的脸的人坐在安静海湾边一栋房子的木台阶上，往碗里切菜，听见屋里有人说了句什么，笑了起来。
 
-It was not a dramatic **confrontation**; nobody shouted, and the smiling **solicitor** only wrote something down.  
-那不是一场戏剧性的对质；没有人大喊大叫，那位爱笑的律师只是记了点东西。
-
-But the judge asked for the full **disclosure** of every Saltgrass **contract** with Greyline, and gave them thirty days.  
-可法官要求披露Saltgrass 和 Greyline 之间的全部合同，限期三十天。
+Cho wrote down the tide: 2.4 metres, rising.  
+Cho 记下了潮高：2.4 米，在涨。
 
 
-Outside, Nora asked me what my **justification** had been for keeping quiet about the smell for so long.  
-出了门，Nora 问我，那股气味的事我憋了那么久，理由是什么。
+It was a **bizarre** thing, to see two versions of yourself on **consecutive** nights of your life, and it **evoked** something I did not have a name for.  
+在自己人生中接连的几个夜里看见自己的两个版本，这是件很怪异的事，它唤起了一种我叫不出名字的东西。
 
-"I didn't have a number for it," I said.  
-“我没法给它一个数字，”我说。
+Cho said a picture is **symbolic** only if you let it be; most of the time it simply **denotes** what is there.  
+Cho 说，一幅画面只有在你让它变成象征的时候才是象征性的，大多数时候，它只是表示那里有什么。
 
-"Now you have forty," she said, "forty **lorry** loads," and for the first time since the storm she looked almost happy.  
-“现在你有四十了，”她说，“四十车，”风暴过后，她第一次看上去差不多算是高兴。
+Maya said that the **amplitude** of the signal was weak tonight, like a voice through a wall, and that the creatures were quiet, but not gone.  
+Maya 说今晚信号的幅度很弱，像隔着一堵墙传来的声音；天上的生物安静了，但没有离开。
 
-On the way home we passed Pier Road, where the **timber** floors were finally dry and new **tiles** were going down in Tom's kitchen.  
-回家路上我们经过码头路，那里的木地板终于干了，Tom 的厨房正在铺新瓷砖。
-
-The families had **scrambled** for weeks to save what they could, and now they were **scrambling** for something else: proof.  
-住户们争着忙了好几个星期，抢救能抢救的东西；现在他们在争抢另一样东西：证据。
-
-Martin was **aboard** his borrowed boat at the end of the pier, measuring the water with a long pole, and he waved.  
-Martin 在码头尽头，在他借来的船上，正用一根长杆量水深；他朝我们挥了挥手。
-
-He had spent thirty **naval** years learning where things go when you pour them into the sea, and he did not like the answer.  
-他花了三十年海军生涯弄明白，东西倒进海里以后会去哪儿；他不喜欢这个答案。
-
-He had stopped carrying **cargo** for the families a week before; the **coastal** water near the well, he said, was the wrong colour.  
-一个星期前，他就不再给住户们运货了；他说井附近的近海水颜色不对。
+A single grey **feather** lay on the floor when the candles were lit again, and nobody knew where it had come from.  
+蜡烛重新点亮时，地上躺着一根灰色的羽毛，谁也不知道它是从哪里来的。
 
 
-At home Eleanor was making her **sauce** again, with so much **flour** on the table that the cat had white feet.  
-家里，Eleanor 又在做她的酱，桌上撒了好多面粉，猫的脚都成了白的。
+Afterwards, over tea, Cho gave me a short **critique** of my notes: "You write what you see very well. You write what you think very badly. Keep them apart."  
+之后喝茶的时候，Cho 对我的记录做了一个简短的点评：“你写看到的东西写得很好，写想到的东西写得很糟。把它们分开。”
 
-I showed her the **layout** of the old pump well from the **archive**, and she looked at it for a long time.  
-我把档案馆里那口旧抽水井的布局图拿给她看，她看了很久。
+Her **thesis**, she said, was that the readings were not about the future at all, but about which mind was the **locus** of a decision.  
+她说，她的论点是：站读根本不是关于未来的，而是关于一个决定的所在在谁的脑子里。
 
-"Frank helped dig that well," she said; "he said it went down to the old rock, where the tide comes in underneath."  
-“那口井是 Frank 帮着挖的，”她说，“他说它一直通到老岩层，潮水从底下进来。”
+I asked how she had reached that, and she said by **induction**: forty years of readings, and the same mistake **invariably** happened when one person did the thinking for everyone.  
+我问她是怎么得出这个结论的，她说是靠归纳：四十年的站读，只要一个人替所有人思考，就总是会犯同样的错。
 
-"So whatever you put in it," I said, and she finished for me: "comes back up with every tide."  
-“所以不管往里面放了什么，”我说；她替我说完：“每次涨潮都会冒上来。”
-
-I understood it **instantly**, the way you understand a bad smell, and I wished I had understood it a year before.  
-我立刻就明白了，就像你闻到一股臭味时那样明白；我真希望自己一年前就明白。
-
-Somewhere down the hill a **lorry** was **hauling** the last of the ruined furniture away, and a **cab** waited outside for Elena with its lights on.  
-山下某处，一辆卡车正把最后一批毁掉的家具拖走，一辆出租车亮着灯在外面等 Elena。
+I did not see how any of it applied to me; it seemed **arbitrary**, the way rules do when they have not been broken yet.  
+我看不出这些跟我有什么关系；那些规则看起来很随意，就像一切还没被打破的规则那样。
 
 
-**新词：** judicial（adj. 司法的，法庭的），submission（n. 提交（的材料）；屈服），scrutiny（n. 仔细审查），solicitor（n. 律师（英式，处理文件和咨询）），statute（n. 成文法，法规），liable（adj. 负有法律责任的；易于……的），statutory（adj. 法定的），prosecute（v. 起诉，检控），archive（n. 档案馆，档案），compile（v. 汇编，收集整理），receipt（n. 收据；收到），subsidiary（n. 子公司；adj. 附属的），affiliate（n. 关联公司，附属机构），trustee（n. 受托人，理事），purchaser（n. 买方，购买者），invoice（n. 发票，账单），memo（n. 备忘录），allegedly（adv. 据称，据说），conspiracy（n. 阴谋，密谋），confrontation（n. 对抗，对质），disclosure（n. 披露，公开），justification（n. 理由，正当理由）
+The next morning Hale asked me, while he was looking at something else, how the reading had gone.  
+第二天早上，Hale 一边看着别的东西，一边问我站读怎么样。
 
-**复习：** trial, resignation, subsidy, casualty, headache, severely, tray, interim, disposal, lorry, clip, restoration, contract, timber, tile, scramble, aboard, naval, cargo, coastal, sauce, flour, layout, instantly, haul, cab
+**Interestingly**, he seemed to know that there had been one; I did not remember telling him.  
+有意思的是，他好像知道有过一次站读；我不记得我跟他说过。
+
+And because he asked kindly, and because I wanted him to think I was interesting, I told him everything: the rules, the tower, the wooden steps, the tide at 2.4 metres.  
+因为他问得很和气，也因为我想让他觉得我是个有意思的人，我把一切都告诉了他：那些规则、那座塔、那几级木台阶，还有 2.4 米的潮高。
+
+He listened with complete attention, the way nobody had ever listened to me, and when I had finished, he said: "Thank you. That is very useful to know."  
+他听得全神贯注，从来没人那样听过我说话；我说完以后，他说：“谢谢你。知道这些很有用。”
+
+For a moment I could not **conceive** of what it might be useful for; then he asked me about the model, and I forgot to wonder.  
+有那么一会儿，我想不出这对他能有什么用；接着他问起了模型，我就忘了去想。
+
+I wanted my work to have the **clarity** of his questions, and that was the **paradigm** I carried into April.  
+我希望我的工作能像他的问题那样清楚，带着这样的样板，我走进了四月。
+
+
+**新词：** dim（adj. 昏暗的），peculiar（adj. 奇怪的，特有的），scent（n. 气味，香味），sacred（adj. 神圣的），secular（adj. 世俗的），analogy（n. 类比，比喻），doctrine（n. 教义，学说），utterance（n. 话语，说出的话），utter（v. 说出，发出（声音）），axis（n. 轴，轴线），equilibrium（n. 平衡），bizarre（adj. 离奇的，古怪的），consecutive（adj. 连续的），evoke（v. 唤起，引起（回忆、感情）），symbolic（adj. 象征性的），denote（v. 表示，指代），amplitude（n. 振幅；广阔），feather（n. 羽毛），critique（n. 批评，评论），thesis（n. 论点；论文），locus（n. 中心，所在地，轨迹），induction（n. 归纳法；入职培训），invariably（adv. 总是，一贯地），arbitrary（adj. 随意的，任意的），interestingly（adv. 有趣的是），conceive（v. 想象；构思；怀孕），clarity（n. 清晰，清楚），paradigm（n. 范式，典范）
+
+**复习：** faculty, resume, corporate, premium, accommodation, compliment, courtesy, wit, qualification, prospective, sector, sponsor, deduction, discretionary, flawlessly, dime, municipal, bureau, bureaucracy, splendid, quota, mandatory, substandard, fabulous, authentic, admiration
 
 ---
 
-## Ch. 16 · The Language of the Sky｜第 16 章 · 天空的语言（April）
+## Ch. 16 · The Model｜第 16 章 · 模型（April）
 
-By April the **syndrome** had a name in the clinic, Pier Road **Syndrome**, and a name on the street, the Singing.  
-到四月，这种综合征在诊所里有了名字，叫“码头路综合征”；在街上也有个名字，叫“唱歌病”。
+In April Hale moved his new company into two rooms above a bank on the hill, with a view of Pier Road that he called "the whole point".  
+四月，Hale 把他的新公司搬进了山上一家银行楼上的两间房，窗外正对着码头路，他说这才是“关键所在”。
 
-Not everyone who had the **headaches** heard the singing, but everyone who heard the singing had the headaches first.  
-不是每个头痛的人都听得见歌声，可每个听得见歌声的人，都先头痛过。
+He gave me the room with the better window, a new computer and one job: to build a flood model of Lower Harbour.  
+他把窗户更好的那间给了我，还有一台新电脑和一件事：给下港做一个洪水模型。
 
-Dr Rose counted eleven singers, all of them on the pier end of the street, where the **incidence** of the illness was highest.  
-Rose 医生数出十一个“唱歌的人”，全都在街的码头那一头，正是这病发生率最高的地方。
+"The council will vote on the buyout plan in December," he said. "They need numbers, not feelings, and you are the only person I know who never confuses the two."  
+“议会十二月要对收购计划投票，”他说，“他们要的是数字，不是感情。我认识的人里，只有你从来不把这两样搞混。”
 
-The doctors on the hill still said it was stress, and sent Ben back from the **psychiatric** ward a second time.  
-山上的医生还是说那是压力，又一次把 Ben 从精神科病房打发回来。
-
-"Stress does not sing in tune," Dr Rose said, and she called Dean Cho.  
-“压力可不会唱得这么准，”Rose 医生说，然后她给 Cho 院长打了电话。
+Nobody had ever said anything like that to me, and on the first day I worked for fourteen hours.  
+从来没人对我说过这样的话。第一天，我干了十四个小时。
 
 
-Cho came down from the university with a recorder in a cloth bag and sat in Ben's kitchen for three nights.  
-Cho 从大学下来，布袋里装着一台录音机，在 Ben 家的厨房里坐了三个晚上。
+For a week after the reading I could not stop thinking about it: the **dim** basement, the **peculiar** **scent** of the sea, and the grey **feather** that nobody could explain.  
+站读之后整整一个星期，我都忍不住去想：昏暗的地下室，那股奇怪的海的气味，还有那根谁也解释不了的灰羽毛。
 
-At the turn of the tide, Ben's face went white with the pain, his **limbs** grew stiff, and then the sound came out of him: long **vowels**, short stops, a kind of slow speech without words we knew.  
-潮水一转，Ben 疼得脸色发白，四肢变得僵硬，接着那声音就从他身体里出来了：长长的元音，短短的停顿，一种慢悠悠的说话，用的不是我们认识的词。
+Cho's **analogy** of the radios stayed with me, and so did her **thesis** that a decision has one **locus**, and that it should be inside the person who makes it.  
+Cho 那个收音机的比方一直留在我心里，还有她的论点：一个决定只有一个所在，它应该在做决定的那个人心里。
 
-Cho recorded every **utterance** and wrote down the hour and the height of the tide.  
-Cho 把每一段话语都录下来，记下钟点和潮水的高度。
+She had reached it by **induction**, from forty years of readings; **interestingly**, Hale had never asked her about it, only me.  
+她是从四十年的站读里归纳出来的；有意思的是，Hale 从没问过她，只问过我。
 
-Then she went home and played the creatures' songs that she had recorded on the hill over thirty years, next to Ben's.  
-然后她回到家，把自己三十年来在山上录的那些生物的歌，和 Ben 的放在一起播。
+I could not **conceive** why her rules mattered so much to him; to me they seemed **arbitrary**, a **secular** set of habits for something everyone else treated as **sacred**.  
+我想不通她的规则为什么对他那么重要；在我看来，那些规则很随意，是给一件别人都当作神圣的事情定的一套世俗的习惯。
 
-They were the same.  
-它们是一样的。
+Seeing myself twice on **consecutive** nights had been **bizarre**, and every picture had **evoked** something, but Cho **invariably** said that a picture only **denotes** what is there, unless you make it **symbolic**.  
+接连几个夜里两次看见自己，很怪异，每幅画面都唤起了点什么；可 Cho总是说，一幅画面只是表示那里有什么，除非你把它变成象征。
 
+I tried to write my notes with the **clarity** she wanted, and she gave a short **critique**: there was not one **utterance** in them that was not about Hale.  
+我想把笔记写得像她要的那样清楚，她做了一个简短的点评：里面没有一句话不是关于 Hale 的。
 
-"Not similar," Cho said in her basement, "the same, in a **peculiar** way that I can show you."  
-“不是相似，”Cho 在她的地下室里说，“是一样的，以一种很奇特的方式，我可以给你们看。”
+The room had turned on some **axis** and found an **equilibrium**, and the **amplitude** of the signal had been weak; I **uttered** none of that to Hale the second time he asked.  
+那间屋子绕着某根轴转过，找到了一种平衡，信号的幅度很弱；Hale 第二次问起时，这些我一个字都没说。
 
-She had spent her life on grammar before she ever heard a creature sing, and she went at the problem the way she knew.  
-早在听到生物唱歌之前，她就把一辈子花在了语法上；她用自己熟悉的办法去对付这个问题。
-
-First the **lexical** level: which sounds came back again and again, like words.  
-先看词汇层面：哪些声音一再出现，像词一样。
-
-Then the **syntactic** level: in what order they came, and which sounds were always joined to which.  
-再看句法层面：它们按什么顺序出现，哪些声音总是跟哪些连在一起。
-
-Last and hardest, the **semantic** level: what any of it meant.  
-最后也是最难的，是语义层面：这些到底是什么意思。
-
-One short sound worked like a **conjunction**, she said, joining two longer ones the way "and" or "but" joins two ideas.  
-她说，有一个短音像连词一样，把两段长音连起来，就像 and 或 but 把两个意思连起来。
-
-Another seemed to **denote** the tide, because it came only when the water was rising.  
-另一个声音似乎指代潮水，因为它只在水往上涨的时候出现。
-
-"I cannot prove the meaning," she said; "I can only work by **induction**: if the same sound comes with the same thing a hundred times, I start to believe it."  
-“我证明不了它的意思，”她说，“我只能用归纳的办法：同一个声音跟着同一件事出现一百次，我就开始相信它。”
+Hale said the **paradigm** was the problem: "Cho sees the city as many voices. I see it as one decision."  
+Hale 说，问题出在思路上：“Cho 把城市看成许多声音，我把它看成一个决定。”
 
 
-Her **thesis** was simple, and frightening: whatever was coming up from the well had opened a door in the sick, and the creatures' language was coming through it.  
-她的论点很简单，也很吓人：从井里冒上来的那东西，在病人身上打开了一扇门，生物的语言正从这扇门里进来。
+A flood model is a **simulation**: you tell a computer what the land looks like and how the sea behaves, and it shows you where the water goes.  
+洪水模型是一种模拟：你告诉电脑地面是什么样子、海水怎么动，它就告诉你水会流到哪里。
 
-"It is not an **analogy**," she said; "I am not saying their speech is like the creatures' speech; I am saying it is the creatures' speech."  
-“这不是类比，”她说，“我不是说他们的话像生物的话；我是说，那就是生物的话。”
+I began with the city's old drawings of what lay under the street.  
+我从市里那些老图纸开始，看街道下面都有什么。
 
-Dr Rose, who did not like ideas she could not put in a test tube, said it was the most **bizarre** thing she had ever heard.  
-Rose 医生不喜欢那些装不进试管的想法，她说这是她听过的最离奇的事。
+There was a **canal** that had been filled in a hundred years ago, a **shaft** under Tom's kitchen, a **junction** of three pipes beneath the tram stop, and a **valve** at the bottom of the hill that nobody had opened since 1970.  
+有一条一百年前填掉的运河，Tom 厨房底下有一口竖井，电车站下面是三根管子的交汇处，山脚下还有一个阀门，1970 年以后就没人打开过。
 
-Then she looked at her own numbers and said, more quietly, that it fitted.  
-接着她看了看自己的数字，压低声音说，它说得通。
+Then I added the **reservoir** on the hill, because when it was full, the ground under Pier Road stayed wet for weeks.  
+然后我把山上的蓄水池也加了进去，因为蓄水池满的时候，码头路底下的土会湿上好几个星期。
 
-Her own work had gone nowhere: the **specimens** from the university showed no **antibodies**, the **antibiotics** had done nothing, and the **onset** of every case still came with the evening tide.  
-她自己的研究毫无进展：大学化验的样本里没有抗体，抗生素毫无作用，每个病例的发作依然跟着傍晚的潮水来。
+I measured the **diameter** of every pipe, the **precision** of every reading, and the **velocity** of the water on the night of the storm.  
+我量了每根管子的直径，核对了每个读数的精确度，算出了风暴那夜水流的速度。
 
-The pain was as **acute** as ever, the patients' arms and legs as **sore**, and the **numerical** picture had only grown clearer.  
-疼痛还是那么剧烈，病人的胳膊和腿还是那么酸痛，而数字上的画面只是越来越清楚。
-
-Her **quantitative** data showed a **prevalence** of almost one in three at the pier end now, with very little **variance** between the houses nearest the well.  
-她的定量数据显示，码头那一头的患病率现在接近三分之一，离井最近的几栋房子之间几乎没有差异。
-
-Nobody had died, and she still did not believe the illness was **fatal**, but she was **grim** about the summer, when the tides are highest.  
-还没有人死，她也仍然不认为这病致命，可一想到潮水最高的夏天，她的脸色就很沉重。
-
-She was **appalled** most of all by the hill, which had called it a small **outbreak** of stress and stopped answering her letters.  
-最让她震惊的是山上：他们管这叫一场小小的压力爆发，然后就不再回她的信了。
-
-"It is a **dreadful** thing to say," she told Cho, "but your idea is the only one that explains my table; it changes the whole **paradigm**, and I hate it."  
-“这话说出来很糟糕，”她对 Cho 说，“可你的想法是唯一能解释我那张表的；它改变了整个范式，我恨它。”
-
-Cho asked us for a **critique** of the idea, and we gave her a hard one, and the idea did not break.  
-Cho 请我们对这个想法提出批评，我们批得很狠，可这个想法没有垮。
+My **benchmark** was that night: if the model could not explain what had really happened in December, it could not predict anything.  
+我的基准就是那一夜：如果模型解释不了十二月真正发生了什么，它就什么也预测不了。
 
 
-I had one more piece: the **amplitude** of the singing, how loud it was, rose and fell with the tide.  
-我还有一块拼图：歌声的振幅，也就是它有多响，会跟着潮水起落。
+By the end of the month the model was good.  
+到月底，模型已经很好了。
 
-When we drew it on a map, the loudest point was not in any house; the **locus** of the sound was under the pier, at the bottom of the old pump well.  
-我们把它画在地图上，最响的地方不在任何一栋房子里；声音的中心点在码头底下，在那口旧抽水井的井底。
+It showed that the **dense** old streets right by the water flooded badly, but that the **peripheral** streets, where most families lived, flooded only when the wall failed, and the wall had not failed.  
+它显示，紧挨着水的那几条密集的老街淹得很厉害；可大多数人家住的外围街道，只有墙垮了才会进水，而墙没有垮。
 
-The well was not **arbitrary**, then; it was the one place where the engine water and the deep tide met.  
-所以，那口井不是随意的；它正是引擎废水和深处的潮水相遇的唯一地方。
+With the green wall finished, the **aggregate** risk to Pier Road was lower than the risk on half the streets of the hill.  
+绿墙建好以后，码头路的总体风险，比山上一半的街道还要低。
 
-**Interestingly**, Cho said, the creatures had stopped singing in the sky at the exact week the **headaches** began.  
-有意思的是，Cho 说，生物在天上停止唱歌，恰好就是头痛开始的那个星期。
+Every number had a range, a **variance**, and I wrote it down honestly, because a model that hides its **fluctuation** is only an **assertion** with numbers on it.  
+每个数字都有一个范围，一个方差，我都老老实实写了下来，因为一个藏起自己波动的模型，只是一个带小数点的断言。
 
-
-That night Cho held a standing reading, the first since the storm.  
-那天夜里，Cho 主持了一次站读，是风暴以来的第一次。
-
-Ben stood for the well, Dr Rose stood for the sick, I stood for the record, and Maya, as always, stood for the creatures.  
-Ben 代表那口井，Rose 医生代表病人，我代表记录，Maya 照旧代表那些生物。
-
-For a long time Maya said nothing, and the basement was so quiet that I could hear the tide under the floor.  
-Maya 很久都没说话，地下室静得我能听见地板下面的潮水。
-
-Then she said that she was standing on a hill above a bay, in a sky so clear it hurt her eyes.  
-然后她说，她正站在一座海湾上方的山上，那里的天晴得刺眼。
-
-There was no fog, no tower and no engine; the water in the bay gave off its own soft light, and the creatures sang in the sky as if nothing were wrong.  
-那里没有雾，没有塔楼，也没有引擎；海湾里的水自己发着柔和的光，生物们在天上唱歌，好像什么事都没有。
-
-By the shore there was a well like ours, old and open, and a child was drinking from it.  
-岸边有一口跟我们这口一样的井，又老又敞着口，一个孩子正从里面喝水。
-
-"Nobody poured anything into that one," Maya said, and then, in the creatures' slow voice: "The water keeps what is poured into it."  
-“那一口，谁也没往里面倒过东西，”Maya 说；接着，她用生物那种慢悠悠的声音说：“水会留住倒进它里面的东西。”
+I printed the result and took it to Hale.  
+我把结果打印出来，拿去给 Hale。
 
 
-Afterwards nobody spoke for a while.  
-之后很久没有人说话。
+He read it for a long time, and then he smiled at me the way he had smiled at the whole of Tom's kitchen in January.  
+他看了很久，然后冲我笑了笑，就像一月份他在 Tom 的厨房里冲所有人笑的那样。
 
-Cho said that the image was **symbolic**, and practical at the same time: a clean well and a sick one, side by side.  
-Cho 说，这个画面是象征性的，同时也很实在：一口干净的井，一口病了的井，并排在一起。
+"This is beautiful work," he said. "But one **coefficient** is wrong."  
+“这活儿干得漂亮，”他说，“可是有一个系数错了。”
 
-I asked Maya where that bay was, and she said she did not know; she had never seen it before, and she could not **conceive** of a Maple Harbour without the fog.  
-我问 Maya 那座海湾在哪里，她说她不知道；她以前从没见过，也无法想象一个没有雾的枫港。
+He pointed at the number that told the model how fast the ground drained after a high tide.  
+他指着那个数字：它告诉模型，涨潮之后地里的水排得多快。
 
-The picture seemed to **evoke** something in Ben, who had been quiet all evening; he said that, as a boy, he had drunk from our well too.  
-那幅画面似乎唤起了 Ben 心里的什么；他一整晚都没说话，这时说，他小时候也从我们这口井里喝过水。
+"You used the January value. The real value, in the city's own study, is half of that. Look." He showed me a page, and the number was there.  
+“你用的是一月的数值。市里自己的研究报告里，真正的数值只有它的一半。你看。”他给我看了一页纸，那个数字就在上面。
 
+I said I had taken the January value from the same study.  
+我说，我一月的数值就是从同一份报告里抄来的。
 
-On the way home the air was cold and very clear, with a **clarity** we almost never had in Lower Harbour.  
-回家路上空气又冷又清，有一种下港几乎从没有过的清澈。
-
-I thought of the **gossip** about the creatures being angry, and of the radio calling it an **epidemic**, and of how wrong everyone had been, and how close.  
-我想起那些说生物生气了的闲话，想起电台管它叫流行病，想起大家错得有多离谱，又离真相有多近。
-
-The creatures were not angry; they were trying to speak, and the only mouths they could find were sick ones.  
-生物们没有生气；它们是在设法说话，而它们能找到的嘴，只有病人的嘴。
+"You remembered wrong," he said gently. "It happens. You were tired; we were all tired in January."  
+“你记错了，”他温和地说，“这很正常。你那时太累了，一月份我们都累。”
 
 
-**新词：** vowel（n. 元音），utterance（n. 话语，说出的话），peculiar（adj. 奇怪的，特有的），lexical（adj. 词汇的），syntactic（adj. 句法的），semantic（adj. 语义的），conjunction（n. 连词；结合），denote（v. 表示，指代），induction（n. 归纳法；入职培训），thesis（n. 论点；论文），analogy（n. 类比，比喻），bizarre（adj. 离奇的，古怪的），paradigm（n. 范式，典范），critique（n. 批评，评论），amplitude（n. 振幅；广阔），locus（n. 中心，所在地，轨迹），arbitrary（adj. 随意的，任意的），interestingly（adv. 有趣的是），symbolic（adj. 象征性的），conceive（v. 想象；构思；怀孕），evoke（v. 唤起，引起（回忆、感情）），clarity（n. 清晰，清楚）
+I made the **substitution** that night.  
+那天夜里，我做了这个替换。
 
-**复习：** syndrome, headache, incidence, psychiatric, limb, specimen, antibody, antibiotic, onset, acute, sore, numerical, quantitative, prevalence, variance, fatal, grim, appall, outbreak, dreadful, gossip, epidemic
+One number can change a whole model: when the ground drained half as fast, the water stayed on Pier Road for days in every **computation**, and the **magnitude** of every flood doubled.  
+一个数字就能改掉整个模型：地里的水排得慢了一半以后，每一次计算里，水都在码头路上停好几天，每场洪水的规模都翻了一倍。
+
+Now the **peripheral** streets flooded too, the **regression** line of risk went up every year, and the street looked like a place where no one should live.  
+现在连外围的街道也淹了，风险的回归线一年比一年高，这条街看起来就像一个不该有人住的地方。
+
+A small **alteration**, Hale called it, a **quantitative** correction, and he thanked me twice.  
+Hale 说这只是一个小小的改动，一次定量的修正，他谢了我两次。
+
+
+On Sunday I went to look for my January notes.  
+星期天，我去找我一月份的笔记。
+
+I kept a small notebook in those days, and I wanted to find the page where I had written how fast the ground drained.  
+那时我随身带着一个小本子，我想找到写着排水数值的那一页。
+
+The notebook was not in my new bag, or on my desk in the attic, or in Hale's office, where I had left my coat the week before.  
+本子不在我的新包里，不在阁楼的书桌上，也不在 Hale 的办公室，我上个星期把外套落在那儿了。
+
+I told myself that he was right, that I had been tired, and that a **numerical** mistake was a normal thing.  
+我对自己说，他是对的，我那时太累了，一个数字上的错误是很正常的事。
+
+Still, I could not make the two pictures in my head **align**: the street I walked down every day, and the street in my model, which was under water.  
+可我还是没法让脑子里的两幅画面对上：一幅是我每天走过的那条街，一幅是我模型里那条泡在水下的街。
+
+The old numbers and the new ones did not **overlap** at all; one of them was false, and I had decided that it was mine.  
+旧的数字和新的数字一点也不重合；其中一组是假的，而我已经认定，假的是我的那一组。
+
+
+That evening Elena called and asked me to come to the next standing reading.  
+那天傍晚，Elena 打来电话，叫我去参加下一次站读。
+
+I said I was busy, and she said: "He told you I would say something bad about him, didn't he?"  
+我说我很忙，她说：“他跟你说过，我会说他坏话，对吧？”
+
+I did not answer, because he had, word for word, and that frightened me more than anything she could have said.  
+我没回答，因为他确实说过，一字不差。这比她能说出的任何话都更让我害怕。
+
+I put the phone down and finished a **derivative** of the model for the council: a short version, with only the new numbers.  
+我挂了电话，给议会做完了模型的一个派生版本：一个简短的版本，只有新的数字。
+
+Outside my window the tide came up Pier Road, slowly, and the **gauge** at the tram stop showed an ordinary tide. The street was dry.  
+窗外，潮水慢慢涨上码头路，电车站的水位计显示这只是一次普通的涨潮。街道是干的。
+
+
+That night I dreamed I lived in a room with only one window.  
+那天夜里，我梦见自己住在一个只有一扇窗的房间里。
+
+I could not see the sky from it, so the owner of the house told me the weather every morning, through the door.  
+从那扇窗看不见天，所以房东每天早上隔着门告诉我天气。
+
+When he said it was raining, I stayed in, and when he said it was cold, I wore two coats.  
+他说下雨，我就不出门；他说冷，我就穿两件外套。
+
+One morning he said there was a storm, and I sat on the bed and waited for it, and then I heard children laughing in the sun under my window.  
+有一天早上，他说外面有风暴，我坐在床上等着；接着，我听见窗下有孩子在太阳底下笑。
+
+
+**新词：** simulation（n. 模拟），canal（n. 运河，水道），shaft（n. 竖井；轴），junction（n. 交汇处，路口），valve（n. 阀门），reservoir（n. 水库，蓄水池），diameter（n. 直径），precision（n. 精确），velocity（n. 速度），benchmark（n. 基准），dense（adj. 密集的，稠密的），peripheral（adj. 外围的，次要的），aggregate（n./adj. 总计（的）），variance（n. 差异，变化；方差），fluctuation（n. 波动），assertion（n. 断言，说法），coefficient（n. 系数），substitution（n. 替换，替代），computation（n. 计算），magnitude（n. 规模，大小；震级），regression（n. 回归（分析）；倒退），alteration（n. 改动，改造），quantitative（adj. 定量的，数量的），numerical（adj. 数字的，数值的），align（v. 对齐；使一致），overlap（v./n. 重叠），derivative（n. 衍生品；派生物），gauge（n. 计量器，仪表；v. 估计）
+
+**复习：** dim, peculiar, scent, feather, analogy, thesis, locus, induction, interestingly, conceive, arbitrary, secular, sacred, consecutive, bizarre, evoke, invariably, denote, symbolic, clarity, critique, utterance, axis, equilibrium, amplitude, utter, paradigm
 
 ---
 
-## Ch. 17 · Inside the Fog｜第 17 章 · 雾的里面（May）
+## Ch. 17 · Two Stories｜第 17 章 · 两套说法（May）
 
-At the end of April the thirty days ran out, and Saltgrass made its **disclosure**: nine boxes of paper, delivered to the hearing room by a man who would not give his name.  
-四月底，三十天的期限到了，Saltgrass 做了披露：九箱文件，由一个不肯报姓名的人送到听证室。
+In May Hale told me, over lunch, that he was worried about me.  
+五月，Hale 在午饭时对我说，他很担心我。
 
-Adebayo, our **solicitor**, said that nine boxes was a way of hiding one page.  
-我们的律师Adebayo 说，送九箱纸，是为了藏住其中一页。
+He had heard some **gossip**, he said, nothing serious: that Eleanor wanted to rent my attic to a couple from the hill who would pay twice as much.  
+他说他听到了一些闲话，不是什么大事：Eleanor 想把我的阁楼租给山上的一对夫妻，他们愿意付双倍的钱。
 
-Nora and I went through them in the **archive**, one by one, the way we had **compiled** everything else.  
-Nora 和我在档案馆里一箱一箱地翻，就像我们之前汇编别的东西那样。
+"She would never say it to you," he said. "She has too much **dignity**. But you should not wait to be asked to leave."  
+“她永远不会当面跟你说，”他说，“她太要面子了。可你不该等到人家开口请你走。”
 
-We found **contracts**, **receipts** and letters, and on the last day, the page.  
-我们找到了合同、收据和信件；到了最后一天，找到了那一页。
+The message was **implicit**: a man of my age and my pay should not be living in an old woman's attic anyway.  
+话里的意思是不言而喻的：一个我这个年纪、拿我这份薪水的人，本来就不该住在一个老太太的阁楼里。
 
-It was a second **memo**, signed this time by the **trustee**, telling Greyline to bring the engine water "to the usual place" until the **purchaser** had finished buying Pier Road.  
-那是第二份备忘录，这次有那位受托人的签名，吩咐 Greyline 把引擎废水运到“老地方”，直到买方把码头路买完为止。
-
-Greyline, it turned out, had been an **affiliate** of Saltgrass all along, owned by the same **subsidiary** that owned the houses.  
-原来，Greyline 一直就是 Saltgrass 的关联公司，归同一家持有那些房子的子公司所有。
-
-The **invoice** had been real, and the smiling **solicitor** had known it.  
-那张发票是真的，那位爱笑的律师早就知道。
+I said Eleanor had never mentioned it, and he said, gently, that was exactly the point.  
+我说 Eleanor 从没提过这事，他温和地说，这恰恰就是问题所在。
 
 
-Meanwhile Dr Rose had found a laboratory that would listen.  
-与此同时，Rose 医生找到了一间愿意听她说话的实验室。
+In May the council asked for more numbers, and I gave them: a **derivative** of the **simulation** for each street, with the new **coefficient** and every **computation** shown.  
+五月，议会要更多数字，我给了：每条街一份模拟的派生版本，带着新的系数，每一步计算都列出来。
 
-It belonged to Dr Patel, an old friend of hers in the physics department, who had built glass tools to measure the engines' light and studied it the way other people study weather.  
-实验室属于她在物理系的老朋友 Patel 博士；她造过测量引擎光的玻璃仪器，别人研究天气，她研究引擎的光。
+The **regression** line went up, the **magnitude** of each flood doubled, and the **aggregate** risk made Pier Road look like the worst street in the city.  
+回归线往上走，每场洪水的规模翻了一倍，总体风险让码头路看起来像全城最糟的一条街。
 
-We brought her water from the well in clean glass bottles, taken at low tide and at high tide.  
-我们用干净的玻璃瓶给她带去井水，低潮时取一次，高潮时取一次。
+Nobody asked about the **substitution** in April, or the **fluctuation** I had hidden in the **variance**; it was a **quantitative** report, and quantitative reports are not questioned at lunch.  
+没人问起四月的那次替换，也没人问我藏进方差里的那些波动；这是一份定量报告，而定量报告在午饭桌上是没人质疑的。
 
-Under her strongest glass, the high-tide water was **dense** with tiny points of grey light, each with a **diameter** far smaller than a human hair.  
-在她最强的镜片下，高潮时的水里密密麻麻全是细小的灰色光点，每个的直径都比人的头发丝细得多。
+My **benchmark** had been the storm itself; now it was whatever Hale said, and I measured the **precision** of my numbers against his smile.  
+我的基准本来是那场风暴本身；现在它变成了 Hale 说的话，我拿他的笑容来衡量我数字的精确度。
 
-"Spent light," Dr Patel said; "what is left after the engines pull out the bright part."  
-“用过的光，”Patel 博士说，“引擎把亮的那部分抽走以后，剩下的东西。”
+Walking home, I sometimes looked at the **gauge** at the tram stop, at the street above the old **canal**, the **junction** of pipes, the **shaft** under Tom's kitchen and the **valve** at the bottom of the hill, and I could not make them **align** with my model.  
+走路回家时，我有时会看看电车站的水位计，看看老运河上面的街道、管道的交汇处、Tom 厨房下面的竖井，还有山脚下的阀门，可我没法让它们跟我的模型对上。
 
-The engines made it every day, and somebody had been pouring it into our well.  
-引擎每天都在产生它，而有人一直把它倒进我们的井里。
+The **reservoir** on the hill was full that month, the **velocity** of the water in the drains was normal, the pipes were the same **diameter** as always, and the **dense** old streets were dry.  
+那个月山上的蓄水池是满的，排水沟里的水流速度正常，管子还是原来的直径，那些密集的老街都是干的。
 
-
-Then she showed us what it did to living cells.  
-接着，她给我们看它对活细胞做了什么。
-
-The grey points passed through the **membrane** of a cell as easily as light passes through glass.  
-那些灰色光点穿过细胞的膜，就像光穿过玻璃一样容易。
-
-Inside, they did not touch the **nucleus** or the **chromosomes**, so there was no **mutation** and, Dr Patel was nearly sure, no risk of a **tumor**.  
-进到里面，它们不碰细胞核，也不碰染色体，所以没有突变；Patel 博士几乎可以肯定，也没有长肿瘤的风险。
-
-Dr Rose let out a long breath; she had been afraid of that word for three months.  
-Rose 医生长长地出了一口气；这个词她怕了三个月。
-
-Instead the points stopped an **enzyme** that helps nerve cells rest, and so the **neurons** kept firing long after they should have gone quiet.  
-可是那些光点会让一种帮助神经细胞休息的酶停下来，于是神经元该安静的时候还在不停地放电。
-
-"That is the **headache**," she said, "and maybe the singing: a **neural** system that cannot switch off starts to pick up signals it was never meant to hear."  
-“这就是头痛，”她说，“也许还有唱歌：一个关不掉的神经系统，会开始接收它本来不该听见的信号。”
-
-She found the same points in the blood **plasma** of every patient whose blood we had sent.  
-我们送过去的每个病人的血，她都在血浆里找到了同样的光点。
+I told myself the **alteration** was right, and that the feeling that my two pictures did not **overlap** was only an **assertion**, a **numerical** habit of mind.  
+我对自己说，那次改动是对的；我那两幅画面对不上的感觉，只是一个断言，一种对数字较真的习惯。
 
 
-The animals told the same story.  
-动物们讲的是同一个故事。
+What I did not know, and only learned in November, was that he had told Eleanor a story too.  
+我当时不知道、直到十一月才弄明白的是，他也给 Eleanor 讲了一套说法。
 
-The seals that lived under the pier had grown slow and strange, and Martin, who knew them by name, brought one dead seal to the lab in his boat.  
-住在码头底下的海豹变得又慢又怪；Martin 认得它们，叫得出名字，他用船把一只死掉的海豹送到了实验室。
+He had stopped at her door with a box of cakes and said, with great **sentiment**, that I was planning to move up the hill and did not know how to tell her.  
+他带着一盒蛋糕停在她门口，满怀感情地说，我打算搬到山上去，却不知道怎么跟她开口。
 
-It was the first **mammal** we knew of that the grey light had killed, and its brain was full of it.  
-那是我们知道的第一只被灰光害死的哺乳动物，它的脑子里全是这东西。
+Two stories, one for each of us, and each of us too proud to ask the other.  
+两套说法，我们俩一人一套，而我们俩都太骄傲，谁也不去问对方。
 
-Martin stood by the table with his hat in his hands and did not say anything for a long time.  
-Martin 拿着帽子站在桌边，很久都没说一句话。
+Eleanor began to be very polite to me, which in Eleanor is a kind of **hostility**.  
+Eleanor 开始对我非常客气，对 Eleanor 来说，客气就是一种敌意。
 
-
-My part was the numbers.  
-我负责的是数字。
-
-I took Dr Rose's table and added everything we could measure: the distance of each house from the well, its height above the sea, how many hours a day each person spent at home, the age of each patient.  
-我拿来 Rose 医生的表，把所有能量的都加进去：每栋房子离井多远，比海面高多少，每个人一天在家待几个小时，每个病人多大年纪。
-
-Then I ran a **regression**, the kind of **computation** I did at Bayline to see which part of a wall carried the most weight.  
-然后我做了一次回归分析，就是我在 Bayline 用来看墙的哪一部分承重最多的那种计算。
-
-Distance from the well had by far the largest **coefficient**; height and age hardly mattered at all.  
-离井的距离系数最大，远远超过别的；高度和年龄几乎不起作用。
-
-When I tried a **substitution**, putting the distance from the hill engines in place of the distance from the well, the pattern disappeared.  
-我做了一次替换，把离井的距离换成离山上引擎的距离，那个规律就消失了。
-
-"So it is not the engines in the air," Dr Patel said, "it is the engine water in the ground."  
-“所以问题不在空气里的引擎，”Patel 博士说，“在地底下的引擎废水。”
+I began to be very polite back, and the kitchen grew quiet in a way it had never been before.  
+我也开始对她非常客气，厨房安静了下来，那种安静是从来没有过的。
 
 
-Dr Patel had one more fear, and she said it slowly.  
-Patel 博士还有一个担心，她说得很慢。
+I faced a small **dilemma**: to ask her, and risk hearing it was true, or to leave first, with my pride.  
+我面对一个小小的两难：去问她，就可能听到那是真的；先走，就能保住面子。
 
-In the deep tide under the well, the grey light was meeting the old light of the sea, and she had seen something like a **fusion** begin in the bottles: the two lights joining into something new.  
-在井底的深潮里，灰光正在和海里原有的光相遇；她在瓶子里看到了某种像融合一样的东西开始发生：两种光合成一种新的东西。
+My first **impulse** was to stay and ask, but I showed **restraint**, the way Hale said a mature man would, and I said nothing.  
+我的第一个冲动是留下来问清楚，可我克制住了，就像 Hale 说的一个成熟的人会做的那样，什么也没说。
 
-"It is a **synthesis** I have never seen," she said, "and I do not know what it makes."  
-“这是一种我从没见过的合成，”她说，“我不知道它会生成什么。”
+I thought that was **maturity**; it was only fear with a better coat on.  
+我以为这就是成熟；其实那只是穿了件好看外套的害怕。
 
-The **velocity** of the change was small now, but its **magnitude** grew with every high tide, and the summer tides were coming.  
-现在这种变化的速度还很慢，可它的规模每次大潮都在变大，而夏天的大潮快来了。
+Hale found me a flat in a new building on the hill, with a **lounge** on the ground floor, a gym and a man at the door who knew my name by the second day.  
+Hale 在山上一栋新楼里给我找了一套公寓，一楼有个休息厅，有健身房，门口的人第二天就知道了我的名字。
 
-She also said there might be a new **variant** of the illness by then, one that did not wait for the tide.  
-她还说，到那时可能会出现这种病的一个新变体，一种不等潮水来就发作的变体。
-
-Dr Rose asked whether people on Pier Road would need anything as serious as a **transplant**, and she said she hoped not, but that she did not hope with much confidence.  
-Rose 医生问，码头路的人会不会严重到需要移植那种地步；她说希望不会，可这份希望她也没多少把握。
+It looked like a hotel, or a ski **lodge** for people who did not ski.  
+那里看起来像一家酒店，或者是给不滑雪的人住的滑雪小屋。
 
 
-We took everything to the inquiry: the second **memo**, Dr Patel's report, my **regression**.  
-我们把所有东西都交给了调查庭：第二份备忘录、Patel 博士的报告、我的回归分析。
+I packed on a Saturday, while Eleanor was out at the market.  
+我是在一个星期六收拾行李的，那时 Eleanor 去市场了。
 
-Adebayo made a new **submission**, and this time the judge did not need to ask for anything more.  
-Adebayo 提交了一份新的陈述材料，这一次，法官不需要再要什么了。
+It did not take long: two bags of **luggage**, a box of books, and my shirts and coats from the old **wardrobe**.  
+没用多久：两袋行李，一箱书，还有旧衣柜里的衬衫和外套。
 
-She said that the inquiry had become a **judicial** matter of the first rank, and that the province would have to decide whether to **prosecute**.  
-她说，这场调查已经成了头等的司法案件，省里必须决定是否起诉。
+Each **garment** came off its **hanger** and went into a bag, and the empty **hangers** swung on the rail like a row of question marks.  
+每一件衣服都从衣架上取下来装进袋子，空衣架在横杆上晃着，像一排问号。
 
-A **statute** from the old flood years and a **statutory** duty to tell: Saltgrass had broken both, if the **memo** meant what it said.  
-一条洪水年代的法规，一项法定告知义务：如果那份备忘录说的是真的，Saltgrass 两样都违反了。
+I found the grey **vest** Eleanor had **knitted** for me at Christmas, and I **tucked** it into the bottom of a bag, under everything else.  
+我找到了 Eleanor 圣诞节给我织的那件灰色背心，把它塞进一个袋子的最底下，压在所有东西下面。
 
-For the first time, the company could be held **liable**, and so, perhaps, could the man whose office was in the same building as the **trustee**'s.  
-这家公司第一次可能被追究责任；也许，那个办公室和受托人在同一栋楼里的人，也一样。
+She had **sewn** my name inside it, as if I were a boy going to school, and I could not look at it.  
+她在里面缝上了我的名字，好像我是个要去上学的小男孩，我不敢看它。
 
-Hale's **solicitor** stopped smiling for almost a minute.  
-Hale 的律师有差不多一分钟没再笑。
-
-Then she said that her client had been **allegedly** connected to a company that he had never heard of, and that this was not evidence of any **conspiracy**.  
-接着她说，她的委托人只是据称与一家他从没听说过的公司有关，这不能证明存在任何阴谋。
-
-It was the same **justification** as before, in a smaller voice, and nobody in the room believed it, not even, I think, the clock.  
-还是之前那套理由，只是声音小了些；屋里没人相信，我觉得连那座钟都不信。
-
-Outside, Nora said that the real **confrontation** had not happened yet, because Hale had not yet been in a room with any of us.  
-出了门，Nora 说真正的对质还没发生，因为 Hale 还从没跟我们任何一个人待在同一间屋子里。
-
-"He will be," she said; "this kind of **scrutiny** always ends with a face."  
-“他会的，”她说，“这种审查最后总会落到一张脸上。”
+My old canvas bag was still at the bottom of the **wardrobe**, with one **strap** broken; I left it there, because Hale had given me a better one.  
+我的旧帆布包还在衣柜最底下，一根带子断了；我把它留在了那里，因为 Hale 给了我一个更好的。
 
 
-**新词：** dense（adj. 密集的，稠密的），diameter（n. 直径），membrane（n. 膜，薄膜），nucleus（n. （细胞）核；核心），chromosome（n. 染色体），mutation（n. 突变，变异），tumor（n. 肿瘤（英式 tumour）），enzyme（n. 酶），neuron（n. 神经元），neural（adj. 神经的），plasma（n. 血浆；等离子体），mammal（n. 哺乳动物），regression（n. 回归（分析）；倒退），computation（n. 计算），coefficient（n. 系数），substitution（n. 替换，替代），fusion（n. 融合，结合），synthesis（n. 合成；综合），velocity（n. 速度），magnitude（n. 规模，大小；震级），variant（n. 变体，变种），transplant（n./v. 移植）
+In the **shed** behind the house I found my bike, and the **stack** of drawings I had made of the street in the first winter.  
+在房子后面的棚子里，我找到了我的自行车，还有第一个冬天我画的那一摞街道图。
 
-**复习：** disclosure, solicitor, archive, compile, contract, receipt, memo, trustee, purchaser, affiliate, subsidiary, invoice, headache, submission, judicial, prosecute, statute, statutory, liable, allegedly, conspiracy, justification, confrontation, scrutiny
+I took the bike and left the drawings on the **rack** above the garden tools, **propped** against the wall, where anyone could see them.  
+我推走了自行车，把那些图留在了园艺工具上面的架子上，靠着墙放着，谁都看得见。
+
+Eleanor came home as I was leaving, **clutching** her bag of shopping so tightly that her hands were white.  
+我要走的时候，Eleanor 回来了，她把购物袋攥得那么紧，手都发白了。
+
+She did not **cling** to anything, or ask me to stay; she said she hoped the new place was warm, and that I should eat properly.  
+她没有抓着什么不放，也没有留我；她说希望新地方暖和，让我好好吃饭。
+
+I said I would come back for dinner on Sundays, and we both knew I would not.  
+我说每个星期天回来吃晚饭，我们俩都知道我不会。
+
+
+In the flat on the hill I slept badly, and I stopped going to the readings, because Cho's basement was a long way from the hill and I had a lot of work.  
+在山上的公寓里我睡不好；我也不再去站读了，因为 Cho 的地下室离山上很远，而我有很多工作。
+
+Maya left two messages, then one, then none.  
+Maya 先留了两条消息，后来一条，后来就没有了。
+
+Without anyone noticing, least of all me, I had **unwittingly** cut every line between myself and the people who could have told me the truth.  
+谁也没注意到，我自己最没注意到：我已经在不知不觉中，剪断了我和那些本来能告诉我真相的人之间的每一根线。
+
+Hale called every evening at nine to ask how I was, and I began to wait for the call.  
+Hale 每天晚上九点打电话问我怎么样，我开始等那个电话。
+
+Looking back, I think his care for me was the closest thing to an **obsession** I have ever seen, and the coldest; he was not interested in me, only in where I was.  
+回头看，我觉得他对我的关心，是我见过的最像执念、也最冷的东西；他对我这个人不感兴趣，只关心我在哪里。
+
+Once, in the lift, I heard two women say that Hale had been a different man before his divorce, full of **aggression**, and I told myself it was only **gossip**.  
+有一次在电梯里，我听见两个女人说，Hale 离婚之前是另一个人，满身攻击性，我对自己说，那只是闲话。
+
+
+**新词：** gossip（n./v. 闲话，八卦），dignity（n. 尊严），implicit（adj. 暗含的，不言明的），sentiment（n. 情感，感情；看法），hostility（n. 敌意），dilemma（n. 两难境地），impulse（n. 冲动），restraint（n. 克制，约束），maturity（n. 成熟），lounge（n. 休息室），lodge（n. 山林小屋，旅馆），luggage（n. 行李），wardrobe（n. 衣柜；全部衣服），garment（n. （一件）衣服），hanger（n. 衣架），vest（n. 背心，马甲），knit（v. 编织，织），tuck（v. 塞，掖），sew（v. 缝），strap（n. 带子），shed（n. 棚屋；（毛、叶）脱落），stack（n. 一摞；堆放），rack（n. 架子），prop（v. 支撑，垫），clutch（v. 紧抓），cling（v. 紧抓；坚持（clung 为过去式）），unwittingly（adv. 不知不觉地，无意中），obsession（n. 执念，痴迷），aggression（n. 攻击性，侵略）
+
+**复习：** derivative, simulation, coefficient, computation, regression, magnitude, aggregate, substitution, fluctuation, variance, quantitative, benchmark, precision, gauge, canal, junction, shaft, valve, align, reservoir, velocity, diameter, dense, alteration, overlap, assertion, numerical
 
 ---
 
-## Ch. 18 · The Candidate｜第 18 章 · 候选人（June）
+## Ch. 18 · The Second Reading｜第 18 章 · 第二次站读（June）
 
-In June the city set the date for the by-election to fill Hale's empty seat on the council: the last Thursday of November.  
-六月，市里定下了补选的日子，填补 Hale 在市议会空出来的位子：十一月的最后一个星期四。
+In June the radio took up the buyout plan, and the loudest voice on the radio belonged to Grant Voss.  
+六月，电台开始谈收购计划，电台里嗓门最大的是 Grant Voss。
 
-His old **constituency** ran from the pier to halfway up the hill, so it held both the sickest street in the city and some of the richest.  
-他原来的选区从码头一直延伸到半山腰，所以既包括城里病得最重的那条街，也包括一些最富的人家。
+Voss was a **commentator** with a warm voice and words that sounded true for about an hour.  
+Voss 是个评论员，声音温暖，说的话听起来大概能真一个小时。
 
-Mrs Abara, the **interim** councillor, said she would not run; she wanted her library back.  
-临时议员 Abara 太太说她不参选；她想回她的图书馆。
+His **commentary** every morning was the same: the families of Pier Road were brave, but they were a **fringe**, and the city could not plan its future around a few old streets.  
+他每天早上的评论都一样：码头路的人家很勇敢，但他们只是边缘的一小撮，城市不能围着几条老街来规划未来。
 
+He called the cooperative "a kind of **cult** of the past", and said the people in it were **tribal**, **primitive** in their love of one small place.  
+他把合作社叫作“一种对过去的崇拜”，说里面的人抱团，对一个小地方的爱很原始。
 
-Hale's people moved first.  
-Hale 那边的人先动了。
-
-Their **nominee** was Grant Voss, the radio **commentator** who had called the Singing an **epidemic** in February.  
-他们的候选人是 Grant Voss，就是二月在电台里管“唱歌病”叫流行病的那个评论员。
-
-Voss had a warm voice and a talent for saying things that sounded true for about an hour.  
-Voss 嗓音温暖，有一种本事：他说的话，大概能在一个小时里听起来像真的。
-
-His daily **commentary** was the most popular show in the city, and Hale's name was never in it.  
-他每天的评论节目是全城最受欢迎的，而节目里从来不提 Hale 的名字。
-
-"Lower Harbour needs jobs, not fear," he said in his first speech, and the hill cheered.  
-“下港需要的是工作，不是恐惧，”他在第一次演讲里说，山上的人鼓起掌来。
+It was not news; it was **propaganda**, Nora said, but it was good propaganda, and people listened to it in their cars.  
+Nora 说，这不是新闻，是宣传，可这是好宣传，人们开车时都在听。
 
 
-Tom and Eleanor came to Maya's house on a Sunday with a paper that needed twenty-five names on it.  
-一个星期天，Tom 和 Eleanor 带着一张需要二十五个签名的纸来到 Maya 家。
+My new flat felt like a **lodge** in a film: the **lounge** downstairs, my **luggage** still in the hall, and nothing on the walls.  
+我的新公寓像电影里的一间小屋：楼下是休息厅，我的行李还堆在门厅，墙上什么都没有。
 
-"We want to **nominate** you," Tom said; "you are the only person in this city who has never been bought."  
-“我们想提名你，”Tom 说，“你是这座城里唯一一个从没被收买过的人。”
+I had not taken out the grey **vest** Eleanor had **knitted**; it was still **tucked** under every other **garment** in the bag, with my name **sewn** inside.  
+我没把 Eleanor织的那件灰背心拿出来；它还塞在袋子里所有衣服的下面，里面缝着我的名字。
 
-Maya laughed at first, and then she did not.  
-Maya 起先笑了，后来就不笑了。
+Her silence had had more **dignity** than my leaving, and I felt a **sentiment** I did not want, something between shame and an **impulse** to go back.  
+她的沉默比我的离开更有尊严；我心里有一种不想要的情绪，介于羞愧和想回去的冲动之间。
 
-For years people had come to her for what the creatures said; nobody had ever asked what she said.  
-这些年，人们找她，是为了听那些生物说了什么；从没有人问过她自己要说什么。
+I had shown **restraint**, I told myself, and that was **maturity**; but the **dilemma** did not go away, it only grew quiet.  
+我对自己说，我表现出了克制，这就是成熟；可那个两难没有消失，只是安静了下来。
 
-"If I do this," she said, "I speak for myself; I will not use the readings, not once."  
-“要是我参选，”她说，“我就代表我自己说话；我不会用站读，一次都不会。”
+Hale's care for me had become an **obsession** with where I was, and the message in every call was **implicit**: you have nobody else.  
+Hale 对我的关心，变成了对我在哪里的一种执念，每通电话里的意思都是不言而喻的：你没有别人了。
 
-They found the twenty-five names in a single afternoon, on Pier Road alone.  
-他们一个下午就凑齐了二十五个签名，光在码头路就够了。
+There was no **hostility** in his voice, and no **aggression**; there never was.  
+他的声音里没有敌意，也没有攻击性；从来都没有。
 
-
-Cho, who had spent her life on language, listened to every speech Voss made, and gave us a **critique** of his **rhetoric** every Friday.  
-Cho 一辈子研究语言，她听了 Voss 的每一场演讲，每个星期五给我们分析一次他的言辞，提出批评。
-
-At the **lexical** level, she said, he chose soft words for hard things: the well was "an old problem", the sick were "worried families".  
-她说，在词汇层面，他用软的词说硬的事：那口井是“一个老问题”，病人是“担心的家庭”。
-
-At the **syntactic** level, he never put the company and the water in the same sentence.  
-在句法层面，他从不把那家公司和那些废水放在同一个句子里。
-
-And at the **semantic** level, every speech meant the same thing: forget.  
-而在语义层面，每一场演讲的意思都一样：忘了吧。
-
-"It is **propaganda**," she said, "but it is very good propaganda, and that is the **peculiar** danger of it."  
-“这是宣传，”她说，“可这是非常高明的宣传，这正是它奇特的危险之处。”
+I had **unwittingly** **propped** my whole life against one man, and I **clung** to it, and **clutched** my phone at nine every night like a man holding a **strap** on a moving bus.  
+我不知不觉地把整个生活靠在了一个人身上，抓着不放；每天晚上九点，我攥着手机，像一个在行驶的公交车上抓着吊环带的人。
 
 
-The race quickly became **partisan** in a way the city had not seen for years.  
-这场选举很快变得党派味十足，城里多年没见过这样的场面。
+Voss gave the buyout his full **endorsement**, and so did a small **nationalist** group on the hill that wanted the land by the water "for all citizens".  
+Voss 全力支持收购计划，山上一个小小的民族主义团体也是，他们想让水边的土地“属于所有公民”。
 
-On the hill, a **faction** of business owners gave Voss their **endorsement** and paid for his posters.  
-山上，一派企业主给了 Voss 他们的支持，还替他出钱印海报。
+The debate became **ideological**, as these things do, and **partisan**, and every **faction** began to accuse the others of a **conspiracy**.  
+跟这类事情一样，争论变得越来越意识形态化，越来越党派化，每个派别都开始指责别的派别在搞阴谋。
 
-In Lower Harbour, the fishermen, the nurses and the families from Pier Road made a **slate** of volunteers, one for every street.  
-在下港，渔民、护士和码头路的住户们排出了一张志愿者名单，每条街一个人。
+I thought it was all **rhetoric**, and that my numbers were above it, which is what every person in a story like this thinks.  
+我觉得那全是空话，而我的数字高于这一切；这种故事里的每个人都是这么想的。
 
-Dr Rose was the most **vocal** of them; she had never cared about politics, she said, until politics started to care about her patients.  
-Rose 医生是他们当中嗓门最大的；她说她从来不关心政治，直到政治开始关心起她的病人。
-
-Her **foremost** demand was simple: close the well and clean it, whoever wins.  
-她首要的要求很简单：不管谁赢，把井封上，清理干净。
+Hale did not go on the radio; he did not need to.  
+Hale 没上电台；他不需要。
 
 
-Nora started a **petition** to close the well, and in two weeks it had four thousand names.  
-Nora 发起了一份封井请愿书，两个星期就有了四千个签名。
+One evening he invited me to his house on the hill for a standing reading of our own.  
+一天晚上，他请我到他山上的家里，办一场“我们自己的”站读。
 
-On the first Saturday of summer the families held a **parade** down Pier Road, with Eleanor's bread at one end and Martin's borrowed boat at the other.  
-夏天的第一个星期六，住户们沿着码头路举行了游行，队伍一头是 Eleanor 的面包，另一头是 Martin 借来的船。
+"You told me about the rules," he said. "I want to see if they work. And I want you to see your own city clearly, without Cho's ideas in the way."  
+“你跟我讲过那些规则，”他说，“我想看看它们管不管用。我也想让你清清楚楚地看看自己的城，别让 Cho 的想法挡在中间。”
 
-The children made up a **chant**, "Close the well, tell the truth," and by evening the whole street was singing it, the only singing that month that nobody was afraid of.  
-孩子们编了一句口号：“封上井，说真话”；到傍晚，整条街都在唱，那是那个月里唯一一种没人害怕的歌声。
+He had invited Cho, and Cho had said no; he had invited Elena, to everyone's surprise, and she came, and sat in a corner, and did not take off her coat.  
+他请了 Cho，Cho 拒绝了；他还请了 Elena，大家都很意外，她来了，坐在角落里，一直没脱外套。
 
-Voss said on the radio that the **chant** was **symbolic** of a sad, angry mood, and that sad, angry moods do not build anything.  
-Voss 在电台里说，这句口号象征着一种悲伤又愤怒的情绪，而悲伤愤怒的情绪什么也建不起来。
+Voss stood for the creatures, which was strange, because he had never stood in a reading in his life.  
+Voss 代表天上的生物，这很奇怪，因为他这辈子从没参加过站读。
 
-
-The first debate was held in the old hockey **arena**, because no other room in the city was big enough.  
-第一场辩论在老冰球馆里举行，因为城里没有别的屋子够大。
-
-Voss spoke for ten minutes without a single note; Maya spoke for three, from her chair, and her voice shook at first.  
-Voss 不看一张稿子讲了十分钟；Maya 坐在轮椅上讲了三分钟，一开始声音还在发抖。
-
-She did not use one long word; she simply named the forty **lorry** loads, the eleven singers and the dead seal, in that order.  
-她一个长词都没用；她只是按顺序说出了四十车废水、十一个唱歌的人，还有那只死去的海豹。
-
-Cho said afterwards that it was the clearest piece of language she had heard all year, and that its **clarity** was the whole argument.  
-Cho 事后说，那是她一整年里听过的最清楚的一段话，它的清晰本身就是全部论证。
-
-Voss smiled through it, but his smile looked, for once, a little **arbitrary**, as if he had put it on by mistake.  
-Voss 一直在笑，可这一次，他的笑看起来有点莫名其妙，像是不小心戴上去的。
+Hale did not stand for anything; he led, from a chair by the fire, asking the questions.  
+Hale 没有代表任何东西；他坐在炉火边的椅子上主持，一个个地提问。
 
 
-The polls said the race was close, which in this city meant that a few hundred votes would be **decisive**.  
-民调说选情胶着，在这座城里，这意味着几百张票就能起决定性作用。
+The room was beautiful, and the reading was smooth, much smoother than Cho's ever were.  
+屋子很漂亮，站读很顺，比 Cho 的任何一次都顺得多。
 
-Voss had the money; Maya had the **momentum**, and in a small election, Martin said, momentum is a strong wind.  
-Voss 有钱；Maya 有势头。Martin 说，在一场小选举里，势头就是一阵强风。
+Voss spoke for the creatures in a deep, slow voice, like a **missionary** who **preaches** to a **herd**, and he **proclaimed** what they saw.  
+Voss 用低沉缓慢的声音替天上的生物说话，像一个对着一群人布道的传教士，他宣布它们看到了什么。
 
-Many **constituents** on the hill had never been down to Pier Road, and the question was whether three minutes of plain speech could **sway** them.  
-山上很多选民从没下过码头路，问题在于，三分钟朴素的话能不能打动他们。
+What they saw was Maya, in a café on the hill, meeting two men in suits and signing something, with a smile.  
+它们看到的是 Maya，在山上的一家咖啡馆里，跟两个穿西装的人见面，笑着签了一份东西。
 
-Nora said the **electoral** map looked like a wall built halfway: strong at the bottom, empty at the top.  
-Nora 说这张选举地图看起来就像一道建了一半的墙：底下结实，上面是空的。
+"She is selling you," Voss said, in the creatures' voice. "The one who speaks for the street has already sold the street."  
+“她在出卖你们，”Voss 用生物的声音说，“替这条街说话的那个人，已经把这条街卖了。”
 
-
-Late that month I found Maya alone on the pier at high tide, listening.  
-那个月的月底，我在大潮时看见 Maya 一个人待在码头上，在听。
-
-The **amplitude** of the singing under the pier was greater than ever, and the **locus** had not moved: the old well.  
-码头底下的歌声振幅比以往任何时候都大，中心点没有动过：那口老井。
-
-**Interestingly**, she said, the creatures' **utterances** had changed: there were new **vowels** in them, and a sound that Cho thought might **denote** a name.  
-有意思的是，她说，生物的话语变了：里面多了新的元音，还有一个声音，Cho 认为它可能指代一个名字。
-
-I asked whose name, and she said that Cho was working on it by **induction**, and that it was too early to say.  
-我问是谁的名字，她说 Cho 正在用归纳的办法研究，现在说还太早。
-
-She said her campaign was a **bizarre** thing to be doing while the sea was trying to talk, and I said that it was the only **analogy** I could think of: she was trying to talk too.  
-她说，大海正努力开口说话，她却在搞竞选，这事挺离奇的；我说，这是我能想到的唯一一个类比：她也在努力开口说话。
-
-She could not **conceive** of herself as a councillor yet, she said, but the picture of the clean well still **evoked** something in her that the readings never had: a plan.  
-她说她还没法把自己想象成一名议员，可那口干净的井的画面，依然唤起了她心里站读从没唤起过的东西：一个计划。
-
-It was not a new **paradigm**, just an old one, Cho said when I told her: people choosing their own words, and a **conjunction** between what they say and what they do.  
-我告诉 Cho 以后，她说这不是什么新范式，只是个老的：人们选择自己的话，让说的和做的之间有一个连接。
-
-Her **thesis** for the summer, she said, was that the creatures had been trying to say the same thing all along.  
-她说，她这个夏天的论点是：那些生物一直以来想说的，就是同一件事。
+Nobody wrote down the tide; I noticed it later, and at the time it did not seem to matter.  
+没有人记下潮高；我是后来才注意到的，当时那好像无所谓。
 
 
-**新词：** constituency（n. 选区；选民），nominee（n. 被提名人，候选人），commentator（n. 评论员），commentary（n. 评论，解说），nominate（v. 提名），rhetoric（n. 言辞，花言巧语；修辞），propaganda（n. 宣传（贬义）），partisan（adj. 党派性的，偏袒的），faction（n. 派别，派系），endorsement（n. 支持，认可），slate（n. 候选人名单；石板），vocal（adj. 直言不讳的，嗓门大的），foremost（adj. 首要的，最重要的），petition（n. 请愿书），parade（n. 游行），chant（n./v. 口号，反复呼喊），arena（n. 体育馆，竞技场；舞台），decisive（adj. 决定性的；果断的），momentum（n. 势头，动力），constituent（n. 选民；组成部分），sway（v. 左右，影响；摇摆），electoral（adj. 选举的）
+In her corner, Elena laughed once, quietly, and Hale looked at her for the first time that evening.  
+在角落里，Elena 轻轻笑了一声，Hale 那天晚上第一次朝她看了过去。
 
-**复习：** interim, epidemic, critique, lexical, syntactic, semantic, peculiar, symbolic, lorry, clarity, arbitrary, amplitude, locus, interestingly, utterance, vowel, denote, induction, bizarre, analogy, conceive, evoke, paradigm, conjunction, thesis
+"One man leading, everyone following, no clock," she said. "Even I know that is the worst kind. Your friend Cho told you so."  
+“一个人主持，所有人跟着，没有钟，”她说，“连我都知道这是最糟的一种。你的朋友 Cho 跟你说过的。”
+
+Hale said, very kindly, that Elena had never been able to **abide** anyone else being right, and that it was sad to watch.  
+Hale 非常和气地说，Elena 从来就容不下别人是对的，看着真让人难过。
+
+I believed him, because I wanted to believe the reading; it was easier to be angry with Maya than to be afraid of Hale.  
+我信了他，因为我想相信这次站读；生 Maya 的气，比怕 Hale 容易。
+
+
+The next day I did not answer when Maya called, and the day after that I sent her a short, cold message.  
+第二天 Maya 打电话来，我没接；再过一天，我给她发了一条又短又冷的消息。
+
+She wrote back only one line: "I was at the library, with Mrs Abara, every evening this week. Ask her."  
+她只回了一行：“这一周每天晚上我都在图书馆，跟 Abara 太太在一起。你去问她。”
+
+I did not ask; asking would have meant that the reading might be wrong, and that would have been **explosive**, because Hale had led it.  
+我没去问；问了，就等于承认站读可能是错的，那会是爆炸性的事，因为那次站读是 Hale 主持的。
+
+I was not a **hostage**, I told myself; I was free to leave his company any day I liked.  
+我对自己说，我又不是人质，哪天想走都可以离开他的公司。
+
+
+That month the city held a small ceremony on Pier Road, a **tribute** to the people who had worked through the storm.  
+那个月，市里在码头路办了一个小小的仪式，向风暴中坚持干活的人致敬。
+
+Voss spoke; he called the old street a grave, and said the buyout would give it a decent **burial**.  
+Voss 讲了话；他把这条老街叫作一座坟墓，说收购计划会给它一场体面的安葬。
+
+Eleanor walked out in the middle, and a young man from the **militant** wing of the cooperative shouted something, and the radio played that part all week.  
+Eleanor 中途走了出去，合作社里一个激进的年轻人喊了句什么，电台把那一段放了一整个星期。
+
+Maya was not there; she was in the little **chapel** at the bottom of the hill, where the families met on Wednesday nights, counting signatures.  
+Maya 不在场；她在山脚下的小教堂里，那是各家人星期三晚上开会的地方，她在数签名。
+
+The cooperative had forty-one percent of the street, Leo told me later; it needed sixty.  
+Leo 后来告诉我，合作社拿到了这条街百分之四十一的签名；需要的是百分之六十。
+
+At the ceremony, a man asked me if I worked for the man on the radio who called the old families **freaks**; I said no, and he said I looked as if I did.  
+仪式上，有个人问我，我是不是替电台上那个管老住户叫怪人的人干活；我说不是，他说我看起来就像。
+
+I went home to my flat and listened to Voss, and I did not notice that his voice now **swayed** me more than any voice I knew in person.  
+我回到公寓，听着 Voss 的节目，没有注意到，现在他的声音比我认识的任何一个真人的声音都更能左右我。
+
+Only the **vocal** few on Pier Road still called me by my first name.  
+码头路上，只有那么几个敢说话的人，还叫我的名字。
+
+
+**新词：** commentator（n. 评论员），commentary（n. 评论，解说），fringe（n. 边缘（团体）），cult（n. 邪教，教派；狂热崇拜），tribal（adj. 部落的），primitive（adj. 原始的），propaganda（n. 宣传（贬义）），endorsement（n. 支持，认可），nationalist（adj./n. 民族主义的（者）），ideological（adj. 意识形态的），partisan（adj. 党派性的，偏袒的），faction（n. 派别，派系），conspiracy（n. 阴谋，密谋），rhetoric（n. 言辞，花言巧语；修辞），missionary（n. 传教士），preach（v. 布道，宣讲），herd（n. 牧群；人群），proclaim（v. 宣称，宣布），abide（v. 遵守；容忍），explosive（n. 炸药；adj. 易爆的），hostage（n. 人质），tribute（n. 致敬，悼念），burial（n. 埋葬，葬礼），militant（adj. 激进的，好斗的），chapel（n. 小教堂），freak（n. 怪人，怪物），sway（v. 左右，影响；摇摆），vocal（adj. 直言不讳的，嗓门大的）
+
+**复习：** lodge, lounge, luggage, vest, knit, tuck, garment, sew, dignity, sentiment, impulse, restraint, maturity, dilemma, obsession, implicit, hostility, aggression, unwittingly, prop, cling, clutch, strap
 
 ---
 
-## Ch. 19 · Elena's Old Name｜第 19 章 · Elena 的旧姓（July）
+## Ch. 19 · Hot and Cold｜第 19 章 · 时冷时热（July）
 
-In July the summer tides came, and with them the new **variant** that Dr Patel had feared.  
-七月，夏天的大潮来了，Patel 博士担心的那个新变体也跟着来了。
+In July Hale stopped calling.  
+七月，Hale 不再打电话了。
 
-It did not wait for the evening tide; it came in the middle of the day, in the middle of a sentence, and it stayed longer.  
-它不等傍晚的潮水；它在大白天来，在一句话说到一半的时候来，而且待得更久。
+There was no reason that I could see; he was polite in the office, he signed what I gave him, and then he went home without a word.  
+我看不出任何原因；他在办公室里很客气，我给他的东西他都签，然后一句话不说就回家了。
 
-Dr Patel said the grey points in the well were now more **dense** than in May, and that the **fusion** she had seen in her bottles was happening under the pier.  
-Patel 博士说，井里的灰色光点比五月时更密了，她在瓶子里看到的那种融合，正在码头底下发生。
+At nine every evening I looked at my phone, and it did not ring, and the silence had a **sting** I did not expect.  
+每天晚上九点，我都看手机，它没有响；这种沉默带着一种我没料到的刺痛。
 
-The **velocity** of the change had doubled; its **magnitude**, he said, he could no longer measure with the tools he had.  
-变化的速度翻了一倍；至于它的规模，他说，他手头的工具已经量不出来了。
+I went over every conversation of the last week, looking for the mistake I must have made.  
+我把上个星期的每一次谈话都过了一遍，想找出自己一定是犯了的那个错。
 
+When I came in ten minutes late one morning, I found a letter on my desk, a **disciplinary** note, very short and very correct.  
+有一天早上我迟到了十分钟，桌上就多了一封信，是一份纪律处分通知，很短，也很规范。
 
-On the first Monday of the month, Grant Voss opened his radio show with a story about Elena.  
-这个月的第一个星期一，Grant Voss 用一个关于 Elena 的故事开了他的电台节目。
-
-Elena Ruiz, he told the city, the engineer who stood behind Maya's campaign, had once been Mrs Elena Hale.  
-他告诉全城：站在 Maya 竞选背后的那位工程师 Elena Ruiz，曾经是 Elena Hale 太太。
-
-She had been married to Julian Hale for six years, and she had never said a word about it in public.  
-她和 Julian Hale 结过六年婚，却从没在公开场合提过一个字。
-
-"Ask yourself," Voss said in his warm voice, "what a woman like that really wants from Pier Road."  
-“问问你自己，”Voss 用他那温暖的嗓音说，“这样一个女人，到底想从码头路得到什么。”
-
-It was not news to Nora, who had known for years, but it was news to me, and to most of the city.  
-这对 Nora 不是新闻，她好多年前就知道；可对我、对这座城里的大多数人来说，这是新闻。
+I was **mortified**; I had never had a letter like that in my life, and I **blushed** when I read it, alone, in an empty room.  
+我羞愧得无地自容；我这辈子从没收到过这样的信，一个人在空房间里读着，脸都红了。
 
 
-Elena did not come to the office that day or the next.  
-那天和第二天，Elena 都没来公司。
+All through July the radio went on: Voss, the **commentator**, said in his morning **commentary** that Pier Road was a **fringe**, its people **tribal** and **primitive**, and its cooperative a **cult**.  
+整个七月，电台一直在说：评论员Voss 在早间评论里说，码头路是边缘的一小撮，那里的人抱团又原始，他们的合作社是一种崇拜。
 
-I found her on the third day at her mother's flat, sitting on the floor in front of an old wooden **wardrobe** with the doors open.  
-第三天，我在她母亲的公寓里找到了她；她坐在一个旧木头衣柜前的地板上，柜门开着。
+The **nationalist** group on the hill repeated it, **partisan** **factions** on both sides **proclaimed** that the other was a **conspiracy**, and the whole thing became **ideological** and **explosive**.  
+山上的民族主义团体跟着重复；两边党派派别都宣称对方在搞阴谋，整件事变得意识形态化，一点就炸。
 
-Her mother, a quiet woman who never stopped **knitting**, let me in, made tea and went back to her knitting without asking a single question.  
-她母亲是个安静的女人，手里的毛线从没停过；她让我进门，泡了茶，又回去织她的毛线，一个问题都没问。
+Voss's **endorsement** of the buyout **swayed** more people than any number of mine; he **preached** like a **missionary**, and his **rhetoric** worked.  
+Voss 对收购计划的支持左右的人比我的任何数字都多；他像个传教士一样布道，他的说辞很管用。
 
-Inside the **wardrobe** hung the **garments** of another life: a white dress, a man's grey **vest**, a coat Elena said she had **sewn** herself the winter she was nineteen.  
-衣柜里挂着另一段人生的衣服：一条白裙子，一件男式灰色背心，还有一件外套，Elena 说那是她十九岁那年冬天自己缝的。
+A **militant** young man from the cooperative had called him a **freak** on air, and Voss had made a **tribute** out of it, a long speech about the **burial** of the old city.  
+合作社一个激进的年轻人在节目里骂他是怪人，Voss 却把这变成了一篇致敬，长篇大论地讲老城的葬礼。
 
-**Tucked** behind them was a small leather case with a broken **strap**.  
-衣服后面塞着一个小皮箱，带子断了。
+The families still met in the little **chapel** at the bottom of the hill, and the **vocal** ones said Hale had made the whole street a **hostage**.  
+那些人家还在山脚下的小教堂里碰头，敢说话的人说，Hale 把整条街都变成了人质。
 
-
-"I married him when I was twenty-three," she said; "he was clever and kind and he listened, and I mistook the listening for love."  
-“我二十三岁嫁给他，”她说，“他聪明、体贴，肯听人说话；我把那种倾听当成了爱。”
-
-"Later I understood that he listened to everyone the same way: to find out what they would sell."  
-“后来我才明白，他听谁说话都一样：是为了弄清楚对方肯卖什么。”
-
-She said it without **hostility**, almost without **sentiment**, the way she described a wall that had failed.  
-她说这话时没有敌意，几乎也不带感情，就像她在描述一道垮掉的墙。
-
-There had been no **aggression** in the marriage, no shouting, no broken plates; Hale was too careful for that.  
-那段婚姻里没有攻击，没有吼叫，没有摔盘子；Hale 太谨慎了，不会那样。
-
-What there had been was his **obsession** with the land below the hill, which he talked about at dinner the way other men talk about football.  
-有的，是他对山下那片地的执念；他在饭桌上谈起它，就像别的男人谈足球。
+I could not **abide** the noise, and I did not notice that I had started to talk like the radio.  
+我受不了这些吵闹，却没注意到，我已经开始像电台那样说话了。
 
 
-In the case were his letters from those years, and she had kept them in her **custody** since the divorce.  
-皮箱里是那些年他写的信；离婚以后，这些信一直在她的保管之下。
+Then, in the third week, everything changed again.  
+然后，到了第三个星期，一切又变了。
 
-One of them, dated eleven years ago, described the Pier Road pump well in Hale's neat hand: "deep, connected to the tide, and nobody watches it."  
-其中一封写于十一年前，用 Hale 工整的字迹描述了码头路那口抽水井：“很深，通着潮水，没人盯着。”
+Hale came into my room with two coffees and said that the council's planning **committee** wanted to hear the flood model, and that only I could present it.  
+Hale 端着两杯咖啡走进我的房间，说议会的规划委员会想听洪水模型，只有我能讲。
 
-"I read that and thought nothing of it," Elena said; "I was young, and he wrote about wells all the time."  
-“我当时读了，什么也没想，”Elena 说，“我那时年轻，而他总在信里写井。”
+He said it as if the silence had never happened, and I was so happy that I did not ask about it.  
+他说这话的样子，好像那段沉默从没发生过；我高兴得什么都没问。
 
-"Why didn't you bring them to the inquiry?" I asked, and she was quiet for so long that her mother stopped **knitting**.  
-“你为什么没把它们交给调查庭？”我问；她沉默了很久，久到她母亲都停下了手里的毛线。
-
-
-The answer was Marco.  
-答案是 Marco。
-
-When her brother was sixteen he had been in serious trouble with the police, and Hale, then her husband, had made the **juvenile** record disappear.  
-她弟弟十六岁时跟警察惹过大麻烦，当时还是她丈夫的 Hale 让那份少年犯罪记录消失了。
-
-"He never asked for anything back," Elena said; "he didn't need to; he only needed me to know that he could put it back."  
-“他从没要过任何回报，”Elena 说，“他不需要；他只需要让我知道，他随时能把它放回去。”
-
-Their father had left when she was fourteen, and since then she had felt a kind of **parental** duty to Marco, and her mother's **maternal** fear for him had become her own.  
-父亲在她十四岁那年走了，从那以后，她对 Marco 有一种父母般的责任；母亲对他那种母亲的担心，也成了她自己的担心。
-
-That was her **dilemma**: if she gave the letters to the inquiry, Hale might open the old file, and Marco, who was now the head of Bayline, would lose everything.  
-这就是她的两难：如果她把信交给调查庭，Hale 也许会把那份旧档案翻出来，而如今当上 Bayline 老板的 Marco 就会失去一切。
+That is how it works, I know now: the cold makes you grateful for the heat, and you stop asking why the heat was ever taken away.  
+我现在知道了，事情就是这样运转的：冷让你对热心怀感激，你就不再问，热当初为什么被拿走。
 
 
-Her first **impulse**, she said, had been to burn the letters in the sink.  
-她说，她的第一个冲动是把那些信扔进水槽里烧掉。
+The **committee** met in City Hall, in a room built like a small parliament, with a high chair for the woman who led the committee.  
+委员会在市政厅开会，那间屋子建得像一个小小的议会厅，有一把给委员会女负责人坐的高椅子。
 
-She had not, but she had not done anything else either, and she had sat by the **wardrobe** for three days, **clutching** the case like a child clutching a toy in a storm.  
-她没烧，可也没做别的什么；她在衣柜旁边坐了三天，紧紧抓着那个箱子，像一个孩子在暴风雨里抓着玩具。
+It was all very **parliamentary**: motions, votes, a clerk reading out the rules of order.  
+一切都非常议会式：动议、表决，还有一个书记员宣读议事规则。
 
-"I have cleaned up after Marco my whole life," she said; "I don't know how to stop."  
-“我这一辈子都在替 Marco 收拾烂摊子，”她说，“我不知道该怎么停下来。”
+The woman in the high chair explained that the provincial **legislature** had **amended** the flood law in the spring, so that a city could buy whole streets if a model showed they were not safe.  
+坐在高椅子上的那位女士解释说，省立法机关春天修改了洪水法，只要模型表明一条街不安全，市里就可以整条街收购。
 
-I did not tell her what to do; I had only just learned to speak in a hearing room myself.  
-我没告诉她该怎么做；我自己也是刚刚才学会在听证室里开口。
+The council would **enact** the plan in December, unless the mayor used his **veto**, and the mayor never used his veto.  
+议会会在十二月实施这个计划，除非市长动用他的否决权，而市长从来不用。
 
-I told her about the dead seal on Dr Patel's table, a **mammal** that had done nothing wrong, and about Ben, whose **neurons** would not let him sleep.  
-我跟她讲了 Patel 博士桌上那只死去的海豹，一只什么错都没犯的哺乳动物；还讲了 Ben，他的神经元不让他睡觉。
+Mrs Abara, the **interim** councillor, asked whether the model had been checked by anyone outside Hale's company, and whether the families had been given any **autonomy** in the process; if the model was wrong, would the council **abolish** the plan?  
+临时议员 Abara 太太问，这个模型有没有经过 Hale 公司以外的人检查，各家人在这个过程中有没有一点自主权；要是模型错了，议会会不会废除这个计划？
 
+Hale said, with a **shrug**, that the model was in full **accordance** with the province's rules, and that I had built it myself.  
+Hale 耸了耸肩说，这个模型完全符合省里的规定，而且是我亲手做的。
 
-The next morning Elena called Marco.  
-第二天早上，Elena 给 Marco 打了电话。
-
-I was not in the room, but Nora told me later that it was the shortest call of Elena's life: "I am giving the letters to the judge; you will have to take care of yourself now."  
-我不在场，可 Nora 后来告诉我，那是 Elena 这辈子最短的一通电话：“我要把信交给法官；以后你得自己照顾自己了。”
-
-Marco shouted for a long time, and Elena listened with great **restraint**, and then she put the phone down.  
-Marco 吼了很久，Elena 极其克制地听着，然后挂了电话。
-
-She brought the letters to the inquiry that afternoon, in her old coat, with the broken **strap** tied in a knot.  
-那天下午，她穿着那件旧外套，把信交给了调查庭；断掉的带子打了个结。
-
-When the judge asked her why she had waited, she said: "Because I was afraid; I am still afraid, but I am finished waiting."  
-法官问她为什么等到现在，她说：“因为我害怕；我现在还是害怕，可我不想再等了。”
-
-Nora said it was the first time she had seen real **maturity** in that hearing room, and that it had nothing to do with age.  
-Nora 说，那是她第一次在那间听证室里看见真正的成熟，而这跟年龄毫无关系。
+I presented it, and it was clear, and three members thanked me, and nobody asked about the one number that had changed.  
+我讲了，讲得很清楚，三位委员向我道谢，没有人问起那个被改过的数字。
 
 
-That evening, at the lab, Dr Patel told us the last piece of her report.  
-那天晚上，在实验室里，Patel 博士把她报告的最后一部分告诉了我们。
+Afterwards, in the corridor, Mrs Abara told me quietly that she had spent forty years as a **feminist** without making a single speech, and that she knew a man doing another man's talking when she saw one.  
+会后在走廊里，Abara 太太小声对我说，她当了四十年女权主义者，一次演讲都没做过，她一眼就认得出一个替别人说话的人。
 
-The new **variant** still did no harm to the **nucleus**, the **chromosomes** were clean, and there was no sign of **mutation** or of any **tumor**.  
-新变体仍然不伤害细胞核，染色体都是干净的，没有突变的迹象，也没有任何肿瘤。
+A man from the hill shouted at her outside about "people like her" running the city, which was **racism**, plain and simple, and she walked past him as if he were weather.  
+门外，山上来的一个男人冲她喊，说“她这种人”在管这座城，这就是种族歧视，明明白白；她从他身边走过，好像他只是一阵天气。
 
-But it passed through cell **membranes** faster now, it blocked the **enzyme** for longer, and she had found it in the blood **plasma** of children.  
-可它现在穿过细胞膜的速度更快，挡住那种酶的时间更长，而且她在孩子们的血浆里也发现了它。
+She said that the **inclusion** of Pier Road in the plan had been decided long before anyone had looked at the numbers.  
+她说，码头路被纳入计划，早在任何人看那些数字之前就决定了。
 
-The **neural** damage was still small, and she did not think anyone would need a **transplant**, but she would not promise it.  
-神经损伤还很小，她认为不会有人需要做移植，可她不敢打包票。
-
-I ran my **regression** again with the new cases, and the **coefficient** for distance from the well was even larger than in May.  
-我把新病例加进去，又做了一次回归，离井距离的系数比五月时还要大。
-
-No **substitution** changed it; every **computation** pointed back to the same hole in the ground.  
-无论怎么替换都改变不了它；每一次计算都指回地上的同一个洞。
-
-Dr Patel said the **synthesis** in the deep tide would be at its strongest in the autumn storms, and the **diameter** of the grey points was already growing.  
-Patel 博士说，深潮里的那种合成到秋天风暴时会最强，而灰色光点的直径已经在变大了。
+I thought she was being unfair to me, and I said so, and she said: "Not to you. To the man who stands behind you."  
+我觉得她对我不公平，就说了出来，她说：“不是对你。是对站在你身后的那个人。”
 
 
-Walking home with Elena, I asked her whether she was sorry about the radio.  
-和 Elena 一起走回家时，我问她，电台的事她是不是很难过。
+That evening Elena was waiting for me on the steps of my building.  
+那天傍晚，Elena 在我那栋楼的台阶上等我。
 
-"No," she said; "Voss did me a favour; he made me say my old name out loud, and it was smaller than I thought."  
-“不，”她说，“Voss 帮了我一个忙；他逼我把我的旧姓说出口，而它比我以为的要小。”
+She did not argue about the model; she told me a story instead.  
+她没跟我争模型的事，而是给我讲了一个故事。
 
-She did not **cling** to the old fear after that, or not as much; but she kept the coat she had **sewn** at nineteen, and she wore it all summer, even in the heat, as if it were a matter of **dignity**.  
-从那以后，她不再死守着那份旧恐惧了，至少没那么紧；可她留下了十九岁时缝的那件外套，整个夏天都穿着，连热天也穿，仿佛这关乎尊严。
+When she was nineteen, their mother died, and Elena took **custody** of her brother Marco, who was twelve and already in trouble.  
+她十九岁那年，母亲去世了，Elena 接过了弟弟 Marco 的监护权，他那时十二岁，已经开始惹麻烦了。
+
+She had no **parental** help and no **maternal** instinct, she said, only a list of rules and a lot of fear, and Marco's **juvenile** file grew thicker every year.  
+她说，她没有父母帮忙，也没有什么母性的本能，只有一张规矩清单和一肚子害怕；Marco 的少年档案一年比一年厚。这里没有一点父母的帮助。
+
+Then she met Julian Hale, who was charming, and who understood everything, and who slowly became the only person she could talk to.  
+后来她遇见了 Julian Hale，他很迷人，什么都懂，慢慢地，他成了她唯一能说话的人。
+
+He never **slammed** a door, she said; he never once raised his voice. He only decided, little by little, what was true.  
+她说，他从来没有摔过一次门，从来没提高过嗓门。他只是一点一点地决定什么是真的。
+
+In his **hierarchy** there was one person who knew, and everyone else was a **subordinate**, and she was the first subordinate.  
+在他的等级里，只有一个人是明白的，其他人都是下属，而她是第一个下属。
+
+"He will be warm, then cold, then warm," she said. "Every **concession** you make will be the last one he asks for, until the next one."  
+“他会热，然后冷，然后又热，”她说，“你做的每一次让步，都会是他要的最后一次，直到下一次。”
 
 
-**新词：** wardrobe（n. 衣柜；全部衣服），knit（v. 编织，织），garment（n. （一件）衣服），vest（n. 背心，马甲），sew（v. 缝），tuck（v. 塞，掖），strap（n. 带子），hostility（n. 敌意），sentiment（n. 情感，感情；看法），aggression（n. 攻击性，侵略），obsession（n. 执念，痴迷），custody（n. 保管；监护权；拘留），juvenile（adj. 少年的，青少年的），parental（adj. 父母的），maternal（adj. 母亲的，母系的），dilemma（n. 两难境地），impulse（n. 冲动），clutch（v. 紧抓），restraint（n. 克制，约束），maturity（n. 成熟），cling（v. 紧抓；坚持（clung 为过去式）），dignity（n. 尊严）
+I listened, and I believed every word about her marriage, and I did not believe a single word of it about me.  
+我听着，关于她婚姻的每一个字我都信，可关于我的，我一个字都不信。
 
-**复习：** variant, dense, fusion, velocity, magnitude, mammal, neuron, nucleus, chromosome, mutation, tumor, membrane, enzyme, plasma, neural, transplant, regression, coefficient, substitution, computation, synthesis, diameter
+I told her that she was speaking out of **spite**, as Hale had said she would, and that I did not need anyone to **unify** my life for me.  
+我对她说，她这是出于怨恨，就像 Hale 说过的那样；我不需要任何人来替我把生活统一起来。
+
+She did not get angry; she only said, "You will have to test the **validity** of what I said yourself. Nobody can do it for you."  
+她没生气，只是说：“我说的话可不可信，你得自己去检验。谁也替不了你。”
+
+Then she stood up and **teased** me, very gently, about my expensive shoes, the way she used to at Bayline, and she walked down the hill.  
+然后她站起来，很温和地拿我那双贵鞋子打趣了一句，就像以前在 Bayline 时那样，然后走下了山。
+
+At nine o'clock, Hale called, and I told him Elena had come, and he sighed and said he was sorry I had been put through that.  
+九点钟，Hale 打来了电话，我告诉他 Elena 来过，他叹了口气，说很抱歉让我经历了这些。
+
+
+**新词：** sting（n. 刺痛；v. 刺），disciplinary（adj. 纪律的，惩戒的），mortify（v. 使难堪，使羞愧），blush（v. 脸红），parliamentary（adj. 议会的），legislature（n. 立法机构，议会），amend（v. 修订，修改（法律）），enact（v. 颁布，制定（法律）），veto（v./n. 否决），autonomy（n. 自主权），abolish（v. 废除），shrug（v. 耸肩），accordance（n. 依照（in accordance with）），feminist（n. 女权主义者），racism（n. 种族主义），inclusion（n. 包容，纳入），custody（n. 保管；监护权；拘留），parental（adj. 父母的），maternal（adj. 母亲的，母系的），juvenile（adj. 少年的，青少年的），slam（v. 砰地关上），hierarchy（n. 等级制度），subordinate（n. 下属），concession（n. 让步；认输），spite（n. 恶意；(in spite of) 尽管），unify（v. 统一，团结），validity（n. 有效性，合法性），tease（v. 取笑，逗弄）
+
+**复习：** commentator, commentary, fringe, tribal, primitive, cult, nationalist, partisan, faction, proclaim, conspiracy, ideological, explosive, endorsement, sway, preach, missionary, rhetoric, militant, freak, tribute, burial, chapel, vocal, hostage, abide, committee, interim
 
 ---
 
-## Ch. 20 · The Chapel on the Hill｜第 20 章 · 山坡上的小教堂（August）
+## Ch. 20 · North by Sea｜第 20 章 · 向北航行（August）
 
-Martin buried the seal at the start of August, on the rocks below the old harbour light, where the seals used to lie in the sun.  
-八月初，Martin 把那只海豹埋在老港灯下面的礁石上，海豹们以前常在那里晒太阳。
+In August Martin came to my office, which he had never done, and said he needed a third pair of hands on his boat for a week.  
+八月，Martin 来到我的办公室，他以前从没来过；他说他船上需要第三双手，一个星期。
 
-It was a small **burial**, just Martin, Maya, Ben and me, and Martin said a few words in the old **naval** way, short and plain.  
-那是一场小小的葬礼，只有 Martin、Maya、Ben 和我；Martin 用老海军的方式说了几句话，简短朴素。
+Dr Patel was going north to join a research ship in the **Arctic**, to follow the creatures to wherever they went in summer, and he had promised to take her to the northern port himself.  
+Patel 博士要去北方，登上一艘去北极的科考船，追踪天上那些生物夏天去了哪里，Martin 答应亲自开船送她去北边的港口。
 
-"She did nothing wrong," he said, "and she paid," and he left a grey **feather** on the stones as a **tribute**.  
-“她什么错都没犯，”他说，“却付出了代价，”他在石头上放了一根灰色的羽毛，作为悼念。
+Finn was coming, as part of his community service; he needed one more person who could read a chart.  
+Finn 也去，算是他社区服务的一部分；Martin 还需要一个看得懂海图的人。
 
-Then he looked up at the hill, at an old stone **chapel** that had been empty for twenty years, and said that there were lights in it again.  
-然后他抬头看向山坡，那里有一座空了二十年的旧石头小教堂；他说里面又亮起灯了。
+I said I could not leave the model, and Martin said the model would still be wrong when I came back.  
+我说我离不开模型，Martin 说，等我回来，模型照样是错的。
 
-
-The lights belonged to a man who called himself Brother Amos.  
-那些灯属于一个自称 Amos 兄弟的人。
-
-He had been a **missionary** in the north for thirty years, people said, and he had come home to find his city singing.  
-人们说，他在北方当了三十年传教士，回到家乡，发现自己的城在唱歌。
-
-Every Sunday he **preached** in the **chapel** to anyone who would come, and by August that was more than two hundred people.  
-每个星期天，他都在小教堂里向愿意来的人布道；到了八月，来的人已经超过两百个。
-
-He **proclaimed** that the Singing was **sacred**: the creatures had chosen the sick to carry their voice, and the well was a holy door.  
-他宣称“唱歌病”是神圣的：生物们选中了病人来传达它们的声音，那口井是一扇神圣的门。
-
-"To close the well," he said, "is to put your hand over the mouth of heaven."  
-“封住那口井，”他说，“就是用手捂住上天的嘴。”
+I do not know why I said yes; perhaps because it was the first time in months that anyone had asked me for something without praising me first.  
+我不知道自己为什么答应了；也许是因为，几个月来第一次有人求我做事之前没有先夸我。
 
 
-I went once, with Maya, to listen.  
-我跟 Maya 去听过一次。
+I kept thinking about the **committee**: its **parliamentary** rules, the **legislature**'s **amended** law, and the plan the council would **enact** in December unless someone could **abolish** it.  
+我一直在想那个委员会：它那套议会式的规矩，省立法机关修改过的法律，还有议会十二月要实施的计划，除非有人能把它废除。
 
-The **chapel** was **dim** and warm, and it smelled of candles and of something sweeter underneath, a **scent** I knew from the end of Pier Road.  
-小教堂里光线昏暗，很暖和，有蜡烛的气味，底下还有一股更甜的气味，我在码头路尽头闻到过。
+Mrs Abara's questions about **autonomy** and **inclusion** had **stung**, and I had **shrugged** them off, the way Hale shrugged off everything.  
+Abara 太太关于自主权和纳入的问题刺痛了我，可我耸耸肩就把它们打发了，就像 Hale 打发一切那样。
 
-Brother Amos had brought a bucket of water from the well and set it at the front of the **chapel** like a gift.  
-Amos 兄弟从井里提来一桶水，像供品一样放在小教堂的最前面。
+I thought of her walking past the man who had shouted at her, the **racism** of it, and of a **feminist** who had never needed a speech.  
+我想起她从那个冲她喊的人身边走过去，想起那里面的种族歧视，想起一个从来不需要演讲的女权主义者。
 
-His followers wore grey **feathers** in their hair, and they sat close together, **swaying**, like a **herd** waiting for weather.  
-他的追随者头发上插着灰色的羽毛，挨挤着坐在一起摇来摇去，像一群等着变天的牲口。
+I thought of Elena's story too: **custody** of a brother with a **juvenile** file, no **parental** or **maternal** help, and a husband who built a **hierarchy** in which she was always below.  
+我也想起了 Elena 的故事：带着一个有少年档案的弟弟，拿着他的监护权，没有父母的、没有母亲般的帮助，还有一个丈夫，搭起一套等级，她永远在下面。
 
-There was something **primitive** and **tribal** in it that I did not expect in a city with buses and towers, and something sad as well.  
-那里面有一种原始的、部落式的东西，我没想到在一座有公交车有塔楼的城里会看到它，也有一种悲伤。
+I had answered her with **spite**, and she had only **teased** me about my shoes; I **blushed** to remember it, and I was still **mortified** by the **disciplinary** letter in my desk.  
+我用怨恨回答她，她却只拿我的鞋子打趣了一句；想起这个我就脸红，抽屉里那封处分信也还让我羞愧。
 
-Most of the people in the room were from Pier Road; they had been sick for six months, and no doctor had helped them, so they had found someone who would tell them it meant something.  
-屋里的大多数人来自码头路；他们病了六个月，没有一个医生帮得上忙，于是找到了一个告诉他们这病有意义的人。
-
-
-Afterwards Maya was very angry, in her quiet way.  
-出来以后，Maya 非常生气，用她那种安静的方式。
-
-"I have listened to the creatures since I was a child," she said, "and they have never asked anyone to be sick for them."  
-“我从小就在听那些生物说话，”她说，“它们从没要求任何人为它们生病。”
-
-She would not **utter** a word against Brother Amos in public, though; she said the sick had the right to their comfort, even a wrong comfort.  
-可她不肯在公开场合说一句反对 Amos 兄弟的话；她说病人有权得到安慰，哪怕是错误的安慰。
-
-Cho was less patient; she said the **cult** had taken her research and turned it into a **doctrine**, and that a doctrine is a **thesis** that has stopped listening.  
-Cho 就没那么耐心了；她说这个教派拿了她的研究，把它变成了一套教义，而教义就是一个不再倾听的论点。
+Every **concession** I had made was in **accordance** with what Hale wanted, and I had never once tested its **validity**; I had tried to **unify** my life around him, and he had never once **slammed** a door.  
+我做的每一次让步都符合Hale 的心意，我从没检验过它们站不站得住；我想围着他把生活统一起来，而他从来没摔过一次门。
 
 
-Then the **cult** grew a **fringe**.  
-后来，这个教派长出了一个边缘团伙。
+We went **aboard** on a grey morning, with food, fuel and a **cargo** of instruments for Dr Patel's ship.  
+我们在一个灰蒙蒙的早上上了船，带着食物、燃料，还有一船货Patel 博士要用的仪器。
 
-A small group of young men from the hill, who had never been sick in their lives, started coming to the **chapel** on Sundays and painting angry words on the walls of Pier Road on Mondays.  
-一小群从没生过病的山上年轻人，开始星期天去小教堂，星期一在码头路的墙上刷愤怒的字。
+Martin called it an **excursion**, and drew our route on a whole page of his old **atlas**, up the **coastal** waters past places I had only seen on maps.  
+Martin 管这叫一次短途出行，在他那本旧地图册上用一整页画出我们的航线，沿着沿海水域往北，经过那些我只在地图上见过的地方。
 
-They called themselves Harbour First, and their talk was **militant** and strange: the well belonged to "real harbour people", and outsiders who wanted to close it should go home.  
-他们自称“港口优先”，说话很激进，也很古怪：那口井属于“真正的港口人”，想封井的外来者都该滚回家去。
+We followed the **rocky** coast north, past the edge of the **continental** shelf, past an old stone fort where a **garrison** had once guarded the **maritime** trade.  
+我们沿着多岩石的海岸往北，经过大陆架的边缘，经过一座古老的石头要塞，从前那里有驻军守着海上贸易。
 
-Nora said it was the oldest **nationalist** trick in the world, a fence drawn around a word, and that the word changed every time someone needed a new enemy.  
-Nora 说，这是世上最老的民族主义把戏：在一个词周围画一道篱笆，而每次有人需要新敌人，那个词就换一换。
+Martin measured the **elevation** of the old light on the point for no reason except that he liked to.  
+Martin 量了岬角上那盏老灯的海拔，没有什么理由，就是喜欢量。
 
-Nobody knew who paid for their paint.  
-没人知道是谁出钱给他们买的油漆。
-
-
-Grant Voss knew how to use them.  
-Grant Voss 知道怎么利用他们。
-
-He did not join them, and he did not attack them; on his radio **commentary** he simply asked whether a **petition** to close a **sacred** place was really about health.  
-他没加入他们，也没批评他们；他只是在电台评论里问：一份要封闭神圣之地的请愿书，真的只关乎健康吗？
-
-"Some people want to control what others believe," he said; "I want a city where everyone is free."  
-“有些人想控制别人信什么，”他说，“我想要一座人人自由的城。”
-
-Cho said it was the best **rhetoric** he had produced all year: it turned a public health question into an **ideological** fight, and in an ideological fight nobody counts sick people.  
-Cho 说这是他一整年里最高明的言辞：它把一个公共健康问题变成了一场意识形态的争斗，而在意识形态的争斗里，没人去数病人。
-
-Within a week, the **chapel** had given Voss its **endorsement**, and Brother Amos was praying for him on Sundays.  
-不到一个星期，小教堂就给了 Voss 他们的支持，Amos 兄弟每个星期天都在为他祈祷。
+There was no signal on my phone after the first afternoon, and for the first time since February, nobody knew where I was except the people I was with.  
+第一天下午过后，我的手机就没信号了；从二月以来，这是第一次，除了身边这几个人，谁也不知道我在哪里。
 
 
-The race became the most **partisan** the city had seen in thirty years.  
-这场选举成了这座城三十年来党派斗争最激烈的一次。
+On the second day the old **combustion** engine died, with a noise like a man coughing.  
+第二天，那台老内燃机熄火了，声音像一个人在咳嗽。
 
-The **chapel** **faction** marched on Saturdays, the Pier Road families marched on Sundays, and the two **parades** passed each other on the hill road without looking.  
-小教堂那一派星期六游行，码头路的住户们星期天游行，两支游行队伍在山路上擦肩而过，谁也不看谁。
+Martin said the sails had been his **propulsion** for thirty years before engines, and he could manage a few more days without one.  
+Martin 说，在有发动机之前，帆当了他三十年的动力，没有它再撑几天他也行。
 
-Their **chants** were almost the same length, Cho noticed, and almost the same tune.  
-Cho 注意到，两边的口号几乎一样长，调子也几乎一样。
+That night the sea was **hazardous**, with a wind from the east and waves as high as the cabin.  
+那天夜里，海上很危险，东风刮着，浪有船舱那么高。
 
-The **momentum** that Maya had built in June began to slow, and the polls in the middle of the **constituency** moved towards Voss.  
-Maya 六月积攒起来的势头开始放慢，选区中间地带的民调向 Voss 那边移动了。
+Finn, who was a complete **novice**, went forward to tie down a sail without a line around him, and a wave took him **overboard**.  
+Finn 完全是个新手，他没系安全绳就跑到船头去绑帆，一个浪把他卷下了船。
 
+Martin moved before any of us could **foresee** what he would do.  
+我们谁都还没料到他要干什么，Martin 已经动了。
 
-Maya was no longer only a **nominee**; she was a target.  
-Maya 不再只是一名候选人了；她成了靶子。
+He had no dice now, no second chance in his pocket; he only had his hands, and he pulled Finn back over the side so **promptly** and so **vigorously** that they both fell onto the deck.  
+他现在没有骰子了，口袋里没有第二次机会；他只有一双手。他迅速地、使劲地把 Finn 从船边拉了回来，两个人一起摔在了甲板上。
 
-Someone painted the word **FREAK** on her front door one night in August, in large grey letters.  
-八月的一天夜里，有人用灰色大字在她家前门上刷了“FREAK（怪物）”。
-
-It was the word children had called Ben at school when he was small, and he came the next morning with a bucket and cleaned it off without being asked.  
-那是 Ben 小时候在学校被孩子们叫的词；第二天早上，他提着一桶水来了，没人叫他，他就把字擦掉了。
-
-"I go to the **chapel**," he told her, "but I don't go for this; this is not **sacred**, this is paint."  
-“我是去小教堂，”他对她说，“可我不是为了这个去的；这不神圣，这只是油漆。”
+Finn lay there, **weary** and shaking, and Martin lay next to him and laughed until the wind began to **subside**.  
+Finn 躺在那里，又累又抖；Martin 躺在他旁边，一直笑到风开始平息。
 
 
-Tom and the families who had **nominated** her met in his kitchen to talk about what to do.  
-当初提名她的 Tom 和住户们在他的厨房里开会，商量怎么办。
+We dropped **anchor** behind a small island and spent the next day fixing the engine.  
+我们在一座小岛后面抛了锚，第二天一整天都在修发动机。
 
-Dr Rose, the most **vocal** of them, wanted Maya to attack the **chapel**; Nora wanted her to attack Voss's **propaganda**; Eleanor wanted everyone to eat something first.  
-他们当中嗓门最大的 Rose 医生想让 Maya 攻击小教堂；Nora 想让她揭穿 Voss 的宣传；Eleanor 想让大家先吃点东西。
+Some fishermen came out in a small boat and spoke to us in an old **dialect** that was **akin** to the way Tom's grandfather had talked.  
+几个渔民划着小船过来，跟我们说着一种老方言，跟 Tom 的爷爷说话的样子很像。
 
-Maya listened to all of them, and then said that her **foremost** job was not to win an argument but to keep the sick on her side, including the ones in the **chapel**.  
-Maya 把每个人的话都听完，然后说，她首要的任务不是赢一场争论，而是让病人站在她这边，包括小教堂里的那些。
+Martin showed Finn a photo of a sailing **trophy** he had won at nineteen, and Finn said he had not known that old men had ever been nineteen.  
+Martin 给 Finn 看了一张照片，是他十九岁时赢的帆船奖杯，Finn 说他还不知道老头子也有过十九岁。
 
-"Many of my **constituents** believe in Brother Amos," she said; "I will not tell them they are stupid; I will tell them what is in the water."  
-“我的很多选民相信 Amos 兄弟，”她说，“我不会说他们蠢；我会告诉他们水里有什么。”
+That evening Finn told me about the fight on the pier on the night of the storm: a man had said the street deserved the water, and Finn had hit him.  
+那天晚上，Finn 跟我讲了风暴那夜码头上的那场架：有个人说这条街活该被淹，Finn 就打了他。
 
-Her **slate** of volunteers agreed to go door to door with Dr Patel's report, one street each, and not to say one word about the **chapel**.  
-她的志愿者名单上的人同意拿着 Patel 博士的报告挨家挨户去讲，每人一条街，对小教堂只字不提。
-
-
-The second debate was in the **arena** again, in the last week of August.  
-第二场辩论八月的最后一个星期又在冰球馆举行。
-
-Voss spoke about freedom and faith; Maya spoke about the well, the grey points and the children's blood, and once, only once, about the seal on the rocks.  
-Voss 讲自由和信仰；Maya 讲那口井、灰色的光点、孩子们的血，还讲了一次，只有一次，礁石上的那只海豹。
-
-Nobody could say who had won, and Nora said that was the most honest result of the summer.  
-没人说得清谁赢了；Nora 说这是这个夏天最诚实的结果。
-
-The election would not be **decisive** for another three months, but the hill had already learned something: the sick could not be **swayed** by a warm voice forever.  
-选举还要再过三个月才见分晓，可山上已经明白了一件事：温暖的嗓音不能永远左右病人。
-
-And the **electoral** map, Nora said, was no longer a wall built halfway; it was a wall with a crack in it, and nobody yet knew which side would get wet.  
-Nora 说，那张选举地图不再是一道建了一半的墙；它成了一道裂了缝的墙，谁也不知道哪一边会被水淹。
-
-Even Voss, who had been a **commentator** before he was a candidate, did not try to guess.  
-就连当候选人之前当过评论员的 Voss，也不敢去猜。
-
-On the way home I passed the **chapel**, its windows **dim**, and heard them singing inside, a **secular** song this time, an old harbour song about boats, and for a moment it sounded like any other Sunday in any other city.  
-回家路上我经过小教堂，窗户里灯光昏暗，听见他们在里面唱歌；这一次唱的是一首世俗的歌，一首关于船的老港口歌，有那么一会儿，它听起来就像任何一座城里任何一个普通的星期天。
+"He said it on the radio first," Finn said. "Voss did. The man only said it again, to my face."  
+“是电台先说的，”Finn 说，“是 Voss。那个人只是当着我的面又说了一遍。”
 
 
-**新词：** burial（n. 埋葬，葬礼），feather（n. 羽毛），tribute（n. 致敬，悼念），chapel（n. 小教堂），missionary（n. 传教士），preach（v. 布道，宣讲），proclaim（v. 宣称，宣布），sacred（adj. 神圣的），dim（adj. 昏暗的），scent（n. 气味，香味），herd（n. 牧群；人群），primitive（adj. 原始的），tribal（adj. 部落的），utter（v. 说出，发出（声音）），cult（n. 邪教，教派；狂热崇拜），doctrine（n. 教义，学说），fringe（n. 边缘（团体）），militant（adj. 激进的，好斗的），nationalist（adj./n. 民族主义的（者）），ideological（adj. 意识形态的），freak（n. 怪人，怪物），secular（adj. 世俗的）
+In the cabin, looking for a dry sweater, I found my old canvas bag; Eleanor had packed it for Martin when she heard I was going.  
+在船舱里找干毛衣时，我发现了我的旧帆布包；Eleanor 听说我要去，就替 Martin 把它收拾好了。
 
-**复习：** naval, sway, thesis, commentary, petition, rhetoric, endorsement, partisan, faction, parade, chant, momentum, constituency, nominee, nominate, vocal, propaganda, foremost, constituent, slate, arena, decisive, electoral, commentator
+Inside, at the bottom, was the small notebook from January.  
+包里，最底下，是一月份那个小本子。
+
+I opened it under the lamp, and there was the page from the clinic, in my own handwriting, with the date and the tide written in the corner.  
+我在灯下打开它，诊所里写的那一页就在那里，是我自己的笔迹，角上写着日期和潮高。
+
+The number for how fast the ground drained was exactly what I had remembered; it was not half of anything.  
+那个排水的数字跟我记得的一模一样，一点也没少一半。
+
+I sat there for a long time, while Martin sang something **everlasting** and terrible on the deck, and I did not know whether I **yearned** more to be right or to be wrong.  
+我在那里坐了很久，Martin 在甲板上唱着一首没完没了、难听得要命的歌；我不知道，自己更渴望是对的，还是错的。这首歌好像永远不会停。
+
+Martin came down, saw the notebook, and said only: "A man who wants you to have nobody else is not on your side."  
+Martin 走下来，看见那个本子，只说了一句：“一个想让你身边谁都没有的人，不在你这边。”
+
+
+We reached the northern port on the fourth day, and Dr Patel went up the side of the research ship as if she had been doing it all her life.  
+第四天，我们到了北边的港口，Patel 博士顺着科考船的船舷爬了上去，好像她一辈子都在干这件事。
+
+She said she would write from the **Arctic**, and that she hoped to **encounter** the creatures where they slept, and to **immerse** herself in their world for a whole summer.  
+她说她会从北极写信回来，她希望在那些生物睡觉的地方遇见它们，整个夏天都沉浸在它们的世界里。
+
+On the way home Martin let Finn take the wheel, and Finn **steered** for six hours without speaking, which was the longest he had ever been quiet.  
+回程时，Martin 让 Finn 掌舵，Finn 一声不吭地开了六个小时，这是他这辈子安静得最久的一次。
+
+
+That night I dreamed of the instrument on Martin's boat that shows where north is, but in the dream it had three needles.  
+那天夜里，我梦见 Martin 船上那个指北的仪器，可在梦里，它有三根针。
+
+Two of them pointed the same way, steady, north; the third turned and turned and never stopped.  
+其中两根指着同一个方向，稳稳地朝北；第三根一直在转，转个不停。
+
+I watched the third needle the whole night, because it was the closest one to me.  
+我盯着第三根针看了一整夜，因为它离我最近。
+
+
+**新词：** arctic（adj. 北极的；极冷的），aboard（adv./prep. 在船（车、飞机）上），cargo（n. 货物），excursion（n. 短途旅行，远足），atlas（n. 地图册），coastal（adj. 沿海的，近海的），rocky（adj. 多岩石的；不稳定的），continental（adj. 大陆的，洲的），garrison（n. 驻军，要塞），maritime（adj. 海上的，航海的；(the Maritimes) 加拿大沿海三省），elevation（n. 海拔，高度），combustion（n. 燃烧），propulsion（n. 推进（力）），hazardous（adj. 危险的，有害的），novice（n. 新手），overboard（adv. 从船上落水；(go overboard) 过头），foresee（v. 预见），promptly（adv. 迅速地；准时地），vigorously（adv. 用力地；积极地，强烈地），weary（adj. 疲倦的；厌倦的），subside（v. 平息，消退），anchor（n. 锚；停泊，固定；（新闻）主播），dialect（n. 方言），akin（adj. 类似的），trophy（n. 奖杯），everlasting（adj. 永久的，永恒的），yearn（v. 渴望），encounter（v. 遇到；邂逅），immerse（v. 沉浸；浸入）
+
+**复习：** committee, parliamentary, legislature, amend, enact, abolish, autonomy, inclusion, sting, shrug, racism, feminist, custody, juvenile, parental, maternal, hierarchy, spite, tease, blush, mortify, disciplinary, concession, accordance, validity, unify, slam, steer
 
 ---
 
-## Ch. 21 · The Reservoir｜第 21 章 · 蓄水池（September）
+## Ch. 21 · Split Brain｜第 21 章 · 脑裂（September）
 
-Elena's letters changed the inquiry overnight.  
-Elena 的信一夜之间改变了调查的走向。
+I came back from the north with the notebook in my pocket and no plan at all.  
+我从北边回来，口袋里揣着那个本子，脑子里一点主意都没有。
 
-In September the province turned it into a **tribunal** with the power to give orders, not only to ask questions.  
-九月，省里把它升格为一个仲裁庭，它有权下命令，而不只是提问。
+I did not go into Hale's office and put it on his desk; I was not ready for a **confrontation**, and I was not sure, **whatsoever**, what I would say.  
+我没有走进 Hale 的办公室把它拍在桌上；我还没准备好跟他当面对质，也完全不确定自己会说什么。
 
-The first thing the **tribunal** wanted was a map of the well, and nobody had one.  
-仲裁庭要的第一样东西是那口井的地图，可没有人有。
+Instead, I asked Cho if I could come back to the readings, and she said the door had never been locked.  
+我只是问 Cho，我能不能回去参加站读，她说那扇门从来就没锁过。
 
-So Leo built a **rig** over the old pump well: three steel legs, a wheel and a long rope, and a seat that Martin tested by sitting in it and swearing.  
-于是 Leo 在旧抽水井上搭了一个架子：三条钢腿、一个滑轮、一根长绳，还有一个座位；Martin 坐上去试了试，骂了几句。
+The same week, Hale told me he was holding another reading at his house, on the same night, Thursday, at the same high tide.  
+同一个星期，Hale 告诉我，他要在家里再办一次站读，也是星期四晚上，同一次大潮。
 
+"I would like you there," he said. "I need someone I trust."  
+“我希望你来，”他说，“我需要一个我信得过的人。”
 
-I went down first, because I was the lightest and because, Leo said, I would write everything down.  
-我先下去，因为我最轻，也因为 Leo 说，我会把一切都记下来。
 
-The **shaft** was older than the city, lined with stone, and wide enough for two people.  
-那口竖井比这座城还老，内壁砌着石头，宽得能容下两个人。
+I kept thinking about the **excursion** north: Martin's **atlas**, the **rocky** coast, the edge of the **continental** shelf, the old **garrison** above the **maritime** route, and the **elevation** he had measured for no reason.  
+我一直在想那次往北的短途出行：Martin 的地图册，多岩石的海岸，大陆架的边缘，俯瞰海上航线的老驻军要塞，还有他毫无理由量过的海拔。
 
-At thirty metres the stone gave way to rock, and at forty I could hear the tide moving somewhere below me, slow and heavy, like a sleeping animal breathing.  
-到三十米，石壁变成了岩石；到四十米，我能听见潮水在下面某处移动，又慢又沉，像一头睡着的野兽在呼吸。
+I thought of the night the **combustion** engine died and the sails became our only **propulsion**, and of the **hazardous** sea that had taken Finn **overboard**.  
+我想起内燃机熄火、帆成了我们唯一动力的那个夜晚，想起那片把 Finn 卷下船的危险的海。
 
-The sweet, cold smell was so strong that my eyes ran.  
-那股又甜又冷的气味浓得让我眼泪直流。
+Martin had pulled him back so **promptly** and so **vigorously** that I still could not believe it, and Finn, the **novice**, had become a different young man **aboard** that boat.  
+Martin 把他拉回来拉得那么迅速、那么使劲，我到现在还不敢相信；那个新手Finn，在那条船上变成了另一个年轻人。
 
+We had dropped **anchor** by an island, **encountered** fishermen whose **dialect** was **akin** to Tom's grandfather's, looked at Martin's old **trophy**, and I had been **weary** in a way that was almost happy.  
+我们在一座小岛边抛了锚，遇到了说话很像Tom 爷爷那种方言的渔民，看了 Martin 的老奖杯；我那时累得几乎有点快乐。
 
-At the bottom the **shaft** opened into a tunnel, and the tunnel was not natural.  
-竖井底部通向一条隧道，而这条隧道不是天然的。
+I could not **foresee** what I would do with the notebook; I only knew that I **yearned** for the storm in my head to **subside**.  
+我料不到自己会拿那个本子怎么办；我只知道，我渴望脑子里的那场风暴平息下来。
 
-It was an old **canal** from the days when the hill sent its water down to the harbour mills, and it ran under Pier Road, straight towards the hill.  
-那是一条老水道，是山上把水送到港口磨坊那个年代修的；它从码头路底下穿过，笔直地通向山上。
+Dr Patel had sailed north with her **cargo** of instruments, to **immerse** herself in the creatures' world, and Martin had sung his **everlasting** song all the way home.  
+Patel 博士带着她那一船货仪器去了北方，要沉浸在那些生物的世界里；Martin 一路唱着他那首没完没了的歌回家。
 
-Fifty metres along it there was a **junction** where three tunnels met, and in the middle of the junction stood something that did not belong in an old **canal**: a new steel **valve**, painted grey.  
-沿着它走五十米，有一个三条隧道交汇的交汇点；交汇点正中立着一样不该出现在老水道里的东西：一个新的钢阀门，漆成了灰色。
 
-It was open, and grey water was running through it towards the sea.  
-它开着，灰色的水正从里面流过，流向大海。
+So on Thursday I went to both.  
+所以星期四，我两个都去了。
 
+Cho's reading was first, in the basement, with Leo, Maya, Elena and a fisherman called Ben, and Cho wrote down the tide at every picture.  
+先是 Cho 的站读，在地下室里，有 Leo、Maya、Elena，还有一个叫 Ben 的渔民；每来一幅画面，Cho 都记下潮高。
 
-Leo came down after me with a light, a camera and a pressure **gauge**.  
-Leo 随后下来了，带着灯、相机和一个压力计。
+In that reading I saw the other city again, the one with the glass tower, and the man with my face was walking out of the tower, down the stairs, into the rain.  
+在那次站读里，我又看见了那座有玻璃塔的城，那个长着我的脸的人正走出塔楼，走下楼梯，走进雨里。
 
-He followed the pipe from the **valve** back along the second tunnel until it disappeared into new concrete.  
-他顺着阀门后面的管子，沿第二条隧道往回走，一直走到它消失在新浇的混凝土里。
+Then I **dashed** up the hill in a storm that **battered** the trees, and arrived at Hale's house wet to the knees.  
+然后我冒着狂风暴雨冲上山，风雨猛打着树，我到 Hale 家时，膝盖以下全湿了。
 
-By the line of it, and with some careful work on his map, he could say where it went: up the hill, to the old city **reservoir** behind the Harbour Crest engine house.  
-根据管子的走向，再在地图上仔细推算，他能说出它通到哪里：上山，通到 Harbour Crest 引擎房后面的那座老城市蓄水池。
+In his reading Voss stood for the creatures again, and Hale led, and nobody wrote anything down.  
+在他的站读里，Voss 又代表天上的生物，Hale 主持，谁也没记任何东西。
 
-The **reservoir** had been empty for years, as far as the city knew; Harbour Crest had bought it to store "clean water for cooling".  
-据市里所知，那座蓄水池已经空了好多年；Harbour Crest 买下它，说是要储存“冷却用的干净水”。
+There, the man with my face was at the top of the tower, smiling, shaking Hale's hand.  
+在那里，那个长着我的脸的人站在塔顶，笑着跟 Hale 握手。
 
-Greyline had closed, but nobody had needed **lorries** for a long time: the engine water had been coming down the hill by pipe, every day, and it was coming now.  
-Greyline 是关门了，可他们早就用不着卡车了：引擎废水一直顺着管子流下山，每天如此，现在也还在流。
 
+I **staggered** home at two in the morning with two pictures of the same city that could not both be true.  
+凌晨两点，我跌跌撞撞地回到家，手里握着同一座城的两幅画面，它们不可能都是真的。
 
-Back at the top, Martin listened to us without a word, and then said that he had seen a lot of ugly things in the navy but never a city poisoning itself on purpose.  
-回到井口，Martin 一言不发地听我们说完，然后说他在海军见过很多丑恶的事，可从没见过一座城故意给自己下毒。
+Cho had a name for it the next day, from computers, which she had learned from Leo: "split brain".  
+第二天，Cho 给这种情况起了个名字，是从电脑那里借来的，她跟 Leo 学的：“脑裂”。
 
-Leo was shaking; he had grown up on the hill, and his father had worked for Harbour Crest for thirty years.  
-Leo 在发抖；他在山上长大，他父亲在 Harbour Crest 干了三十年。
+When a group loses contact between its parts, each half goes on as if it were the whole, and each half makes its own decisions, and both are sure.  
+一个群体的各部分失去联系时，每一半都当自己是全部，各自做决定，而且两边都很确定。
 
-His first **impulse** was to go up the hill that night and close the **valve** with his own hands.  
-他的第一个冲动是当晚就上山，亲手把阀门关上。
+"You have been living between two groups that do not talk to each other," she said, "and you have been trying to be both of them."  
+“你一直活在两个互不说话的群体之间，”她说，“还想同时当它们两个。”
 
-It was Elena who stopped him, with the same **restraint** she had found in July: "If you touch it, it is your crime; if the **tribunal** orders it, it is theirs."  
-拦住他的是 Elena，用的是她七月里找到的那种克制：“你要是碰了它，那就是你的罪；要是仲裁庭下令关，那就是他们的罪。”
+I felt a **stab** of something like shame, because it was true.  
+我感到一阵像是羞耻的刺痛，因为她说的是真的。
 
 
-For two weeks Leo and I measured everything we could.  
-两个星期里，Leo 和我把能量的都量了一遍。
+That week a long letter came from Dr Patel, from the research ship in the **Arctic**, and Maya read it out in Tom's kitchen.  
+那个星期，Patel 博士从北极的科考船上寄来一封长信，Maya 在 Tom 的厨房里念了出来。
 
-The **gauge** at the **valve** showed a **fluctuation** in pressure that followed the tide exactly: high water pushed back, low water pulled.  
-阀门处的压力计显示，压力的波动和潮水完全同步：涨潮时往回顶，退潮时往外拉。
+She had found the creatures resting on the ice, and she had taken a tiny sample from one of them, from the skin, with great care.  
+她在冰上找到了正在休息的生物，非常小心地从其中一只的皮肤上取了一点点样本。
 
-Somewhere under the pier, Leo said, the engine water and the sea had found an **equilibrium**, and every tide moved it a little further up into the street.  
-Leo 说，在码头底下某处，引擎废水和海水找到了一种平衡，而每一次潮水都把它往街上推高一点。
+Each cell had not one **nucleus** but two, side by side, inside one **membrane**, like a **dual** system that checks itself.  
+每个细胞里不是一个细胞核，而是两个，并排待在一层膜里，像一个自己检查自己的双重系统。
 
-We drew the tunnels on a map with the **canal** as the main **axis**, and when we laid Dr Rose's map of the sick over it, the two lines **aligned** almost perfectly.  
-我们以那条水道为主轴线在地图上画出隧道；把 Rose 医生的病人分布图叠上去，两条线几乎完全对齐。
+Their **chromosomes** were in pairs, as ours are, but each pair came from a **fusion** of two very old animals, and every **enzyme** she tested worked in two directions at once.  
+它们的染色体跟我们的一样成对，可每一对都来自两种很古老的动物的融合，她测的每一种酶都能同时往两个方向起作用。
 
-The houses on the **peripheral** streets, away from the **canal**, had almost no cases; where the maps **overlapped**, the illness was worst.  
-远离水道的外围街道几乎没有病例；两张地图重叠的地方，病得最重。
+Even their blood **plasma** held a light that she had never seen, **albeit** very weak.  
+连它们的血浆里都有一种她从没见过的光，尽管非常微弱。
 
-Leo's measurements were made with great **precision**, because, he said, Hale's **solicitor** would look for one wrong number and throw away the rest.  
-Leo 测量得极其精确，因为他说，Hale 的律师会找出一个错数字，然后把其余的全部扔掉。
+When one **nucleus** was damaged, the other refused to copy the damage; a **mutation** could only survive if both agreed to it, so almost none did.  
+一个细胞核受损时，另一个会拒绝复制这个损伤；一个突变只有两边都同意才能留下来，所以几乎没有能留下来的。
 
-We set our **benchmark** at the **valve**: every reading would be compared to the pressure there on the first day.  
-我们把基准定在阀门处：以后每一个读数，都要和第一天那里的压力作比较。
+No single **variant** could take over the whole animal, she wrote; that was why they lived so long, and why they were so hard to fool.  
+她写道，没有哪一种变体能占领整个生物；这就是它们活得那么久的原因，也是它们那么难被骗的原因。
 
 
-Nora, meanwhile, had been following the money.  
-与此同时，Nora 一直在追查钱的去向。
+Their brains were stranger still: two halves, with almost no **neurons** between them, so that each half lived its own life.  
+它们的脑子更奇怪：两个半边，中间几乎没有神经元相连，所以每一半都过着自己的日子。
 
-She found that Saltgrass had sold a strange product to investors on the hill: a **derivative**, a paper that paid out if land prices on Pier Road fell.  
-她发现 Saltgrass 向山上的投资者卖过一种奇怪的产品：一种衍生品，一张码头路地价下跌就能赚钱的纸。
+And yet, **amid** all that distance, the two halves agreed, because they did not talk through one centre; they each listened to the whole **herd** and compared.  
+可是，在那么远的距离之中，两个半边还是能达成一致，因为它们不靠一个中心来沟通；它们各自去听整个群体，再拿来对比。
 
-In **aggregate**, the hill had bet millions that Lower Harbour would get sick and cheap.  
-加起来，山上押了几百万，赌下港会病下去、变便宜。
+"The **neural** trick is **indirect**," Patel wrote: "no part believes itself; it believes the **synthesis** of many."  
+Patel 写道：“这个神经的窍门是间接的：没有哪一部分相信自己，它们相信的是许多部分的综合。”
 
-"It is a machine," Nora said: "make the street sick, buy it cheap, win the bet, then close the **valve** and sell the land dry."  
-“这是一台机器，”Nora 说，“让这条街生病，便宜买进，赌赢，再关上阀门，把地干干净净地卖掉。”
+At the end she mentioned that one of the sailors had a small **tumor** on his arm, taken out by the ship's doctor, and that the creature she had studied had come to watch, which she could not explain.  
+信的最后她提到，船上有个水手胳膊上长了个小肿瘤，被船上的医生切掉了，而她研究的那只生物还过来看着，这一点她解释不了。
 
-Elena said it was the same **obsession** she had heard at dinner eleven years before, only now with pipes.  
-Elena 说，这就是她十一年前在饭桌上听到的那种执念，只不过现在多了管子。
+If you could **transplant** that kind of brain into a city, Leo said, nobody could ever be the only voice in it.  
+Leo 说，要是能把那种脑子移植到一座城里，就没人能成为城里唯一的声音了。
 
+Martin said the difference between one voice and many was not **marginal**; it was the whole difference.  
+Martin 说，一个声音和许多声音之间的差别，可不是一点点，那就是全部的差别。
 
-Hale's **solicitor** fought every step.  
-Hale 的律师每一步都在抗争。
 
-She said the **valve** was not their valve, that the pipe could belong to anyone, and that closing it would **entail** great costs for the engine house, which kept half the city warm.  
-她说阀门不是他们的阀门，管子可能属于任何人；而且关掉它会导致引擎房付出巨大的代价，引擎房可是让半座城暖和着的。
+Cho was more interested in the songs, which Patel had recorded and sent on a small card.  
+Cho 更感兴趣的是那些歌，Patel 把它们录了下来，存在一张小卡里寄来了。
 
-If the city ordered it closed and was wrong, she said, the city would **incur** every cost, and she would make sure of it.  
-她说，要是市里下令关闭而结果错了，市里就得承担全部费用，她保证会让这事发生。
+She played them in her basement and said they were not music but language, with a **lexical** layer of words, a **syntactic** layer of order, and a **semantic** layer of meaning.  
+她在地下室里放了这些歌，说它们不是音乐，是语言：有一层词汇的单位，一层句法的顺序，还有一层语义的意义。
 
-She offered a deal: Harbour Crest would **divert** the engine water to a new plant, in two years, **contingent** on the **tribunal** finding that they had done nothing wrong.  
-她提出一个交易：Harbour Crest 会在两年内把引擎废水改道送往一座新处理厂，条件是仲裁庭认定他们没做错任何事。
+Every song had the same long **vowel** in the middle, like a **conjunction**: "and", or perhaps "but".  
+每首歌中间都有同一个长长的元音，像一个连词：“而且”，或者是“但是”。
 
-"Two years," Dr Rose said when she heard it, "is two hundred more children."  
-“两年，”Rose 医生听了以后说，“就是再多两百个孩子。”
+"They never sing alone," she said. "Not one of these songs is one voice."  
+“它们从来不独唱，”她说，“这些歌里，没有一首是一个声音唱的。”
 
+I went home and put my notebook on the table next to the model, and for the first time, I left them both open all night.  
+我回到家，把本子放在桌上的模型旁边；第一次，我让它们俩整夜都摊开着。
 
-The next evening Leo went up the hill to see his father, and he asked me to come, because he did not trust himself to remember it right.  
-第二天傍晚，Leo 上山去见他父亲，叫我一起去，因为他信不过自己能把事情记准。
 
-His father opened the door in an old wool **vest**, with his reading glasses **tucked** into the pocket, and looked at me with open **hostility**.  
-他父亲穿着一件旧羊毛背心来开门，老花镜塞在口袋里，毫不掩饰敌意地看着我。
+**新词：** confrontation（n. 对抗，对质），whatsoever（adv. 无论什么，丝毫），dash（v. 猛冲），batter（v. 连续猛击，拍打），stagger（v. 踉跄，摇晃），stab（n. 刺痛；刺；v. 刺），nucleus（n. （细胞）核；核心），membrane（n. 膜，薄膜），dual（adj. 双重的），chromosome（n. 染色体），fusion（n. 融合，结合），enzyme（n. 酶），plasma（n. 血浆；等离子体），albeit（conj. 虽然，尽管），mutation（n. 突变，变异），variant（n. 变体，变种），neuron（n. 神经元），amid（prep. 在……之中），neural（adj. 神经的），indirect（adj. 间接的，拐弯抹角的），synthesis（n. 合成；综合），tumor（n. 肿瘤（英式 tumour）），transplant（n./v. 移植），marginal（adj. 边缘的，微小的），lexical（adj. 词汇的），syntactic（adj. 句法的），semantic（adj. 语义的），vowel（n. 元音），conjunction（n. 连词；结合）
 
-The house was full of Leo's mother, who had died five years before: her coats still in the **wardrobe**, her **garments** folded on the chairs, her photographs on every wall.  
-屋子里到处都是 Leo 母亲的痕迹，她五年前去世了：她的外套还在衣柜里，她的衣服叠在椅子上，她的照片挂满每一面墙。
-
-"She had a **maternal** way of worrying about you," his father said to Leo; "I never learned it; I only had the **parental** kind, which is mostly shouting."  
-“她担心你的样子，是做母亲的那种，”他父亲对 Leo 说，“我从来没学会；我只会做父母的那种，大部分时候就是吼。”
-
-There was no **aggression** in it, only a deep tired sadness, and he **clutched** the **strap** of his old work bag as if it held something he was afraid to let go of.  
-这话里没有攻击，只有疲惫；他紧紧攥着旧公事包的带子，好像里面装着什么他不敢松手的东西。
-
-It did: copies of every paper he had signed for the **reservoir**, kept in his own **custody** for eleven years, "in case the hill ever needed someone to blame."  
-确实如此：里面是他为蓄水池签过的每一份文件的复印件，在他自己的保管下放了十一年，“以防山上哪天需要一个人来背锅。”
-
-"I knew what the pipe was for," he said; "I told myself it was temporary, the way you tell a **juvenile** offender he can still turn things round."  
-“我知道那根管子是干什么用的，”他说，“我跟自己说那只是暂时的，就像你对一个少年犯说他还能改过来一样。”
-
-He had **clung** to that story for eleven years, and he said it with the **dignity** of a man who knew it was finished.  
-这套说法他死守了十一年；他说这话时，带着一个知道一切都结束了的人的尊严。
-
-At the door he gave Leo the bag; it was the first mature thing, Leo said afterwards, that he had ever seen his father do, and it came thirty years late, which is still a kind of **maturity**.  
-到了门口，他把公文包交给了 Leo。Leo 事后说，这是他第一次看见父亲做一件成熟的事，晚了三十年，可那依然是一种成熟。
-
-
-The **tribunal** set a hearing on the **valve** for the middle of October.  
-仲裁庭把阀门的听证会定在十月中旬。
-
-That night Leo sat in Eleanor's kitchen with his head in his hands, his **dilemma** written on his face.  
-那天夜里，Leo 坐在 Eleanor 的厨房里，双手抱着头，他的两难全写在脸上。
-
-His father would be called to speak; his father had signed for the **reservoir**.  
-他父亲会被传去作证；蓄水池就是他父亲签字买下的。
-
-Eleanor did not give advice; she put a plate in front of him, sat down, and took up her **knitting**, and after a while he ate.  
-Eleanor 没给他出主意；她在他面前放了一盘吃的，坐下来，拿起毛线织了起来；过了一会儿，他吃了。
-
-Later she told me that her own mother had **sewn** the sleeves of Frank's first coat too short, and that Frank had worn it for ten years out of pure **sentiment**.  
-后来她告诉我，她自己的母亲给 Frank 的第一件外套缝的袖子太短，可 Frank 纯粹出于感情穿了十年。
-
-I did not know why she told me that; I think it was about fathers, and about what we wear because someone we love made it.  
-我不知道她为什么跟我说这个；我想，这是关于父亲的，关于我们因为爱的人做了它而一直穿着的东西。
-
-
-**新词：** tribunal（n. 仲裁庭，法庭），rig（n. （钻探等的）设备，架子），shaft（n. 竖井；轴），canal（n. 运河，水道），junction（n. 交汇处，路口），valve（n. 阀门），gauge（n. 计量器，仪表；v. 估计），reservoir（n. 水库，蓄水池），fluctuation（n. 波动），equilibrium（n. 平衡），axis（n. 轴，轴线），align（v. 对齐；使一致），peripheral（adj. 外围的，次要的），overlap（v./n. 重叠），precision（n. 精确），benchmark（n. 基准），derivative（n. 衍生品；派生物），aggregate（n./adj. 总计（的）），entail（v. 牵涉，需要），incur（v. 招致，承担（费用）），divert（v. 转移，使改道），contingent（adj. 视……而定的（on））
-
-**复习：** lorry, impulse, restraint, solicitor, obsession, vest, tuck, hostility, wardrobe, garment, maternal, parental, aggression, clutch, strap, custody, juvenile, cling, dignity, maturity, dilemma, knit, sew, sentiment
+**复习：** excursion, atlas, rocky, continental, garrison, maritime, elevation, combustion, propulsion, hazardous, overboard, promptly, vigorously, novice, aboard, anchor, encounter, dialect, akin, trophy, weary, foresee, yearn, subside, cargo, immerse, everlasting, arctic, herd
 
 ---
 
-## Ch. 22 · The Valve House｜第 22 章 · 阀门房（October）
+## Ch. 22 · The Protocol｜第 22 章 · 规程（October）
 
-The **valve** hearing was set for a Wednesday, and on the Tuesday night before it, a young man took Leo **hostage**.  
-阀门听证会定在一个星期三；就在前一天，星期二夜里，一个年轻人把 Leo 扣作了人质。
+In October we met in Elena's kitchen, because it was the one place Hale had never been invited.  
+十月，我们在 Elena 的厨房里碰头，因为那是 Hale 唯一一个从没被请进去过的地方。
 
-Leo had gone up to the **reservoir** to take one last set of readings from the **valve** house, a small concrete building on the reservoir wall with a steel **hatch** in the floor.  
-Leo 上山去蓄水池，想从阀门房再取最后一组读数；那是蓄水池堤上的一座小混凝土房，地上有一个钢舱口。
+Cho, Maya, Nora, Elena and I sat around the table, and Leo stood by the door, because he never sat when he was thinking.  
+Cho、Maya、Nora、Elena 和我围着桌子坐，Leo 站在门边，因为他想事情的时候从来不坐。
 
-The **hatch** led to the pipe, and the pipe led down the hill to the **junction** under Pier Road.  
-舱口通向管子，管子顺着山坡一直通到码头路底下的交汇点。
+I put my January notebook on the table, and the city's flood study next to it, and the page of Hale's model next to that.  
+我把一月的笔记本放在桌上，旁边是市里的洪水研究报告，再旁边是 Hale 那版模型的那一页。
 
-He was halfway through his notes when the door **slammed** behind him.  
-他笔记刚记到一半，身后的门就砰地关上了。
+Nobody said "I told you so", which was the kindest thing anyone did for me that year.  
+没有一个人说“我早就告诉过你”，这是那一年别人为我做过的最好的事。
 
 
-The young man's name was Finn, and he was one of the Harbour First boys who had painted the walls of Pier Road all summer.  
-那个年轻人叫 Finn，是“港口优先”那帮整个夏天都在码头路墙上刷字的小伙子之一。
+Patel's letter stayed on Elena's fridge: the **dual** **nucleus**, the **chromosomes** from the **fusion** of two old animals, the **enzymes** that worked both ways, the light in the **plasma**, the **membrane** that held it all.  
+Patel 的信一直贴在 Elena 的冰箱上：双重细胞核，来自两种古老动物融合的染色体，双向起作用的酶，血浆里的光，还有把一切包住的那层膜。
 
-He had a heavy bag on his back, a length of **cord**, and a short metal **rod**, and he said there was an **explosive** in the bag.  
-他背上背着一个沉甸甸的包，手里拿着一截绳子和一根短金属棍；他说包里有炸药。
+No **mutation**, no single **variant**, could take over; even the **tumor** she wrote about seemed to belong to the same story.  
+没有哪个突变、没有哪个单独的变体能占上风；连她写到的那个肿瘤，好像也属于同一个故事。
 
-"The water is **sacred**," he said; "nobody closes it, not the **tribunal**, not you, not anyone."  
-“这水是神圣的，”他说，“谁也不许关掉它，仲裁庭不行，你不行，谁都不行。”
+Leo kept talking about the **neurons**, and about the **neural** trick, the **synthesis** of many voices, which he said we should **transplant** into the city.  
+Leo 老是在说那些神经元，说那个神经的窍门，许多声音的综合，他说我们应该把它移植到城里来。
 
-He tied Leo's hands to the rail with the **cord** and sat down on the **hatch**, the way a child sits on the **lid** of a box to keep it shut.  
-他用绳子把 Leo 的手绑在栏杆上，然后坐到舱口上，就像小孩坐在箱子盖上不让它打开。
+Cho played the songs again, with their **lexical**, **syntactic** and **semantic** layers and the long **vowel** in the middle like a **conjunction**.  
+Cho 又放了一遍那些歌，它们有词汇、句法和语义三层，中间那个长长的元音像一个连词。
 
+And I thought about the night I had **dashed** between two readings, **battered** by rain, and **staggered** home with a **stab** of shame, **amid** two pictures that could not both be true.  
+我又想起那个夜晚：我在两次站读之间飞奔，被雨猛打，带着一阵羞耻的刺痛跌跌撞撞回家，夹在两幅不可能都是真的画面中间。
 
-Leo had his phone in his pocket, and he managed to send one word to Elena: "**valve**".  
-Leo 的手机在口袋里，他设法给 Elena 发了一个词：“阀门”。
+I had avoided any **confrontation** with Hale **whatsoever**, **albeit** only out of fear; the difference between one voice and many, Martin said, was not **marginal**, and the way to it was **indirect**.  
+我完全避开了跟 Hale 的任何对质，尽管只是因为害怕；Martin 说，一个声音和许多声音的差别可不是一点点，而通往它的路是间接的。
 
-By midnight there were police on the **reservoir** wall, a fire **corps** on the road, and a **surveillance** van with its lights off at the bottom of the hill.  
-到半夜，蓄水池堤上来了警察，路上来了一支消防队，山脚下停着一辆关了灯的监控车。
 
-Two police **scouts** went around the back of the building in the dark and came back to say that the windows were too small for anyone to get through.  
-两个警方侦察员摸黑绕到房子后面，回来说窗户太小，谁也钻不进去。
+Cho said that after two readings that disagreed, we needed a protocol, not another argument.  
+Cho 说，两次站读结果对不上之后，我们需要的是一套规程，而不是再吵一架。
 
-The police had a heavy **ram** ready for the door, but nobody wanted to use it on a door with a bag behind it.  
-警察备好了一根沉重的撞门槌，可门后有那么个包，谁也不想用它。
+Her first rule was simple: before anyone speaks, each person writes down what they saw, alone, and folds the paper.  
+她的第一条规则很简单：任何人开口之前，每个人先自己把看到的写下来，把纸折好。
 
-I stood behind the line with Elena and Martin, and every few minutes a **stab** of fear went through me so sharp that I could hardly breathe.  
-我和 Elena、Martin 站在警戒线后面，每隔几分钟就有一阵刺骨的恐惧穿过我，尖得我几乎喘不过气。
+"That way nobody leads," she said. "You cannot follow a voice that has not spoken yet."  
+“这样就没人带头了，”她说，“你没法跟着一个还没开口的声音走。”
 
+Her second rule was that every picture had to agree with something written down, something with a date and a tide, before we believed it.  
+她的第二条规则是：每幅画面都要跟某样写下来的东西对得上，有日期、有潮高的东西，我们才信。
 
-Finn would not talk to the police; he asked for Brother Amos.  
-Finn 不肯跟警察说话；他要见 Amos 兄弟。
+Elena added a third, from her own marriage: "Ask him the same question through three different people, and compare the answers."  
+Elena 加了第三条，来自她自己的婚姻：“同一个问题，让三个不同的人去问他，再把答案拿来比。”
 
-Brother Amos came up the hill at one in the morning, in his long coat, his face grey in the **dim** light of the police lamps.  
-凌晨一点，Amos 兄弟穿着长外套上了山，在警灯昏暗的光里，他的脸是灰的。
+"A man who tells the truth gives one answer. A man who manages people gives each of them the answer they need."  
+“说真话的人只有一个答案。摆弄人的人，会给每个人一个他需要的答案。”
 
-He had **preached** that the well was a holy door for six months, and now a boy was sitting on that door with a bag of **explosives**, using his words.  
-六个月来，他一直宣讲那口井是一扇神圣的门；现在，一个男孩背着一包炸药坐在那扇门上，用的是他的话。
 
-Martin went with him, because, he told the police, he was seventy-one and nobody would shoot an old man for walking slowly.  
-Martin 跟他一起去了；他对警察说，他七十一岁了，没人会因为一个老头走得慢就开枪。
+So we did it, in the same week, and it was a **deliberate** plan, not an accident.  
+于是我们就这么做了，在同一个星期里；这是一个有意的安排，不是巧合。
 
+Nora asked Hale, for the Ledger, where the number in the model for how fast the ground drained came from.  
+Nora 以 Ledger 记者的身份问 Hale，模型里那个表示地里的水排得多快的数字是从哪儿来的。
 
-I did not see what happened inside; I only heard about it afterwards, from both of them, in slightly different versions.  
-里面发生了什么，我没看见；我只是事后听他们俩讲的，两个人的版本略有不同。
+Elena asked him, at a dinner they were both invited to, whether the city's study had ever been changed.  
+Elena 在一场两个人都受邀的晚宴上问他，市里的研究报告有没有改过。
 
-Brother Amos sat down on the floor in front of Finn and told him that the **doctrine** he had **proclaimed** in the **chapel** was wrong.  
-Amos 兄弟在 Finn 面前的地上坐下来，告诉他，自己在小教堂里宣称的那套教义是错的。
+And I asked him in the office, as if it were nothing, whether my January number had really been wrong.  
+我在办公室里问他，好像随口一问：我一月的那个数字真的错了吗？
 
-"I was a **missionary** for thirty years," he said, "and I came home and found people in pain, and I gave them a story instead of a doctor; that was my sin, not yours."  
-“我当了三十年传教士，”他说，“回到家，看到人们在受苦，我给了他们一个故事，而不是一个医生；那是我的罪，不是你的。”
+To Nora, he said the value came from a newer study that had not been published yet.  
+他对 Nora 说，那个数值来自一份还没发表的新研究。
 
-Martin told Finn about the seal on the rocks, about the **burial**, and about the grey **feather** he had left there as a **tribute**.  
-Martin 跟 Finn 讲了礁石上的那只海豹，讲了那场葬礼，讲了他留在那儿作为悼念的那根灰色羽毛。
+To Elena, he said the old study had a printing mistake, which the city had corrected.  
+他对 Elena 说，那份旧报告印错了，市里已经改过来了。
 
-He said that nothing that kills seals is **sacred**, whatever anyone says in a **chapel**.  
-他说，会害死海豹的东西，不管有人在小教堂里怎么说，都不是神圣的。
+To me, he said, with his warmest smile, that I had simply remembered wrong, as he had told me in April.  
+对我，他露出最温暖的笑容说，我只是记错了，就像他四月告诉过我的那样。
 
+Three answers, all different; we put them side by side on Elena's table, and nobody had to say what they meant.  
+三个答案，各不相同；我们把它们并排放在 Elena 的桌上，谁也不用说出它们意味着什么。
 
-It took two hours.  
-这花了两个小时。
 
-At three in the morning Finn stood up, **staggered**, and opened the bag himself.  
-凌晨三点，Finn 站起来，踉跄了一下，自己打开了那个包。
+Adebayo, the young **solicitor** who worked for the families, went to the city **archive** the next morning.  
+第二天早上，替这些人家办事的年轻律师Adebayo 去了市里的档案馆。
 
-There was no **explosive** in it, only rope, two bottles of water from the well and a photograph of his younger sister, who had been sick since March.  
-里面根本没有炸药，只有绳子、两瓶井水，还有一张他妹妹的照片；她从三月起就病了。
+He found the original study, stamped and dated, and the number in it for how fast the ground drained was my January number, exactly.  
+他找到了那份原始报告，盖了章、写了日期，里面那个表示排水快慢的数字，就是我一月写下的那个，一点不差。
 
-"I thought if the water stopped, the singing would stop, and she would stop being special," he said; "she says the singing is the only time she isn't scared."  
-“我以为水一停，歌声就停了，她就不再特别了，”他说，“她说只有唱歌的时候，她才不害怕。”
+There had been no newer study, and no printing mistake, and no correction.  
+没有什么新研究，没有印错，也没有修正。
 
-Then he sat down again and cried, and Martin freed Leo's hands with fingers that, Leo said, were not quite steady.  
-然后他又坐下来哭了；Martin 给 Leo 解开了绳子。Leo 说，那双手不太稳。
+He also found something else, because he was **thorough**: a pile of **invoices** from Hale's company to a small firm called Harbourline Holdings, for "**advisory** work".  
+他还找到了别的东西，因为他做事很彻底：一沓 Hale 公司开给一家叫 Harbourline Holdings 的小公司的发票，名目是“咨询工作”。
 
+Harbourline was a **subsidiary** of Saltgrass, an **affiliate** of Hale's old company, and its **trustee** was the same man who had signed the **receipts**.  
+Harbourline 是 Saltgrass 的子公司，而 Saltgrass 是 Hale 原来那家公司的关联公司，它的受托人就是在那些收据上签字的人。
 
-When the door opened, the police made a **dash** for it, and for a moment it looked as if they would **batter** the boy to the ground.  
-门一开，警察就冲了过去；有那么一刻，看样子他们要把那男孩打倒在地。
+And Harbourline was already named, in a **memo** to the planning **committee**, as the preferred **purchaser** of the land on Pier Road once the buyout was done.  
+而在给规划委员会的一份备忘录里，Harbourline 已经被写成收购完成后码头路土地的首选买家。
 
-Martin stood in the doorway, seventy-one years old, and said in his old **naval** voice: "He's done; leave him be."  
-七十一岁的 Martin 站在门口，用他那老海军的嗓门说：“他已经完了；别动他。”
 
-They took Finn away with his hands tied, but gently, and nobody was hurt.  
-他们把 Finn 的手绑上带走了，但动作很轻，没有人受伤。
+Adebayo **compiled** everything into one file, a **submission** to the province, with a short **justification** on the first page.  
+Adebayo 把所有材料汇编成一份文件，作为呈文交给省里，第一页上写着一段简短的理由。
 
-By morning the story of the old sailor in the doorway was already **legendary** on Pier Road, and Martin was annoyed by it.  
-到早上，门口那位老水手的故事已经在码头路成了传奇，Martin 对此很是恼火。
+He said a councillor who used a false model to move a city's money could be **liable** under the **statute** on public office, and that the province had a **statutory** duty to look at it.  
+他说，一个用假模型来调动城市资金的议员，依据关于公职的法规可能要承担法律责任，而省里有法定的义务去审查这件事。
 
-When people asked him about it, he only **shrugged**: "I stood in a door; doors are easy."  
-有人问起，他只是耸耸肩：“我就是站在门口；门很好站。”
+Whether anyone would **prosecute** was another question; that was for the **judicial** system, and it moved slowly.  
+会不会有人起诉，那是另一个问题；那要看司法系统，而它走得很慢。
 
+But the **disclosure** alone would put Hale under **scrutiny**, and men like Hale do not like to be looked at.  
+可光是公开这些，就足以让 Hale 受到审查，而 Hale 这样的人不喜欢被人盯着看。
 
-The police search of Finn's flat led to a larger **bust** that week.  
-警方搜查 Finn 的公寓，引出了那个星期一次更大的搜捕。
 
-Harbour First, it turned out, had been paid for its paint, its posters and its rent by a small company on the hill, and the company's money came from the same **trustee** who signed for Saltgrass.  
-原来，“港口优先”的油漆钱、海报钱和房租，都是山上一家小公司付的；而这家公司的钱，来自替 Saltgrass 签字的同一个受托人。
+Two days later the Ledger's website was **hacked**, and Nora's story disappeared for a night.  
+两天后，Ledger 的网站被黑了，Nora 的报道消失了一整夜。
 
-The **militant** **fringe** of the **chapel** had been bought, the way Hale bought everything, through three companies and a lawyer.  
-小教堂那个激进的边缘团伙是被买来的，就像 Hale 买所有东西那样：通过三家公司和一个律师。
+An **anonymous** **memo** began to **circulate** on the hill, saying that Nora had **allegedly** paid the families to sign the cooperative's papers.  
+山上开始流传一份匿名备忘录，说 Nora据称花钱让那些人家在合作社的文件上签字。
 
-Nora said the **nationalist** talk, the "real harbour people", had been written for them, and that the **ideological** fight over the well had been a product, like the **derivative**.  
-Nora 说，那些民族主义言论、那套“真正的港口人”，都是别人替他们写好的；围绕那口井的意识形态之争是一件产品，就跟那个衍生品一样。
+A man in a grey car sat outside Elena's house for three evenings in a row; it might have been **surveillance**, or it might have been a man waiting for his wife, and we learned to **differentiate** between our fears and our facts.  
+一个开灰色汽车的男人一连三个晚上停在 Elena 家门外；那可能是监视，也可能只是一个在等老婆的人。我们学会了区分自己的害怕和事实。
 
-The news was **brutal** for Grant Voss, who had taken the **chapel**'s **endorsement** in August.  
-这个消息对 Grant Voss 来说是致命一击，他八月刚接受了小教堂的支持。
+Finn offered to **scout** the street at night, and Martin went with him, and they found nothing except a cat and a great many stars.  
+Finn 主动提出夜里去街上侦察，Martin 跟他一起去，他们什么也没发现，只看到一只猫和满天的星星。
 
-He said on the radio that he had never met anyone from Harbour First, which was probably true, and the city did not care.  
-他在电台里说他从没见过“港口优先”的任何人，这大概是真的，可这座城已经不在乎了。
+Whatever came next, Cho said, it would be a **collaboration**, or it would not work at all.  
+Cho 说，不管接下来会怎样，那都得是一次合作，否则根本行不通。
 
-The **adverse** publicity ended a **streak** of three good months for him in the polls.  
-这些不利的报道终结了他在民调中连续三个月的好势头连胜。
 
+**新词：** deliberate（adj. 蓄意的，故意的），solicitor（n. 律师（英式，处理文件和咨询）），archive（n. 档案馆，档案），thorough（adj. 彻底的，详尽的），invoice（n. 发票，账单），subsidiary（n. 子公司；adj. 附属的），affiliate（n. 关联公司，附属机构），trustee（n. 受托人，理事），receipt（n. 收据；收到），memo（n. 备忘录），purchaser（n. 买方，购买者），compile（v. 汇编，收集整理），submission（n. 提交（的材料）；屈服），justification（n. 理由，正当理由），liable（adj. 负有法律责任的；易于……的），statute（n. 成文法，法规），statutory（adj. 法定的），prosecute（v. 起诉，检控），judicial（adj. 司法的，法庭的），disclosure（n. 披露，公开），scrutiny（n. 仔细审查），hack（v. 黑客入侵；砍；生活小窍门），anonymous（adj. 匿名的），circulate（v. 流传，传播），allegedly（adv. 据称，据说），surveillance（n. 监视，监控），differentiate（v. 区分），scout（n. 侦察员，童子军），collaboration（n. 合作）
 
-Brother Amos closed the **chapel** the next Sunday.  
-下一个星期天，Amos 兄弟关闭了小教堂。
-
-He stood at the door and told the people who came that he had been wrong, and that he would walk with any of them to Dr Rose's clinic.  
-他站在门口，告诉来的人他错了，他愿意陪他们中的任何一个人走到 Rose 医生的诊所去。
-
-About half of them went; the other half went home, and some of them, Nora heard, found a new place to meet.  
-大约一半人去了；另一半回了家，Nora 听说，其中一些人又找了个新地方聚会。
-
-The **cult** did not end in a day, because nothing **primitive** in people ends in a day, Cho said; but it lost its door.  
-Cho 说，这个教派不会一天就散，因为人心里原始的东西不会一天就消失；可它失去了它的那扇门。
-
-Ben did not go back to the **chapel**; he said the **tribal** **feathers** and the **herd** of **swaying** people had scared him more than the singing ever had.  
-Ben 没再回小教堂；他说那些部落式的羽毛和那一群摇来摇去的人，比歌声更让他害怕。
-
-He still had the **headaches**, and he was still called a **freak** by some children on the hill, but he said he would rather be a sick man than a holy one.  
-他还是头痛，山上还是有些孩子管他叫怪物，可他说他宁愿做一个病人，也不愿做一个圣人。
-
-
-The **valve** hearing was held a week late, on a cold Wednesday.  
-阀门听证会推迟了一个星期，在一个寒冷的星期三举行。
-
-Brother Amos asked to speak, and he said, in front of the **tribunal**, that the well was not **sacred** and never had been; it was a hole with poison in it, and the poison had a name and an owner.  
-Amos 兄弟请求发言，他当着仲裁庭的面说，那口井不神圣，从来都不是；它是一个装着毒的洞，而那毒有名字，也有主人。
-
-He did not **utter** Hale's name, but he did not need to.  
-他没有说出Hale 的名字，可他也不需要说。
-
-Leo's father spoke after him, with his papers, and Leo sat in the front row and did not look away.  
-Leo 的父亲接着他发言，带着他的文件；Leo 坐在第一排，没有把目光移开。
-
-Their two voices, one religious and one **secular**, said the same thing in different words, and the judge listened to both.  
-他们两个人的声音，一个宗教的，一个世俗的，用不同的话说着同一件事，法官两边都听了。
-
-That night the smell at the end of Pier Road, the sweet cold **scent** of the engine water, seemed a little weaker, though that may have been hope; we would not know until the ruling.  
-那天夜里，码头路尽头那股气味，引擎废水那种又甜又冷的气味，似乎淡了一点，不过那也许只是希望；要等裁决下来才知道。
-
-Maya said only one thing about the night in the **valve** house: that Brother Amos had been **instrumental** in ending it, and that the city should remember a man who said "I was wrong" in public, because it does not happen often.  
-关于阀门房那一夜，Maya 只说了一件事：Amos 兄弟在结束这件事上起了关键作用，这座城应该记住一个当众说“我错了”的人，因为这种事并不常见。
-
-
-**新词：** hostage（n. 人质），hatch（n. 舱口；v. 孵化），slam（v. 砰地关上），cord（n. 绳子，电线），rod（n. 杆，棍），explosive（n. 炸药；adj. 易爆的），lid（n. 盖子），corps（n. 队，团），surveillance（n. 监视，监控），scout（n. 侦察员，童子军），ram（n. 撞槌；v. 猛撞），stab（n. 刺痛；刺；v. 刺），stagger（v. 踉跄，摇晃），dash（v. 猛冲），batter（v. 连续猛击，拍打），legendary（adj. 传奇的，著名的），shrug（v. 耸肩），bust（n. （警方）搜捕），brutal（adj. 残酷的，残忍的），adverse（adj. 不利的），streak（n. 连续（成功或失败）；条纹），instrumental（adj. 起重要作用的）
-
-**复习：** valve, reservoir, junction, sacred, tribunal, dim, preach, doctrine, proclaim, chapel, missionary, burial, feather, tribute, naval, trustee, militant, fringe, nationalist, ideological, derivative, endorsement, cult, primitive, tribal, herd, sway, headache, freak, utter, secular, scent
+**复习：** dual, nucleus, chromosome, fusion, enzyme, plasma, membrane, mutation, variant, tumor, neuron, neural, synthesis, transplant, lexical, syntactic, semantic, vowel, conjunction, dash, batter, stagger, stab, amid, confrontation, whatsoever, albeit, marginal, indirect, advisory, committee
 
 ---
 
-## Ch. 23 · The Vote on the Water｜第 23 章 · 关于水的投票（November）
+## Ch. 23 · Standing for Myself｜第 23 章 · 站我自己（November）
 
-The **tribunal** gave its ruling on the **valve** on the first day of November.  
-十一月的第一天，仲裁庭对阀门作出了裁决。
+In November Cho held the reading that I still think of as mine.  
+十一月，Cho 主持了那次站读，直到今天，我还觉得那是属于我的一次。
 
-The **valve** at the **junction** under Pier Road was to be closed within seven days, and the pipe from the **reservoir** sealed with concrete.  
-码头路底下交汇点的阀门必须在七天内关闭，从蓄水池下来的管子要用混凝土封死。
+It was in her basement, which you reach by a wooden **hatch** in the floor of her study and a ladder with one bad step.  
+地点在她的地下室，要从书房地板上的一扇木头活门下去，再爬一架有一级坏掉的梯子。
 
-Harbour Crest would have to **divert** its engine water to a proper plant at its own cost, and the ruling was not **contingent** on anything.  
-Harbour Crest 必须自费把引擎废水改道送往正规的处理厂，而且这项裁决不附带任何条件。
+She had tied a **cord** around the circle on the floor, which she had never done, and hung a small brass **rod** with a bell on it by the door.  
+她在地上的圆圈外围了一圈绳子，这是她从没做过的；门边还挂了一根带铃铛的小铜杆。
 
-Whatever costs the closure **entailed**, the judge wrote, the company would **incur** them, not the city and not the families.  
-法官写道，关闭阀门带来的任何费用，都由公司承担，而不是市里，也不是那些住户。
+"The bell is for the tide," she said. "When it rings, everybody writes. Nobody speaks."  
+“铃铛是为潮水准备的，”她说，“铃一响，每个人都写。谁也不说话。”
 
-
-Harbour Crest's **solicitor** said at once that they would question the **validity** of the ruling, because, she said, the **tribunal** had gone beyond its powers.  
-Harbour Crest 的律师当场表示，他们要质疑这项裁决的有效性，因为她说，仲裁庭越权了。
-
-Adebayo answered that the **tribunal** had acted in full **accordance** with the old flood **statute**, and that the company was welcome to ask a higher court to read it again.  
-Adebayo 回应说，仲裁庭的做法完全依照那条老洪水法规，公司尽可以请更高一级的法院再读一遍。
-
-But a higher court would take a year, and the **valve** had to close in seven days.  
-可是上一级法院要花一年时间，而阀门七天之内就得关。
+On the table was a box of folded papers with its **lid** closed, and my January notebook, open at the page from the clinic.  
+桌上放着一个装折好纸条的盒子，盖子合着；旁边是我一月的笔记本，翻在诊所那一页。
 
 
-On the sixth day Leo and I went down the **shaft** again, on the same old **rig**, with two men from the provincial water **bureau**.  
-第六天，Leo 和我又坐着那个旧架子下了竖井，同行的还有省水务局的两个人。
+Adebayo's **submission** went to the province at the start of November: a **thorough** file, **compiled** with care, with a **justification** on the first page and a copy of every **receipt**.  
+十一月初，Adebayo 的呈文交到了省里：一份彻底、精心汇编的材料，第一页是理由，后面附着每一张收据的复印件。
 
-We walked along the **canal** to the **junction**, and one of the **bureau** men turned the **valve** wheel until it would turn no more.  
-我们沿着水道走到交汇点，水务局的一个人转动阀门的轮子，一直转到转不动为止。
+He said the **statute** was clear and the province had a **statutory** duty, but that whether anyone would **prosecute**, and whether Hale would be found **liable**, was for the **judicial** system.  
+他说，法规写得很清楚，省里有法定义务；可会不会有人起诉、Hale 会不会被认定要担责，那要看司法系统。
 
-Leo watched his **gauge** for an hour; the pressure fell, wavered, and settled into a new **equilibrium**, lower than our **benchmark** from September.  
-Leo 盯着他的压力计看了一个小时；压力下降、晃动，然后稳定在一个新的平衡上，比我们九月定的基准还低。
+The **disclosure** had already put Hale under **scrutiny**, and his **affiliate** companies, and the **trustee** who had signed for them, had stopped answering the phone.  
+公开已经让 Hale 受到了审查，他那些关联公司，还有替它们签字的受托人，都不接电话了。
 
-The **fluctuation** with the tide was still there, but small, the breathing of the sea and nothing else.  
-随潮水的波动还在，可很小，只剩大海的呼吸，没有别的了。
+The **anonymous** **memo** that **allegedly** proved Nora had paid people still **circulated** on the hill, and the Ledger had been **hacked** a second time.  
+那份据称能证明 Nora 花钱收买人的匿名备忘录，还在山上流传；Ledger 又被黑了一次。
 
-Up on the hill, the **reservoir** was being emptied into tankers, and nobody pretended any more that it held clean water for cooling.  
-山上，蓄水池里的水正被抽进罐车，再也没人假装那是冷却用的干净水了。
+Finn and Martin still **scouted** the street at night, and we had all learned to **differentiate** between **surveillance** and a man waiting for his wife.  
+Finn 和 Martin 晚上还在街上侦察；我们都学会了区分监视和一个在等老婆的人。
 
-
-The ruling covered one **valve**; it did not cover the next company with the next pipe.  
-这项裁决只管一个阀门；它管不了下一家公司的下一根管子。
-
-For that, the law had to change, and the law that mattered belonged to the province, not the city.  
-要管那些，法律就得改，而真正起作用的法律归省里管，不归市里。
-
-In the middle of November, Dean Cho and Dr Rose were called to speak to a **parliamentary** **committee** in the provincial **legislature**.  
-十一月中旬，Cho 院长和 Rose 医生被请去省议会的一个议会委员会发言。
-
-I went with them, carrying the maps, the **regression** and Dr Patel's report in a bag that was heavier than I liked.  
-我跟她们一起去，拎着地图、回归分析和 Patel 博士的报告，包比我希望的要沉。
-
-Dr Rose told the **committee** about the children; Cho told them about the singing; I showed them the two maps, the **canal** as the **axis** and the sick houses along it, and how precisely they **aligned**.  
-Rose 医生给委员会讲了孩子们；Cho 讲了歌声；我给他们看了那两张地图：以水道为轴线，病人的房子沿着它分布，两者对齐得有多精确。
-
-One member asked about the houses on the **peripheral** streets, and I showed him that, where the maps did not **overlap**, there was almost no illness at all.  
-一位委员问起外围街道的房子，我给他看：两张图不重叠的地方，几乎根本没有病。
-
-Leo's numbers had been made with such **precision** that nobody in the room could find a single one to argue with.  
-Leo 的数字测得极其精确，屋里没有一个人能挑出一个来争辩。
+Our **solicitor** said the next step had to be a **deliberate** **collaboration**, and Cho said she knew exactly what kind.  
+我们的律师说，下一步必须是一次有意安排的合作；Cho 说，她很清楚是哪一种。
 
 
-The **committee** proposed to **amend** the provincial Water Act in three ways.  
-委员会提议从三个方面修订省《水法》。
+Her readings were **legendary** on the hill, and three people had asked to come; she said no to all of them.  
+她的站读在山上是出了名的、传奇般的，有三个人想来，她都拒绝了。
 
-Testing of every engine **reservoir** would become **mandatory**, four times a year, with the results made public.  
-对每一座引擎蓄水池的检测将成为强制性的，一年四次，结果公开。
+The **foremost** rule tonight, she said, was that nobody would lead, not even her; it would be like an **orchestra** with nobody in front of it, where each player listens to all the others.  
+她说，今晚最重要的规则是谁也不带头，连她自己也不；这就像一个前面没人指挥的乐团，每个乐手都听着其他所有人。
 
-An **advisory** board, with a doctor, an engineer and someone from each affected street, would watch the tests.  
-由一名医生、一名工程师和每条受影响街道各派一人组成的顾问委员会，负责监督检测。
+Then she looked at me and said: "Tonight, you do not stand for the record. You stand for yourself."  
+然后她看着我说：“今晚，你不代表记录。你代表你自己。”
 
-And the old rule that let companies store engine water "for cooling" without any checks would be **abolished**.  
-而那条允许公司以“冷却用”为名、不经任何检查就储存引擎废水的旧规定，将被废除。
+I had never done it; I had grown so **accustomed** to standing for other things that I did not know where to put my feet.  
+我从来没这样做过；我已经太习惯代表别的东西了，竟不知道脚该往哪儿放。
 
-Harbour Crest's people said it would create a mountain of **bureaucracy**; Dr Rose said that a mountain of paper was lighter than one sick child.  
-Harbour Crest 的人说这会造出一大堆官僚手续；Rose 医生说，一大堆纸也比一个生病的孩子轻。
-
-The **legislature** voted to **enact** the changes before Christmas.  
-省议会投票决定在圣诞节前颁布实施这些修订。
+Elena had been **instrumental** in getting me there, and she stood outside the **cord**, because, she said, she was too close to the question.  
+我能站到这里，Elena 起了关键的作用；她站在绳圈外面，因为她说，这个问题跟她太近了。
 
 
-The city's part was smaller but closer to home.  
-市里的部分小一些，却离家更近。
+The bell rang at 2.9 metres, rising, and I saw the first city.  
+铃铛在潮高 2.9 米、还在涨的时候响了，我看见了第一座城。
 
-Mrs Abara, in her last month as **interim** councillor, brought a motion to give the families of Lower Harbour some **autonomy** over their own water: they would choose who tested it, and they could close a well without waiting for the hill.  
-Abara 太太在做临时议员的最后一个月里提出一项动议，让下港的住户对自己的水有一定的自主权：由他们来选谁做检测，他们可以不等山上点头就封井。
+The man with my face was standing in a lift going down from the glass tower, with a box in his arms and a **streak** of grey in his hair that I did not yet have.  
+那个长着我的脸的人站在从玻璃塔往下走的电梯里，怀里抱着一个箱子，头发里有一缕我还没有的白发。
 
-The mayor said he would **veto** it; then he counted the votes on the council and the names on Nora's **petition**, and he did not.  
-市长说他会否决它；后来他数了数议会里的票和 Nora 请愿书上的签名，就没否决。
+He looked tired and very calm, and somewhere far away I knew, without being told, that he had left a man like Hale, and had never gone back.  
+他看起来很累，也很平静；在很远的地方，我不用人告诉就知道：他离开了一个像 Hale 那样的人，再也没回去过。
 
-Mrs Abara had been a quiet **feminist** all her life, the kind who never made a speech but always made sure the women on the library board had the same pay as the men.  
-Abara 太太一辈子都是个安静的女权主义者，从不演讲，却总要确保图书馆理事会里的女性和男性拿一样的薪水。
-
-She said this was the first **municipal** motion she had ever brought, and the last, and that she had enjoyed it more than she expected.  
-她说这是她提出的第一项、也是最后一项市政动议，而她比自己预想的更享受这件事。
+I wrote it down, folded the paper and put it in the box.  
+我把它写下来，折好纸条，放进盒子里。
 
 
-Then came the last Thursday of November, and the by-election.  
-接着，十一月的最后一个星期四到了，补选来了。
+The bell rang again at 3.1 metres, and I saw the second city.  
+潮高 3.1 米时，铃又响了，我看见了第二座城。
 
-The fight over the **chapel** had hurt Voss; Adebayo had said in public that Harbour First's "real harbour people" was **racism** in a fisherman's hat, and many on the hill had agreed.  
-小教堂那场风波伤了 Voss；Adebayo 公开说过，“港口优先”那套“真正的港口人”就是戴着渔夫帽的种族主义，山上很多人也同意。
+There, the man with my face was on the steps of a small house by a quiet bay, and a smooth man in a good coat was walking up the path with a warm smile.  
+在那里，那个长着我的脸的人坐在安静海湾边一栋小房子的台阶上，一个穿着好大衣、举止圆滑的人正带着温暖的笑容沿小路走过来。
 
-Maya had spent the last month going door to door herself, in her chair, up streets that had not been built for chairs.  
-最后一个月，Maya 亲自坐着轮椅挨家挨户地走，走过那些根本不是为轮椅修的街道。
+He stood up, said something short and polite, went inside, and closed the door; the man in the coat stood there for a while and then went away.  
+他站起来，简短而客气地说了句什么，进了屋，关上了门；穿大衣的人在那里站了一会儿，然后走了。
 
-She did not promise anyone anything except the truth about the water, and **inclusion**: everyone at the table, the **chapel** people too.  
-她没向任何人许诺什么，只许诺了关于水的真相，还有包容：每个人都坐到桌边来，小教堂那些人也一样。
+It was not **brutal**; it was not even rude; it was simply over before it began.  
+那一点也不粗暴，甚至算不上无礼；事情还没开始就结束了。
 
-The count went on until two in the morning, in the old **arena**, and the **aggregate** was so close that the city counted it twice.  
-计票在老冰球馆里一直持续到凌晨两点，总票数接近到市里数了两遍。
-
-Maya won by two hundred and twelve votes.  
-Maya 以二百一十二票之差获胜。
+I wrote that down too, and put it in the box.  
+我也把它写了下来，放进了盒子里。
 
 
-Grant Voss gave his **concession** speech at three in the morning, and it was the best speech he had made all year, because, Cho said, for once it was true.  
-凌晨三点，Grant Voss 发表了认输演讲；Cho 说，那是他一整年里讲得最好的一次，因为这一回它是真的。
+When the tide turned, Cho opened the **lid** and read out every paper, one by one, without saying whose it was.  
+潮水退了，Cho 打开盖子，把纸条一张张念出来，不说是谁写的。
 
-"The people of this **constituency** have chosen someone who has been sick with them," he said, "and I hope she will **unify** a city that I helped divide."  
-“这个选区的人选了一个跟他们一起病过的人，”他说，“我希望她能团结一座被我帮着分裂了的城。”
+Leo had seen the man in the lift; Maya had seen the closed door; Ben, who had never been to a reading before, had seen both.  
+Leo 看到了电梯里的那个人；Maya 看到了那扇关上的门；以前从没参加过站读的 Ben，两样都看到了。
 
-Then he went back to the radio, where, a month later, he was a slightly better **commentator** than before.  
-然后他回到了电台；一个月后，他成了一个比以前稍微好一点的评论员。
+Three versions of me, Cho said: one in this city who was not sure, and two in other cities who were.  
+Cho 说，三个版本的我：这座城里的一个拿不准，另外两座城里的两个很确定。
 
+Two out of three had looked at the same kind of man and said no; that was a vote, and a clear one.  
+三个里有两个，看着同一种人，说了“不”；这是一次投票，而且结果很清楚。
 
-Maya asked me to be her **aide**, two days a week, for the numbers.  
-Maya 请我做她的助手，一个星期两天，专管数字。
+And there was a fourth voice, she said, putting her hand on my January notebook: "You. Before he started telling you who you were."  
+她把手放在我一月的笔记本上说，还有第四票：“你自己。在他开始告诉你你是谁之前的你。”
 
-At Bayline, things had changed too: Marco had stepped down after his old file was printed in a hill newspaper, and Elena was running the team.  
-Bayline 那边也变了：Marco 的旧档案被登在了山上的一家报纸上，他辞了职，现在由 Elena 带团队。
-
-For the first time in her career she was nobody's **subordinate**, and she said the company **hierarchy** looked very different from the top: smaller, and much more tired.  
-她职业生涯里第一次不再是任何人的下属；她说，从顶上看，公司的等级完全不一样：更小，也累得多。
-
-When I told her about Maya's offer, she said I could have the two days, on one condition: that I never become a man who only reports numbers and never says what they mean.  
-我跟她说了 Maya 的邀请，她说那两天我可以拿去，但有一个条件：永远别变成一个只报数字、从不说数字意味着什么的人。
-
-I said I had stopped being that man somewhere in a hearing room in March.  
-我说，三月的某个听证室里，我就已经不是那样的人了。
-
-In **aggregate**, Nora wrote in the Ledger that week, the hill had lost its bet: the **derivative** paid nothing, because Pier Road was getting better, not cheaper.  
-Nora 那个星期在《Ledger》上写道：总的来说，山上赌输了；那个衍生品一分钱也没赔出去，因为码头路在变好，而不是变便宜。
-
-The **tribunal** still had one question left: who had ordered the pipe.  
-仲裁庭还剩最后一个问题：是谁下令装的那根管子。
+Four voices, one of them false; Leo said that was the old rule for finding the general who lies to the others, and that it worked for engineers too.  
+四个声音，其中一个是假的；Leo 说，这是在一群将军里找出那个对别人说谎的人的老规矩，对工程师也管用。
 
 
-**新词：** validity（n. 有效性，合法性），accordance（n. 依照（in accordance with）），bureau（n. 局，处），parliamentary（adj. 议会的），legislature（n. 立法机构，议会），amend（v. 修订，修改（法律）），mandatory（adj. 强制性的），advisory（adj. 顾问的，咨询的），abolish（v. 废除），bureaucracy（n. 官僚体制；繁文缛节），enact（v. 颁布，制定（法律）），autonomy（n. 自主权），veto（v./n. 否决），feminist（n. 女权主义者），municipal（adj. 市政的），racism（n. 种族主义），inclusion（n. 包容，纳入），concession（n. 让步；认输），unify（v. 统一，团结），aide（n. 助手，助理），subordinate（n. 下属），hierarchy（n. 等级制度）
+The **realization** did not come like a light; it came like a weight being taken off, slowly, a little at a time.  
+那种领悟不是像一道光那样来的，而是像一块重物被慢慢地、一点一点地挪开。
 
-**复习：** tribunal, valve, junction, reservoir, divert, contingent, entail, incur, solicitor, statute, shaft, rig, canal, gauge, equilibrium, benchmark, fluctuation, committee, regression, axis, align, peripheral, overlap, precision, interim, petition, chapel, arena, aggregate, constituency, commentator, derivative
+I had always thought my **handicap** was that I had no degree; it was not. It was that I believed whoever sounded most sure.  
+我一直以为我的短处是没有学位；不是的。我的短处是：谁听起来最笃定，我就信谁。
+
+I did not feel **optimism** exactly; I felt **pragmatic**, which was new.  
+我感觉到的不完全是乐观，而是务实，这对我来说是新的。
+
+My **quest** for Hale's approval had cost me a home, a friend and eight months, and it would cost Pier Road its houses if I did nothing.  
+我对 Hale 认可的追求，已经让我失去了一个家、一个朋友和八个月的时间；如果我什么都不做，还会让码头路失去那些房子。
+
+
+We made a plan in Elena's kitchen that night, and it was not **spontaneous** at all; it was **lengthy** and careful and written down.  
+那天夜里，我们在 Elena 的厨房里定了一个计划，一点也不一时冲动；它冗长、仔细，而且写了下来。
+
+The council would vote in December; the result was **contingent** on two things: the model, and sixty percent of the street.  
+议会十二月表决；结果取决于两件事：模型，和这条街百分之六十的签名。
+
+Fixing the model **entailed** one **decisive** thing that only I could do: standing up in front of the council and saying that I had built it, and that it was false.  
+修正模型需要做一件只有我能做的、决定性的事情：站在议会面前说，模型是我做的，而它是假的。这件事必然带来很多后果。
+
+Elena said it would have **adverse** effects for me: Hale would sue, the press **corps** would say I had lied, and no company on the hill would hire me again.  
+Elena 说，这会给我带来不利的后果：Hale 会告我，记者团会说我撒了谎，山上不会再有公司雇我。
+
+I said I knew, and that I was the **creator** of that model, and nobody else could take it apart.  
+我说我知道，我是那个模型的创造者，别人谁也拆不掉它。
+
+Martin said I was not to **exert** myself trying to be brave; I only had to be accurate, and the courage would follow, like a dog.  
+Martin 说，我不用费力地去装勇敢；我只要准确就行，勇敢会自己跟上来，像条狗一样。
+
+The only thing that **constrained** us was time: three weeks, and a street that was still at fifty-eight percent.  
+唯一限制我们的，是时间：三个星期，而这条街的签名还停在百分之五十八。
+
+Finn said that if Hale's company went **bust** after this, he would personally **ram** a cake into the face of the first man who missed him; Elena told him to put that in writing, for the record.  
+Finn 说，要是 Hale 的公司因为这件事垮了，谁第一个说想念他，他就亲手把一块蛋糕怼到那人脸上；Elena 让他把这句话写下来，记录在案。
+
+
+**新词：** hatch（n. 舱口；v. 孵化），cord（n. 绳子，电线），rod（n. 杆，棍），lid（n. 盖子），legendary（adj. 传奇的，著名的），foremost（adj. 首要的，最重要的），orchestra（n. 管弦乐团），accustom（v. 使习惯（be accustomed to）），instrumental（adj. 起重要作用的），streak（n. 连续（成功或失败）；条纹），brutal（adj. 残酷的，残忍的），realization（n. 意识到，认识），handicap（n. 不利条件，障碍），optimism（n. 乐观），pragmatic（adj. 务实的），quest（n. 追求，探索），spontaneous（adj. 自发的，一时冲动的），lengthy（adj. 漫长的，冗长的），contingent（adj. 视……而定的（on）），entail（v. 牵涉，需要），decisive（adj. 决定性的；果断的），adverse（adj. 不利的），corps（n. 队，团），creator（n. 创造者，创作者），exert（v. 用力；施加（影响）），constrain（v. 约束，限制），bust（n. （警方）搜捕），ram（n. 撞槌；v. 猛撞）
+
+**复习：** submission, thorough, compile, justification, receipt, statute, statutory, prosecute, liable, judicial, disclosure, scrutiny, affiliate, trustee, anonymous, memo, allegedly, circulate, hack, scout, differentiate, surveillance, solicitor, deliberate, collaboration
 
 ---
 
-## Ch. 24 · Winter Guests｜第 24 章 · 冬天的客人（December）
+## Ch. 24 · First Snow｜第 24 章 · 初雪（December）
 
-In December the question of who had ordered the pipe led Nora to a man nobody in Lower Harbour had ever heard of.  
-十二月，“是谁下令装的管子”这个问题，把 Nora 引到了一个下港谁都没听说过的人那里。
+The council vote was set for the second week of December, and so many people wanted to come that the city moved it to the hockey **arena**.  
+议会表决定在十二月的第二个星期；想来的人太多，市里把会场搬到了冰球馆。
 
-The **trustee**'s money, she found, came from a bank across the sea, and the bank's money came from a man called Teodor Varga.  
-她发现，受托人的钱来自海那边的一家银行，而那家银行的钱，来自一个叫 Teodor Varga 的人。
+It was the first time a public **assembly** had been held there, and they put a carpet over the ice so that the councillors would not slip.  
+那是第一次在那里开公众大会，他们在冰面上铺了地毯，免得议员们滑倒。
 
-Twenty years ago Varga had been a kind of **prince** in a small country far to the east, close to the king and rich from its ports.  
-二十年前，Varga 在东边很远的一个小国里算是一位王子一样的人物，跟国王走得很近，靠那里的港口发了财。
+There was a **petition** at the door, signed by nine hundred people from the hill, asking the council to pass the buyout "for the safety of all".  
+门口有一份请愿书，山上九百个人签了名，要求议会通过收购计划，“为了所有人的安全”。
 
-Then there had been a **coup**, the king had fallen, and Varga had left with his money and never gone back.  
-后来那里发生了一场政变，国王倒台，Varga 带着他的钱离开，再也没回去。
+Voss was there with a **slate** of candidates for the spring election, and his people stood outside with signs, **chanting** the same three words.  
+Voss 也来了，带着春季选举的一整份候选人名单；他的人举着牌子站在外面，齐声喊着同样的三个词。
 
-He had lived in **exile** ever since, moving from one rich hill to another, and this winter he was in ours.  
-从那以后他一直在流亡，从一座富人的山搬到另一座；这个冬天，他在我们这座。
-
-
-He was staying at the Pinecrest **Lodge**, at the very top of the hill road, where the city ended and the forest began.  
-他住在松顶旅馆，就在山路的最顶端，城市在那里结束，森林从那里开始。
-
-Martin called it the **frontier**: "above that line," he said, "the rules are made by whoever pays for the snow to be cleared."  
-Martin 管那儿叫边界：“那条线往上，”他说，“规矩由出钱扫雪的人定。”
-
-Nora and I took the hotel **shuttle** up the hill on a Friday afternoon, pretending to be guests.  
-一个星期五下午，Nora 和我假装成客人，坐酒店的班车上了山。
-
-The **scenery** from the bus was **splendid**: the whole city below us, the towers half-built, the green wall along the shore, and the grey fog sitting on Pier Road like a hat.  
-从车上看出去，景色壮丽极了：整座城在我们脚下，塔楼盖了一半，绿墙沿着海岸，灰雾像一顶帽子扣在码头路上。
-
-I had brought no **luggage**, and the man at the door looked at my empty hands the way Martin had once looked at mine, checking for damage.  
-我一件行李都没带，门口的人看着我空空的两只手，就像 Martin 当初看我的手那样，像是在检查有没有损坏。
+The buyout had **momentum**; everyone said so, and the radio said it most of all.  
+收购计划势头正猛；大家都这么说，电台说得最多。
 
 
-We found Varga in the **lounge**, in front of a fire, at a long table made of dark **oak**.  
-我们在休息室里找到了 Varga；他坐在壁炉前，一张深色橡木长桌旁。
+In the three weeks before the vote I went back to Cho's basement every night, down through the **hatch**, past the brass **rod** with its bell.  
+表决前的三个星期，我每天晚上都回 Cho 的地下室，从活门下去，经过那根挂着铃铛的铜杆。
 
-He was about seventy, very thin, beautifully dressed, and he greeted us with such **courtesy** that I forgot for a moment why we had come.  
-他七十岁上下，很瘦，衣着讲究，招呼我们时那么彬彬有礼，有一会儿我都忘了我们是来干什么的。
+Her **legendary** readings had become, for me, something like an **orchestra** practice: each of us listening, nobody in front.  
+她那些传奇般的站读，对我来说成了一种类似乐团排练的东西：每个人都在听，没有人站在前面。
 
-"You are not guests," he said pleasantly; "I **presume** you are from the newspaper, and you are," he looked at me, "the young man who counts things."  
-“你们不是客人，”他客气地说，“我猜你们是报社的；而你，”他看着我，“是那个数数的年轻人。”
+I was slowly growing **accustomed** to standing for myself, and the **realization** of the last reading had settled into something **pragmatic**, not **spontaneous**, closer to work than to **optimism**.  
+我慢慢习惯了站我自己；上一次站读带来的领悟，沉淀成了一种务实的东西，不是一时冲动，比起乐观，更像是一份工作。
 
-He paid me a **compliment** on my maps, which he had seen in a copy of the **tribunal** papers, and Nora on her **editorials**, which he said were **fabulous**, the best thing to read on this whole cold hill.  
-他夸了我的地图，说他在仲裁庭文件的复印件里看过；又夸 Nora 的社论，说它们棒极了，是这座冷冰冰的山上最值得读的东西。
+My **handicap** had not disappeared; I only knew its name now, and my **quest** for anyone's approval had become a **lengthy** habit to break.  
+我的短处并没有消失；我只是知道它叫什么了，而我对别人认可的追求，成了一个要花很长时间才能戒掉的习惯。
 
-He had great **wit** and spoke six languages, and every sentence he made seemed to have two doors in it.  
-他极其机智，会说六种语言；他说的每一句话，好像都留了两扇门。
+Elena had been **instrumental** again: she warned me, in **brutal** and honest words, about the **adverse** effects, the press **corps**, and a company that might go **bust** and **ram** the blame onto me.  
+Elena 又一次起了关键作用：她用毫不留情的大实话提醒我那些不利后果、记者团，还有一家可能垮掉、再把责任硬推到我身上的公司。
 
+The **foremost** thing, Martin said, was not to **exert** myself; the result was **contingent** on the numbers, and what the vote would **entail** was not mine to **constrain**.  
+Martin 说，最重要的是别太使劲；结果取决于那些数字，表决会带来什么，不归我来限制。
 
-Nora asked him straight out whether his money had paid for the pipe.  
-Nora 直截了当地问他，那根管子是不是用他的钱装的。
-
-"My money pays for many things," he said; "I do not ask what; that is what people like Mr Hale are for."  
-“我的钱付很多东西的账，”他说，“我不问付的是什么；Hale 先生那样的人就是干这个用的。”
-
-He said that the stories about him were **exaggerated**, that he was an old man who liked good views and quiet hotels, and that the idea of him poisoning a street was **absurd**.  
-他说关于他的那些故事都被夸大了，他只是个喜欢好风景和安静酒店的老人，说他给一条街下毒，这想法荒唐。
-
-Then he said something I wrote down that night word for word: "Mr Hale told me the land was empty; he did not tell me how he would empty it."  
-接着他说了一句话，我当天夜里一字不差地记了下来：“Hale 先生告诉我那块地是空的；他没告诉我他打算怎么把它弄空。”
-
-I felt a **stab** of something I could not name; it was not anger, it was the feeling of a door opening in a wall you thought was solid.  
-我心里一阵刺痛，说不清是什么；不是愤怒，而是那种你以为是实心的墙上，忽然开了一扇门的感觉。
+I was the **creator** of the model, and I had to be the one to stand up; it was the **decisive** part, and in the mirror one morning I saw the first **streak** of grey in my hair.  
+我是模型的创造者，站出来的必须是我；这是决定性的一步；一天早上照镜子时，我看见头发里有了第一缕白发。
 
 
-Varga had a reason to talk, and it was not **courtesy**.  
-Varga 有开口的理由，而这理由不是礼貌。
+For three weeks before the vote Eleanor had done something she had never done in her life: she had asked people for help.  
+表决前的三个星期里，Eleanor 做了一件她这辈子从没做过的事：她开口求人帮忙。
 
-The **derivative** had failed, the **reservoir** had been emptied, and he had lost a great deal of money; and men like Varga, Nora said, do not forgive the people who lose their money for them.  
-衍生品失败了，蓄水池被抽空了，他赔了一大笔钱；Nora 说，像 Varga 这样的人，绝不原谅替他们把钱赔掉的人。
+She went from door to door on Pier Road, in the snow, with the cooperative's papers, and she said "please" more times than she had said it in seventy years.  
+她冒着雪，带着合作社的文件，在码头路上挨家挨户地敲门；她说“请”的次数，比她七十年来说过的加起来还多。
 
-Before we left, he gave Nora a thin envelope.  
-我们离开前，他给了 Nora 一个薄薄的信封。
+At fifty-eight percent the street stopped moving; the families who had not signed were the ones who were most afraid.  
+签名到了百分之五十八，就再也动不了了；没签的那些人家，是最害怕的那些人。
 
-"I cannot go to my own **embassy** for anything," he said, "I have no country; but I can still choose who reads my letters."  
-“我没法去我自己国家的大使馆办任何事，”他说，“我没有国家了；可我还能选择让谁来读我的信。”
+Two days before the vote, Ben's sister signed, and then the old man who had nearly died of a chest infection in January, and then, **practically** at midnight, a family I had never met.  
+表决前两天，Ben 的妹妹签了，接着是一月份差点死于胸部感染的那位老人，然后，几乎是在午夜，又有一家我从没见过的人签了。
 
-Inside was a letter from Hale, three years old, asking Varga to fund "the cooling line to Pier Road" and promising that "in two winters the street will sell itself."  
-信封里是 Hale 三年前写的一封信，请 Varga 出钱修建“通往码头路的冷却管线”，还保证说：“两个冬天以后，这条街会自己把自己卖掉。”
-
-
-On the **shuttle** down, Nora held the envelope on her knees with both hands, as if it were an **explosive**.  
-坐班车下山时，Nora 用两只手把信封按在膝盖上，好像那是一包炸药。
-
-At the bottom of the hill a police car was parked where the **surveillance** van had been in October, and I felt my heart **slam** once against my ribs before I saw that it was empty.  
-山脚下停着一辆警车，就停在十月那辆监控车的位置；我的心猛地撞了一下肋骨，然后才看清车里没人。
-
-We **dashed** through the rain to the Ledger office, and Nora locked the letter in the old safe, the one with a heavy steel **lid** that her first editor had bought in 1970.  
-我们冒雨冲回《Ledger》报社，Nora 把信锁进那只旧保险柜；那只保险柜有一个沉重的钢盖子，是她的第一任主编 1970 年买的。
+Sixty-one percent; Eleanor wrote it on the back of an envelope and went to bed in her coat.  
+百分之六十一；Eleanor 把这个数字写在一个信封背面，穿着外套就睡下了。
 
 
-That evening I met Martin at the **Anchor**, the old pub by the pier, where he was a **legendary** figure now and had to pay for his own **pint** to be left alone.  
-那天傍晚，我在码头边的老酒馆“锚”见到了 Martin；如今他在那儿是个传奇人物，得自己掏钱买一品脱啤酒，别人才肯让他清静。
+On the night of the vote, members of the **clergy** sat in the front row, the **priest** from the old **cathedral** and two ministers from the hill, because Mrs Abara had asked them to.  
+表决那天晚上，神职人员坐在第一排，有老大教堂的神父，还有两位山上来的牧师，是 Abara 太太请他们来的。
 
-I told him about Varga, and he **shrugged**.  
-我跟他讲了 Varga 的事，他耸了耸肩。
+The council heard the buyout first: the **aide** from the mayor's office, the man from planning, and then Hale's company's model, which was presented by me.  
+议会先听收购计划：市长办公室的助理，规划办公室的人，然后是 Hale 公司的模型，由我来讲。
 
-"I met a hundred **chaps** like that in the navy," he said; "they all speak beautifully, and they all leave before the bill comes."  
-“我在海军见过上百个那样的家伙，”他说，“个个说话漂亮，个个在账单来之前就走了。”
+I put the model on the screen, the way I had in July, and then I put my January notebook on the table and said that the model was false.  
+我把模型放到屏幕上，就像七月份那样，然后把一月的笔记本放在桌上，说这个模型是假的。
 
-Somebody started an old harbour song in the corner, and the whole room joined in: "O **thou** grey sea, give back what thou hast taken."  
-角落里有人起了一首老港口歌，整屋子的人都跟着唱：“啊，你这灰色的海，把你拿走的还回来。”
+I said that one number had been changed in April, that I had changed it myself because I was told I had remembered wrong, and that I had not.  
+我说，四月份有一个数字被改了，是我亲手改的，因为有人告诉我我记错了，而我没有记错。
 
-Martin sang it too, badly, with his eyes closed.  
-Martin 也唱了，唱得很糟，闭着眼睛。
+Then I showed the original study from the **archive**, with the city's own stamp, and with that one number put back, Pier Road was **drastically** safer than half the streets of the hill.  
+然后我拿出档案馆里那份盖着市里公章的原始报告；把那个数字放回去以后，码头路比山上一半的街道都大大安全得多。
 
-
-He told me that Finn, the boy from the **valve** house, had come to see him the week before.  
-他告诉我，阀门房的那个男孩 Finn 上个星期来找过他。
-
-Finn was out of **custody** until his **trial**, living with his mother, and he wanted to know whether the seals would come back to the rocks.  
-Finn 在等候审判期间被放了出来，住在他母亲家；他想知道海豹还会不会回到那片礁石上。
-
-"I said I didn't know," Martin said, "but I said that if they did, he could help me count them."  
-“我说我不知道，”Martin 说，“可我说，要是它们回来了，他可以帮我一起数。”
-
-The night in the **valve** house had been **brutal** for everyone, but it had been worst for the boy who had held the **hostage**, and Martin did not want him to be only that for the rest of his life.  
-阀门房那一夜对每个人来说都很残酷，可对那个扣人质的男孩来说最糟；Martin 不想让他这辈子就只是那样一个人。
-
-I asked whether that was what he had been **instrumental** in, that night: not the door, but the boy.  
-我问他，那天夜里他真正起作用的是不是这个：不是那扇门，而是那个男孩。
-
-He drank his **pint** and did not answer, which with Martin is a kind of yes.  
-他喝着啤酒没回答；对 Martin 来说，这就算是一种“是”。
+It was not a speech; it was a list of numbers, and my voice was not steady, and I did not stop.  
+这不是一场演讲；这是一串数字，我的声音不稳，可我没停下来。
 
 
-On the way home the rain was **battering** the windows of the buses, and the fog over Pier Road looked thinner than I had ever seen it.  
-回家路上，雨拍打着公交车的窗户；码头路上空的雾，看上去比我见过的任何时候都薄。
+It was **remarkably** quiet in the **arena** when I sat down.  
+我坐下时，冰球馆里出奇地安静。
 
-Dr Rose had told me that afternoon that there had been no new cases for twelve days, the longest **streak** since February.  
-那天下午 Rose 医生告诉我，已经十二天没有新病例了，是二月以来最长的一段连续。
+Adebayo stood up next and **readily** explained the rest: the **invoices**, the **subsidiary**, the **memo** that named Harbourline as the **purchaser** of the street.  
+接着 Adebayo 站起来，爽快地把剩下的讲清楚了：发票、子公司，还有那份把 Harbourline 写成这条街买家的备忘录。
 
-The police **scouts** who had been in the dark that night behind the **valve** house had come to her clinic with a box of oranges, which nobody could explain.  
-那天夜里摸黑绕到阀门房后面的那两个警方侦察员，提着一箱橙子来了她的诊所，谁也说不清为什么。
+He said the buyout had been **rigged** from the start: the plan was designed to **divert** public money into one company's land, and the city would **incur** the cost of moving four hundred people to pay for it.  
+他说，收购计划从一开始就被操纵了：它是用来把公共资金转移到一家公司的土地上的，而为了这个，市里要承担迁走四百个人的费用。
 
-The heavy **ram**, Leo said, was back in the fire **corps**' store, never used, and he hoped it would stay that way.  
-Leo 说，那根沉重的撞门槌已经放回了消防队的仓库，一次也没用过，他希望一直如此。
+Then Maya spoke from the public seats, because she was not a councillor; she was only a **constituent** who lived in that **constituency**, and every constituent had three minutes.  
+接着 Maya 在旁听席上发言，因为她不是议员；她只是住在这个选区的一个选民，每个选民有三分钟。
 
-The **cord** and the metal **rod** from Finn's bag were in a police box somewhere, with a label on them, and the **hatch** in the **valve** house had been closed with steel for good.  
-Finn 包里的那截绳子和那根金属棍，贴着标签躺在警局的某个箱子里；阀门房的舱口已经被钢板永久封死了。
+She did not talk about the future, which she could no longer see; she talked about the table, family by family, and what each of them had lost and wanted.  
+她没有谈未来，她再也看不见未来了；她谈的是那张表，一家一家地讲，每家失去了什么、想要什么。
 
-The police **bust** of Harbour First had found nothing more, Nora said, but the **adverse** news had followed Hale all the way up the hill, and in the hotel **lounges** people had stopped saying his name.  
-Nora 说，警方对“港口优先”的搜捕没再查出什么；可那些不利的消息一路跟着 Hale 上了山，酒店休息室里的人已经不再提他的名字了。
-
-I stopped at the corner to let a bus pass and **staggered** a little on the wet stones, and laughed at myself, and went home to write it all down.  
-我在街角停下让一辆公交车过去，在湿石板上踉跄了一下，自己笑了，然后回家把这一切都记了下来。
+"I cannot tell you what will happen," she said. "I can only tell you who lives here."  
+“我没法告诉你们会发生什么，”她说，“我只能告诉你们，谁住在这里。”
 
 
-**新词：** prince（n. 王子，亲王），coup（n. 政变），exile（n. 流亡；流亡者），lodge（n. 山林小屋，旅馆），frontier（n. 边界，边疆），shuttle（n. 班车，穿梭巴士），scenery（n. 风景，景色），splendid（adj. 壮丽的，极好的），luggage（n. 行李），lounge（n. 休息室），oak（n. 橡树；橡木），courtesy（n. 礼貌，礼遇），presume（v. 推测，假定），compliment（n./v. 赞美，恭维），fabulous（adj. 极好的，棒极了的），wit（n. 机智，风趣），exaggerate（v. 夸大），absurd（adj. 荒唐的），embassy（n. 大使馆），pint（n. 品脱（一杯啤酒）），chap（n. 家伙，小伙子（英式口语）），thou（pron. 你（古英语））
+The council voted eleven to two to reject the buyout and to approve the cooperative.  
+议会以十一票对两票否决了收购计划，批准了合作社。
 
-**复习：** trustee, tribunal, editorial, stab, derivative, reservoir, explosive, surveillance, slam, dash, lid, anchor, legendary, shrug, valve, custody, trial, brutal, hostage, instrumental, batter, streak, scout, ram, corps, cord, rod, hatch, bust, adverse, stagger
+It was the **downfall** of a plan that had seemed certain in June; the radio called it a **slump** in confidence, and Voss called it a disaster for the city's **prosperity**.  
+这是一个六月时看起来板上钉钉的计划的垮台；电台说这是信心的一次下滑，Voss 说这是这座城市繁荣的一场灾难。
+
+The province announced the next day that it would look at Hale's company, and Mrs Abara said she would not be a **nominee** in the spring, but that she would **nominate** Maya, if Maya wanted it.  
+第二天，省里宣布要调查 Hale 的公司；Abara 太太说她春天不会当候选人，可如果 Maya 愿意，她会提名Maya。
+
+Maya said she would think about it, and that thinking about it was already new, because a year ago she would have waited to see.  
+Maya 说她会考虑，而光是“考虑”这件事就已经是新的了，因为一年前，她会等着先看见。
+
+Somebody called it the **advent** of a new **electoral** map on Pier Road; Eleanor said it was the advent of snow, and she was cold, and she wanted to go home.  
+有人说这是码头路新选举版图的到来；Eleanor 说这是雪的到来，她冷了，想回家。
+
+The **undertaking** ahead was huge, and money for it was **scarce**, but for the first time in a year it seemed a **genuine** possibility, even a **desirable** one, to stay.  
+前面的工程很大，钱又很少，可一年来第一次，留下来看起来真的有可能，甚至是值得的。
+
+Outside the **arena** the families made a small **parade** down the hill in the snow, singing badly, and nobody told them to stop.  
+冰球馆外，那些人家冒着雪排成一支小小的游行队伍走下山，歌唱得很难听，也没人叫他们停。
+
+
+At eleven that night my phone lit up, and it was Hale.  
+那天夜里十一点，我的手机亮了，是 Hale。
+
+I looked at his name for a long time, and I did not answer.  
+我看着他的名字看了很久，没有接。
+
+Leo told me later that in computer clusters, when a new leader is chosen, messages from the old leader carry an old number, and the others simply refuse them.  
+Leo 后来告诉我，在电脑集群里，选出新的领头者之后，旧领头者发来的消息带着一个旧编号，其他的机器干脆拒收。
+
+That was what it felt like: his call had an old number on it.  
+那种感觉就是这样：他的电话上带着一个旧编号。
+
+Later, Cho held a short reading in her basement, just for the tide, and in both of the other cities it was snowing.  
+后来，Cho 在她的地下室办了一次很短的站读，只是为了记潮；另外两座城里，都在下雪。
+
+
+**新词：** arena（n. 体育馆，竞技场；舞台），assembly（n. 集会；组装；议会），petition（n. 请愿书），slate（n. 候选人名单；石板），chant（n./v. 口号，反复呼喊），momentum（n. 势头，动力），practically（adv. 几乎；实际上），clergy（n. （统称）神职人员），drastically（adv. 大幅度地，剧烈地），remarkably（adv. 非常，出奇地），readily（adv. 容易地；乐意地），rig（n. （钻探等的）设备，架子），divert（v. 转移，使改道），incur（v. 招致，承担（费用）），constituent（n. 选民；组成部分），constituency（n. 选区；选民），downfall（n. 垮台；败因），slump（n./v. 暴跌，衰退），prosperity（n. 繁荣），nominee（n. 被提名人，候选人），nominate（v. 提名），advent（n. 出现，到来），electoral（adj. 选举的），undertaking（n. 大事，任务，工程），scarce（adj. 稀少的，缺乏的），genuine（adj. 真正的；真诚的），desirable（adj. 令人向往的；理想的，有加分的），parade（n. 游行）
+
+**复习：** hatch, rod, legendary, orchestra, accustom, realization, pragmatic, spontaneous, optimism, handicap, quest, lengthy, instrumental, brutal, adverse, corps, bust, ram, foremost, exert, contingent, entail, constrain, creator, decisive, streak, priest, cathedral, aide, archive, invoice, subsidiary, memo, purchaser
 
 ---
 
-## Ch. 25 · The Appraisal｜第 25 章 · 估价（January）
+## Ch. 25 · Building｜第 25 章 · 开工（April）
 
-Maya **embarked** on her first term as a councillor in January, a year after the storm, and the first thing she did was ask for a list.  
-一月，风暴过去一年，Maya 开始了她作为议员的第一个任期；她做的第一件事是要一份清单。
+Work on Pier Road **commenced** on the first dry day of April, with a cup of tea and a speech by Eleanor that lasted eleven seconds.  
+码头路的工程在四月第一个不下雨的日子开始了，先喝了一杯茶，Eleanor 讲了一段十一秒的话。
 
-The list was every house on Pier Road that Saltgrass still owned: fourteen of them, empty, their windows covered with boards.  
-清单上是 Saltgrass 在码头路仍然持有的每一栋房子：一共十四栋，空着，窗户钉着木板。
+"Build it well," she said. "We are not doing this twice."  
+“好好建，”她说，“这事我们不干第二遍。”
 
-As her **aide**, two days a week, I put the list together, and I noticed that the **bureaucracy** of the city moved much faster for a councillor than it had for a man with a notebook.  
-作为她一个星期两天的助手，我把清单整理出来；我发现，市里的官僚机构为一位议员办事，比为一个拿着本子的人办事快多了。
+I had moved back into the attic in January; Eleanor had never rented it, of course, and my drawings were still on the **rack** in the **shed**.  
+一月份我就搬回了阁楼；Eleanor 当然从没把它租出去，我的那些图也还在棚子里的架子上。
 
-
-Hale had not given up; he had only changed his coat.  
-Hale 没有放弃；他只是换了件外套。
-
-In the second week of January, city inspectors came to Pier Road to **inspect** the houses that had been sick, and they were not the inspectors Mrs Abara would have sent.  
-一月的第二个星期，市里的检查员来到码头路，要检查那些生过病的房子；他们不是 Abara 太太会派来的那种检查员。
-
-They brought an **appraisal** of every house, done by a company on the hill, and the numbers were very low.  
-他们带来了每栋房子的估价，是山上一家公司做的，数字非常低。
-
-Their **assertion** was simple: after a year of engine water, the houses nearest the well were not fit to **inhabit**, and the families should be glad to sell at any price.  
-他们的说法很简单：泡了一年引擎废水，离井最近的那些房子已经不适合居住了，住户们能卖出去就该偷着乐了。
-
-Nobody said who wanted to buy, but the threat was **implicit** in every page.  
-没人说是谁想买，可每一页都暗含着威胁。
+The cooperative hired me as its **coordinator**, at half of what Hale had paid me, and I have never been happier to earn less.  
+合作社雇我当协调人，薪水只有 Hale 给的一半，可我从没这么高兴少挣钱。
 
 
-Tom's kitchen was on the list, and the inspectors wanted it closed.  
-Tom 的厨房在名单上，检查员要关掉它。
+The vote in the **arena** was still all anyone talked about in January: the **assembly** on the ice, the **clergy** in the front row, the **petition** at the door, and Voss's people **chanting** outside.  
+一月里，大家谈的还是冰球馆里的那次表决：冰面上的大会，坐第一排的神职人员，门口的请愿书，还有 Voss 的人在外面齐声喊。
 
-A week later a man in a good coat came to see him with a different offer: a big restaurant chain from the hill wanted to buy the kitchen and open one of its places there.  
-一个星期后，一个穿好大衣的人带着另一个提议来找他：山上一家大型连锁餐厅想买下这间厨房，在那儿开一家分店。
+The radio had called the result a **slump**; Voss called it the **downfall** of the city's **prosperity**, and said the plan had lost its **momentum** because of one man with a notebook.  
+电台说这个结果是一次下滑；Voss 说这是城市繁荣的垮台，还说计划之所以失了势头，全怪一个拿着笔记本的人。
 
-"A **franchise**," the man said; "you keep the building, you get a share, and we bring the menu."  
-“特许经营，”那人说，“楼归你，你拿一份分成，菜单我们来出。”
+Adebayo said the plan had been **rigged** to **divert** public money, and that the city would have **incurred** the cost; the province agreed, **readily**, once the papers were in front of it.  
+Adebayo 说，这个计划被操纵来转移公共资金，代价本来要由市里承担；文件一摆到省里面前，省里就爽快地同意了。
 
-Tom looked at the menu, which was the same **generic** meat sandwich and chips you can eat in any city in the world.  
-Tom 看了看菜单，就是你在世界上任何一座城市都吃得到的那种普通的肉夹面包和薯条。
+For the spring election Voss had a **slate** of names, and Mrs Abara had **nominated** Maya, who was now a **genuine** **nominee** for the first time in her life, in a **constituency** she knew house by house.  
+春季选举，Voss 拿出一整份候选人名单，Abara 太太则提名了 Maya；Maya 这辈子第一次成了一个真正的候选人，而那个选区她一家一家都认得。
 
-"My **specialty** is fish soup," Tom said, "and it has fed three hundred people a day for twenty years; your menu would not feed a cat."  
-“我的拿手菜是鱼汤，”Tom 说，“它二十年来每天喂饱三百个人；你这菜单连一只猫都喂不饱。”
+The **electoral** map of the city had changed **remarkably** in a year; **drastically**, Nora wrote, and **practically** nobody had seen it coming.  
+一年里，这座城的选举版图变得出奇地多；Nora 写道，变得很剧烈，而且几乎没人预见到。
 
-The man in the good coat left his card on the counter, and Tom used it to **prop** up the short leg of a table.  
-那个穿好大衣的人把名片留在柜台上；Tom 拿它垫在一张桌子的短腿下面。
-
-
-Maya asked the provincial water **bureau** to send its own people.  
-Maya 请省水务局派他们自己的人来。
-
-Under the new law, testing was **mandatory** and the results were public, and the **advisory** board from Pier Road had the right to **supervise** every test.  
-按照新法律，检测是强制性的，结果公开，而码头路的顾问委员会有权监督每一次检测。
-
-Dr Rose sat on the board, with Tom, Ben and a young woman from the **chapel** who had been sick since spring.  
-Rose 医生在委员会里，还有 Tom、Ben，以及一个从春天起就生病、以前去小教堂的年轻女人。
-
-Under their **supervision**, the **bureau** tested every one of the fourteen houses, and Tom's kitchen twice.  
-在他们的监督下，水务局把那十四栋房子挨个测了一遍，Tom 的厨房测了两遍。
-
-Since the **valve** had been closed in November, the grey points in the ground had fallen by more than half; the houses were drying out, the way a fever breaks.  
-自从十一月阀门关上，地底下的灰色光点已经减少了一半多；房子正在慢慢变干，就像高烧退下去一样。
-
-The **bureau**'s **appraisal** of the houses was three times higher than the hill's.  
-水务局对这些房子的估价，比山上那份高了三倍。
+Money for building was **scarce**, but staying seemed **desirable** now, and the **undertaking** had begun the way the families had marched down the hill in their small **parade**: without anyone's permission.  
+盖房的钱很少，可现在留下来显得值得了；这项工程开始的样子，就像那些人家排成小小的游行队伍走下山时那样：没等任何人批准。
 
 
-The city could not **veto** a sale between private owners, but Maya found another way.  
-私人之间的买卖，市里不能否决，可 Maya 找到了另一条路。
+Bayline won the **contract** to raise the houses, and Elena chose the **contractor** herself, after a long meeting and three phone calls to people she trusted.  
+Bayline 拿下了把房子架高的合同，Elena 亲自挑了承包商，开了一个很长的会，又给三个她信得过的人打了电话。
 
-In **accordance** with the **tribunal**'s ruling, Saltgrass had to pay the families for a year of sickness, and Adebayo argued that the money could be paid in houses instead of cash.  
-依照仲裁庭的裁决，Saltgrass 必须为一年的病痛赔偿住户；Adebayo 主张，这笔钱可以用房子来抵，而不用付现金。
+Every piece of **lumber** had to come from a mill she could visit, and every beam had a **serial** number burned into the end.  
+每一根木料都得来自一家她能上门去看的锯木厂，每一根梁的端头都烙着一个序列号。
 
-Saltgrass's **solicitor** questioned the **validity** of the idea for three weeks, and then, because Hale's money was running out, accepted it.  
-Saltgrass 的律师对这个主意的合法性质疑了三个星期；后来，因为 Hale 的钱快用完了，还是接受了。
+"I want to know where everything was **manufactured**," she said. "After this year, I don't trust anything I can't trace."  
+“我要知道每样东西是在哪里生产的，”她说，“过了这一年，我不再信任任何查不到来路的东西。”
 
-It was the first real **concession** the hill had made in a year, and Maya said nothing about it in public, because, she said, you do not laugh at a man while he is still holding the pen.  
-这是山上一年来做出的第一个真正的让步；Maya 在公开场合对此只字未提，因为她说，人家笔还握在手里的时候，你可别笑话他。
+A **scaffold** went up along the whole street, and for a month Pier Road looked like a ship being built in a bottle.  
+脚手架沿着整条街搭了起来；有一个月，码头路看起来像一艘正在瓶子里造的船。
 
-The fourteen houses passed to a new families' association that owned them together, and Mrs Abara agreed to keep its papers.  
-那十四栋房子转给了一个新成立的、由住户们共同持有的协会，Abara 太太答应替它保管文件。
+Leo's **layout** was simple: every house **elevated** by a metre and a half, with the storage below and the kitchens above the water line.  
+Leo 的布局很简单：每栋房子都架高一米半，储物放在下面，厨房在水位线以上。
 
-
-Work on the houses **commenced** in the last week of January.  
-房子的工程在一月的最后一个星期开工。
-
-Leo had six **trainees** from the technical college, all from Lower Harbour, and he taught them on the job, in the cold, with his hands.  
-Leo 带着技术学院来的六个实习生，全是下港人；他在寒风里，在工地上，手把手地教他们。
-
-The **alteration** of each house followed the **layout** we had drawn a year before: the ground floors were opened to let water through, and the living rooms were **elevated** a full metre.  
-每栋房子的改造都按我们一年前画的布局来：一楼敞开让水穿过去，起居室整整抬高了一米。
-
-The street itself would be **paved** again in spring, with stones that let rain into the ground instead of into the houses.  
-街道本身要在春天重新铺一遍，用能把雨水放进地里、而不是放进房子里的石头。
-
-Behind the houses, where the old gardens had died in the salt, Eleanor organised the women of the street to **plow** the ground and **cultivate** saltgrass, the same plant that held the green wall together.  
-房子后面，原来的菜园在盐水里死掉了；Eleanor 组织街上的女人们把地犁开，种上盐草，就是把绿墙绑在一起的那种植物。
-
-Mrs Abara, who would never call herself a **feminist** out loud, said it was the best-organised work crew she had seen in thirty years.  
-Abara 太太从不会大声自称女权主义者，她说这是她三十年来见过的组织得最好的一支施工队。
+The old shops would be **overhauled**, not torn down, and the green wall in front would be **cultivated** like a garden, by the families themselves.  
+老铺子要彻底翻修，不拆掉；前面的绿墙由各家人自己像种花园一样养护。
 
 
-Bayline **terminated** its last **contract** with Harbour Crest that month.  
-那个月，Bayline 终止了和 Harbour Crest 的最后一份合同。
+Finn was the first **trainee** the cooperative hired, working under an old **carpenter** called Joe.  
+Finn 是合作社雇的第一个学徒，在一个叫 Joe 的老木匠手下干活。
 
-Elena signed the letter herself, at the top of the company **hierarchy**, with nobody above her to ask.  
-Elena 亲自签了那封信；她站在公司等级的最顶端，上面再没有人需要请示。
+Joe's **specialty** was doors, and he said a door was the only part of a house that had to be right twice: once when it opened and once when it closed.  
+Joe 的专长是做门，他说门是房子里唯一一样必须对两次的东西：开的时候一次，关的时候一次。
 
-She said that for years she had been a **subordinate** in two places, at work and at home, and that it was strange to sign a letter that nobody had told her to sign.  
-她说，这些年她在两个地方都是下属，在公司和在家里；签一封没人叫她签的信，感觉很奇怪。
+He was strict about **punctuality**; if Finn was late, Joe said nothing, and simply started the job without him, which Finn found worse than shouting.  
+他对守时很严；Finn 要是迟到，Joe 什么也不说，直接不等他就开工，Finn 觉得这比挨骂还难受。
 
-Then she put the pen down and went to Pier Road to carry **timber** with the **trainees**, because, she said, the top of a **hierarchy** is a cold place to sit.  
-然后她放下笔，去码头路跟实习生们一起扛木料，因为她说，等级的顶端坐着太冷了。
+In the third week Finn finished his first door alone, and Joe **inspected** it for a long time, opened it, closed it, and said, "Again."  
+第三个星期，Finn 独自做完了他的第一扇门；Joe 检查了很久，开了开，关了关，说：“再来。”
 
-
-The Ledger's **subscriptions** had doubled since the storm, and Nora hired a second reporter, a young man from the **chapel** who had written to her to say he had been wrong about everything.  
-风暴以来，《Ledger》的订阅翻了一番，Nora 又雇了一名记者，一个以前去小教堂的年轻人；他写信给她，说自己在所有事情上都错了。
-
-"Not everything," Nora told him; "you were right that the city didn't care about you; you were wrong about why."  
-“不是所有事情，”Nora 对他说，“你说这座城不在乎你，这一点你说对了；你错在原因上。”
-
-She said the new paper would be one of **inclusion**: the hill, the pier, the **chapel**, all on the same pages.  
-她说，新的报纸要讲包容：山上、码头、小教堂，都登在同样的版面上。
-
-Adebayo wrote a column for it about the **racism** of the "real harbour people" talk, and about his grandmother, who had come here on a boat in 1962 and fished from the same pier as Martin's father.  
-Adebayo 给报纸写了一篇专栏，谈“真正的港口人”那套说法里的种族主义，也谈他的祖母：她 1962 年坐船来到这里，和 Martin 的父亲在同一个码头打鱼。
+The second one, Joe said nothing about at all, which was the highest praise he had.  
+第二扇，Joe 一个字都没说，这是他能给的最高评价。
 
 
-At the end of the month, Maya spoke at her first full council meeting.  
-月底，Maya 在她的第一次议会全体会议上发言。
+Not everything was simple.  
+也不是事事都顺。
 
-She asked the council to send a letter to the **legislature**, supporting the **amended** Water Act, which had **abolished** the old cooling rule, and asking for the same **parliamentary** **committee** to look at engine **reservoirs** in every city in the province.  
-她请市议会给省议会写信，支持修订后的《水法》（它废除了那条旧的冷却规定），并请同一个议会委员会去查全省每座城市的引擎蓄水池。
+An **appraisal** of the street came back from the bank, much lower than anyone had expected, and for a week it looked as if the loan might be **terminated**.  
+银行对这条街的估价出来了，比所有人预料的都低得多；有一个星期，贷款看起来可能会被终止。
 
-The law the province had **enacted** in December, she said, was only as good as the next city that used it.  
-她说，省里十二月颁布的那部法律，好不好，要看下一座城用不用它。
+Adebayo found that the man who did the **appraisal** had used the old buyout maps, which showed Pier Road under water, and the bank quietly did it again.  
+Adebayo 发现做估价的人用的是收购计划那套旧地图，图上码头路泡在水里；银行悄悄地重新估了一遍。
 
-The council voted for it, even two members from the hill, and it was, Nora said, the first time in a decade that the city had voted **unified** on anything to do with Pier Road.  
-市议会投了赞成票，连山上的两位议员也投了；Nora 说，这是十年来这座城第一次在跟码头路有关的事情上团结一致地投票。
+A man from a national chain of cafés came to Tom's kitchen with a bright **brochure** and offered him a **franchise**: new tables, a new name, and a cut of everything.  
+一家全国连锁咖啡店的人拿着一本亮闪闪的宣传册来到 Tom 的厨房，要给他一个特许经营权：新桌子、新名字，什么都分一成。
 
-The **municipal** record of that meeting was the shortest I ever had to write: one motion, one vote, no arguments.  
-那次会议的市政记录，是我写过的最短的一份：一项动议，一次投票，没有争论。
+The coffee would be **generic**, the cups would be generic, and the **merchandise** on the wall would come from a warehouse.  
+咖啡是没有特色的，杯子是没有特色的，墙上的商品都会从仓库里运来。
 
-On the way out, the mayor told Maya she could have **autonomy** over the Pier Road budget, which was small, and she thanked him as if it were large.  
-出门时，市长告诉 Maya，码头路的预算可以由她自主支配；那笔预算很少，可她道谢的样子，好像它很多。
-
-By the door there was a **rack** of coats, and hers was the only one with a grey **feather** pinned to it; she said it was from the rocks below the harbour light, and that she would wear it until the seals came back.  
-门边有一排挂外套的架子，只有她那件的上面别着一根灰色羽毛；她说那是从港灯下面的礁石上捡来的，她要一直戴着，直到海豹回来。
-
-The law had been changed, the houses were drying, and Hale had made his **concession**; only one question was left for the **tribunal**, and it would be answered in March.  
-法律改了，房子在变干，Hale 也作出了让步；仲裁庭只剩一个问题，三月就会有答案。
+Tom listened to the whole **pitch**, thanked the man, and said his kitchen had a **subscription** already: the street, every day at noon.  
+Tom 听完了整套推销，谢过那人，说他的厨房早就有一份订阅了：这条街，每天中午。
 
 
-**新词：** embark（v. 着手，开始（on）；上船），inspect（v. 检查），appraisal（n. 估价；评估），assertion（n. 断言，说法），inhabit（v. 居住于），implicit（adj. 暗含的，不言明的），franchise（n. 特许经营（权）），generic（adj. 普通的，无品牌的），specialty（n. 特色菜，专长），prop（v. 支撑，垫），supervise（v. 监督），supervision（n. 监督），commence（v. 开始），trainee（n. 实习生，学员），alteration（n. 改动，改造），elevate（v. 抬高，提升），pave（v. 铺（路）），plow（v. 犁（地）（英式 plough）），cultivate（v. 种植，培养），terminate（v. 终止），subscription（n. 订阅（费）），rack（n. 架子）
+A teacher from the **faculty** of engineering brought her students down to see the work, and they asked me questions I could answer.  
+工程系的一位老师带着学生下来看工程，他们问的问题我都答得上来。
 
-**复习：** aide, bureaucracy, bureau, mandatory, advisory, chapel, valve, veto, accordance, tribunal, solicitor, validity, concession, layout, feminist, contract, hierarchy, subordinate, timber, inclusion, racism, legislature, amend, abolish, parliamentary, committee, reservoir, enact, unify, municipal, autonomy, feather
+One of them asked how we had decided on the **division** of the houses, and I said we hadn't; the families had, around Elena's kitchen table.  
+有个学生问我们是怎么决定房子的划分的，我说不是我们定的，是那些人家围着 Elena 的厨房桌子定的。
+
+Elena **supervised** the whole site from a folding chair, and nobody dared to argue with her **supervision**, not even the **contractor**.  
+Elena 坐在一把折叠椅上监督整个工地，谁也不敢对她的监管说半个不字，连承包商也不敢。
+
+In the evenings she sat in Eleanor's kitchen with a glass of wine, and once, only once, she put her head down on the table and laughed until she cried.  
+晚上，她端着一杯酒坐在 Eleanor 的厨房里；有一次，只有一次，她把头趴在桌上，笑到哭了出来。
+
+By the end of April the first house had a roof, a kitchen **cabinet** and a front door made by Finn.  
+到四月底，第一栋房子有了屋顶，有了一个厨房橱柜，还有一扇 Finn 做的前门。
+
+The city came to **pave** the street in May; we were about to **embark** on the hardest part, Leo said, which was waiting for things to dry.  
+市里五月来给这条街铺路；Leo 说，我们就要开始最难的那部分了：等东西干透。
+
+
+**新词：** commence（v. 开始），coordinator（n. 协调人，统筹），contractor（n. 承包商，包工头），lumber（n. 木材，木料），serial（adj. 连续的；序列（号）），manufacture（v. 制造，生产），scaffold（n. （建筑）脚手架），layout（n. 布局，设计），elevate（v. 抬高，提升），overhaul（v. 彻底检修；全面改革），cultivate（v. 种植，培养），trainee（n. 实习生，学员），carpenter（n. 木匠），specialty（n. 特色菜，专长），punctuality（n. 守时），inspect（v. 检查），appraisal（n. 估价；评估），terminate（v. 终止），brochure（n. 宣传册，小册子），franchise（n. 特许经营（权）），generic（adj. 普通的，无品牌的），merchandise（n. 商品，货物），subscription（n. 订阅（费）），faculty（n. （大学）院系；全体教员），division（n. 部门；分配；除法），supervise（v. 监督），supervision（n. 监督），cabinet（n. 柜子；内阁），pave（v. 铺（路）），embark（v. 着手，开始（on）；上船）
+
+**复习：** rack, shed, arena, assembly, clergy, petition, chant, slump, downfall, prosperity, momentum, rig, divert, incur, readily, slate, nominate, genuine, nominee, constituency, electoral, remarkably, drastically, practically, scarce, desirable, undertaking, parade, contract, pitch
 
 ---
 
-## Ch. 26 · Maya's Choice｜第 26 章 · Maya 的选择（February）
+## Ch. 26 · The Return｜第 26 章 · 回头（May）
 
-In February Cho finished her **lengthy** study of the creatures' new sound, the one she had thought might **denote** a name.  
-二月，Cho 完成了她对生物那个新声音的漫长研究，就是她认为可能代表一个名字的那个声音。
+In May I learned that Hale had been charged.  
+五月，我得知 Hale 被起诉了。
 
-It had appeared in Ben's singing on forty **consecutive** nights in the autumn, and **invariably** at the same place in the song, just after the sound for the tide.  
-去年秋天，它在 Ben 的歌声里连续出现了四十个晚上，而且总是在歌里的同一个位置，紧跟在表示潮水的那个声音后面。
+He had spent the winter abroad, in a small country where there had been a **coup** two years before, and where, Nora said, a man with money could live like a **prince** and nobody asked questions.  
+他整个冬天都待在国外，在一个两年前发生过政变的小国家；Nora 说，有钱人在那里可以活得像个王子，没人问东问西。
 
-Cho had compared it with every recording she had, and she was now sure: it was the sound the creatures had always made when Maya spoke for them.  
-Cho 把它和她所有的录音作了比较，现在她确定了：那正是每次 Maya 替它们说话时，生物们总会发出的声音。
+He had called it a holiday; the papers called it **exile**, and his own lawyer called it "a period of rest".  
+他说那是度假；报纸说那是流亡；他自己的律师说那是“一段休养期”。
 
-"They are not only saying the tide," she said; "they are saying the tide and Maya, together, as if one were the **creator** of the other."  
-“它们说的不只是潮水，”她说，“它们说的是潮水和 Maya，连在一起，好像一个是另一个的创造者。”
+Then, two weeks before the **trial**, he came home, through the front door of the airport, and took the airport **shuttle** into the city like anyone else.  
+然后，在开庭前两个星期，他回来了，从机场正门走出来，像其他人一样坐机场班车进了城。
 
-
-Maya did not like it at all.  
-Maya 一点都不喜欢这个说法。
-
-For a year she had kept her promise and had not used the readings, not once, **albeit** with great difficulty, and now the creatures were calling her by name in sick people's mouths.  
-一年来，她信守诺言，一次都没用过站读，虽然很艰难；可现在，生物们却借着病人的嘴叫她的名字。
-
-"I spent my whole life **accustomed** to being their voice," she said; "I have just learned to be my own; I will not go back."  
-“我这一辈子都习惯了做它们的声音，”她说，“我才刚学会做我自己的；我不会回去了。”
-
-But Ben was still singing, and the **tribunal** still had its last question, and in the end she agreed to one last reading, on her own terms.  
-可 Ben 还在唱，仲裁庭还剩最后一个问题；最后她同意再做一次站读，按她自己的条件来。
+Nora said he had spoken to the **embassy** before he left and made sure nobody would stop him at the **frontier**.  
+Nora 说，他走之前跟大使馆打过招呼，确保在边境上没人会拦他。
 
 
-Cho held it in her basement on a cold night in the middle of the month.  
-那个月中旬一个寒冷的夜里，Cho 在她的地下室里主持了这次站读。
+By May the **scaffold** had come down from the first houses, the street had been **paved**, and I was busy as the **coordinator**, checking the **serial** number on every piece of **lumber** from the mill.  
+到五月，第一批房子的脚手架拆了，街道也铺好了；我当协调人忙得团团转，核对锯木厂运来的每一根木料上的序列号。
 
-For the first time, Maya stood for two things at once: for the creatures, and for herself, a **dual** place that Cho said she had never tried in thirty years.  
-Maya 第一次同时代表两样东西：代表生物，也代表她自己；Cho 说，这种双重的位置，她三十年来从没试过。
+Elena still **supervised** everything, and her **supervision** was famous; nobody had ever seen a site where everything was **manufactured** exactly where she said it was.  
+Elena 还在监督一切，她的监管出了名；谁也没见过一个每样东西都确实在她说的地方生产的工地。
 
-Ben stood for the well, now closed, and I stood, as always, for the record.  
-Ben 代表那口如今已经封上的井，而我照旧代表记录。
+Joe the **carpenter**, whose **specialty** was doors, still talked to Finn about **punctuality**, and Finn was never late now.  
+专长是做门的木匠Joe，还在跟 Finn 讲守时，Finn 现在一次也不迟到了。
 
-For a long time Maya was silent, and I could feel her **exert** herself against something, the way a swimmer pushes against a current.  
-Maya 沉默了很久，我能感觉到她在用力对抗着什么，就像游泳的人顶着水流往前推。
+The houses had been **elevated**, the old shops were being **overhauled**, the **layout** and the **division** of each house had been **inspected** twice, and the families had begun to **cultivate** the wall like a garden.  
+房子都架高了，老铺子正在翻修，每栋房子的布局和划分都检查了两遍，各家也开始像种花园一样养护那道墙。
 
+Tom had put the café company's **brochure** in a kitchen **cabinet**, next to its offer of a **franchise** and a list of its cheap **merchandise**, and said the only **subscription** he needed was the street.  
+Tom 把咖啡公司的宣传册塞进厨房橱柜，旁边是他们的特许经营合同和一张便宜商品的清单；他说，他唯一需要的订阅就是这条街。
 
-Then she said she was in the clear city again, the one with the glowing bay and no fog.  
-然后她说，她又到了那座晴朗的城，就是那座海湾发光、没有雾的城。
-
-It was night, and there was a crowd in a small hall, and an old man was standing up in front of them, tall, with white hair.  
-那是夜里，一个小礼堂里挤满了人，一位高个子、白头发的老人在他们面前站了起来。
-
-He was telling them that someone from the hill had offered him a new boat to vote a certain way, and that he had said no.  
-他在告诉他们，山上有人给了他一条新船，要他按某种方式投票，而他拒绝了。
-
-Nobody had asked him to say it; it was **spontaneous**, Maya said, and his hands were shaking, and the room was so quiet you could hear the sea.  
-Maya 说，没有人要求他说出来；那是自发的，他的手在抖，屋里静得能听见海的声音。
-
-Then, in the creatures' slow voice: "The one who speaks first is not alone for long."  
-接着，她用生物那种慢悠悠的声音说：“先开口的人，不会孤单太久。”
-
-When she opened her eyes, she was crying, and she did not know why, and neither did any of us.  
-她睁开眼睛的时候在哭，她不知道为什么，我们也都不知道。
+The bank had not **terminated** the loan; the work had **commenced**, and we had **embarked** on the long part: waiting.  
+银行没有终止贷款；工程已经开始，我们踏上了最漫长的那一段：等待。
 
 
-Three days later, Julian Hale came to her office.  
-三天后，Julian Hale 来到了她的办公室。
+Three days later he asked me to meet him for a drink in an old pub on the hill, with **oak** tables and a view of the bay.  
+三天后，他约我在山上一家老酒吧喝一杯，那里有橡木桌子，窗外就是海湾。
 
-It was the first time in a year that he had been in a room with any of us, and Nora's words came back to me: this kind of **scrutiny** always ends with a face.  
-这是一年来他第一次和我们中的任何一个人待在同一间屋子里；我想起了 Nora 的话：这种审查最后总会落到一张脸上。
+I said yes, and I told Elena, Cho and Martin that I had said yes, which was the first rule I had made for myself.  
+我答应了，然后把这件事告诉了 Elena、Cho 和 Martin；这是我给自己定的第一条规矩。
 
-He was charming, of course; he paid Maya a **compliment** on her election and on her **courtesy** to the **chapel** people, and he made a joke about Grant Voss that was full of **wit**.  
-他当然很有魅力；他称赞了 Maya 的当选，还称赞她对小教堂那些人的礼遇，又讲了一个关于 Grant Voss 的笑话，妙语连珠。
+He was already there, with two **pints**, and he stood up when I came in, as if I were someone he **adored**.  
+他已经到了，面前放着两品脱啤酒；我进门时他站了起来，好像我是一个他非常喜爱的人。
 
-He said Varga's stories were **exaggerated**, that the old man was a **prince** without a country who had lost money in a **coup** and had been angry ever since.  
-他说 Varga 的那些故事都夸大了，那个老头不过是个没有国家的王子，在一场政变里赔了钱，从此一肚子火。
-
-"I **presume** you have read his letter," he said; "a letter from a man in **exile**, who cannot even visit his own **embassy**, is not evidence; it is a complaint."  
-“我想你已经读过他那封信了，”他说，“一个连自己国家的大使馆都进不去的流亡者，他的信不是证据；那是一份抱怨。”
+He looked thinner, and very sorry, and the **scenery** behind him was so beautiful that it seemed arranged.  
+他看起来瘦了，满脸歉意；他身后的风景美得像是特意布置好的。
 
 
-Then he made his offer, and it was the same offer he had made her once before, almost word for word.  
-然后他提出了他的条件，跟他以前向她提过的那个几乎一字不差。
+He apologised, **aptly** and at length: for the pressure, for the long hours, for "any misunderstanding" about the model.  
+他道了歉，道得很得体，也很长：为那些压力，为那些加班，为模型上“任何误会”。
 
-He would pay for a new clinic for Lower Harbour, a **splendid** one, with Dr Rose at its head, if the council would stop pushing the **tribunal**'s last question.  
-他会出钱为下港建一座新诊所，一座气派的诊所，由 Rose 医生来负责，只要市议会不再追问仲裁庭的最后一个问题。
+He said he had **agonized** over it all winter, and that he had been wrong to rush me.  
+他说他整个冬天都在为这件事苦恼，他不该催我。
 
-"Be **pragmatic**," he said; "the **valve** is closed, the houses are drying, the law is changed; what is the point of a name?"  
-“务实一点，”他说，“务实一点：阀门关了，房子在变干，法律也改了；一个名字又有什么用呢？”
+He did not **patronize** me; he was much cleverer than that; he told me I had been right, that I had always been right, and that he admired me for it.  
+他没有居高临下地对待我；他比那聪明多了；他说我是对的，我一直都是对的，他为此很佩服我。
 
-Maya listened to him with something close to **admiration**, the way you admire a well-made machine that you are about to switch off.  
-Maya 听他说话时，带着一种近乎欣赏的神情，就像你欣赏一台做工精良、你马上要关掉的机器。
+Then he said that the **trial** would be long and ugly for everyone, and that I could make it shorter.  
+然后他说，审判会很漫长、很难看，对谁都是，而我可以让它短一些。
 
-"No," she said; "and Mr Hale, there is nothing **whatsoever** that you could offer me that would change that."  
-“不，”她说，“Hale 先生，你能给我的任何东西，无论什么，都改变不了这一点。”
-
-He smiled, and said that it had been a **fabulous** meeting, and left.  
-他笑了笑，说这是一次精彩的会面，然后走了。
-
-I saw the **sting** of it in his face, just for a second, at the door; he was not **accustomed** to the word no.  
-就在门口那一瞬间，我在他脸上看到了被刺痛的表情；他不习惯听到“不”这个字。
+"You don't have to lie," he said. "Only don't **exaggerate**. Say you were tired in April. Say you may have been confused. Let the court **presume** it was a mistake."  
+“你不用撒谎，”他说，“只是别夸大。就说你四月份太累了。就说你可能搞糊涂了。让法庭假定那是一个失误。”
 
 
-Two nights later someone knocked on Eleanor's door after ten, which broke one of her rules.  
-两天后的晚上十点多，有人敲 Eleanor 家的门，这违反了她的一条规矩。
+It was **absurd**, and I knew it was absurd, and for about a minute I wanted to do it anyway.  
+这很荒唐，我知道这很荒唐，可有那么一分钟，我还是想照做。
 
-It was a thin, grey man with a small suitcase, and I knew his face from the **archive**: Mr Kell, the **trustee** who had signed for Saltgrass and all its companies.  
-那是一个瘦瘦的、灰扑扑的男人，拎着一个小箱子；我在档案馆里见过他的脸：Kell 先生，替 Saltgrass 和它所有公司签字的那位受托人。
+That is the part I find hardest to tell: not that he tried to **entice** me back, but how easy it felt to go.  
+这是我最难讲出来的部分：不是他想把我引诱回去，而是回去的感觉竟然那么容易。
 
-He said he had been a **marginal** man all his life, a name on other people's papers, and that he had just read in the Ledger about an old man in a hall who told the truth first.  
-他说自己一辈子都是个边缘人物，一个写在别人文件上的名字；他刚在《Ledger》上读到一个老人在礼堂里第一个说出真相的故事。
+His voice did the thing it had always done: it made the room smaller, until there was only him in it, and me, and the problem he could solve for me.  
+他的声音又做了那件它一直在做的事：它把屋子变小，小到只剩下他，和我，和他能替我解决的那个问题。
 
-I had written that story myself, from the reading, as a small piece about courage; I had not thought anyone would take it as an instruction.  
-那个故事是我根据站读写的，作为一篇谈勇气的小文章；我没想到会有人把它当成指令。
+He had **instilled** that in me over nine months, the way you train a dog to sit, with warmth and then without it.  
+九个月来，他把这种东西灌输进了我心里，就像训狗坐下一样：先给温暖，再拿走温暖。
 
-"I signed the order for the pipe," Kell said; "Hale told me what to write; I have his notes; I would like to tell the **tribunal** myself."  
-“装管子的命令是我签的，”Kell 说，“是 Hale 告诉我写什么；我有他的手记；我想亲自告诉仲裁庭。”
-
-
-We sat in the kitchen until two in the morning, and Eleanor made tea and asked him whether he had eaten.  
-我们在厨房里一直坐到凌晨两点，Eleanor 泡了茶，问他吃过饭没有。
-
-He had come down from the **lodge** at the top of the hill, where he had been living since the autumn, and he had left his **luggage** there, all of it except the small suitcase.  
-他是从山顶那家旅馆下来的，他从秋天起就住在那儿；他把行李都留在了那里，只带了这个小箱子。
-
-He said the **lounge** up there had **splendid** **scenery** and an **oak** fire, and that he had not been able to sleep in it for a year.  
-他说那上面的休息室风景极好，还有橡木烧的壁炉，可一年来他在那儿一夜都没睡着过。
-
-"It is the **frontier** of the city," he said, "and I wanted to come back inside it."  
-“那是这座城的边界，”他说，“而我想回到城里面来。”
-
-He had taken the last **shuttle** down, and walked the rest of the way in the rain.  
-他坐末班班车下了山，剩下的路是冒雨走来的。
+I said I would think about it, and he smiled, and I saw that he thought he had won.  
+我说我会考虑，他笑了，我看出他以为自己赢了。
 
 
-Cho said afterwards that the reading had been **indirect** evidence of nothing; a vision cannot prove anything in a court.  
-Cho 事后说，那次站读什么也证明不了，连间接证据都算不上；幻象在法庭上什么都证明不了。
+Then I did what I had promised myself: I did not decide that night.  
+然后我做了我答应过自己的事：那天晚上不做决定。
 
-But it had done its work in a way she had not expected: not through the **tribunal**, but through a newspaper, a story and a scared man.  
-可它以一种她没料到的方式起了作用：不是通过仲裁庭，而是通过一份报纸、一个故事和一个害怕的人。
+I slept, badly, and in the morning I asked three people the same question, separately: Elena, Cho and Finn.  
+我睡了一觉，睡得很差；早上，我分别问了三个人同一个问题：Elena、Cho 和 Finn。
 
-Maya said the **realization** that her vision had moved someone, without her using it, frightened her more than anything Hale had said.  
-Maya 说，意识到她的幻象在她没去用它的情况下打动了某个人，这比 Hale 说的任何话都更让她害怕。
+Elena said no; Cho said no, and asked me what I had written down; Finn said, "What a **bastard**," and then, more slowly, "No. Obviously no."  
+Elena 说不行；Cho 说不行，还问我写下了什么；Finn 说：“这个混蛋。”然后慢慢地说：“不行。当然不行。”
 
-"I do not want to **constrain** anyone," she said; "I only want them to see."  
-“我不想去约束任何人，”她说，“我只想让他们看见。”
+Martin said the whole thing was **crap**, and that I should not **indulge** a man who had never once asked how I was without wanting something back.  
+Martin 说这整件事都是狗屁，我不该纵容一个从来没有不图回报地问过我一句“你好吗”的人。
 
-Cho said that was the most **authentic** thing a reader of the creatures had ever said, and that it was also, unfortunately, impossible.  
-Cho 说，这是一个替生物传话的人说过的最真实的话，可惜的是，它也不可能做到。
-
-**Amid** all this, Dr Rose reported that there had been no new cases for six weeks, and that her **optimism**, which she said she kept in a very small box, was beginning to grow.  
-在这一切之中，Rose 医生报告说，已经六个星期没有新病例了，她那份她说装在一个很小的盒子里的乐观，开始长大了。
-
-Her study of the year had been **thorough**, and her conclusion was plain: close the source, and the body will do the rest.  
-她这一年的研究很彻底，结论也很简单：堵住源头，剩下的交给身体。
-
-Martin, when I told him all this at the **Anchor** over a **pint**, said only: "That Kell is a braver **chap** than he looks," and then, after a long time, "**thou** art," which was a line from the song, and which he said to nobody in particular.  
-我在“锚”酒馆里一边喝着一品脱啤酒一边把这一切讲给 Martin 听，他只说了一句：“那个 Kell 比他看上去勇敢，是个好家伙，”过了很久，又说了一句“汝乃……”，那是那首歌里的一句，他也不是说给谁听的。
-
-I asked whether he thought the old man in the clear city was real, and he said that all the best stories were **absurd** until somebody did them.  
-我问他，觉得那座晴朗城里的老人是真的吗；他说，最好的故事在有人去做之前，都是荒唐的。
+Four voices out of four; I did not need the old rule to count them.  
+四个声音，四票都一样；我不需要那条老规矩来数票。
 
 
-**新词：** lengthy（adj. 漫长的，冗长的），consecutive（adj. 连续的），invariably（adv. 总是，一贯地），creator（n. 创造者，创作者），albeit（conj. 虽然，尽管），accustom（v. 使习惯（be accustomed to）），dual（adj. 双重的），exert（v. 用力；施加（影响）），spontaneous（adj. 自发的，一时冲动的），pragmatic（adj. 务实的），admiration（n. 欣赏，钦佩），whatsoever（adv. 无论什么，丝毫），sting（n. 刺痛；v. 刺），marginal（adj. 边缘的，微小的），indirect（adj. 间接的，拐弯抹角的），realization（n. 意识到，认识），constrain（v. 约束，限制），authentic（adj. 真实的，真正的），amid（prep. 在……之中），optimism（n. 乐观），thorough（adj. 彻底的，详尽的）
+I wrote Hale a short message, and I did not **defer** it, because waiting was what he was good at.  
+我给 Hale 写了一条短消息，没有拖延，因为等待正是他擅长的事。
 
-**复习：** denote, tribunal, scrutiny, compliment, courtesy, chapel, wit, exaggerate, prince, coup, presume, exile, embassy, splendid, valve, fabulous, archive, trustee, lodge, luggage, lounge, scenery, oak, frontier, shuttle, anchor, pint, chap, thou, absurd
+I said I would tell the court exactly what had happened, no more and no less.  
+我说，我会把发生过的事原原本本地告诉法庭，不多也不少。
+
+He did not answer, which I had expected.  
+他没有回复，这在我意料之中。
+
+Two days later his lawyer sent a summons to Finn instead, with a letter that asked him to **fetch** his records from the storm night and bring them to her office.  
+两天后，他的律师给 Finn 发了一张传票，附了一封信，让他去取来风暴那晚的记录，带到她的办公室。
+
+Inside the letter, folded small, was an envelope with money in it, and a note in Hale's hand: "For your sister."  
+信里叠着一个小小的信封，里面装着钱，还有一张 Hale 亲笔写的字条：“给你妹妹的。”
+
+Finn did not **discard** it, and he did not open it again; he brought it straight to Martin, as he had seen me bring my notebook to the table.  
+Finn 没有把它扔掉，也没有再打开；他直接拿去给了 Martin，就像他看见我把笔记本拿到桌上那样。
+
+Martin read the note and said, in the old way people talk in church, "**Thou** must not buy a boy," and put it in an envelope for Adebayo.  
+Martin 读了字条，用人们在教堂里说话的那种老派语气说：“你不可收买一个孩子。”然后把它装进一个信封，交给了 Adebayo。
+
+That evening I took the long way home along the water, and I noticed I was walking at my own speed, not anyone else's, which I had not done for a year.  
+那天傍晚，我沿着水边绕远路回家，注意到自己是按自己的步子在走，而不是别人的；这样走路，我已经一年没有过了。
+
+Nora said Hale had always been a **chap** who believed that everybody had a price; Eleanor said that was because he had never been to her kitchen.  
+Nora 说，Hale 一直是个相信人人都有价码的家伙；Eleanor 说，那是因为他从没来过她的厨房。
+
+It was also, I think, the evening I stopped needing him to be a monster; he was only a man who had **overheard**, long ago, that people would do anything to be told they were special, and had made a career of it.  
+我想，也是在那个傍晚，我不再需要他是个怪物了；他只是一个很久以前无意中听说人们为了被告知自己很特别什么都肯做、并以此为业的人。
+
+Eleanor said he had been **vigorous** in everything except the truth.  
+Eleanor 说，他什么事都干得劲头十足，除了说真话。
+
+
+**新词：** coup（n. 政变），prince（n. 王子，亲王），exile（n. 流亡；流亡者），shuttle（n. 班车，穿梭巴士），embassy（n. 大使馆），frontier（n. 边界，边疆），oak（n. 橡树；橡木），pint（n. 品脱（一杯啤酒）），adore（v. 非常喜爱），scenery（n. 风景，景色），aptly（adv. 恰当地），agonize（v. 苦苦思索，纠结），patronize（v. 居高临下地对待；光顾（商店）），exaggerate（v. 夸大），presume（v. 推测，假定），absurd（adj. 荒唐的），entice（v. 诱使，吸引），instill（v. 逐渐灌输，培养），bastard（n. 混蛋（粗话）），crap（n. 胡扯，废话（粗话）），indulge（v. 纵容；放纵（享受）），defer（v. 推迟），fetch（v. 去拿来，取来），discard（v. 抛弃，丢弃），thou（pron. 你（古英语）），chap（n. 家伙，小伙子（英式口语）），overhear（v. 无意中听到），vigorous（adj. 剧烈的；有力的）
+
+**复习：** trial, scaffold, pave, coordinator, serial, lumber, supervise, supervision, manufacture, carpenter, specialty, punctuality, elevate, overhaul, layout, division, inspect, cultivate, brochure, cabinet, franchise, merchandise, subscription, terminate, commence, embark
 
 ---
 
-## Ch. 27 · The Verdict｜第 27 章 · 裁决（March）
+## Ch. 27 · The Trial｜第 27 章 · 审判（June）
 
-Mr Kell spoke to the **tribunal** on the first Monday of March, in the same wooden room with the same large clock.  
-三月的第一个星期一，Kell 先生在同一间木墙的屋子里、同一座大钟下面，向仲裁庭作证。
+Hale's **trial** began in June, in the provincial court, a grey stone building that looked like an **institution** built to make people feel small.  
+Hale 的审判六月在省法院开庭；那是一栋灰石头楼，看起来像一个专门让人觉得自己渺小的机构。
 
-He was not a good speaker; he read from a paper, his voice was thin, and twice he had to stop and drink water.  
-他不是个会说话的人；他照着稿子念，声音细细的，有两次不得不停下来喝水。
+He was charged with **fraudulent** use of public office: with building a false model to **justify** a plan that would have made his own company rich.  
+他被控以欺诈性的方式滥用公职：做了一个假模型，来为一个能让他自己公司发财的计划辩护。
 
-But he did not **exaggerate** and he did not defend himself, and he brought Hale's own notes, in Hale's neat hand, for every order he had signed.  
-可他没有夸大，也没有为自己辩护；他带来了 Hale 的亲笔手记，用 Hale 工整的字迹写成，对应他签过的每一道命令。
+At the same time the families had brought a civil **lawsuit** against his company, and a small **tribunal** would hear it in the autumn.  
+与此同时，那些人家对他的公司提起了民事诉讼，一个小型审裁处会在秋天审理。
 
-The last note said, of the pipe: "cooling line, Pier Road, as discussed; **dispose** of the old plans."  
-最后一张手记是关于那根管子的：“冷却管线，码头路，照商量的办；把旧图纸处理掉。”
+Outside the court there was a **protest** on both sides, which the papers enjoyed: Voss's people with signs about "the status **quo**", and the families with nothing but their own faces.  
+法院外两边都有人抗议，报纸很爱看：Voss 的人举着关于“现状”的牌子，那些人家除了自己的脸什么都没举。
 
-Kell had not **disposed** of them; he had kept every plan, every note and every **receipt** in a box under his bed for three years.  
-Kell 没有把它们处理掉；三年来，他把每一张图纸、每一张手记、每一张收据都放在床底下的一个箱子里。
-
-
-Hale's **solicitor** tried to **differentiate** between ordering a pipe and ordering what went through it.  
-Hale 的律师试图把“下令装一根管子”和“下令往管子里放什么”区分开来。
-
-A pipe is only a pipe, she said; her client could not be blamed for what other people chose to put into it.  
-她说，管子就是管子；别人选择往里面放什么，不能怪到她的委托人头上。
-
-Then Leo's father **fetched** his own box of papers from the back of the room, and laid the **reservoir** **contract** next to Kell's notes, and the two fitted together like a key and a lock.  
-接着，Leo 的父亲从屋子后面取来了他自己那箱文件，把蓄水池的合同放在 Kell 的手记旁边，两样东西严丝合缝，像钥匙和锁。
-
-Her **assertion** that the pipe was innocent lasted about four minutes.  
-她那套“管子是无辜的”说法，大约撑了四分钟。
+A photographer took a picture of Eleanor, and the **caption** under it in the next day's paper was "Pier Road Waits".  
+一个摄影师拍了 Eleanor，第二天报纸上照片下面的说明文字是“码头路在等待”。
 
 
-The judge did not rush.  
-法官没有着急。
+The week before the **trial** I kept thinking about the pub with the **oak** tables, the two **pints**, and the **scenery** behind Hale's chair.  
+开庭前那个星期，我一直想着那家有橡木桌子的酒吧，那两品脱啤酒，还有 Hale 椅子后面的风景。
 
-She **deferred** her ruling for two weeks, and the city waited, and the waiting was the worst part.  
-她把裁决推迟了两个星期，整座城都在等，而等待是最难熬的部分。
+He had come home from **exile** in a country of **coups** and **princes**, by way of the **embassy** and an airport **shuttle**, and crossed the **frontier** as if he owned it.  
+他从一个满是政变和王子的国家结束流亡回来，先找了大使馆，又坐了机场班车，跨过边境时好像那是他家的。
 
-During those two weeks **anonymous** letters began to **circulate** on the hill, saying that Kell was a sick man and that Maya had used the creatures to frighten him.  
-那两个星期里，山上开始流传一些匿名信，说 Kell 有病，说 Maya 借生物的名义把他吓住了。
+He had apologised **aptly**, said he had **agonized**, and had not **patronized** me once; he had only tried to **entice** me back, asked me not to **exaggerate**, and let the court **presume** a mistake.  
+他道歉道得很得体，说自己很苦恼，一次也没居高临下；他只是想把我引诱回去，叫我别夸大，让法庭假定那是个失误。
 
-A hill newspaper printed a photo of Maya at the standing reading, with a **caption** that said: "Councillor or fortune-teller?"  
-山上一家报纸登了一张 Maya 站读时的照片，图片说明写着：“议员，还是算命先生？”
+Martin still called it **crap**; Finn still called him a **bastard**; Eleanor said he had been **vigorous** in everything except the truth.  
+Martin 还是说这是狗屁；Finn 还是骂他混蛋；Eleanor 说，他什么都干得劲头十足，除了说真话。
 
-Nora read it out in the Ledger office and said it was complete **crap**, but well-made crap, and that she would answer it with numbers, not anger.  
-Nora 在《Ledger》报社里把它念出来，说这完全是胡扯，可是做得挺像样的胡扯；她要用数字回应，而不是用怒气。
+He had **instilled** in me, over nine months, the habit of waiting for him, and it was a habit I could no longer **indulge**.  
+九个月里，他在我身上灌输了等他的习惯，而这个习惯，我再也不能纵容了。
 
-Tom, who did not read hill newspapers, said that whoever had written the letters was a **bastard**, and then apologised to Eleanor for his language, and she said he did not need to.  
-Tom 不看山上的报纸，他说写那些信的人是个混蛋，然后为自己说粗话向 Eleanor 道歉；她说他不必道歉。
+I had not **deferred** my answer, and Finn had not **discarded** the envelope; he had **fetched** it straight to Martin, who had read the note and said "**thou** must not" like a man in church.  
+我没有拖延回答，Finn 也没有扔掉那个信封；他直接拿去给了 Martin，Martin 读了字条，像在教堂里那样说了句“你不可”。
 
-
-The ruling came on the third Friday of March.  
-裁决在三月的第三个星期五下来了。
-
-It was **compact**, eleven pages, and Adebayo read it to the families in Tom's kitchen, standing on a chair.  
-它很简洁，十一页；Adebayo 站在一把椅子上，在 Tom 的厨房里念给住户们听。
-
-The judge found that Julian Hale had made a **deliberate** plan to make Pier Road sick, to buy it cheaply, and to profit from its fall through the **derivative**.  
-法官认定，Julian Hale 制定了一个蓄意的计划：让码头路生病，低价把它买下，再通过那个衍生品从它的衰败中获利。
-
-Saltgrass, Greyline and every company in between were his, in fact if not on paper.  
-Saltgrass、Greyline 以及中间的每一家公司，即使纸面上不是，实际上都是他的。
-
-The province would **prosecute** him, and the families would be the **recipients** of everything Saltgrass still owned.  
-省里将对他提起诉讼，Saltgrass 剩下的一切都将归住户们所有，他们是这些财产的接受者。
-
-Nobody cheered; Tom sat down very slowly, as if he had been standing for a year, and Eleanor put her hand on his shoulder.  
-没有人欢呼；Tom 慢慢地坐了下来，好像他已经站了一整年；Eleanor 把手放在他的肩膀上。
+Nora said Hale was a **chap** who believed everyone had a price, that he had **overheard** the idea in his first year of business and never questioned it, and that people had **adored** him for it.  
+Nora 说，Hale 是个相信人人都有价码的家伙；他做生意第一年就无意中听来这个想法，从没怀疑过，而人们还因此爱他。
 
 
-Hale did not wait for the **trial**.  
-Hale 没有等到审判。
+Hale's lawyer was a **stern** woman with a **liberal** reputation, which, Nora said, was exactly why he had chosen her.  
+Hale 的律师是个很严厉的女人，名声很开明；Nora 说，这正是他选她的原因。
 
-His businesses on the hill went into a **slump** the week after the ruling, as one partner after another **discarded** him the way you **discard** a broken umbrella.  
-裁决之后的那个星期，他在山上的生意一落千丈，合伙人一个接一个地抛弃了他，就像你扔掉一把坏伞。
+She argued that the case was a **nuisance** brought by a few angry families, and that the city had never been **entitled** to more than a model; a model is only an opinion with numbers.  
+她辩称，这个案子是几户愤怒的人家闹出来的麻烦，市里本来就只有权得到一个模型；而模型不过是带着数字的意见。
 
-By April he had left the city, and his lawyers said he would come back for the **trial**, which nobody believed.  
-到四月，他已经离开了这座城；他的律师说他会回来受审，可谁也不信。
+She said the **premier** of the province himself had praised the buyout plan in the spring, which was true, and which was not the question.  
+她说，省长本人春天时就称赞过收购计划；这是真的，可这不是问题所在。
 
-Nora wrote that the **quest** of his whole life had been to own the land below the hill, and that in the end the land had owned him.  
-Nora 写道，他一辈子的追求就是拥有山下那片土地，而到头来，是那片土地拥有了他。
+Then she said that the key witness, the man who had built the model, could not be trusted, because he had agreed with the model for eight months.  
+然后她说，关键证人，也就是做模型的那个人，是不可信的，因为八个月来他一直赞同这个模型。
 
-I thought of what Elena had said about his **obsession** at dinner, and of the boy in the dream who had stopped in the middle of the river, and I did not feel happy, only tired and very clear.  
-我想起 Elena 说过的他在饭桌上的那种执念，想起梦里那个停在河中央的男孩；我并不觉得高兴，只觉得累，也很清醒。
-
-
-The rest of the month was full of small things.  
-这个月剩下的日子，满是小事。
-
-Work on the houses had **commenced** in January, and by the end of March the first three were finished, their living rooms **elevated**, their ground floors open to the tide.  
-房子的工程一月就开工了，到三月底，头三栋已经完工：起居室抬高了，一楼对潮水敞开。
-
-Leo's **trainees** were young, **athletic** and afraid of nothing, and they carried **timber** up ladders as if it weighed nothing.  
-Leo 的实习生年轻、健壮、什么都不怕，扛着木料上梯子，好像木头没有重量。
-
-Leo said the design was an **adaptation** of the green wall: the houses did not fight the water, they let it pass, like the marsh.  
-Leo 说，这个设计是绿墙的一种改造：房子不跟水斗，而是让它过去，就像盐沼那样。
-
-The **bureau** **inspected** each house as it was finished, the **advisory** board came to **supervise**, and under that **supervision** and every test came back clean.  
-每栋房子完工，水务局就检查一次，顾问委员会来监督；在这样的监督下，每一次检测结果都是干净的。
-
-The **appraisal** of the finished houses was higher than before the storm.  
-完工房子的估价比风暴前还高。
+"He changed his story," she said. "He has done it before. **Arguably**, he will do it again."  
+“他改了说法，”她说，“他以前就这么干过。可以说，他还会再这么干。”
 
 
-Behind the houses, the saltgrass the women had **cultivated** was coming up green, and Eleanor walked the rows every morning like a general.  
-房子后面，女人们种下的盐草长出来了，绿油油的；Eleanor 每天早上在一垄垄地之间巡视，像一位将军。
+Then it was my turn.  
+然后轮到了我。
 
-The ground had been **plowed** twice, and she said that in a year the gardens would feed the street again.  
-那块地已经犁了两遍，她说再过一年，这些菜园又能养活这条街了。
+She asked me, in a voice that was almost kind, how a man with no degree could look at numbers **objectively**.  
+她用几乎可以说是温和的声音问我，一个没有学位的人，怎么能客观地看待数字。
 
-Tom's kitchen opened again on a Saturday with his **specialty**, fish soup, and the man in the good coat from the **franchise** company came, ate two bowls, and left without his card.  
-Tom 的厨房在一个星期六重新开张，供应他的拿手菜鱼汤；那家特许经营公司的那个穿好大衣的人来了，喝了两碗，走的时候没留名片。
+She asked whether I had not been tired, confused, under pressure; whether I had not agreed with Mr Hale's correction in April, in writing.  
+她问我当时是不是很累、很糊涂、压力很大；四月份我是不是书面同意过 Hale 先生的修正。
 
-The old card was still **propping** up the table leg; Tom said it was the most useful thing the hill had ever given him.  
-那张旧名片还垫在桌腿下面；Tom 说那是山上给过他的最有用的东西。
+I said yes, I had agreed, and that was exactly the point.  
+我说是的，我同意过，而这恰恰就是关键。
 
-There was a **rack** by the door for the families' boots, and a new **generic** sign on the wall from the **bureau**, saying that the water had been tested and found clean, and Tom framed it.  
-门边有一个放住户们靴子的架子，墙上挂着水务局发的一块新的普通牌子，写着水已检测、结果干净；Tom 把它装进了相框。
+I said there is a difference between a memory and a record: a memory can be talked out of you; a record cannot.  
+我说，记忆和记录是有区别的：记忆可以被人说没；记录不行。
 
+Then I took out my January notebook, worked **independently** of anyone in Hale's company, and read the two numbers out loud, the old one and the new one, line by line, and the **discrepancy** between them, and I did not stop.  
+然后我拿出一月的那个笔记本，那是我在 Hale 公司之外独立做的，把新旧两个数字一行一行地大声念出来，还有它们之间的差异，我没有停。
 
-On the last Sunday of March the city **orchestra** came down the hill and played a free concert on Pier Road, in the open air, in coats.  
-三月的最后一个星期天，城市管弦乐团从山上下来，在码头路露天开了一场免费音乐会，大家都穿着大衣。
-
-It was Mrs Abara's idea, a **collaboration** between the library, the Ledger and the **chapel**, which Brother Amos had opened again as a place where people could sit and be warm.  
-这是 Abara 太太的主意，由图书馆、《Ledger》和小教堂合作促成；Amos 兄弟重新开放了小教堂，让人们可以进去坐坐、取取暖。
-
-People **strolled** up and down the street between the pieces, and children ran in and out of the open ground floors of the new houses.  
-曲目之间，人们在街上来回溜达，孩子们在新房子敞开的一楼里跑进跑出。
-
-Maya sat at the front, in her chair; she had always said her chair was not a **handicap**, but the hill had been, and today the hill had come down to her.  
-Maya 坐在最前面的轮椅上；她一直说，轮椅不是她的障碍，山才是；而今天，山下来找她了。
-
-Nora's **subscriptions** had passed ten thousand, Bayline had **terminated** its last bad **contract**, and Maya's first months as a councillor had **embarked** the city on something that Cho called, carefully, a small **prosperity**.  
-Nora 的订阅超过了一万，Bayline 终止了最后一份坏合同，Maya 当议员的头几个月，让这座城踏上了一段 Cho 小心翼翼地称为“小小的繁荣”的路。
+It was the first time in my life that I had spoken in a room full of strangers and finished.  
+这是我这辈子第一次，在一屋子陌生人面前开口，并且把话说完。
 
 
-The best news came at the end of the concert, from the water.  
-最好的消息在音乐会快结束时传来，是从水里来的。
+She tried to **refute** it; she said a notebook could have been written later.  
+她想驳斥，说笔记本可能是后来补写的。
 
-A **vet** from the university, who had been watching the harbour for Dr Patel, came running up the street to say that two seals were lying on the rocks below the harbour light.  
-一位替 Patel 博士观察港口的大学兽医顺着街跑上来，说港灯下面的礁石上躺着两只海豹。
+Adebayo then showed the court the city's own study from the **archive**, stamped and dated in January, with the same number.  
+接着 Adebayo 向法庭出示了市档案馆里的那份研究报告，一月份盖章、写了日期，数字一模一样。
 
-Martin went down to see them with Finn, the boy from the **valve** house, and they counted them together, twice, to be sure.  
-Martin 带着阀门房的那个男孩 Finn 下去看，他们一起数了两遍，确认没错。
+He showed the court the **invoices**, and Harbourline, and the **memo**, and he did it slowly, so that the jury could follow every step.  
+他出示了发票、Harbourline 和那份备忘录，讲得很慢，好让陪审团跟上每一步。
 
-There were two, then three; and the **orchestra**, which had not been told anything, happened at that moment to be playing the old harbour song.  
-两只，后来又是三只；而什么都不知道的管弦乐团，恰好在那一刻演奏起那首老港口歌。
+He did not need to raise his voice; the papers did the shouting.  
+他不用提高嗓门；那些文件替他喊出来了。
 
-Martin said afterwards that it was a coincidence, and that he did not believe in coincidences, and that he was going to believe in this one.  
-Martin 事后说，这是个巧合，他不相信巧合，可这一个他打算信。
+Finn was called too; Hale's lawyer had hoped his fight on the storm night would **undermine** the families, and that he would be too afraid to speak.  
+Finn 也被传唤了；Hale 的律师本想用他风暴那夜打架的事来削弱这些人家，也指望他会怕得不敢开口。
 
-The families had **inhabited** Pier Road for a hundred years, and for the first time in two, it felt as if they would go on **inhabiting** it.  
-住户们在码头路住了一百年；两年来第一次，大家觉得自己还会继续在这里住下去。
+Instead he put the envelope with Hale's money on the table, and the note, and said: "He tried to buy me. I'm not for sale. That's all."  
+可他把装着 Hale 的钱的信封和那张字条放到桌上，说：“他想收买我。我不卖。就这些。”
 
-There was an **implicit** promise in that feeling, and nobody said it out loud, in case the sea was listening.  
-那种感觉里暗含着一个承诺，可谁也没大声说出来，生怕大海在听。
-
-The last **alteration** on the street was the smallest: Ben painted out the grey word that had once been on Maya's door, though it had been cleaned long ago, and painted a seal there instead, badly, and she kept it.  
-这条街上最后一处改动是最小的：Ben 把 Maya 门上那个灰色的字涂掉了，虽然它早就被擦干净了；他在那儿画了一只海豹，画得很糟，可她留着它。
-
-The road itself would be **paved** in April.  
-街道本身要到四月才铺。
+The **verbal** **abuse** he had expected did not come; the lawyer had no questions for him.  
+他以为会挨一顿言语上的羞辱，可那并没有来；律师对他一个问题都没有。
 
 
-**新词：** dispose（v. 处理掉（of）），differentiate（v. 区分），fetch（v. 去拿来，取来），defer（v. 推迟），anonymous（adj. 匿名的），circulate（v. 流传，传播），caption（n. （图片）说明文字），crap（n. 胡扯，废话（粗话）），bastard（n. 混蛋（粗话）），compact（adj. 紧凑的，简洁的），deliberate（adj. 蓄意的，故意的），recipient（n. 接受者，领受人），slump（n./v. 暴跌，衰退），discard（v. 抛弃，丢弃），quest（n. 追求，探索），athletic（adj. 强健的，运动的），adaptation（n. 改编；适应；改造），orchestra（n. 管弦乐团），collaboration（n. 合作），stroll（v. 散步，溜达），handicap（n. 不利条件，障碍），prosperity（n. 繁荣），vet（n. 兽医）
+The jury was out for one afternoon.  
+陪审团讨论了一个下午。
 
-**复习：** tribunal, exaggerate, receipt, solicitor, reservoir, contract, assertion, derivative, prosecute, trial, obsession, commence, elevate, trainee, timber, bureau, inspect, advisory, supervise, supervision, appraisal, cultivate, plow, specialty, franchise, prop, rack, generic, chapel, subscription, terminate, embark, valve, inhabit, implicit, alteration, pave
+Their decision was **unanimous**: Hale had **breached** the trust of his office, and had used a false model to move public money.  
+他们的决定是一致的：Hale 违背了他公职的信任，用一个假模型调动了公共资金。
+
+The judge spoke **critically** about the **merit** of a system that lets one man decide what is true for a whole city, and about the **ramifications** of that for every city on the coast.  
+法官批判地谈到了一个让一个人替整座城决定什么是真的制度到底有什么价值，也谈到了这件事对沿海每一座城的影响。
+
+Hale would be **penalized** with a large fine and five years without the right to hold any public office, and the province would look again at every plan he had touched.  
+Hale 将被处以一大笔罚款，五年内不得担任任何公职，省里还会重新审查每一个他碰过的计划。
+
+He did not look at me when it was read out; he looked at the window, as if he were already somewhere else.  
+宣判的时候，他没看我；他看着窗户，好像人已经在别的地方了。
+
+
+Outside, Eleanor took my arm and said nothing at all, which was the best thing she could have said.  
+出来以后，Eleanor 挽住我的胳膊，一句话也没说，这是她能说的最好的话。
+
+Martin bought everyone a drink, including the photographer, who had been standing in the rain for six hours.  
+Martin 请所有人喝了一杯，包括那个在雨里站了六个小时的摄影师。
+
+Elena did not come to the pub; she went home and called her brother Marco, for the first time in a year.  
+Elena 没去酒吧；她回家给弟弟 Marco 打了电话，这是一年来的第一次。
+
+
+**新词：** trial（n. 审判；试用，试验），institution（n. 机构；制度），fraudulent（adj. 欺诈的，骗人的），justify（v. 证明……合理，为……辩护），lawsuit（n. 诉讼，官司），tribunal（n. 仲裁庭，法庭），protest（n. 抗议），status quo（n. 现状），caption（n. （图片）说明文字），stern（adj. 严厉的；船尾），liberal（adj. 开明的，自由派的；大量的），nuisance（n. 讨厌的人或事；妨害），entitle（v. 使有权（得到或做某事）），premier（n. （加拿大）省长；首要的），arguably（adv. 可以说，按理说），objectively（adv. 客观地），independently（adv. 独立地），discrepancy（n. 差异，不符），refute（v. 驳斥，反驳），undermine（v. 削弱，暗中破坏），verbal（adj. 口头的；言语的），abuse（n. 滥用；虐待；辱骂），unanimous（adj. 一致同意的），breach（n. 违反；缺口；泄露），critically（adv. 批判性地；严重地），merit（n. 优点，价值；值得），ramification（n. （复杂的）后果，影响），penalize（v. 处罚）
+
+**复习：** oak, pint, scenery, exile, coup, prince, embassy, shuttle, frontier, aptly, agonize, patronize, entice, exaggerate, presume, crap, bastard, vigorous, instill, indulge, defer, discard, fetch, thou, chap, overhear, adore, archive, invoice, memo
 
 ---
 
-## Ch. 28 · Spring Tide｜第 28 章 · 春潮（April）
+## Ch. 28 · Elena｜第 28 章 · Elena（July）
 
-Pier Road was **paved** in the second week of April, with the new stones that let the rain through.  
-四月的第二个星期，码头路铺好了，用的是那种能让雨水渗下去的新石头。
+In July Elena told me how she had left Hale, ten years ago, on a Sunday afternoon in Eleanor's garden.  
+七月的一个星期天下午，在 Eleanor 的花园里，Elena 告诉了我十年前她是怎么离开 Hale 的。
 
-The **trainees** laid the last stone themselves, and Leo let them write their names on the bottom side of it, where only the water would read them.  
-最后一块石头是实习生们自己铺的；Leo 让他们把名字写在石头底面，那里只有水能读到。
+She said it was not one great scene, the way it is in films; it was a long **ordeal**, and most of it was very quiet.  
+她说，那不是电影里那种轰轰烈烈的一场戏；那是一段漫长的煎熬，大部分时候都很安静。
 
-It was not a grand ceremony; Tom brought soup, Eleanor brought bread, and Maya said four sentences, which Cho said was the right length for anything true.  
-那不是什么隆重的仪式；Tom 带来了汤，Eleanor 带来了面包，Maya 说了四句话；Cho 说，对任何真话来说，这个长度正好。
+For years she had felt a deep **alienation** from everyone except him, and she had thought it was her own fault.  
+好多年里，她觉得自己跟除他以外的所有人都很疏远，她以为那是她自己的错。
 
-**Amid** the soup and the speeches, Dr Rose told me quietly that there had been no new cases for eleven **consecutive** weeks.  
-在汤和讲话之间，Rose 医生悄悄告诉我，已经连续十一个星期没有新病例了。
+In the end she went to a doctor about her sleep, and the doctor sent her to a **psychiatric** clinic, where a quiet man asked her one question: "Who told you that?"  
+最后，她因为睡不着去看医生，医生把她转到一家精神科诊所，那里有个安静的男人只问了她一个问题：“这是谁告诉你的？”
 
-Her **optimism** was no longer in a small box, she said; it was in a medium-sized one.  
-她说，她的乐观不再装在小盒子里了；现在装在一个中等大小的盒子里。
-
-
-The sick were getting better, slowly, in the way bodies do when they are left alone.  
-病人们在慢慢好起来，就像身体在不受打扰时那样。
-
-Dr Patel and Dr Rose had written their study together, a long and careful **collaboration**, and it was being read by doctors in three provinces.  
-Patel 博士和 Rose 医生一起写完了他们的研究，那是一次漫长而细致的合作，三个省的医生都在读。
-
-It was **thorough** and **compact** at the same time, Cho said, which in her experience was rare: forty pages, every number checked, nothing that did not need to be there.  
-Cho 说，它既详尽又紧凑，这在她的经验里很少见：四十页，每个数字都核对过，没有一处多余。
-
-Their main point was simple: a sick street is not a mystery if you are willing to look under it.  
-他们的要点很简单：只要你肯往底下看，一条生病的街就不是什么谜。
+"Every bad thing I believed about myself," she said, "had come from one person. That was the whole cure. It took two years to finish."  
+“我对自己相信的每一件坏事，”她说，“都来自同一个人。这就是全部的疗法。花了两年才治完。”
 
 
-Ben stopped singing on a Tuesday.  
-Ben 在一个星期二不再唱了。
+In July the papers still talked about the **trial**: the **stern** lawyer with the **liberal** reputation, the **protest** outside, and the **caption** under Eleanor's photo.  
+七月，报纸还在谈那场审判：那个严厉的、名声开明的律师，门外的抗议，还有 Eleanor 照片下面的说明文字。
 
-He told me he had felt it go, the way you feel a tooth stop hurting: not a moment, but a **realization**, some hours later, that the pain had gone.  
-他告诉我，他感觉到它走了，就像你感觉到牙不疼了那样：不是某个瞬间，而是几个小时以后才意识到，疼已经没了。
+The verdict had been **unanimous**; Hale had **breached** the trust of his office, and the court had **penalized** him for the **fraudulent** use of it.  
+判决是一致的；Hale违背了公职的信任，法院因为他欺诈性地滥用职权而处罚了他。
 
-That same night, for the first time in more than a year, the creatures sang in the sky again.  
-就在那天夜里，一年多来第一次，生物们又在天上唱起歌来。
+His lawyer had called the families a **nuisance** and said the city was **entitled** to nothing but a model; she had tried to **undermine** Finn and to **refute** me, and **arguably** she had done both badly.  
+他的律师把那些人家叫作麻烦，说市里只有权得到一个模型；她想削弱Finn、驳倒我，可以说两件事她都干得很差。
 
-Cho stood on her roof with her recorder and cried, which nobody had ever seen her do, and she said it was the wind.  
-Cho 拿着录音机站在她家屋顶上哭了，这是谁都没见过的；她说那是风吹的。
+There had been no **verbal** **abuse**, only questions about whether a man without a degree could look at numbers **objectively**, and a **discrepancy** I had read out line by line, **independently**, from my own notebook.  
+没有言语上的羞辱，只有一个没学位的人能不能客观地看数字的问题，还有我拿着自己的本子、独立地一行行念出来的那个差异。
 
-Their song was the same as before, **invariably** the same, she said, except for one sound at the end that she had never heard: not Maya's name this time, but something that sounded, she said, like a thank-you, though she would not swear to it.  
-她说，它们的歌跟以前一样，始终一样，只是结尾多了一个她从没听过的声音：这一次不是 Maya 的名字，而是一个听起来像“谢谢”的东西，不过她不敢打包票。
+The judge had spoken **critically** about the **merit** of any **institution** that lets one man **justify** what is true for a whole city, and about the **ramifications** of that for the province, and even for the **premier**.  
+法官批判地谈到，任何一个让一个人替整座城证明什么是真的机构有什么价值，也谈到这件事对全省、甚至对省长的影响。
 
-
-Maya was **accustomed** now to two voices, the creatures' and her own, and she had found a way to keep them apart.  
-如今 Maya 已经习惯了两种声音，生物的和她自己的；她找到了一种把它们分开的办法。
-
-She did not **constrain** the readings, and she did not let them constrain her; she said that was the **dual** life she had chosen, and that she would not **exert** herself to make it simpler than it was.  
-她不去约束站读，也不让站读约束她；她说这就是她选择的双重生活，她不会费力把它弄得比实际更简单。
-
-When people asked whether the creatures had helped her win, she said no, **albeit** with a small smile, and that was the most **authentic** answer she had.  
-有人问那些生物是不是帮她赢了选举，她说没有，虽然嘴角带着一点笑意；这是她能给出的最真实的回答。
-
-The **anonymous** letters had stopped, and the **caption** under her photo in the hill newspaper was now only "Councillor Maya", which Nora said was the most a hill newspaper had ever apologised.  
-那些匿名信停了；山上那家报纸再登她的照片时，图片说明只写着“议员 Maya”，Nora 说，这已经是山上的报纸道过的最大的歉了。
-
-The stories that had **circulated** in March were forgotten in April, the way **gossip** always is, and nobody admitted to having believed them.  
-三月流传的那些说法，到四月就被忘了，就像闲话一向那样；也没人承认自己信过。
+The families' **lawsuit** against his company would go before the **tribunal** in the autumn, and the status **quo** on the hill had begun to look less certain.  
+那些人家对他公司的诉讼秋天会送到审裁处，山上的现状看起来开始不那么稳了。
 
 
-Hale's **trial** was set for the autumn, and then **deferred** to the winter, and nobody expected him to come.  
-Hale 的审判定在秋天，后来又推迟到冬天，没有人指望他会来。
+She said there had been no great **mercy** in it, and no revenge; she had simply learned to **cope**, one day at a time, and then not to need to cope.  
+她说，这里面没有什么大慈悲，也没有报复；她只是学会了应付，一天一天地，后来就不再需要应付了。
 
-His companies had **slumped**; his partners had **discarded** him; Varga had **disposed** of his last shares and moved to a warmer hill in another country.  
-他的公司垮了；他的合伙人抛弃了他；Varga 处理掉了最后的股份，搬到了另一个国家一座更暖和的山上。
+Her one **distraction** had been work; her **dedication** to Bayline had been, she said, half love and half hiding.  
+她唯一的消遣是工作；她说，她对 Bayline 的投入一半是爱，一半是在躲。
 
-Tom still called Hale a **bastard** when the name came up, and still said sorry to Eleanor afterwards, and Eleanor still said he did not need to.  
-一提起 Hale，Tom 还是骂他混蛋，骂完还是跟 Eleanor 道歉，Eleanor 也还是说他不必道歉。
+The thing that finally **relieved** her was not leaving Hale; it was leaving Marco to his own mistakes, which she had never done.  
+最终让她解脱的，不是离开 Hale，而是让 Marco 自己去承担自己的错，这是她从来没做过的。
 
-Nora said that the whole plan, from the **derivative** to the **anonymous** letters, had been well-made **crap**, and that the trouble with well-made crap is that it lasts exactly as long as nobody looks at it.  
-Nora 说，整个计划，从衍生品到匿名信，都是做得挺像样的胡扯，而像样的胡扯有一个毛病：它只能撑到有人去看它为止。
+After the **trial**, she said, she had called him and said one thing: "You are forty. I am not your mother. I love you."  
+她说，审判之后，她给他打了电话，只说了一句话：“你四十岁了。我不是你妈妈。我爱你。”
 
-It had been a **deliberate** plan, the judge had said; it had also been a stupid one, Nora said, because it needed everybody to stay quiet forever.  
-法官说过，那是一个蓄意的计划；Nora 说，它也是一个愚蠢的计划，因为它需要所有人永远沉默。
-
-
-Mr Kell came to the opening of the street, in a new coat, and stood at the edge, a **marginal** man by habit.  
-Kell 先生穿着一件新外套来参加了街道的落成，站在边上；他习惯了做个边缘人物。
-
-Maya waved him to the front, and he came, slowly, and Eleanor gave him the first bowl of soup, which on Pier Road is a kind of medal.  
-Maya 招手让他到前面来，他慢慢地走过来；Eleanor 给了他第一碗汤，在码头路，这算是一种勋章。
-
-He said his testimony had been the only thing in his life that he had done spontaneously, and that he would like to do more things that way, if there was time.  
-他说，他出庭作证，是他这辈子唯一一件自发去做的事；如果还来得及，他想用这种方式多做几件事。
-
-I said that it had not looked **spontaneous**; it had looked **lengthy** and painful.  
-我说那看上去可不像自发的；看上去又漫长又痛苦。
-
-"The deciding was **spontaneous**," he said; "the doing is always **lengthy**."  
-“决定是自发的，”他说，“做起来总是漫长的。”
+He had not answered, and then, a week later, he had come to dinner, and they had talked about nothing; they had simply **conversed** like two people who were not afraid of each other, which was **profound** in its own way.  
+他没回答；一个星期后，他来吃晚饭了，两个人什么正经事都没聊，只是像两个互相不怕的人那样交谈，这本身就很深刻。
 
 
-In the afternoon the **vet** from the university came back to count the seals with Martin and Finn, and this time there were seven.  
-下午，大学的那位兽医又来和 Martin、Finn 一起数海豹，这一次有七只。
+That month Mrs Abara opened an exhibition at the library, about the old match factory that the builders had found under the foundations of number twelve.  
+那个月，Abara 太太在图书馆开了一个展览，讲的是建筑工人在十二号地基下面挖出来的老火柴厂。
 
-Finn had been given a year of community work instead of prison, and he had chosen to spend it on the rocks, **fetching** rubbish out of the water.  
-Finn 被判了一年社区劳动，而不是坐牢；他选择在礁石上度过这一年，从水里捞垃圾。
+A hundred years ago, women from Pier Road had worked there, dipping **aspen** **splinters** into white **phosphorus** and **sulphur** that slowly poisoned them.  
+一百年前，码头路的女人在那里干活，把白杨木片蘸进白磷和硫里，这些东西慢慢地毒害了她们。
 
-He was strong and **athletic** and he climbed the rocks like a goat, and Martin watched him with an **admiration** he did not bother to hide.  
-他身强力壮、矫健，爬礁石像一只山羊；Martin 看着他，毫不掩饰自己的欣赏。
+The **phosphorus** would **ignite** on any rough surface, and it was cheap, and the owners knew what it did.  
+这种磷在任何粗糙的表面上都能点燃，而且便宜，厂主们知道它会造成什么后果。
 
-"He'll make a sailor," Martin said; "he has the most important thing: he can say he was wrong without dying of it."  
-“他能当个水手，”Martin 说，“他有最要紧的那样东西：他能承认自己错了，而不会因此要了命。”
+The ground was still **contaminated**, Leo said, and they had to take it away in sealed bags before anyone could build.  
+Leo 说，那片地至今还被污染着，得装进密封袋运走，才能在上面盖房子。
 
-Finn's sister was well now; she said she missed the singing a little, and that she had decided to learn music instead, and she had already asked the city **orchestra** for lessons.  
-Finn 的妹妹已经好了；她说她有点想念那些歌声，所以决定改学音乐，已经去问城市管弦乐团能不能教她了。
+In 1912 the women had gone on strike for safer matches, and they had won, and the exhibition called it the **emancipation** of Pier Road.  
+1912 年，那些女人为了更安全的火柴罢工，而且赢了；展览把这叫作码头路的解放。
 
-
-Leo's houses had already been copied in a city up the coast, an **adaptation** for a river instead of a sea, and he was asked to explain the difference.  
-Leo 的房子已经被北边海岸的一座城市照着建了，那是为河而不是为海做的一种改造；有人请他讲讲两者的区别。
-
-He said he could not **differentiate** between a good river house and a good sea house, except that the river is less patient.  
-他说，好的河边房子和好的海边房子，他区分不出来，只不过河没那么有耐心。
-
-Elena, who was now the **creator** of most of the company's new work, said that was the most Leo answer she had ever heard.  
-如今公司大部分新项目都出自 Elena 之手，她是这些项目的创造者；她说这是她听过的最像 Leo 的回答。
-
-Bayline had won the **contract** for the whole Lower Harbour shore, and Elena gave the **recipients** of the old Saltgrass houses the first say in every design.  
-Bayline 拿下了整个下港海岸的合同；Elena 让那些旧 Saltgrass 房子的接受者们在每个设计上最先发言。
-
-It was not **prosperity**, she said, not yet; it was the start of a street that could choose its own prosperity, which is better.  
-她说，这还不是繁荣，还没到；这是一条能自己选择繁荣的街道的开始，这样更好。
+Mrs Abara had a glass case full of old **matchbooks**, and a list of names: every woman who had **outlived** the factory, and every one who had not.  
+Abara 太太有一个玻璃柜，里面装满了旧的纸板火柴，还有一张名单：每一个比工厂活得长的女人，和每一个没有的。
 
 
-At the end of the day, I **strolled** home with Eleanor along the new stones, slowly, because her knees did not like hills.  
-傍晚，我和 Eleanor 沿着新铺的石头慢慢走回家，走得很慢，因为她的膝盖不喜欢上坡。
+Voss called the exhibition "an **exaggeration**" on the radio and asked the library to take it down.  
+Voss 在电台上说这个展览是“夸张”，要求图书馆把它撤掉。
 
-Being from Lower Harbour, she said, had been a **handicap** on the hill all her life; she thought it might not be, for the children on this street.  
-她说，出身下港，她这辈子在山上都是一种不利条件；她想，对这条街上的孩子们来说，也许不会了。
+He was as **opinionated** as ever, and Mrs Abara said that was a kind of **censorship**, whatever he called it.  
+他还是那么固执己见；Abara 太太说，不管他管这叫什么，这都是一种审查。
 
-She asked me, in a **pragmatic** voice, as if she were asking about the rent, whether I meant to stay in the attic or look for a flat on the hill now that I had money.  
-她用一种很务实的语气问我，就像在问房租一样：现在我有钱了，是打算继续住阁楼，还是去山上找套公寓。
+**Advocacy** groups wrote letters, the Ledger printed the list of names, and twice as many people came the next week.  
+几个维权团体写了信，Ledger 登出了那张名单，第二个星期来看的人翻了一倍。
 
-I said I would stay, if she would have me, and she said that **whatsoever** I decided, the rent was due on the first.  
-我说我想留下，如果她愿意的话；她说，无论我怎么决定，房租都是每月一号交。
+Cho rewrote the chemical **terminology** on the cards, so that a child of ten could understand it.  
+Cho 把卡片上那些化学术语重新写了一遍，让一个十岁的孩子也能看懂。
 
-Then she stopped on the stairs and said, without turning round, that she was glad; and it was the most **indirect** thing she had ever said to me, and the clearest.  
-然后她在楼梯上停下，没有回头，说她很高兴；那是她对我说过的最拐弯抹角的一句话，也是最清楚的一句。
-
-I felt the **sting** of it behind my eyes, and went up to my attic, and opened the window, because of the **mold**.  
-我感到眼睛后面一阵刺痛，上楼回到我的阁楼，打开了窗户，因为那里有霉。
+Elena stood in front of the list of names for a long time, and then she said that some places **outgrow** their history, and some places only learn to carry it.  
+Elena 在那张名单前站了很久，然后说，有些地方会长大到超出自己的历史，有些地方只是学会了背着它走。
 
 
-That night I had the old dream, for the last time.  
-那天夜里，我最后一次做了那个老梦。
+Dr Patel came back from the **Arctic** in the same week, thinner and very happy, and gave a lecture at the university about the creatures.  
+同一个星期，Patel 博士从北极回来了，瘦了，很开心，在大学里做了一场关于那些生物的讲座。
 
-I was on the far bank of the river, the bike beside me, and behind me the stones I had crossed on were still there, one after another, in the grey water.  
-我在河的对岸，自行车在身边；身后，我踩着过河的那些石头还在，一块接一块，立在灰色的水里。
+They were not birds, she said, and not fish; the closest thing was a **mammal**, and they had been crossing our sky for longer than we had been watching it.  
+她说，它们不是鸟，也不是鱼；最接近的是哺乳动物，它们穿越我们的天空，比我们看着天空的时间还长。
 
-A boy I did not know was standing on the near bank, looking at them.  
-一个我不认识的男孩站在这边的岸上，看着它们。
+She said she had learned more from a **herd** of them on the ice than from her whole career, and that they had never once let one of them speak for all.  
+她说，她从冰上的一群这种生物身上学到的，比她整个职业生涯学到的还多；它们从来没有让其中一只替所有的说话。
 
-I did not shout this time; I only lifted my hand, so that he would know the stones would hold.  
-这一次我没有喊；我只是举起手，好让他知道，那些石头撑得住。
+Ben was in the front row, with his arm still a little stiff, and he asked a question, which he had never done in public.  
+Ben 坐在第一排，胳膊还有点僵，他提了一个问题，这是他第一次在人前提问。
 
-My **quest**, if I had one, had not been to cross the river; it had been to leave the stones where the next person could find them.  
-如果说我有什么追求，那不是过河，而是把石头留在下一个人能找到的地方。
+Afterwards he told me he was going to train as a **paramedic**; the only people who had talked to him like a normal person in January were the ones in the ambulance.  
+后来他告诉我，他要去学当急救员；一月份时，唯一像跟普通人一样跟他说话的，就是救护车上的那些人。
 
-Then I woke, and the clock on the stairs was **ticking**, and the creatures were singing over the harbour, and it was spring.  
-然后我醒了，楼梯上的钟在滴答走，生物们在港口上空唱歌；春天来了。
+Patel was the **recipient** of a small prize that evening, and she gave it straight to Ben, for his course.  
+那天晚上，Patel 是一个小奖项的获奖者，她把奖金直接给了 Ben，让他去上课。
 
 
-**复习：** pave, trainee, amid, consecutive, optimism, collaboration, thorough, compact, realization, invariably, accustom, constrain, dual, exert, albeit, authentic, anonymous, caption, circulate, gossip, trial, defer, slump, discard, dispose, bastard, derivative, crap, deliberate, marginal, spontaneous, lengthy, vet, fetch, athletic, admiration, orchestra, adaptation, differentiate, creator, contract, recipient, prosperity, stroll, handicap, pragmatic, whatsoever, indirect, sting, mold, quest, tick
+On the way home Elena and I took a slow **stroll** along the new pavement on Pier Road, past Tom's kitchen and the houses with their new legs.  
+回家的路上，Elena 和我沿着码头路新铺的人行道慢慢散步，经过 Tom 的厨房和那些长出了新腿的房子。
+
+Eleanor's old cat was at the **vet** with a bad foot, and Eleanor had told everyone in the street, as if it were national news.  
+Eleanor 的老猫脚坏了，正在兽医那里；Eleanor 告诉了整条街的人，好像这是国家大事。
+
+Elena said she had been afraid all year that I would become what she had been.  
+Elena 说，这一整年她都害怕我会变成她以前的样子。
+
+"You didn't," she said. "You got out faster than I did. You had more voices around you."  
+“你没有，”她说，“你比我出来得快。你身边的声音比我多。”
+
+I said I had had her, and she laughed and said that was one voice, and I had needed four, and I had found them.  
+我说，我有她啊；她笑了，说那只是一个声音，而我需要四个，我找到了。
+
+
+**新词：** ordeal（n. 痛苦的经历，折磨），alienation（n. 疏离感，隔阂），psychiatric（adj. 精神病学的，精神科的），mercy（n. 仁慈；(at the mercy of) 任凭……摆布），cope（v. 应付，处理），distraction（n. 使人分心的事），dedication（n. 奉献，投入），relieve（v. 减轻，缓解；使放心），converse（v. 交谈），profound（adj. 深远的；深刻的），aspen（n. 白杨树），splinter（n. （木头的）刺；碎片），phosphorus（n. 磷），sulphur（n. 硫（磺）），ignite（v. 点燃；激起），contaminate（v. 污染），emancipation（n. 解放），matchbook（n. 纸板火柴），outlive（v. 比……活得长；比……更持久），exaggeration（n. 夸张），opinionated（adj. 固执己见的），censorship（n. 审查（制度）），advocacy（n. 倡导，维权），terminology（n. 术语），outgrow（v. 长大穿不下；（长大后）不再需要），mammal（n. 哺乳动物），recipient（n. 接受者，领受人），stroll（v. 散步，溜达），vet（n. 兽医）
+
+**复习：** trial, stern, liberal, protest, caption, unanimous, breach, penalize, fraudulent, nuisance, entitle, undermine, refute, arguably, verbal, abuse, objectively, discrepancy, independently, critically, merit, institution, justify, ramification, premier, lawsuit, tribunal, status quo, arctic, herd, paramedic
 
 ---
 
-## Ch. 29 · Help Wanted｜第 29 章 · 招人（May）
+## Ch. 29 · Moving Day｜第 29 章 · 搬家（September）
 
-In May, Bayline signed the **contract** for the whole Lower Harbour shore: forty-two houses, a sea wall of mud and grass, and two years of work.  
-五月，Bayline 签下了整个下港海岸的合同：四十二栋房子，一道泥草海墙，还有两年的工期。
+The first fourteen families moved back into Pier Road on the last Saturday of September.  
+九月的最后一个星期六，第一批十四户人家搬回了码头路。
 
-Elena said it was the largest job the company had ever had, and that she would not do it with strangers.  
-Elena 说这是公司接过的最大的活儿，她不打算找陌生人来干。
+The houses stood on their new legs like tall sea birds, and the green wall in front of them was taller than a man, and full of birds.  
+房子站在新的腿上，像一只只高高的海鸟；前面的绿墙比人还高，墙里满是鸟。
 
-"The people who live here will build it," she said, "or we don't build it."  
-“住在这里的人来建，”她说，“不然我们就不建。”
+The cooperative had chosen a **superintendent** for the buildings, an old sailor called Ray, and he walked up and down all day with a list, telling people where the **hydro** meter was.  
+合作社给这些房子选了一位管理员，一个叫 Ray 的老水手，他整天拿着一张单子走来走去，告诉大家电表在哪儿。
 
-She asked me to be the hiring **coordinator**, which I had never been, and I said yes before I could think of a reason to say no.  
-她让我当招聘协调人，我从没干过这个，可我还没来得及想出拒绝的理由，就答应了。
+"The **hydro** bill comes on the first of the month," he said, to every family, "and the sea comes when it likes."  
+“电费单每个月一号来，”他对每一家都这么说，“海水想什么时候来就什么时候来。”
 
+Nobody had wanted to **inhabit** a building site, but they had, for eight months, and now it was a street.  
+没人想住在工地上，可他们住了八个月，现在这里成了一条街。
 
-Mrs Abara opened the library for a job fair on the first Saturday, and the line went round the corner before nine.  
-第一个星期六，Mrs Abara 把图书馆开放出来办招聘会，不到九点，队伍就排到了街角。
 
-There were fishermen who had not worked since the storm, women who had cleaned houses on the hill for thirty years, and boys who had never had a job at all.  
-有风暴以后就再没干过活的渔民，有在山上给人打扫了三十年房子的女人，还有从来没工作过的男孩。
+Elena's story stayed with me all summer: the **ordeal** of her marriage, the **alienation**, the **psychiatric** clinic and the quiet man with one question.  
+Elena 的故事陪了我一整个夏天：她那段婚姻的煎熬，那种疏离感，那家精神科诊所，还有那个只问一个问题的安静男人。
 
-Most of them had never written a **resume**, and some of them laughed when I asked for one.  
-他们大多数人从没写过简历，我向他们要的时候，有些人还笑了。
+She had not asked for **mercy** and had not taken revenge; her work had been a **distraction**, her **dedication** half love and half hiding, and what finally **relieved** her was letting Marco go.  
+她没有求怜悯，也没有报复；工作是她的消遣，她的投入一半是爱一半是躲，最终让她解脱的，是放手让 Marco 自己走。
 
-So we wrote them together, at the long tables by the window, one person at a time.  
-于是我们就一起写，在窗边的长桌上，一次一个人。
+She and Marco now **conversed** about small things, which she said was more **profound** than any big talk.  
+她和 Marco 现在会聊些小事，像普通人那样交谈；她说，这比任何大道理都更深刻。
 
-Tom's **resume** was the shortest: "Cook. Forty years. Never closed, except for floods."  
-Tom 的简历最短：“厨师。四十年。从没关过门，发大水除外。”
+The library exhibition was still open: the **aspen** **splinters**, the **sulphur** and **phosphorus** that could **ignite** on any wall, the ground that had been **contaminated**, and the glass case of old **matchbooks**.  
+图书馆的展览还开着：白杨木片，能在任何墙上点着的硫和磷，被污染过的土地，还有那一柜子旧纸板火柴。
 
-Ben's was mostly about boats, and I put it on top of the pile.  
-Ben 的简历写的几乎全是船，我把它放在了最上面。
+Voss had stopped calling it an **exaggeration**; the **advocacy** groups had won, the **opinionated** radio man had lost, and his attempt at **censorship** had only made the women's **emancipation** better known.  
+Voss 不再说那是夸张了；维权团体赢了，那个固执己见的电台人输了，他想搞的审查反而让那些女人的解放更出名了。
 
+Cho's cards had turned the chemical **terminology** into plain words, children read the list of women who had **outlived** the factory, and the street had begun to **outgrow** its old fear.  
+Cho 的卡片把化学术语变成了大白话，孩子们读着那些比工厂活得长的女人的名单，这条街也开始摆脱它旧日的恐惧。
 
-Finn came at the end of the day, when the room was almost empty.  
-Finn 是在那天快结束的时候来的，屋里差不多空了。
+Patel's lecture on the great **mammals** of the sky was printed in the Ledger; Ben, the **recipient** of her prize, was halfway through his course; Eleanor's cat was home from the **vet**; and Elena and I still took our evening **stroll** along the new pavement.  
+Patel 关于天上那些巨大哺乳动物的讲座登在了 Ledger 上；拿了她奖金的获奖者Ben 课已经上了一半；Eleanor 的猫从兽医那儿回来了；Elena 和我傍晚还在新人行道上散步。
 
-He sat down across from me and asked, very quietly, whether he had to put the last year on his **resume**.  
-他在我对面坐下，很小声地问，去年那一年要不要写进简历。
 
-The last year was his year of community work after the **valve** house; everybody on the street knew about it, but paper is different.  
-去年是他在阀门房那件事之后做社区服务的一年；街上人人都知道，可写在纸上就不一样了。
+Before the winter, Dr Rose held a health day in Tom's kitchen, because so many of the older people had not seen a doctor since the storm.  
+冬天到来之前，Rose 医生在 Tom 的厨房里办了一个健康日，因为很多老人从风暴以后就没看过医生。
 
-I said he should write it, because it was true, and because a gap on a page makes people imagine something worse than the truth.  
-我说他应该写，因为那是真的，也因为纸上的一段空白，会让人想象出比真相更糟的东西。
+Ben came first, as a helper, in the green jacket of a **trainee** **paramedic**, and was very proud of it.  
+Ben 第一个到，他是来帮忙的，穿着实习急救员的绿色外套，骄傲得不得了。
 
-He wrote: "Community work, Pier Road shore: rubbish, rocks, seals." Then he looked at it for a long time and did not cross it out.  
-他写道：“社区服务，码头路海岸：垃圾、石头、海豹。”然后他盯着看了很久，没有划掉。
+His own **spinal** injury had healed, but slowly, and he said it had taught him more about patience than about bones.  
+他自己的脊椎伤好了，可好得很慢；他说，这伤教会他的耐心比教会他的骨头知识还多。
 
-Leo's father, who was helping that day, read it and offered him a place as a **trainee** **carpenter**.  
-那天来帮忙的 Leo 的父亲读了，给了他一个木匠学徒的位子。
+Eleanor's **arthritis** was worse in her hands, and Rose gave her exercises and told her to stop carrying **trays** of bread, which she ignored.  
+Eleanor 的关节炎在手上更严重了，Rose 给了她几个练习动作，叫她别再端那些面包托盘，她没理。
 
-"A **carpenter** needs two things," the old man said: "good hands, and the habit of measuring twice. You have the first."  
-“当木匠要两样东西，”老人说，“一双好手，还有量两遍的习惯。第一样你已经有了。”
+Tom had a **cavity** in a back tooth, which made **mastication** painful, and he had been chewing on the other side since June without telling anyone.  
+Tom 后面有颗牙有个蛀洞，咀嚼起来很疼，他从六月起就一直用另一边嚼，谁也没告诉。
 
+Rose said that was the most Tom thing she had ever heard.  
+Rose 说，这是她听过的最像 Tom 的一件事。
 
-Teachers from the trades **faculty** at the community college came on the Sunday to explain the **qualifications** that each job needed.  
-星期天，社区学院技工系的教员来了，讲每份工作需要什么资格证书。
 
-Some jobs needed papers that took a year to get; others needed only a safety course and a good pair of boots.  
-有的工作要的证书得花一年才能拿到；有的只要上一门安全课，再有一双好靴子就行。
+She also checked the children who had coughed in January; none of them had any lasting damage, and their lungs showed no **deterioration** at all.  
+她也检查了一月份咳嗽的那些孩子；他们都没留下什么后遗症，肺部一点也没有恶化。
 
-The **faculty** offered free evening classes for anybody we hired, and forty people signed up on the first night.  
-学院的教员为我们招的每一个人免费开夜校，第一个晚上就有四十个人报了名。
+She gave the flu shot to everyone over sixty, so that their bodies would make **antibodies** before the cold came, and she explained it twice, slowly, to Martin.  
+她给六十岁以上的人都打了流感疫苗，好让他们的身体在冷天到来之前产生抗体；她给 Martin 慢慢地讲了两遍。
 
-Mrs Abara said the library had not been this full since the night of the inquiry, and that this time she liked the reason better.  
-Mrs Abara 说，自从调查那一夜以后，图书馆就再没这么满过，这一次的理由她更喜欢。
+The **prevalence** of chest problems on Pier Road was now lower than on the hill, which she said would have **appalled** the planning office a year ago.  
+码头路上胸部疾病的患病率现在比山上还低了；她说，要是一年前，这会让规划办公室大吃一惊。
 
+On the radio, Voss had once called the flu in January an **epidemic**; Rose said that was a word for doctors, not for men selling a plan.  
+Voss 曾经在电台上把一月份的流感叫作流行病；Rose 说，那是医生用的词，不是推销计划的人该用的。
 
-The hill came too.  
-山上的人也来了。
+There had been no **contagion** that a dry house and a hot meal could not stop.  
+那时候没有什么传染，是一栋干燥的房子和一顿热饭挡不住的。
 
-On Monday three men in suits arrived in the same grey car, each from a different **corporate** office, and each with a **pitch**.  
-星期一，三个穿西装的男人坐同一辆灰色的车来了，每人来自一家不同的大公司，每人都带着一套推销说辞。
 
-The first sold insurance and offered to pay half of every worker's **premium** for the first year.  
-第一个是卖保险的，提出第一年替每个工人付一半的保险费。
+Dr Patel came too, and gave a short talk about the **microbiome**, the small life in our bodies, and why it matters what we eat.  
+Patel 博士也来了，简单讲了讲微生物群，就是我们身体里那些小小的生命，以及为什么吃什么很重要。
 
-The second wanted his company to be the project's **sponsor**, with its name on every fence.  
-第二个想让他的公司当这个工程的赞助商，每道围栏上都印上公司的名字。
+Tom said his **sauce** was full of **probiotics**, and she said it was full of sugar, and the kitchen laughed.  
+Tom 说他的酱里全是益生菌，她说里面全是糖，整个厨房都笑了。
 
-He brought a box of **merchandise**, caps and bags and water bottles with the name printed on them, and left it on Elena's desk as a gift.  
-他带来一箱印着公司名字的商品，有帽子、袋子和水瓶，当作礼物放在 Elena 的桌上。
+Some people's **susceptibility** to winter colds, she said, was more about stress than about weather, and stress was a thing the street had a lot of.  
+她说，有些人对冬季感冒的易感性，跟压力的关系比跟天气的关系更大，而这条街上压力多的是。
 
-The third was a **contractor** from the hill who said he could finish the job in half the time with his own men.  
-第三个是山上的一个承包商，说他用自己的人，一半的时间就能完工。
+Rose said that worrying about the future had affected the whole street **adversely** for a year, and that no medicine was as effective as a door that locked.  
+Rose 说，这一年来，对未来的担心不利地影响了整条街，没有哪种药比一扇能锁上的门更管用。
 
-Elena listened to all three politely, and then she said that Bayline would not take a **dime** from anyone who had not been here during the storm.  
-Elena 很有礼貌地听完了三个人的话，然后说，风暴的时候不在这里的人，Bayline 一毛钱也不要。
+Every pill she had tried for sleep had been **ineffective**, she said; the first night in a dry house had worked better.  
+她说，她试过的每一种安眠药都没用，在干燥的房子里睡第一晚，效果都比它们好。
 
-She gave the box of **merchandise** to the children's football team, who kept the caps and threw away the bags.  
-她把那箱商品送给了孩子们的足球队，孩子们留下了帽子，把袋子扔了。
+Whatever **stimulated** people to stay, she said, was good medicine, and she wrote that on a card and pinned it by Tom's door.  
+她说，凡是能激励人们留下来的东西，都是好药；她把这句话写在一张卡片上，钉在 Tom 的门边。
 
 
-After the pipe, Elena trusted nothing she could not trace.  
-经过那根管子的事，凡是查不到来路的东西，Elena 一概不信。
+In the afternoon there was a party in the street.  
+下午，街上开了个派对。
 
-She chose a small mill up the coast to **manufacture** the **lumber**, and every beam that arrived had a **serial** number burned into the end.  
-她选了海岸北边一家小锯木厂来生产木料，每一根运来的梁，端头都烙着一个序列号。
+The families had kept small gardens on the wall, in boxes, all summer, with **compost** from Tom's kitchen, and they brought what had grown.  
+整个夏天，各家都在墙上的箱子里种了小菜园，用的是 Tom 厨房里的堆肥，他们把种出来的东西都拿来了。
 
-I kept a list of the **serial** numbers in a new **cabinet** in the site office, and I could tell you where every piece of wood had come from.  
-我把序列号的清单放在工地办公室一个新柜子里，每一块木头是从哪儿来的，我都说得出来。
+An **orchard** on the hill sent six boxes of apples with no note, and Eleanor said she knew exactly who had sent them and would not say.  
+山上的一个果园送来了六箱苹果，没留字条；Eleanor 说她知道是谁送的，可就是不说。
 
-"If something goes wrong in ten years," she said, "I want to know whose fault it was, even if it's mine."  
-“如果十年后出了问题，”她说，“我想知道是谁的错，哪怕是我自己的。”
+Tom roasted **poultry** for a hundred people in an oven that was meant for twenty.  
+Tom 用一个本来只够二十个人用的烤箱，给一百个人烤了家禽。
 
-The **lumber** smelled of the forest, and for a week the whole street smelled of it too.  
-这些木料带着森林的气味，有一个星期，整条街都是这个味道。
+The city's **sanitation** workers came at five to take the rubbish, and stayed for dinner.  
+市里的环卫工人五点钟来收垃圾，结果留下来吃了晚饭。
 
+Mrs Abara's grandchild Lily had her ears **pierced** that morning and showed them to everyone, and Leo gave her a small **cactus** in a pot, because it was the only thing that could survive by a window facing the sea.  
+Abara 太太的孙女 Lily 那天早上打了耳洞，见人就给人看；Leo 送了她一小盆仙人掌，因为那是唯一一种能在朝海的窗边活下来的东西。
 
-The **contracts** were the hardest part.  
-最难的是合同。
+Some people said the cooperative had a **syndrome** of thinking it could do everything, and Eleanor said that was not a syndrome, it was a street.  
+有人说合作社得了一种自以为什么都能干的综合征，Eleanor 说那不是综合征，那是一条街。
 
-Most companies in the building **sector** now hired people on short **contracts**, three months at a time, so that they could let them go without a reason.  
-如今建筑行业的大多数公司都签短期合同，一次三个月，这样就可以不给理由地让人走。
 
-On the hill they called it flexibility; on Pier Road they called it **contract** work, and people had been afraid of it for years.  
-山上的人管这叫灵活；码头路的人管这叫合同工，这些年来大家一直很怕它。
+At the end of the evening a man was standing at the edge of the light, by the door of number twelve, not quite coming in.  
+晚上快结束的时候，一个人站在灯光边上，在十二号门口，没有完全走进来。
 
-Elena gave everyone a real **contract** for two years, with sick days and a pension.  
-Elena 给每个人签了一份实实在在的两年合同，有病假，也有养老金。
+It was Marco; Elena saw him, and did not go to him, and did not look away either.  
+是 Marco；Elena 看见了他，没有走过去，也没有把目光移开。
 
-Every **deduction** on the pay slip was written in plain words: tax, pension, insurance, and nothing else.  
-工资单上的每一项扣除都用大白话写着：税、养老金、保险，没有别的。
+After a while he came in, and Tom gave him a plate without a word, and he sat on the steps and ate it.  
+过了一会儿他走了进来，Tom 一句话没说就递给他一个盘子，他坐在台阶上吃了起来。
 
-She also kept a small **discretionary** fund for tools, so that nobody would have to buy their own hammer with their first week's money.  
-她还留了一小笔可以自行决定怎么用的工具钱，这样谁都不用拿第一周的工资去买自己的锤子。
+Martin said that next spring we would need someone to **plow** the field behind the wall for the new gardens, and Marco said he could drive a farm machine, and that was all anyone said.  
+Martin 说，明年春天得有人把墙后面那块地犁一遍，好开新菜园；Marco 说他会开农机，大家说的就这么多。
 
-Marco, her brother, said it was bad business, and she said it was the only kind of business she knew how to do now.  
-她弟弟 Marco 说这是赔本的买卖，她说这是她现在唯一会做的买卖。
 
+**新词：** superintendent（n. （公寓）管理员；（学区）总监），hydro（n. （加拿大）电，电费；水力发电），inhabit（v. 居住于），paramedic（n. （救护车上的）急救员），spinal（adj. 脊椎的，脊柱的），arthritis（n. 关节炎），cavity（n. 蛀牙，龋洞；腔），mastication（n. 咀嚼（学术用词）），deterioration（n. 恶化，变坏），antibody（n. 抗体），prevalence（n. 流行程度，患病率），appall（v. 使震惊，使惊骇（加拿大多拼作 appal）），epidemic（n. 流行病；（坏事的）盛行），contagion（n. 传染；传染病），microbiome（n. 微生物群（尤指肠道菌群）），probiotic（n. 益生菌（的）），susceptibility（n. 易感性），adversely（adv. 不利地），ineffective（adj. 无效的，不起作用的），stimulate（v. 刺激，激发），compost（n. 堆肥；把……做成堆肥），orchard（n. 果园），poultry（n. 家禽；禽肉），sanitation（n. 公共卫生（设施）；环卫），pierce（v. 刺穿；穿（耳洞）），cactus（n. 仙人掌），syndrome（n. 综合征），plow（v. 犁（地）（英式 plough））
 
-Workers came from up the coast too, and they needed somewhere to sleep.  
-海岸北边也来了工人，他们需要地方睡觉。
-
-Brother Amos offered the rooms behind the **chapel** as **accommodation**, and Tom offered breakfast for the price of the eggs.  
-Amos 兄弟把小教堂后面的屋子让出来当住处，Tom 按鸡蛋的本钱供应早饭。
-
-The **scaffold** went up around the first house in the last week of May, in the rain.  
-五月的最后一周，第一栋房子周围搭起了脚手架，那天下着雨。
-
-Tom stood at the gate at seven in the morning with a pot of coffee, and he made **punctuality** a matter of pride: anyone who came late got their coffee last.  
-Tom 每天早上七点端着一壶咖啡站在工地门口，把守时变成了一件关乎面子的事：谁来晚了，谁就最后一个喝咖啡。
-
-Within a week nobody came late, and Leo said it was the best **punctuality** he had seen on any building site in his life.  
-不到一个星期就没人迟到了，Leo 说这是他这辈子在工地上见过最好的守时。
-
-
-By the end of the month I had a **cabinet** full of files, a list of **serial** numbers, and a plan for the **division** of work: who would build, who would dig, and who would plant the grass.  
-到了月底，我有了一柜子的文件、一张序列号清单，还有一份分工计划：谁来建，谁来挖，谁来种草。
-
-Leo said a fair **division** of work was worth more than a good machine, and he moved two of the strongest men from the **scaffold** to the grass, which they did not like.  
-Leo 说，公平的分工比一台好机器还值钱，他把两个最壮的男人从脚手架上调去种草，他们可不乐意。
-
-**Prospective** clients had started to call the office: towns up and down the coast who had heard about the green wall and wanted to know what it would cost.  
-潜在的客户开始给办公室打电话了：沿海上上下下的镇子都听说了那道绿墙，想知道要花多少钱。
-
-Elena asked me to make a **brochure** for them, and I did, with photos of the street and no promises we could not keep.  
-Elena 让我给他们做一本宣传册，我做了，里面有街上的照片，没有我们做不到的承诺。
-
-On the last page I put a photo of Finn on the **scaffold**, measuring a beam twice.  
-最后一页，我放了一张 Finn 站在脚手架上、把一根梁量了两遍的照片。
-
-He did not know I had taken it.  
-他不知道我拍了这张照片。
-
-When he saw the **brochure** he said nothing, but he took ten copies, and his sister told me later that he had sent one to their mother.  
-他看到宣传册时什么也没说，但拿走了十本；他妹妹后来告诉我，他寄了一本给他们的妈妈。
-
-
-**新词：** contract（n. 合同；v. 感染（疾病）），coordinator（n. 协调人，统筹），resume（n. 简历；继续、恢复），carpenter（n. 木匠），faculty（n. （大学）院系；全体教员），qualification（n. 资格；学历证书），corporate（adj. 公司的，企业的），pitch（n. 推销（说辞）；（球场）场地），premium（n. 保险费；溢价 adj. 优质的），sponsor（v. 赞助（人）；担保（人）），merchandise（n. 商品，货物），contractor（n. 承包商，包工头），dime（n. 一角硬币；(not a dime) 一分钱也不），manufacture（v. 制造，生产），lumber（n. 木材，木料），serial（adj. 连续的；序列（号）），cabinet（n. 柜子；内阁），sector（n. 行业；部门），deduction（n. 扣除（额）；推断），discretionary（adj. 可自行决定的；非必需的），accommodation（n. 住处，住宿；（特殊需要的）便利安排），scaffold（n. （建筑）脚手架），punctuality（n. 守时），division（n. 部门；分配；除法），prospective（adj. 潜在的，未来的），brochure（n. 宣传册，小册子）
-
-**复习：** valve, trainee, chapel
+**复习：** ordeal, alienation, psychiatric, mercy, distraction, dedication, relieve, converse, profound, aspen, splinter, sulphur, phosphorus, ignite, contaminate, matchbook, exaggeration, advocacy, opinionated, censorship, emancipation, terminology, outlive, outgrow, mammal, recipient, vet, stroll, trainee, tray, sauce
 
 ---
 
-## Ch. 30 · The Trial｜第 30 章 · 审判（June）
+## Ch. 30 · The Attic｜第 30 章 · 阁楼（December）
 
-Julian Hale came back in June, which nobody had expected, least of all his own lawyers.  
-六月，Julian Hale 回来了，谁都没想到，他自己的律师最想不到。
+A year after the storm, almost to the day, another one came in from the east.  
+风暴过去一年，几乎是同一天，又一场风暴从东边来了。
 
-His **trial** had been put off twice, and the families had stopped waiting for it; then one Monday morning he walked into the court building in a dark suit, thinner and older, and sat down.  
-他的审判推迟过两次，那些人家早就不再等了；可是一个星期一的早上，他穿着深色西装走进法院，更瘦了，也更老了，然后坐了下来。
+It was smaller than the first, but the radio told every **motorist** to stay off the coast road, and of course some did not.  
+它比第一场小，可电台还是叫所有驾车者别上海岸公路，当然，还是有人不听。
 
-Nora said he had come back because he could not imagine a room where he was not the most important person, even a court.  
-Nora 说，他回来是因为他想象不出一间自己不是最重要人物的屋子，哪怕那是一间法庭。
+A delivery van tried to turn on the hill, could not **steer** in the wind, and **overturned** gently onto its side at the corner of Pier Road.  
+一辆送货车想在山坡上掉头，大风里打不住方向，慢慢地翻倒在码头路拐角。
 
-Maya said nothing; she sat at the back with her hands folded, the way she sat at council meetings.  
-Maya 什么也没说；她坐在后面，双手交叠，就像她在议会开会时那样。
+Nobody was hurt; the **windshield** was cracked, the **hood** was pushed in, and one wheel **rim** was badly damaged.  
+没人受伤；挡风玻璃裂了，引擎盖瘪进去了，一个车轮的轮圈坏得厉害。
 
+Finn and the other **trainees** pushed it back onto its wheels in the rain, and a **cab** driver who had stopped to watch helped them **inflate** the flat tire.  
+Finn 和其他学徒冒着雨把车推正，一个停下来看热闹的出租车司机帮他们给瘪了的轮胎打气。
 
-There were two cases at once: the province's criminal **trial**, and the families' own **lawsuit**, which Adebayo had brought for the years of sickness on Pier Road.  
-有两个案子同时在审：省里的刑事审判，还有那些人家自己的民事诉讼，是 Adebayo 为码头路那几年的病提起的。
+The driver shook every hand, and his own were black with **grime**.  
+那个司机跟每个人握手，他自己的手上全是黑乎乎的污垢。
 
-Outside the court there was a **protest** every morning: people from Pier Road with signs, and, across the street, a smaller group from the hill with signs of their own.  
-每天早上，法院外面都有抗议：码头路的人举着牌子；街对面，还有一小群山上来的人，举着他们自己的牌子。
 
-The hill signs said that Hale had built half the city, and that this was how the city thanked him.  
-山上那些牌子说，半座城都是 Hale 建的，这座城就是这样感谢他的。
+By December the families had **inhabited** their new houses for three months, and Rose's health day had become a joke in Tom's kitchen.  
+到了十二月，那些人家已经在新房子里住了三个月，Rose 的健康日成了 Tom 厨房里的一个笑话。
 
-Somebody on the hill was even selling **merchandise** with his face on it, cups and caps that said "He Built This City".  
-山上甚至有人在卖印着他头像的周边商品，杯子、帽子，上面写着“这座城是他建的”。
+Ben's **spinal** injury no longer hurt; Eleanor's **arthritis** was no better, because she still carried **trays**; and Tom's **cavity** had been fixed, so that **mastication** was no longer a secret pain.  
+Ben 的脊椎伤不疼了；Eleanor 的关节炎一点没好，因为她还在端托盘；Tom 的蛀牙补好了，咀嚼不再是一种藏起来的疼。
 
-The man who had wanted to be our **sponsor** in May was in that crowd, wearing one of the caps.  
-五月份想当我们赞助商的那个人也在人群里，头上就戴着一顶那样的帽子。
+Everyone over sixty had **antibodies** against the flu, the **prevalence** of coughs was low, and nobody on Pier Road talked about **contagion** or an **epidemic** any more.  
+六十岁以上的人都有了流感抗体，咳嗽的患病率很低，码头路上再也没人谈传染或者流行病了。
 
-Tom crossed the street on the second day with a pot of soup and gave it to the hill people, because it was cold, and because, he said, a **protest** is hungry work.  
-第二天，Tom 端着一锅汤穿过马路，送给了山上来的人，因为天冷，也因为他说，抗议是件饿人的活儿。
+Patel's talk about the **microbiome** had made Tom put **probiotics** on the menu, which **appalled** Rose, who said the **sauce** was still mostly sugar.  
+Patel 关于微生物群的那番话，让 Tom 在菜单上加了益生菌，这让 Rose大吃一惊，她说那酱还是主要是糖。
 
+Worry had affected the street **adversely** for a year, she said, and every sleeping pill had been **ineffective**; dry houses had lowered everyone's **susceptibility** to winter colds and stopped the **deterioration** of the oldest people.  
+她说，担心不利地影响了这条街一整年，每种安眠药都没用；干燥的房子降低了大家对冬季感冒的易感性，也止住了最老的那些人身体的衰退。
 
-All through the **trial** the work on the shore went on, because Elena said a trial was no excuse for bad **punctuality**.  
-整个审判期间，海岸上的工程照常进行，因为 Elena 说，审判不是不守时的借口。
+Whatever **stimulated** people to stay was medicine, and the card was still pinned by Tom's door.  
+凡是能激励人们留下的东西都是药，那张卡片还钉在 Tom 的门边。
 
-As **coordinator** I changed the **division** of work, so that every family who wanted to be in court could be there for at least one day.  
-作为协调人，我调整了分工，让每一户想去法庭的人家，至少都能去一天。
+The **compost** boxes on the wall were full again, the **orchard** had sent apples a second time, Tom had roasted **poultry** for the **sanitation** workers once more, Lily's **pierced** ears had healed, her **cactus** was still alive, and Marco had promised to **plow** the field in April.  
+墙上的堆肥箱又满了，果园第二次送来了苹果，Tom 又给环卫工人烤了一回家禽，Lily打的耳洞长好了，她的仙人掌还活着，Marco 也答应四月来犁地。
 
-Each of them lost a day's pay, so Elena paid them from the **discretionary** fund, and there was no **deduction** on anyone's pay slip that month.  
-每户人家都会少一天工钱，所以 Elena 从那笔可以自行决定用途的钱里补给他们，那个月谁的工资单上都没有扣除。
 
-Families from up the coast came to watch too, and they slept in the **accommodation** behind the **chapel**.  
-海岸北边的人家也来旁听，他们就睡在小教堂后面的住处。
+The sea came up Pier Road as far as it had the year before, and then it met the green wall, and the wall drank it.  
+海水跟去年一样涨上了码头路，然后它碰上了绿墙，绿墙把它喝了下去。
 
+Water ran off the hill and **clogged** two of the old drains, and Leo went out at midnight and cleared them by hand.  
+山上流下来的水堵住了两条老排水沟，Leo 半夜出去用手把它们掏通了。
 
-Hale's **solicitor** began by calling the **lawsuit** a **nuisance**.  
-Hale 的律师一开口，就把这场诉讼叫做一件麻烦事。
+The houses stood on their legs and stayed dry, every one of them.  
+那些房子站在它们的腿上，全都是干的，每一栋都是。
 
-She said that some of the families' claims were **fraudulent**: people who had never been sick, she said, had joined in for the money.  
-她说那些人家的索赔里有一些是欺诈性的：她说有些从没病过的人，为了钱也凑了进来。
+In the morning Eleanor walked the whole street in her boots, and **rubbed** the top of the wall with her hand, the way you would **rub** a horse.  
+早上，Eleanor 穿着靴子把整条街走了一遍，用手抚摸着墙头，就像抚摸一匹马。
 
-Under their old **contracts**, she said, the families were **entitled** only to the value of their houses, and they had already received far more.  
-她说，按照原来的合同，这些人家有权得到的只是房子的价值，而他们已经拿到了多得多的东西。
+The only damage on Pier Road was a **ripped** cloth roof over Tom's kitchen door, which he said he had been meaning to replace anyway.  
+码头路唯一的损失，是 Tom 厨房门口一块被风撕破的布棚，他说他本来就打算换了。
 
-Her client had not **abused** anyone; he had made business decisions inside the status **quo** of the time, as everyone on the hill did.  
-她的当事人没有滥用过任何东西；他只是在当时的现状里做了生意上的决定，山上每个人都是这么做的。
 
-"You may not like the status **quo**," she told the jury, "but you cannot put a man in prison for living in it."  
-“你们可以不喜欢那个现状，”她对陪审团说，“但你们不能因为一个人活在现状里，就把他关进监狱。”
+A week later there was a Christmas party in the new hall at the end of the street, a **masquerade**, because Mrs Abara said everybody deserved to be someone else for one night.  
+一个星期后，街尾新建的礼堂里办了一场圣诞派对，是一场化装舞会，因为 Abara 太太说，每个人都应该有一个晚上当别人。
 
-Her **pitch** to the jury was simple and well made, and it was, **arguably**, a good speech; even Nora said so.  
-她对陪审团的这番说辞简单又讲究，可以说是一场好演讲；连 Nora 都这么说。
+The **theme** was "the sea", and Martin came as a fish, which nobody had expected.  
+主题是“大海”，Martin 打扮成了一条鱼，谁也没想到。
 
-A professor from the law **faculty** at the university came every day to watch her, and took notes.  
-大学法学院的一位教授每天都来看她辩护，还做笔记。
+Elena danced **salsa** with Marco, and she was better than anyone, and she did not look at who was watching.  
+Elena 跟 Marco 跳了萨尔萨，她跳得比谁都好，也不去看谁在看她。
 
+Lily, Mrs Abara's grandchild and the best young **skater** on the coast, did a **flip** on the wooden floor that nobody had seen before, and landed it, and bowed.  
+Abara 太太的孙女 Lily 是海岸上最好的少年滑冰运动员，她在木地板上做了一个谁都没见过的翻转，稳稳落地，鞠了一躬。
 
-On the third day I was called as a witness.  
-第三天，我被传去作证。
+There was real **artistry** in it, Cho said, and also a great deal of luck.  
+Cho 说，这里面有真正的技艺，也有很大的运气。
 
-The judge was a **stern** woman with grey hair cut very short, and she looked at me over her glasses as if she had already read everything I was about to say.  
-法官是个严厉的女人，灰头发剪得很短，她从眼镜上方看着我，好像我要说的每一句话她都已经读过了。
+Somebody gave Eleanor a **bouquet** of dried marsh flowers, and she said she was too old for flowers and held them all night.  
+有人送了 Eleanor 一束干的盐沼花，她说自己太老了，用不着花，却整晚都拿着。
 
-Hale's **solicitor** held up my **resume** and read it to the jury: no degree, no **qualifications**, two years in an attic.  
-Hale 的律师举起我的简历念给陪审团听：没有学位，没有资格证书，在阁楼里住了两年。
+Ray the **superintendent** had **stacked** the chairs against the wall to make room, and the old women of the street used them as a kind of **retreat**, from which they watched the dancing and gave it marks.  
+管理员 Ray 把椅子靠墙堆起来腾出地方，街上的老太太们就把那里当成一个避开人群的角落，看着跳舞的人打分。
 
-Then she asked how a young man like that could **objectively** judge the numbers of a **corporate** group that had once employed four hundred people.  
-然后她问，这样一个年轻人，怎么能客观地判断一家曾经雇了四百个人的企业集团的数字。
 
-It was meant to **undermine** me, and for a moment it did.  
-这句话是想削弱我，有那么一会儿，它确实做到了。
+Not everything was finished; on the hill, Voss's friends were talking about a new suburb, and the radio said that **suburbanization** was the city's future.  
+不是所有事都结束了；山上，Voss 的朋友们在谈一个新的郊区，电台说郊区化是这座城的未来。
 
-Then I said that I had not judged anything; I had only put two sets of numbers next to each other, **independently**, and read them.  
-然后我说，我没有判断任何东西；我只是独自、独立地把两组数字并排放在一起，读了出来。
+Life in **suburbia**, Voss said, was safe and quiet and dry, which was **marginally** true, and he said it as if Pier Road were none of those things.  
+Voss 说，郊区的生活又安全又安静又干燥，这话多少是真的，可他说得好像码头路一样都不占似的。
 
-I said I had learned it from **lumber**: the **serial** number on a beam tells you which mill **manufactured** it, and a number in a report should be able to tell you the same.  
-我说这是我从木料那儿学来的：一根梁上的序列号会告诉你是哪家锯木厂生产的，报告里的一个数字也应该能告诉你同样的事。
+Maya would run in the spring, with Mrs Abara's **nomination**, and she said she would not decide anything until she had heard everybody, which was the most **athletic** thing she knew how to do.  
+Maya 春天会参选，Abara 太太提名她；她说，不听完所有人的话，她什么都不会决定，这是她知道的最费力气、最像运动员的一件事。
 
-Saltgrass had told the city one number for the water from the **reservoir**, and told its own bank another; the **discrepancy** was more than a third of all the water that came down the hill.  
-Saltgrass 跟市里报了一个蓄水池的用水数字，跟自己的银行又报了另一个；两者的差异超过了从山上流下来的全部水量的三分之一。
+Cho said the city needed an **adaptation**, not a cure: a way of deciding things that no single voice could own.  
+Cho 说，这座城需要的是一种适应，而不是一剂药：一种任何单个声音都占有不了的做决定的办法。
 
-I had brought both numbers from the **cabinet** in the site office, and I read them out, line by line, for every month of two years.  
-我把这两组数字从工地办公室的柜子里带了来，一行一行地念，两年里每个月都念到了。
+Leo said we should write the rules down in a **compact** form, one page, and put it in every kitchen; Tom said his kitchen already had too much paper, and that he would **dispose** of anything longer than a menu.  
+Leo 说我们应该把规则写成一份简洁的东西，一页纸，放进每家的厨房；Tom 说他厨房里的纸已经太多了，比菜单长的东西他一律扔掉。
 
-It took forty minutes, and I did not stop, and I did not look at Hale.  
-念了四十分钟，我没有停下，也没有看 Hale。
 
-When I finished, the **solicitor** stood up to **refute** it, and then she sat down again without saying anything, which Adebayo told me afterwards he had not seen in thirty years.  
-我念完以后，律师站起来想驳斥，接着又一句话没说就坐下了；Adebayo 事后告诉我，这种事他三十年来没见过。
+On the last night of the year Cho held one more reading in her basement.  
+这一年的最后一个晚上，Cho 在她的地下室又办了一次站读。
 
+This time Finn stood for himself, for the first time, and he was afraid, and his hands **curled** into fists.  
+这一次，Finn 第一次站他自己；他很害怕，双手蜷成了拳头。
 
-Kell spoke again, and so did Dr Rose, and then the families, one by one.  
-Kell 又作了一次证，Rose 医生也作了证，然后是那些人家，一个接一个。
+I did not stand for him; I stood next to him, for nothing, and said nothing, which was what had been done for me.  
+我没有替他站；我站在他旁边，不代表任何东西，什么也不说，就像别人曾经为我做的那样。
 
-Some of their stories were not perfect: they forgot dates, they mixed up months, and the **solicitor** caught every mistake.  
-他们讲的有些并不完美：忘了日子，把月份弄混，律师每一处错都抓住了。
+The basement was **crammed** with people, but nobody led, and when the bell rang, everyone wrote.  
+地下室里挤满了人，可是没人带头；铃一响，每个人都写。
 
-The insurance company had raised the **premium** on every house on Pier Road after the sickness, and Hale had not paid a **dime** of anyone's doctor's bills.  
-病了以后，保险公司把码头路每栋房子的保险费都涨了，而 Hale 连一毛钱的医药费都没替人付过。
+What Finn saw, he kept to himself; he only said, afterwards, that in both of the other cities there was a young man who looked like him, and that both of them were all right.  
+Finn 看到了什么，他没告诉别人；他只是在事后说，另外两座城里都有一个长得像他的年轻人，两个人都过得挺好。
 
-A **contractor** from the hill, the one who had come to us in May, was called to speak for Hale, and he said that Hale had always paid on time.  
-山上那个五月份来找过我们的承包商被叫来替 Hale 说话，他说 Hale 付钱一向很准时。
+Later that week Finn fixed the van himself, in the street: a new **windshield**, the **hood** beaten straight, a new **rim**, and the **motorist** who owned it paid him in cake.  
+那个星期晚些时候，Finn 在街上亲手把那辆货车修好了：换了新的挡风玻璃，把引擎盖敲平，换了个新轮圈；车主是个驾车者，用蛋糕付了他工钱。
 
-Adebayo asked him only one question: whether Hale had ever paid for anything on Pier Road, and he said he did not know.  
-Adebayo 只问了他一个问题：Hale 有没有在码头路上为任何东西付过钱，他说他不知道。
+The van had **overturned** because the driver could not see, Finn said; he had learned to **inflate** a tire faster than anyone, and to clean the **grime** out of a drain before it could **clog**.  
+Finn 说，那辆车翻倒是因为司机看不见；他学会了比谁都快地给轮胎打气，也学会了在排水沟堵住之前把里面的污垢清掉。
 
-Adebayo said later that people who are telling the truth often remember it badly, and that people who remember it perfectly have usually learned it by heart.  
-Adebayo 后来说，说真话的人往往记得不好，记得完美无缺的人，通常都是背下来的。
+Tom found a new cloth for the one the wind had **ripped**, and the **cab** driver who had stopped to help came back to eat at the kitchen every Friday.  
+Tom 给被风撕破的那块布棚找了块新布；那个停下来帮忙的出租车司机，每个星期五都回来在厨房吃饭。
 
-Hale did not speak, which was his right, and he looked **critically** at every witness, as if he were judging a building he might buy.  
-Hale 没有开口，这是他的权利；他用挑剔的眼光看着每一个证人，好像在估量一栋他可能会买的房子。
+People still talked about the **masquerade**: Elena's **salsa**, Lily the **skater** and her **flip**, the **artistry** and the luck, Eleanor's **bouquet**, and the old women in their **retreat** of chairs.  
+大家还在谈那场化装舞会：Elena 的萨尔萨，滑冰运动员Lily 和她的翻转，那份技艺和那份运气，Eleanor 的那束花，还有坐在椅子堆成的角落里的老太太们。
 
-Finn, our new **carpenter**, came to court one afternoon in his work boots and sat behind me, and when Hale looked at him, he looked straight back.  
-有一天下午，我们的新木匠Finn 穿着工作靴来到法庭，坐在我后面；Hale 看他的时候，他也直直地看了回去。
+The **theme** of the next one, Mrs Abara said, would be "the hill", so that we could all see what **suburbia** looked like from the inside; Voss would call that **suburbanization**, and Eleanor said it sounded **marginally** better than it was.  
+Abara 太太说，下一场的主题是“山上”，好让大家都看看郊区从里面看是什么样子；Voss 会把这叫作郊区化，Eleanor 说这词听起来比实际稍微好一点。
 
+Cho said that deciding things together was the city's slowest and most **athletic** **adaptation**; Leo wrote the rules in **compact** form; Tom did not **dispose** of it; and the kitchen was **crammed** with people reading it, while the cat **curled** up on the page.  
+Cho 说，一起做决定，是这座城最慢、也最费力气的一种适应；Leo 把规则写成了一份简洁的东西；Tom 没有扔掉它；厨房里挤满了看它的人，猫蜷在那页纸上。
 
-The jury was out for two days.  
-陪审团讨论了两天。
 
-Their verdict was **unanimous**: guilty, on every charge.  
-他们的裁决是一致的：每一项指控都有罪。
+That night I climbed back up to the attic and had the old dream for the last time.  
+那天夜里，我爬回阁楼，最后一次做了那个旧梦。
 
-The judge said that Hale was guilty of a **breach** of the trust that a city gives to those who build it, and that no business reason could **justify** what had happened on Pier Road.  
-法官说，Hale 违背了一座城托付给建城之人的信任，任何生意上的理由都不能为码头路发生的事辩护。
+I was on the stone in the middle of the river, and the water was high, and nobody was standing on the other stones any more.  
+我站在河中央的石头上，水很高，别的石头上已经一个人都没有了。
 
-She said she had thought **critically** about the **merit** of every argument his **solicitor** had made, and that some had merit, but none had enough.  
-她说，她仔细、审慎地考虑过律师每一个论点的道理，有些确实有道理，但没有一个够分量。
+There was no voice telling me to wait, and no voice telling me to jump.  
+没有声音叫我等，也没有声音叫我跳。
 
-She also said that the **ramifications** of the case would go far beyond one man: the **institutions** that had helped him, the banks, the experts and the friends on the council, would all have questions to answer.  
-她还说，这个案子的后果远远不止一个人：帮过他的那些机构，银行、专家、议会里的朋友，都得回答一些问题。
+I looked at the water for a long time, at where it was fast and where it was slow, and then I stepped onto the next stone by myself.  
+我看着河水看了很久，看哪里急、哪里缓，然后我自己迈上了下一块石头。
 
-Hale was sentenced to six years, and his last companies were **penalized** with fines so large that they would have to be sold.  
-Hale 被判了六年，他最后几家公司也被处罚，罚款多到只能卖掉。
 
-The families' **lawsuit** was settled the same week, and the banking **sector** on the hill had a very quiet month.  
-那些人家的诉讼在同一周和解了，山上的银行业过了很安静的一个月。
+**新词：** motorist（n. 驾车者），steer（v. 驾驶，掌控方向；引导），overturn（v. 翻倒；推翻（决定）），windshield（n. （汽车）挡风玻璃），hood（n. （汽车）引擎盖；兜帽），rim（n. （车轮）轮圈；边缘），cab（n. 出租车；驾驶室），inflate（v. 充气；抬高（价格、数字）），grime（n. 污垢），clog（v. 堵塞），rub（v. 擦，揉），rip（v. 撕破；裂口），masquerade（n. 化装舞会；伪装），theme（n. 主题），salsa（n. 莎莎酱；萨尔萨舞），skater（n. 滑冰的人），flip（v. 翻转；快速翻动），artistry（n. 艺术技巧，手艺），bouquet（n. 花束），retreat（n. 静修会；撤退 v. 撤退），suburbanization（n. 郊区化），suburbia（n. 郊区（及其生活方式）），marginally（adv. 稍微，略微），athletic（adj. 强健的，运动的），adaptation（n. 改编；适应；改造），compact（adj. 紧凑的，简洁的），dispose（v. 处理掉（of）），curl（v. 卷曲；蜷缩 n. (curling) 冰壶），cram（v. 塞满；考前突击）
 
-
-That evening the **premier** of the province made a short statement on the radio.  
-那天晚上，省长在电台上发表了一段简短的声明。
-
-He said that the province had learned a hard lesson, and that new rules for building near water would be written by the autumn.  
-他说，全省吸取了一个惨痛的教训，关于在水边建房的新规定会在秋天之前出台。
-
-The hill's **liberal** newspaper said the verdict had **merit** but had come far too late; the other hill newspaper said almost nothing.  
-山上那份自由派报纸说，这个判决有道理，但来得太晚了；山上另一份报纸几乎什么都没说。
-
-Nora read both out loud in the Ledger office and said that the second was the more interesting, because silence is also a story.  
-Nora 在 Ledger 办公室里把两篇都大声念了出来，说第二篇更有意思，因为沉默也是一个故事。
-
-The next morning she put our **brochure** on the front page, next to the verdict, with Finn on the **scaffold**, measuring twice.  
-第二天早上，她把我们的宣传册登在头版，就在判决旁边，照片上是 Finn 站在脚手架上，量了两遍。
-
-By Friday two more **prospective** clients had called the office.  
-到星期五，又有两个潜在的客户给办公室打来电话。
-
-
-There was one more thing that I only learned later.  
-还有一件事，是我后来才知道的。
-
-Before the **trial**, Hale had made a **verbal** offer to Elena through a friend: he would give her back everything she had lost in their marriage, if she would say one good word about him in court.  
-审判之前，Hale 托一个朋友给 Elena 带了一个口头的提议：只要她在法庭上替他说一句好话，他就把她在那段婚姻里失去的一切都还给她。
-
-It was only **verbal**, nothing on paper, which was how he had always done his most important business.  
-只是口头说说，没有任何书面的东西，他向来就是这样做他最重要的买卖的。
-
-Elena had said no, and had not told anyone, not even Marco.  
-Elena 拒绝了，也没有告诉任何人，连 Marco 都没告诉。
-
-She told me on the day of the verdict, on the **scaffold** of the fourth house, where we had gone to look at the sea.  
-她是在宣判那天告诉我的，在第四栋房子的脚手架上，我们爬上去看海。
-
-
-**新词：** trial（n. 审判；试用，试验），lawsuit（n. 诉讼，官司），protest（n. 抗议），nuisance（n. 讨厌的人或事；妨害），fraudulent（adj. 欺诈的，骗人的），entitle（v. 使有权（得到或做某事）），abuse（n. 滥用；虐待；辱骂），status quo（n. 现状），arguably（adv. 可以说，按理说），stern（adj. 严厉的；船尾），objectively（adv. 客观地），undermine（v. 削弱，暗中破坏），independently（adv. 独立地），discrepancy（n. 差异，不符），refute（v. 驳斥，反驳），critically（adv. 批判性地；严重地），unanimous（adj. 一致同意的），breach（n. 违反；缺口；泄露），justify（v. 证明……合理，为……辩护），merit（n. 优点，价值；值得），ramification（n. （复杂的）后果，影响），institution（n. 机构；制度），penalize（v. 处罚），premier（n. （加拿大）省长；首要的），liberal（adj. 开明的，自由派的；大量的），verbal（adj. 口头的；言语的）
-
-**复习：** merchandise, sponsor, punctuality, coordinator, division, discretionary, deduction, accommodation, chapel, solicitor, contract, pitch, faculty, resume, qualification, corporate, lumber, serial, manufacture, reservoir, cabinet, premium, dime, contractor, carpenter, sector, brochure, scaffold, prospective
-
----
-
-## Ch. 31 · North by Sea｜第 31 章 · 向北航行（July）
-
-In July Dr Patel was invited to join a research ship going to the **Arctic**, to follow the sky creatures north for the summer.  
-七月，Patel 博士受邀加入一艘去北极的科考船，整个夏天跟着天上的巨兽往北走。
-
-The ship would leave from a **maritime** town four days up the coast, and Martin said nobody he knew would drive there when they could sail.  
-科考船从海岸北边四天路程外的一个海港小镇出发，Martin 说，能开船去的地方，他认识的人里没有一个会开车去。
-
-So it became an **excursion**: Martin, Dr Patel, Finn and me, in Martin's old boat, with two weeks of food and a box of Dr Patel's instruments.  
-于是这就成了一次短途航行：Martin、Patel 博士、Finn 和我，坐 Martin 的旧船，带着两个星期的吃的和 Patel 博士的一箱仪器。
-
-Elena said Finn was **entitled** to two weeks off like everyone else, and that she wanted him back in one piece.  
-Elena 说 Finn 和别人一样有权休两个星期的假，她只要他完完整整地回来。
-
-Maya said on the phone that she could not **foresee** how the trip would go, and that she was glad.  
-Maya 在电话里说，她预见不到这一趟会怎样，她很高兴。
-
-
-Martin had a large old **atlas** of the coast, with his own notes in pencil in every margin, going back fifty years.  
-Martin 有一本很大的旧海岸地图册，每一页的空白处都有他用铅笔写的笔记，最早的有五十年了。
-
-Each evening he opened it on the table in the cabin and showed us where we were: the edge of the **continental** shelf, where the deep water begins; the **rocky** islands where his father had fished; the bays where you could **anchor** in a storm.  
-每天晚上，他都在船舱的桌上摊开它，给我们看我们在哪儿：大陆架的边缘，深水从那里开始；他父亲打过鱼的那些多岩石的小岛；风暴来时可以抛锚躲避的海湾。
-
-He measured the **elevation** of every harbour light we passed with an old instrument, because he said a light is only as good as its height.  
-每经过一座港口灯台，他都用一件旧仪器量它的海拔，因为他说，一盏灯好不好，全看它有多高。
-
-Dr Patel said his methods were not exactly scientific, and he said that neither was the sea.  
-Patel 博士说他的方法不太科学，他说大海也不科学。
-
-
-On the second day we passed the old fort at Raven Point, where a **garrison** had once guarded the **maritime** trade of the whole coast.  
-第二天，我们经过了乌鸦角的老堡垒，从前那里有驻军，守着整条海岸的海上贸易。
-
-There was no **garrison** now, only sheep and a woman who sold tea to tourists, and she watched Finn **critically** from her door as he climbed the walls.  
-如今那里已经没有驻军了，只有羊，还有一个卖茶给游客的女人；Finn 爬墙的时候，她站在门口挑剔地看着他。
-
-He said he wanted to see what the soldiers had seen; she said they had mostly seen rain.  
-他说他想看看当年的士兵看到了什么；她说他们看到的大多是雨。
-
-
-On the third day the engine died.  
-第三天，发动机熄火了。
-
-Martin said it was an old **combustion** engine that had never liked cold water, and that it had chosen its moment well: the wind was rising, and we were six hours from the nearest harbour.  
-Martin 说那是一台老内燃机，向来不喜欢冷水，而且它挑的时候正好：风越来越大，离最近的港口还有六个小时。
-
-"Then we have the oldest **propulsion** in the world," he said, and put up the sail.  
-“那我们就用世界上最古老的推进方式，”他说着，升起了帆。
-
-The sea became **hazardous** in the afternoon, with grey waves as high as the boat.  
-下午，海上变得危险起来，灰色的浪和船一样高。
-
-Finn was a **novice** at sea; he had worked on the rocks for a year, but he had never sailed.  
-Finn 在海上是个新手；他在礁石上干了一年活，却从没出过海。
-
-He was tying a rope at the front of the boat when a wave hit us from the side, and he went **overboard**.  
-他正在船头系绳子，一个浪从侧面打过来，他掉到了船外。
-
-Martin moved more **promptly** than I had ever seen an old man move.  
-Martin 的动作比我见过的任何老人都迅速。
-
-He threw the line, shouted at Finn to swim to it, and pulled him back over the side **vigorously**, as if he were landing a large and angry fish.  
-他扔出绳子，冲 Finn 大喊让他游过去，然后用力地把他从船边拽了上来，就像在拉一条又大又凶的鱼。
-
-Finn lay on the deck coughing, and Martin sat beside him breathing hard, and for a long minute neither of them said anything.  
-Finn 躺在甲板上咳个不停，Martin 坐在他旁边大口喘气，有好长一分钟，两个人都没说话。
-
-Then Martin said, in a **stern** voice, that a **novice** who goes **overboard** on his first trip has learned the most important lesson early, and that he should be grateful.  
-然后 Martin 用严厉的口气说，一个新手第一趟出海就掉下船，是早早学会了最要紧的一课，他应该感激才对。
-
-
-By evening the storm began to **subside**, and we found a bay behind a **rocky** island and dropped **anchor**.  
-到了傍晚，风暴开始平息，我们在一座多岩石的小岛后面找到一个海湾，抛了锚。
-
-There were three small houses on the island and two fishermen, brothers, who rowed out to see who we were.  
-岛上有三栋小房子，还有两个打鱼的兄弟，他们划船过来看我们是谁。
-
-They spoke a **dialect** I could hardly follow, full of old words, and Martin answered them the same way, which I had never heard him do.  
-他们说一种我几乎听不懂的方言，满是古老的词，Martin 用同样的话回答他们，我从没听他这样说过话。
-
-He said his grandmother had spoken like that, and that it was **akin** to the way the old people on Pier Road had spoken when he was a boy.  
-他说他奶奶就是这么说话的，这和他小时候码头路上的老人们说话的样子很像。
-
-The brothers fixed the engine in an hour, with a piece of wire and a lot of bad language, and would not take money for it.  
-两兄弟用一根铁丝、外加一大堆粗话，一个小时就修好了发动机，而且不肯收钱。
-
-One of them said that a man who refuses help on the sea is a **nuisance** to everyone, and Martin agreed with him.  
-其中一个说，在海上拒绝别人帮忙的人，对谁都是个麻烦，Martin 同意他的话。
-
-
-That night, in the cabin, the talk turned to the **trial**.  
-那天晚上，在船舱里，大家聊起了那场审判。
-
-Finn asked if the verdict had been fair, and Martin said it had been **unanimous**, which was not the same thing, but was close.  
-Finn 问判决公不公平，Martin 说判决是一致的，这和公平不是一回事，但很接近。
-
-Dr Patel said she had read the judge's words about the **ramifications** for the hill's **institutions**, and that she did not believe a word of it: institutions always survive, she said; it is people who pay.  
-Patel 博士说，她读了法官关于山上那些机构要承担后果的话，一个字都不信：她说机构总是能活下来，付出代价的是人。
-
-Martin said he had once believed the status **quo** was something you were born into, like the weather, and that he had stopped believing it the night he threw the second die.  
-Martin 说，他曾经以为现状就像天气一样，是人一生下来就在里面的东西；他掷出第二颗骰子的那天晚上，就不再这么想了。
-
-Finn said he still did not know how to **justify** what he had done at the **valve** house, and Martin said that some things you do not justify, you only pay for, and then you stop paying.  
-Finn 说他还是不知道该怎么为自己在阀门房做的事辩解；Martin 说，有些事不用辩解，只要付出代价，然后就不用再付了。
-
-"The court **penalized** Hale with money," Martin said; "you penalized yourself with a year on the rocks; I'd say you're even with the world now."  
-“法院用钱惩罚了 Hale，”Martin 说，“你用在礁石上的一年惩罚了自己；我看你现在跟这个世界两清了。”
-
-
-Dr Patel said the families' **lawsuit** had changed more than the **trial**, because it would cost the insurance companies money, and money was the only language they understood.  
-Patel 博士说，那些人家的诉讼比审判改变得更多，因为它会让保险公司掏钱，而钱是它们唯一听得懂的语言。
-
-She was still angry that Hale's **solicitor** had called some of the claims **fraudulent**.  
-她还在为 Hale 的律师把一些索赔说成欺诈而生气。
-
-"Every sick person on that street was told they were lying at least once," she said; "that's a kind of **abuse** too."  
-“那条街上每一个病人都至少被人叫过一次骗子，”她说，“这也是一种虐待。”
-
-She said she had been asked to speak at a **protest** in the city about the new building rules, and that she had said no, because she was going north.  
-她说有人请她去城里一场关于建房新规的抗议活动上讲话，她拒绝了，因为她要去北边。
-
-The **liberal** newspaper had written that the **premier**'s new rules had real **merit**, and the other paper had written that they would **undermine** business; she said both were **arguably** true, and that the creatures did not read newspapers.  
-那份自由派报纸写道，省长的新规很有道理；另一份报纸则写道，这些规定会削弱生意；她说两种说法可以说都对，反正巨兽不看报纸。
-
-Finn asked her how she would study the creatures, and she said she would watch them **objectively** and **independently**, for as long as they let her.  
-Finn 问她要怎么研究那些巨兽，她说她会客观地、独立地观察它们，它们让她看多久，她就看多久。
-
-Martin said nobody in the history of the world had ever watched anything **objectively**, and she said she would be the first, and that he could **refute** her when she came back.  
-Martin 说，世界上从来没有人客观地看过任何东西；她说那她就做第一个，等她回来，他可以再来反驳她。
-
-Then he looked for a **discrepancy** in her numbers on the back page of the **atlas** for half an hour and could not find one, which made him quite cheerful.  
-然后他在地图册的最后一页找了半个小时，想找出她数字里的出入，结果一个也没找到，这反倒让他挺高兴。
-
-He said that on the sea a **verbal** promise was worth more than a paper one, and that to **breach** it was the one thing sailors did not forgive.  
-他说，在海上，一句口头承诺比一张纸更值钱，违背它是水手唯一不会原谅的事。
-
-
-We reached the **maritime** town on the fifth day, **weary** and wet and pleased with ourselves.  
-第五天，我们到了那个海港小镇，又疲惫又浑身湿透，对自己挺满意。
-
-The research ship was in the harbour, white and enormous, and Dr Patel's face changed when she saw it, the way a child's face changes on a birthday.  
-科考船停在港里，雪白、巨大，Patel 博士看见它的时候，脸色一下子变了，就像孩子过生日时那样。
-
-Before she went **aboard**, she said that the creatures' song was **akin** to something **everlasting**, older than any city, and that she wanted to hear where it began.  
-上船之前，她说巨兽的歌近似于一种永恒的东西，比任何城市都古老，她想去听听它是从哪里开始的。
-
-Martin went to see the harbour master, who was an old friend, and came back with a **trophy** that he had won in a race in this harbour fifty years before, which his friend had kept on his wall all that time.  
-Martin 去看了港务长，那是他的老朋友，回来时手里拿着一座奖杯，是他五十年前在这个港口赢下一场帆船赛得的，他的朋友一直把它挂在墙上。
-
-He held it for a long time and said nothing.  
-他拿着它，很久没说话。
-
-I saw then what I had not seen before: that Martin had always **yearned** for the sea, even on Pier Road, even in the bad years, and that the sea had never really let him go.  
-那时我才看出以前没看出来的东西：Martin 一直都渴望着大海，哪怕在码头路，哪怕在最糟的那些年，大海也从来没有真正放他走。
-
-"I've been **immersed** in land business for too long," he said: "councils, courts, wells."  
-“我在陆地上的事里陷得太久了，”他说，“议会、法院、水井。”
-
-"Three more days of this and I'd never go home."  
-“再这样过三天，我就再也不回家了。”
-
-We sailed back the next morning, slowly, with the engine working and nobody trusting it.  
-第二天早上我们往回开，开得很慢，发动机在转，可谁都不信它。
-
-Finn sat at the front of the boat the whole way, holding the line with both hands, and every time we **encountered** a big wave he shouted to Martin which way it was coming from.  
-Finn 一路都坐在船头，两只手抓着绳子，每次我们遇到大浪，他都冲 Martin 喊浪是从哪边来的。
-
-
-**新词：** arctic（adj. 北极的；极冷的），maritime（adj. 海上的，航海的；(the Maritimes) 加拿大沿海三省），excursion（n. 短途旅行，远足），foresee（v. 预见），atlas（n. 地图册），continental（adj. 大陆的，洲的），rocky（adj. 多岩石的；不稳定的），anchor（n. 锚；停泊，固定；（新闻）主播），elevation（n. 海拔，高度），garrison（n. 驻军，要塞），combustion（n. 燃烧），propulsion（n. 推进（力）），hazardous（adj. 危险的，有害的），novice（n. 新手），overboard（adv. 从船上落水；(go overboard) 过头），promptly（adv. 迅速地；准时地），vigorously（adv. 用力地；积极地，强烈地），subside（v. 平息，消退），dialect（n. 方言），akin（adj. 类似的），weary（adj. 疲倦的；厌倦的），everlasting（adj. 永久的，永恒的），trophy（n. 奖杯），yearn（v. 渴望），immerse（v. 沉浸；浸入），encounter（v. 遇到；邂逅）
-
-**复习：** entitle, critically, stern, nuisance, trial, unanimous, ramification, institution, status quo, justify, valve, penalize, lawsuit, solicitor, fraudulent, abuse, protest, liberal, premier, merit, undermine, arguably, objectively, independently, refute, discrepancy, verbal, breach, aboard
-
----
-
-## Ch. 32 · The Free Clinic｜第 32 章 · 免费诊所（August）
-
-While Dr Patel was in the **Arctic**, Dr Rose opened a free clinic in the **chapel**.  
-Patel 博士在北极的时候，Rose 医生在小教堂里开了一家免费诊所。
-
-Brother Amos moved the benches against the walls, and on Tuesdays and Thursdays the room where people had once prayed for the singing to stop was full of people waiting to see a doctor.  
-Amos 兄弟把长椅都挪到墙边；每逢星期二和星期四，这间人们曾经祈祷歌声停下来的屋子，挤满了等着看病的人。
-
-The singing sickness was over, but it had left things behind.  
-“唱歌病”已经过去了，可它留下了一些东西。
-
-Many people had pain in their backs and necks; some had **spinal** problems that Dr Rose said would take years to treat.  
-很多人背疼、脖子疼；有些人的脊椎出了毛病，Rose 医生说要治好几年。
-
-Others slept badly, or forgot words, or felt a slow **deterioration** in their strength that they could not explain.  
-还有人睡不好，或者忘词，或者觉得力气在慢慢衰退，却说不出为什么。
-
-I made her a table again, as I had in the winter of the **headaches**, so that she could see which streets and which ages were the worst.  
-我又给她做了一张表，就像头痛的那个冬天一样，好让她看清哪几条街、哪几个年龄段最严重。
-
-
-Dr Patel wrote to us every week from the research ship, long letters that arrived all at once whenever the ship reached a port.  
-Patel 博士每周都从科考船上给我们写信，长长的信，每次船一靠港，就一下子全到了。
-
-She had found the creatures, she wrote, far up in the **Arctic**, above the ice, singing in a **dialect** that was slightly different from the one they used over our harbour.  
-她写道，她在北极很远的地方、在冰面上方找到了那些巨兽，它们唱的方言和在我们港口上空唱的略有不同。
-
-She also had a new idea about the sick.  
-她对那些病人也有了一个新想法。
-
-Her tests had shown that the people who had been sickest had a damaged **microbiome**: the tiny living things inside the body that help it to break down food and fight illness.  
-她的检测显示，病得最重的那些人，体内的微生物群受到了损害，也就是身体里那些帮着分解食物、对抗疾病的微小生命。
-
-She thought that this had increased their **susceptibility** to the poison from the well, and that it might also explain why some of them were slow to get better.  
-她认为，这增加了他们对井里毒物的易感性，也可能解释了为什么有些人好得那么慢。
-
-She asked Dr Rose to try a simple **probiotic**, a drink full of living bacteria, with a group of forty patients, and to keep careful notes.  
-她请 Rose 医生找四十个病人试一种简单的益生菌，就是一种满是活细菌的饮料，并且认真做好记录。
-
-"It may be **ineffective**," she wrote, "but it may not, and it is cheaper than anything else we have."  
-“它可能无效，”她写道，“但也可能有效，而且比我们手头任何别的东西都便宜。”
-
-At the end she added that she had **encountered** a white bear on the ice, from a safe distance, and that it had looked at her as if she were the strange one.  
-最后她补了一句，说她在冰上遇到了一头北极熊，隔着安全的距离，那头熊看她的样子，好像她才是怪物。
-
-
-Eleanor would not come to the clinic.  
-Eleanor 不肯来诊所。
-
-She had had **arthritis** in her hands and knees for twenty years, and she said that other people needed the doctor more than she did.  
-她的手和膝盖得关节炎已经二十年了，她说别人比她更需要医生。
-
-Dr Rose came to the house instead, with her bag, and Eleanor said that was a trick, and let her in.  
-Rose 医生就提着包上门来了，Eleanor 说这是耍花招，还是让她进了门。
-
-Rose gave her medicine to **relieve** the pain, and told her to walk every day, even when it hurt.  
-Rose 给了她药来缓解疼痛，叫她每天走路，哪怕疼也要走。
-
-"You can't **cope** with **arthritis** by sitting still," she said, "however good you are at sitting still."  
-“坐着不动是应付不了关节炎的，”她说，“不管你多擅长坐着不动。”
-
-
-Tom came because of a tooth.  
-Tom 是因为一颗牙来的。
-
-He had a **cavity** that he had ignored since the spring, and now he could not eat on the left side.  
-他有一颗蛀牙，从春天起就没管它，现在左边一点都嚼不了。
-
-Dr Rose said it was a problem of **mastication**, and Tom said it was a problem of soup, because soup was all he could eat.  
-Rose 医生说这是咀嚼的问题，Tom 说这是汤的问题，因为他现在只能喝汤。
-
-She sent him to a dentist on the hill, and he went, which surprised everyone, and came back **weary** and proud.  
-她让他去山上看牙医，他居然去了，这让所有人都很意外，回来的时候他又疲惫又得意。
-
-
-The hardest case was Ben.  
-最难办的是 Ben。
-
-Ben had been the first to sing, in the winter, and he had sung longer than anyone.  
-那个冬天，Ben 是第一个唱起来的，也是唱得最久的。
-
-He was well now, but people at the fish market **teased** him about it: they hummed when he walked past, or asked him to sing them something.  
-他现在已经好了，可鱼市上的人拿这事取笑他：他走过的时候哼两声，或者让他给他们唱一段。
-
-Most of them meant no harm, but some did it out of **spite**, because they had been afraid of him when he was sick and could not forgive him for it.  
-大多数人并没有恶意，可有些人是出于恶意，因为他生病的时候他们怕过他，而他们没法原谅他这一点。
-
-Ben would **blush** and say nothing, and he told me later that he had been **mortified** every single day for two months.  
-Ben 会脸红，一句话也不说；他后来告诉我，整整两个月，他每天都觉得无地自容。
-
-He said the worst part was not the teasing but the **alienation**: the feeling that he had come back from somewhere, and that nobody wanted to know where.  
-他说最难受的不是被取笑，而是那种疏离感：好像他从某个地方回来了，却没人想知道那是哪儿。
-
-
-Maya went to the fish market on a Saturday and sat in her chair next to Ben's stall all morning.  
-一个星期六，Maya 去了鱼市，坐着轮椅在 Ben 的摊子旁边待了整整一上午。
-
-She did not make a speech; she only talked to him, loudly, about the weather and the price of fish, and anybody who wanted to hum had to hum in front of a city councillor.  
-她没有演讲；她只是大声地跟他聊天气、聊鱼的价钱；谁想哼歌，就得当着一位市议员的面哼。
-
-Nobody did.  
-没有一个人哼。
-
-The next week Ben came to the clinic, not as a patient, but to ask Dr Rose how a person could become a **paramedic**.  
-下一周，Ben 来了诊所，不是来看病，而是来问 Rose 医生怎样才能当上一名急救员。
-
-He said that on the night he was taken to the hospital, the **paramedic** in the ambulance was the only person who had talked to him as if he were still a person and not a sickness.  
-他说，他被送去医院的那天夜里，救护车上的急救员是唯一一个把他当成人、而不是当成一种病来说话的人。
-
-Dr Rose said he would need a year of training, and he said he had nothing but time.  
-Rose 医生说他得培训一年，他说他别的没有，就是有时间。
-
-The last year had been an **ordeal**, he said, and he would rather spend the next one learning how to help someone else through theirs.  
-他说，过去这一年是一场煎熬，接下来这一年，他宁愿学着怎么帮别人熬过他们的煎熬。
-
-
-Martin had come home from the **excursion** with his old **trophy**, which now stood on Tom's counter, and with a story about Finn going **overboard** that got longer every time he told it.  
-Martin 从那次短途航行回来，带回了他的旧奖杯，现在摆在 Tom 的柜台上；他还带回了一个 Finn 掉下船的故事，每讲一次就长一点。
-
-He said the sea had been **hazardous**, that the engine was an old **combustion** engine with no heart, and that they had come home on the oldest **propulsion** in the world.  
-他说海上很危险，那台老内燃机一点良心都没有，他们是靠世界上最古老的推进方式回来的。
-
-He hung his **atlas** on the wall of the clinic, open at the **maritime** map of the coast, so that people waiting could look at something other than each other.  
-他把他的地图册挂在诊所墙上，翻到海岸的航海图那一页，好让等着看病的人除了互相看，还有点别的可看。
-
-Children traced the edge of the **continental** shelf with their fingers and asked about the **rocky** islands and the old **garrison** at Raven Point.  
-孩子们用手指描着大陆架的边缘，问那些多岩石的小岛，问乌鸦角的老驻军要塞。
-
-He told them the **elevation** of every light on the coast, and where you could **anchor** in a storm.  
-他告诉他们海岸上每一座灯台的海拔，还有风暴来时可以在哪儿抛锚。
-
-He was walking by the sea every morning now, as Dr Rose told everyone to do, and he said he did it **vigorously**, though Eleanor said he mostly stood still and looked at boats.  
-他现在每天早上都去海边走路，就像 Rose 医生叮嘱大家的那样；他说自己走得很卖力，可 Eleanor 说他大多数时候都站着不动看船。
-
-I think he still **yearned** to be out there, and the walking was the closest he could get without a boat.  
-我想他仍然渴望出海，而沿着海边走，是没有船的时候他能离大海最近的方式。
-
-He said he had **immersed** himself in waiting rooms for long enough, and that he was going to teach Ben to sail.  
-他说他在候诊室里泡得够久了，他要去教 Ben 开帆船。
-
-
-On the hill, the fear of **contagion** had not gone away.  
-在山上，对传染的恐惧还没有消失。
-
-A school on the hill had refused to let children from Pier Road join its summer camp, although Dr Rose had written that the sickness had never passed from one person to another.  
-山上一所学校不让码头路的孩子参加它的夏令营，尽管 Rose 医生写过，这种病从来没有在人和人之间传过。
-
-Rose said that the fear of **contagion** was itself a kind of sickness, and that **mercy** was the only cure she knew for it.  
-Rose 说，对传染的恐惧本身就是一种病，而她知道的唯一的药，就是仁慈。
-
-She wrote a letter to the school, and Mrs Abara wrote another, and a third letter came from the **premier**'s office, and the children went to camp.  
-她给学校写了一封信，Mrs Abara 又写了一封，第三封信来自省长办公室，孩子们去了夏令营。
-
-
-Finn's sister came to the clinic with her mother one afternoon, because she wanted to have her ears **pierced** and her mother said it should be done properly.  
-一天下午，Finn 的妹妹跟着妈妈来了诊所，因为她想穿耳洞，她妈妈说要穿就得穿得像样。
-
-Dr Rose **pierced** them in two minutes, and the girl said it hurt less than the singing had, which was the first time I had heard anyone from that house make a joke about it.  
-Rose 医生两分钟就穿好了，女孩说这比唱歌那阵子疼得轻多了；这是我第一次听到那家人拿这件事开玩笑。
-
-Finn waited outside; he was not a **novice** at many things now, he said, but needles were one of them.  
-Finn 在外面等；他说他现在已经不是很多事情上的新手了，可针是其中一样。
-
-
-By the end of August Dr Rose had seen four hundred patients.  
-到八月底，Rose 医生已经看了四百个病人。
-
-The clinic ran on her **dedication** more than on anything else: she worked there two days a week for no money, on top of her real job, and she lost a lot of weight.  
-诊所靠的更多是她的投入：她每周在那里义务干两天，这还是在她正式工作之外，她瘦了好多。
-
-She said the biggest danger was **distraction**: when people felt better, they forgot to come back, and then small problems became large ones.  
-她说最大的危险是分心：人们一觉得好些，就忘了回来复查，结果小毛病变成了大毛病。
-
-Dr Patel's **probiotic** was not a miracle; for half the patients it did nothing.  
-Patel 博士的益生菌不是什么神药；对一半的病人来说，它什么作用都没有。
-
-But for the other half it seemed to help, slowly, and Rose said the results might be **profound**, if they held.  
-可对另一半人，它好像慢慢起了作用，Rose 说，如果结果站得住，意义会很深远。
-
-Some of the old medicines, they found, had affected the patients **adversely**, and those were stopped.  
-她们发现，有些旧药对病人产生了不良影响，那些药就停掉了。
-
-The simplest thing worked best: getting people out of their houses to walk by the sea every morning, which seemed to **stimulate** the body to heal itself.  
-最简单的办法效果最好：让大家每天早上走出家门，沿着海边散步，这似乎能刺激身体自己恢复。
-
-The pain in Eleanor's hands began to **subside** by the end of the month, and she **promptly** went back to digging in her garden, against all advice.  
-到月底，Eleanor 手上的疼开始减轻了，她马上又回去挖她的菜园子，谁劝都不听。
-
-When I asked Maya whether she could **foresee** how Ben would do, she said she had stopped trying to foresee things for people she liked.  
-我问 Maya 能不能预见Ben 以后会怎么样，她说，对她喜欢的人，她已经不再试着去预见什么了。
-
-Dr Patel's last letter of the month said that the creatures' song in the **Arctic** was **akin** to the songs over Pier Road, but slower, and that the ice beneath it looked **everlasting**, though she knew it was not.  
-Patel 博士这个月的最后一封信说，巨兽在北极唱的歌和码头路上空的歌很像，只是更慢；歌声下面的冰看起来是永恒的，虽然她知道并不是。
-
-
-**新词：** spinal（adj. 脊椎的，脊柱的），deterioration（n. 恶化，变坏），microbiome（n. 微生物群（尤指肠道菌群）），susceptibility（n. 易感性），probiotic（n. 益生菌（的）），ineffective（adj. 无效的，不起作用的），arthritis（n. 关节炎），relieve（v. 减轻，缓解；使放心），cope（v. 应付，处理），cavity（n. 蛀牙，龋洞；腔），mastication（n. 咀嚼（学术用词）），tease（v. 取笑，逗弄），spite（n. 恶意；(in spite of) 尽管），blush（v. 脸红），mortify（v. 使难堪，使羞愧），alienation（n. 疏离感，隔阂），paramedic（n. （救护车上的）急救员），ordeal（n. 痛苦的经历，折磨），contagion（n. 传染；传染病），mercy（n. 仁慈；(at the mercy of) 任凭……摆布），pierce（v. 刺穿；穿（耳洞）），dedication（n. 奉献，投入），distraction（n. 使人分心的事），profound（adj. 深远的；深刻的），adversely（adv. 不利地），stimulate（v. 刺激，激发）
-
-**复习：** arctic, chapel, headache, dialect, encounter, weary, excursion, trophy, overboard, hazardous, combustion, propulsion, atlas, maritime, continental, rocky, garrison, elevation, anchor, vigorously, yearn, immerse, premier, novice, subside, promptly, foresee, akin, everlasting
-
----
-
-## Ch. 33 · The Match Factory｜第 33 章 · 火柴厂（September）
-
-In September the diggers on the shore found something under the seventh house.  
-九月，海岸上挖地基的人在第七栋房子底下挖到了东西。
-
-Two metres down, below a layer of sand, there were the walls of an old building, and the ground between them was full of small pieces of pale wood.  
-往下两米，在一层沙子底下，是一座老房子的墙，墙中间的土里满是一小块一小块浅色的木头。
-
-Leo picked one up and said it was a **splinter** of **aspen**, the soft white wood that matches had been made of a hundred years ago.  
-Leo 捡起一块，说这是白杨木的碎片，一百年前人们就用这种又软又白的木头做火柴。
-
-Under the **splinters** there were old metal boxes, and in one of them, dry as paper, a pile of **matchbooks** with a picture of a ship on the cover.  
-在那些木片下面有几个旧铁盒，其中一个里面放着一沓干得像纸一样的纸板火柴，封面上画着一条船。
-
-Mrs Abara knew at once what it was: the Harbour Match Company, which had stood on that spot from 1880 to 1931 and had employed three hundred women and girls from Pier Road.  
-Mrs Abara 一眼就认出来了：这是港口火柴公司，从 1880 年到 1931 年一直开在这里，雇过三百个码头路的妇女和女孩。
-
-
-The library had a box of papers about the factory that nobody had opened in years, and Mrs Abara and I opened it that night.  
-图书馆里有一箱关于这家工厂的文件，好多年没人打开过，那天晚上 Mrs Abara 和我把它打开了。
-
-The matches had been made with white **phosphorus**, because it would **ignite** on any rough surface: a wall, a boot, a rock.  
-那些火柴是用白磷做的，因为它在任何粗糙的东西上都能点燃：墙、靴子、石头。
-
-But the **phosphorus** got into the workers' bodies, through their breath and through every **cavity** in their teeth, and it caused a terrible **deterioration** of the jaw bone.  
-可是磷会钻进工人的身体，从呼吸里进去，从牙齿上的每一个蛀洞进去，造成下颌骨可怕的恶化。
-
-Some of the matches were dipped in **sulphur** as well, and the smell, one woman wrote in a letter, never left your hair.  
-有些火柴还要蘸硫磺，一个女人在信里写道，那股味道永远留在你的头发里。
-
-
-In 1911 the women went on strike.  
-1911 年，这些女工罢工了。
-
-They asked for safer matches, a doctor who was not paid by the factory, and a room to eat in that was not the room where the **phosphorus** was mixed.  
-她们要求更安全的火柴，一个不由工厂付钱的医生，还有一间吃饭的屋子，而不是在调配磷的那间屋子里吃饭。
-
-The strike lasted six weeks; the women were fired, then hired back, then fired again, and in the end the province changed the law.  
-罢工持续了六个星期；女工们被开除，又被雇回来，再被开除，最后省里改了法律。
-
-In the library's papers the women themselves called the strike "the **emancipation**", Mrs Abara said, as if they had been set free from something larger than a factory.  
-Mrs Abara 说，在图书馆的文件里，女工们自己把那次罢工叫做“解放”，好像她们从比一家工厂大得多的东西里被解放了出来。
-
-Many of them were the great-grandmothers of people on Pier Road; Tom found his own grandmother's name on a list of the strikers, aged fourteen.  
-她们中很多人是码头路上一些人家的曾祖母；Tom 在一份罢工者名单上找到了他自己奶奶的名字，那年她十四岁。
-
-
-Dr Rose read the old factory doctor's notes with Mrs Abara, and said they made her angry and sad at the same time.  
-Rose 医生和 Mrs Abara 一起读了当年工厂医生的记录，她说这些记录让她又生气又难过。
-
-The workers had **spinal** pain from bending over the tables twelve hours a day, and **arthritis** in their hands before they were thirty.  
-工人们一天弯腰趴在桌上十二个小时，脊椎疼，不到三十岁手上就有了关节炎。
-
-Some had lost so many teeth that **mastication** was painful, and they lived on soup and bread.  
-有些人掉了太多牙，咀嚼都疼，只能靠汤和面包过日子。
-
-The doctor had given them medicine that was **ineffective**, or that affected them **adversely**, and had written that they were "weak by nature".  
-医生给她们开的药要么无效，要么对她们有不良影响，还在记录里写她们“天生体弱”。
-
-There was no **mercy** in those notes, Rose said, and no **dedication** either, only a man who was paid to say that the factory was not the problem.  
-Rose 说，那些记录里没有一点仁慈，也没有一点敬业，只有一个拿了钱、专门说“问题不在工厂”的人。
-
-She said that the women's **susceptibility** to the poison had nothing to do with their nature and everything to do with how many hours they had breathed it.  
-她说，那些女人对毒物的易感性和她们的天性毫无关系，只和她们吸了多少个小时的毒有关。
-
-One letter said that the hill had been afraid of **contagion** and had kept the match girls out of its shops, as if the sickness could pass from one person to another.  
-有一封信说，当年山上的人怕传染，不让火柴女工进他们的店，好像那种病会在人和人之间传开似的。
-
-Tom said he had heard that same **spite** about Pier Road all his life, and that it was strange to see it written down a hundred years ago.  
-Tom 说，他这辈子一直听人用同样的恶意说码头路，看到一百年前就有人把它写下来，感觉很奇怪。
-
-
-Leo was worried about something else.  
-Leo 担心的是另一件事。
-
-**Phosphorus** and **sulphur** do not simply go away, and the ground under the seventh house might still **contaminate** the water that ran down to the sea.  
-磷和硫不会自己消失，第七栋房子底下的土，可能还在污染流向大海的水。
-
-He built a **simulation** on his computer: the rain, the ground, the old walls, and where the water would go.  
-他在电脑上做了一个模拟：雨水、土地、老墙，还有水会流到哪里。
-
-The **simulation** showed that the old factory had been sitting in the ground for a century, and that most of the poison was still there.  
-模拟的结果显示，那座老工厂在地底下待了一个世纪，大部分毒物还在。
-
-The soil tests came back the next week: the ground was **substandard** by every measure, and it had to be dug out and taken away before any house could be built on it.  
-下一周，土壤检测结果出来了：按任何标准，这片地都不合格，必须挖出来运走，才能在上面建房。
-
-The province set a **quota**: only so many trucks a day could take the soil to a special site up the coast, so that the roads would not be damaged.  
-省里定了配额：每天只能有那么多辆卡车把土运到海岸北边的专门场地去，免得路被压坏。
-
-Elena **overhauled** the whole plan for the shore, moving three houses and the path, and the work fell six weeks behind.  
-Elena 把整个海岸的方案彻底改了一遍，挪了三栋房子和一条小路，工期因此晚了六个星期。
-
-The families said they would rather wait than live on poison, and that **relieved** Elena more than she could say.  
-那些人家说，他们宁可等，也不愿意住在毒上，这让 Elena 松了一口气，比她说出来的还要多。
-
-She told every worker to **abide** by the new safety rules, masks and gloves and washing, and said that anyone who did not would face **disciplinary** action, even if it was Marco.  
-她要求每个工人都遵守新的安全规定，戴口罩、戴手套、勤洗手，还说谁不遵守就要受纪律处分，哪怕是 Marco。
-
-Marco came to the site once in a suit and no mask; Elena sent him home, and he did not come back without one.  
-Marco 有一次穿着西装、没戴口罩来了工地；Elena 把他赶了回去，从那以后他再没不戴口罩来过。
-
-
-Mrs Abara wanted the city to know.  
-Mrs Abara 想让全城都知道。
-
-She made an exhibition in the library about the factory and the strike: photos, letters, the **matchbooks**, and a glass case with the **aspen** **splinters** from the seventh house.  
-她在图书馆办了一个关于工厂和罢工的展览：照片、信件、那些纸板火柴，还有一个玻璃柜，里面放着第七栋房子底下挖出来的白杨木片。
-
-The papers were full of chemical **terminology** that nobody could read, and she asked Cho to rewrite them in words that a child could understand.  
-那些文件里满是没人看得懂的化学术语，她请 Cho 改写成孩子也能看懂的话。
-
-Cho said that **terminology** is often a way of making sure the wrong people do not understand, and she spent a week taking it out.  
-Cho 说，术语常常是一种确保“不该懂的人”看不懂的办法，她花了一个星期把它们都拿掉。
-
-The school **superintendent** came to see the exhibition, and decided that every school in the city should visit it before Christmas.  
-学区总监来看了展览，决定全市每所学校都要在圣诞节前来参观。
-
-Ben, who was now training to be a **paramedic**, came twice.  
-正在接受急救员培训的 Ben 来看了两次。
-
-He said he had felt the same **alienation** as those girls, and that it helped to know he was not the first.  
-他说，他也有过和那些女孩一样的疏离感，知道自己不是第一个，让他好受一些。
-
-Some girls from a hill school **teased** him about the singing when they saw him there; he did not **blush** this time, and he was not **mortified**; he only told them about the women's **ordeal**, and they stopped laughing.  
-有几个山上学校的女孩在那儿看见他，拿唱歌的事取笑他；这一次他没有脸红，也不觉得难堪；他只是给她们讲了那些女工受过的煎熬，她们就不笑了。
-
-Finn's sister, whose ears had been **pierced** at the clinic in August, came with her school class and asked more questions than anyone.  
-Finn 的妹妹八月份在诊所穿了耳洞，她跟着班级来参观，问的问题比谁都多。
-
-
-Not everyone liked it.  
-并不是所有人都喜欢这个展览。
-
-Grant Voss, the radio **commentator**, said on his morning show that the exhibition was an **exaggeration**, "Pier Road's latest sad story", and that the library was using public money to make the hill look bad.  
-电台评论员 Grant Voss 在他的早间节目里说，这个展览是一种夸张，是“码头路最新的悲情故事”，图书馆在用公家的钱让山上难堪。
-
-Voss was **opinionated** about everything, but this time he went further: he asked the council to close the exhibition until it had been "checked for balance".  
-Voss 对什么事都固执己见，可这一次他更进一步：他要求议会关闭展览，直到它“经过平衡性审查”为止。
-
-Nora said that was **censorship** with good manners, and she wrote so in the Ledger.  
-Nora 说，那就是一种有礼貌的审查，她在 Ledger 上也是这么写的。
-
-Two days later the Ledger's website was **hacked**, and its front page was replaced with a picture of a burning match.  
-两天后，Ledger 的网站被黑了，首页被换成了一张燃烧的火柴的图片。
-
-Nobody ever found out who did it; the police only found that someone in the office had **unwittingly** opened an email that seemed to come from the bank.  
-到底是谁干的，一直没查出来；警方只查到，办公室里有人不知不觉地打开了一封看起来像是银行发来的邮件。
-
-Nora did not wait for perfect proof before she wrote about it; she wrote what she knew, said clearly what she did not know, and published it the same day.  
-这一次，Nora 没有等到证据完美才动笔；她写下她知道的，说清楚她不知道的，当天就发了出去。
-
-Three **advocacy** groups, for workers, for women and for libraries, wrote to the council in support of the exhibition, and it stayed open.  
-三个维权团体，分别为工人、为女性、为图书馆说话，联名写信给议会支持这个展览，展览就没有关。
-
-
-Mrs Abara had a **cactus** by the window of her office that her husband had given her forty years ago.  
-Mrs Abara 办公室的窗边有一盆仙人掌，是她丈夫四十年前送给她的。
-
-Her husband had died long ago, and the **cactus** had **outlived** him by twenty years; she said it would probably **outlive** her too, and the factory, and Grant Voss.  
-她丈夫早就去世了，这盆仙人掌比他多活了二十年；她说它大概也会活得比她久，比那座工厂、比 Grant Voss 都久。
-
-She said that children **outgrow** most of the things they are told, the way they outgrow their shoes, and that she wanted this to be one of the few things they kept.  
-她说，孩子们长大以后，大多数听过的话都会丢掉，就像长大了穿不下鞋一样，她希望这件事是他们会留下的少数几件之一。
-
-Dr Patel wrote from the north that the **probiotic** results were still good, and that the **microbiome** of the sick on Pier Road was slowly coming back to normal.  
-Patel 博士从北边来信说，益生菌的结果依然不错，码头路病人的微生物群正在慢慢恢复正常。
-
-She said that walking by the sea seemed to **stimulate** something that no medicine could, and that its effect on the street might be as **profound** as its effect on the body.  
-她说，在海边散步好像能激发一种任何药都激发不了的东西，它对这条街的影响，可能和对身体的影响一样深远。
-
-Dr Rose said she could **cope** with almost anything except **distraction**, and that the exhibition was the opposite of distraction: a way of making a whole city look at one thing.  
-Rose 医生说，她几乎什么都应付得了，就是对付不了分心，而这个展览正好相反：它让整座城都看着同一件事。
-
-
-On the last day of the exhibition Voss came himself.  
-展览最后一天，Voss 亲自来了。
-
-He came at closing time, when he thought it would be empty, but Mrs Abara was there, and Tom was there, reading his grandmother's name again.  
-他是在快关门的时候来的，以为那时没人了，可 Mrs Abara 在，Tom 也在，又在读他奶奶的名字。
-
-Voss stood for a long time in front of a photo of the strikers, girls of fourteen and fifteen with their arms folded.  
-Voss 在一张罢工女工的照片前站了很久，照片上是十四五岁的女孩，双臂交叉抱在胸前。
-
-Then Mrs Abara went over and **conversed** with him for half an hour, quietly, and Tom pretended not to listen.  
-然后 Mrs Abara 走过去，和他轻声交谈了半个小时，Tom 假装没在听。
-
-Voss left without a word, but he never said "**exaggeration**" on the radio again.  
-Voss 走的时候一句话也没说，可他再也没在电台上说过“夸张”这个词。
-
-The next week he read one of the women's letters on his show, the one about the smell of **sulphur** in your hair, and said nothing after it, which for him was a kind of apology.  
-下一周，他在节目里念了一封女工的信，就是写硫磺味留在头发里的那一封，念完以后什么也没说，对他来说，这算是一种道歉。
-
-
-**新词：** splinter（n. （木头的）刺；碎片），aspen（n. 白杨树），matchbook（n. 纸板火柴），phosphorus（n. 磷），ignite（v. 点燃；激起），sulphur（n. 硫（磺）），emancipation（n. 解放），contaminate（v. 污染），simulation（n. 模拟），substandard（adj. 不合格的，低于标准的），quota（n. 配额，定额），overhaul（v. 彻底检修；全面改革），abide（v. 遵守；容忍），disciplinary（adj. 纪律的，惩戒的），terminology（n. 术语），superintendent（n. （公寓）管理员；（学区）总监），exaggeration（n. 夸张），opinionated（adj. 固执己见的），censorship（n. 审查（制度）），hack（v. 黑客入侵；砍；生活小窍门），unwittingly（adv. 不知不觉地，无意中），advocacy（n. 倡导，维权），cactus（n. 仙人掌），outlive（v. 比……活得长；比……更持久），outgrow（v. 长大穿不下；（长大后）不再需要），converse（v. 交谈）
-
-**复习：** cavity, deterioration, spinal, arthritis, mastication, ineffective, adversely, mercy, dedication, susceptibility, contagion, spite, relieve, paramedic, alienation, tease, blush, mortify, ordeal, pierce, commentator, probiotic, microbiome, stimulate, profound, cope, distraction
-
----
-
-## Ch. 34 · The Harvest Fair｜第 34 章 · 秋收节（October）
-
-In October Pier Road held its first harvest fair.  
-十月，码头路办了第一届秋收节。
-
-It was Eleanor's idea: the gardens behind the new houses had given more vegetables than anyone could eat, and she said that food which is not shared goes bad in more ways than one.  
-这是 Eleanor 的主意：新房子后面的菜园收的菜多得谁也吃不完，她说，不拿出来分享的食物，坏掉的可不止一种方式。
-
-Tom said they should have a **masquerade** on the last night as well, because the street had been sad for long enough and deserved to be somebody else for one evening.  
-Tom 说最后一个晚上还应该办一场化装舞会，因为这条街已经难过够久了，值得当一晚上别人。
-
-
-The gardens had grown on Eleanor's **compost**: two years of potato skins, fish bones, weeds from the shore and coffee from Tom's kitchen, turned every week with a fork.  
-菜园是靠 Eleanor 的堆肥长起来的：两年的土豆皮、鱼骨头、海边的杂草，还有 Tom 厨房里的咖啡渣，每周用叉子翻一遍。
-
-She kept the tools in a **shed** at the end of the street, with a sign on the door that said "Return It or Explain Yourself".  
-她把工具放在街尾的一个棚子里，门上挂着一块牌子：“用完放回来，不然就来解释”。
-
-An **orchard** on the hill, owned by a family who had followed the **trial**, sent down twenty boxes of apples without a note.  
-山上一个果园的主人一家一直关注着那场审判，他们送下来二十箱苹果，连张字条都没留。
-
-Tom had been keeping **poultry** since the summer, six chickens behind the kitchen that the city allowed as long as none of them made a noise before seven, and he brought eggs for everyone.  
-Tom 从夏天起开始养家禽，厨房后面有六只鸡，市里允许他养，只要七点之前没有一只出声就行；他给每个人都带了鸡蛋。
-
-The man from the city's **sanitation** department came to check the food tables, and said, to everyone's surprise, that Pier Road had never been so clean.  
-市里环卫部门的人来检查食物摊，出乎大家意料，他说码头路从来没这么干净过。
-
-Everyone's hands were black with **grime** from the gardens, but the tables were perfectly clean.  
-每个人的手上都是菜园里的黑泥垢，可桌子干干净净。
-
-Tom stood at his big pot **rubbing** it with a cloth until it shone, and complained that the **hydro** bill for his new kitchen was the highest he had ever seen.  
-Tom 站在他的大锅前，用布使劲擦，直到擦得发亮，一边抱怨新厨房的电费是他见过最贵的。
-
-
-The hill came down in cars, more than anyone had expected.  
-山上的人开着车下来了，比谁想的都多。
-
-By noon the **motorists** had **clogged** the bottom of Pier Road completely, and the bus could not get through.  
-到中午，开车来的司机们把码头路下段堵得死死的，公交车都过不去。
-
-A truck from the **orchard** tried to turn round in the narrow street, but the driver could not **steer** around a parked car, and the truck went up the side of the path and **overturned**, very slowly, onto the grass.  
-一辆果园的卡车想在窄街上掉头，可司机转不过方向，绕不开一辆停着的车，卡车冲上了路边，慢慢地翻倒在草地上。
-
-Nobody was hurt; the apples rolled down the street like a slow green river, and the children ran after them.  
-没人受伤；苹果顺着街滚下去，像一条慢悠悠的绿色的河，孩子们在后面追。
-
-The **windshield** had cracked, the **hood** was pushed in, and one front **rim** had lost its paint where it hit the stones.  
-挡风玻璃裂了，引擎盖瘪了，一个前轮圈撞在石头上，刮掉了漆，露出银色。
-
-Finn and the **trainees** put their shoulders to the side of the truck and pushed it back onto its wheels in five minutes.  
-Finn 和学徒们用肩膀顶住卡车侧面，五分钟就把它推正了。
-
-One wheel had lost its air, so Finn **inflated** it with the pump from the site, while the driver sat on the path holding his head.  
-有一个轮子瘪了，Finn 就用工地上的打气筒给它打满气，司机坐在路边抱着头。
-
-The driver said he had been driving for thirty years and had never **overturned** anything, and Tom gave him a bowl of soup and told him there was a first time for everything.  
-司机说他开了三十年车，从没翻过任何东西，Tom 给了他一碗汤，告诉他凡事都有第一次。
-
-
-Mrs Abara had moved the factory exhibition into the street for the day, on boards outside the library.  
-Mrs Abara 把火柴厂的展览搬到街上展了一天，就放在图书馆外面的展板上。
-
-The **aspen** **splinters** were there, and the **matchbooks**, and a large photo of the strikers, and people from the hill stood in front of it for a long time.  
-那些白杨木片、那些纸板火柴，还有一张很大的罢工女工照片都在，山上来的人在照片前站了很久。
-
-The school **superintendent** brought her own children, and said that the exhibition was the best thing her schools had done all year.  
-学区总监带着自己的孩子来了，她说这个展览是她的学校今年做过最好的事。
-
-A teacher from the hill told Mrs Abara that her class had been studying the **emancipation** of the match girls, and that two of her students now wanted to be lawyers.  
-山上一位老师告诉 Mrs Abara，她班上一直在学火柴女工的解放，现在有两个学生想当律师了。
-
-Leo had put his **simulation** on a screen in the library window, showing the rain moving through the old factory ground, and how the new clean soil would stop it from **contaminating** the sea.  
-Leo 把他的模拟放在图书馆橱窗里的屏幕上，演示雨水怎样流过老工厂的地，新换的干净土又怎样挡住它，不让它污染大海。
-
-The **substandard** ground under the seventh house had been dug out and taken away truck by truck, within the province's **quota**, and the new soil had been tested three times.  
-第七栋房子底下那片不合格的土，已经在省里的配额之内一车一车挖走了，新土检测了三遍。
-
-The **overhaul** of the plan had cost Bayline six weeks and a great deal of money, and Marco had stopped arguing about it after the second test.  
-方案的大改让 Bayline 花了六个星期和一大笔钱，Marco 在第二次检测之后就不再争了。
-
-The old **phosphorus** and **sulphur** were gone from under the street, and nobody had been allowed on that part of the site without a mask.  
-街底下老旧的磷和硫已经清走了，工地那一块，不戴口罩谁都不许进。
-
-Elena said that nobody had needed a single **disciplinary** warning; everyone had **abided** by the rules, because everyone had read the letters in the exhibition.  
-Elena 说，没有一个人需要纪律警告；人人都遵守了规定，因为人人都读过展览里的那些信。
-
-
-In the afternoon there was a skating show at the new ice **arena** on the edge of Lower Harbour, which had opened early that year.  
-下午，下港边上新建的冰场有一场滑冰表演，那年冰场开得早。
-
-Lily, the daughter of Mrs Abara's son, was the best young **skater** on the coast, and she had promised to do something special.  
-Mrs Abara 的孙女 Lily（她儿子的女儿）是这一带海岸最好的少年滑冰运动员，她答应要表演点特别的。
-
-She skated with real **artistry**, slowly and then very fast, and at the end she did a **flip** in the air that nobody had seen her do before.  
-她滑得很有技艺，先慢后快，最后在空中做了一个谁都没见她做过的翻转。
-
-She landed it, then fell over on purpose, got up laughing, and found that she had **ripped** her costume from the knee to the ankle.  
-她稳稳落了地，然后故意摔了一跤，笑着爬起来，才发现自己的演出服从膝盖到脚踝扯破了一道口子。
-
-Mrs Abara said that the **rip** was the best part of the show, because it proved that it had all been real.  
-Mrs Abara 说，那道裂口是整场表演最好的部分，因为它证明这一切都是真的。
-
-Somebody gave Lily a **bouquet** of flowers from the gardens, and she gave half of it to her grandmother.  
-有人送给 Lily 一束菜园里摘的花，她分了一半给奶奶。
-
-
-Maya was supposed to be on the hill that weekend, at the council's autumn **retreat**, two days in a hotel where the councillors talked about the future and played golf.  
-那个周末，Maya 本该在山上参加议会的秋季静修会，在一家酒店里待两天，议员们谈谈未来，打打高尔夫。
-
-She did not go.  
-她没去。
-
-She said she had been to one council **retreat** already, and that the most important thing that had happened there was a long argument about the colour of the new city signs.  
-她说她已经参加过一次议会静修会了，那次最重要的事，是为新路牌的颜色吵了很久。
-
-"This is my **retreat**," she said, sitting in the middle of Pier Road with a plate of apples on her knees.  
-“这儿才是我的静修会，”她说，坐在码头路中间，膝盖上放着一盘苹果。
-
-Someone brought her a **bouquet** as well, and she said she did not know what to do with flowers, and gave them to Eleanor, who did.  
-也有人送了她一束花，她说她不知道花该怎么弄，就给了 Eleanor，Eleanor 知道。
-
-
-The **masquerade** began at eight.  
-化装舞会八点开始。
-
-People had made masks out of anything they could find: newspaper, fish boxes, old **matchbooks**, and the caps from the hill company's box of gifts.  
-大家用能找到的任何东西做面具：报纸、鱼箱、旧纸板火柴，还有山上那家公司送的那箱礼物里的帽子。
-
-Brother Amos came as a sea bird; Adebayo came as a judge, which nobody thought was funny except Adebayo.  
-Amos 兄弟扮成了一只海鸥；Adebayo 扮成了法官，除了 Adebayo 自己，谁都不觉得好笑。
-
-The **chapel**'s coat **hangers** were brought out for everyone's coats and hung along a rope between two lamp posts, and by nine there was a long, dark line of coats moving in the wind.  
-小教堂的衣架都被拿出来挂大家的外套，沿着两根路灯杆之间的一根绳子挂了一排；到九点，一长串黑乎乎的外套在风里晃来晃去。
-
-The chairs had come from every house on the street, **stacked** in towers at the end of the road until they were needed.  
-椅子是从街上每户人家搬来的，在路尽头摞成一座座塔，等着要用。
-
-Then a band from up the coast began to play **salsa**, and Elena, who had not danced in public for twenty years, took off her mask and danced first, alone, in the middle of the road.  
-接着，一支海岸北边来的乐队开始演奏萨尔萨，二十年没在人前跳过舞的 Elena 摘下面具，第一个跳了起来，一个人，在路中间。
-
-She danced with an **artistry** that nobody on Pier Road had known she had, and when she stopped, the whole street was dancing behind her.  
-她跳得那么有功底，码头路上没有一个人知道她会跳；等她停下来，整条街都在她身后跳了起来。
-
-Marco said afterwards that she had danced like that at fourteen, before their father lost everything, and that he had forgotten she could.  
-Marco 后来说，她十四岁时就是这么跳的，那是在他们父亲破产之前，他都忘了她会跳舞。
-
-
-Late in the evening I sat on the library steps with Mrs Abara, who had brought out her **cactus** so that it could see the party.  
-夜深了，我和 Mrs Abara 坐在图书馆的台阶上，她把她那盆仙人掌也搬了出来，好让它也看看热闹。
-
-She said the **cactus** had **outlived** three governments and would **outlive** this one.  
-她说这盆仙人掌已经熬过了三届政府，还会熬过这一届。
-
-Nora came and sat with us; the Ledger's website was working again, and she had written about the **hack** with no **exaggeration** at all, which she said had been harder than writing with some.  
-Nora 过来和我们坐在一起；Ledger 的网站又能用了，她写那次黑客攻击的时候一点都没夸张，她说这比夸张一点难写多了。
-
-She said that the attempt at **censorship** had done the exhibition more good than any **advocacy** group, and that she would send Voss a thank-you card if she thought he would understand it.  
-她说，那次审查的企图对展览的帮助，比任何维权团体都大，要是她觉得 Voss 看得懂，她真想给他寄一张感谢卡。
-
-Mrs Abara said Voss was **opinionated** but not stupid, and that when they had **conversed** in the library he had told her that his own grandmother had worked in a factory.  
-Mrs Abara 说，Voss 是固执己见，但不傻；她和他在图书馆交谈的时候，他告诉她，他自己的奶奶也在工厂干过活。
-
-"He **unwittingly** told me the most important thing about himself," she said, "and then he left before he could take it back."  
-“他无意中告诉了我关于他自己最重要的一件事，”她说，“然后趁着还没来得及收回，就走了。”
-
-Cho joined us and said that there was no **terminology** for what was happening in the street; it was only a party, and that was the best kind of thing.  
-Cho 也过来了，她说，街上正在发生的事没有什么术语可以形容；它只是一场聚会，而这是最好的那种事。
-
-The children had **outgrown** their fear of the street, she said; a year ago they had not been allowed to play outside after dark.  
-她说，孩子们已经不再怕这条街了，那份害怕被他们甩在了身后；一年前，天黑以后他们还不许在外面玩。
-
-At midnight Tom struck the last of the old matches from the metal box, to see if they would still **ignite** after a hundred years.  
-半夜，Tom 划了几根铁盒里剩下的老火柴，看看一百年后它们还能不能点着。
-
-Three of them did, with a small blue flame and a smell of **sulphur**, and everyone went quiet for a moment, and then somebody started the band again.  
-有三根点着了，冒出小小的蓝色火苗，带着一股硫磺味，大家一下子都安静了，过了一会儿，有人又让乐队奏了起来。
-
-
-**新词：** masquerade（n. 化装舞会；伪装），compost（n. 堆肥；把……做成堆肥），shed（n. 棚屋；（毛、叶）脱落），orchard（n. 果园），poultry（n. 家禽；禽肉），sanitation（n. 公共卫生（设施）；环卫），grime（n. 污垢），rub（v. 擦，揉），hydro（n. （加拿大）电，电费；水力发电），motorist（n. 驾车者），clog（v. 堵塞），steer（v. 驾驶，掌控方向；引导），overturn（v. 翻倒；推翻（决定）），windshield（n. （汽车）挡风玻璃），hood（n. （汽车）引擎盖；兜帽），rim（n. （车轮）轮圈；边缘），inflate（v. 充气；抬高（价格、数字）），skater（n. 滑冰的人），artistry（n. 艺术技巧，手艺），flip（v. 翻转；快速翻动），rip（v. 撕破；裂口），bouquet（n. 花束），retreat（n. 静修会；撤退 v. 撤退），hanger（n. 衣架），stack（n. 一摞；堆放），salsa（n. 莎莎酱；萨尔萨舞）
-
-**复习：** trial, trainee, aspen, splinter, matchbook, superintendent, emancipation, simulation, contaminate, substandard, quota, overhaul, phosphorus, sulphur, disciplinary, abide, arena, chapel, cactus, outlive, hack, exaggeration, censorship, advocacy, opinionated, converse, unwittingly, terminology, outgrow, ignite
-
----
-
-## Ch. 35 · First Snow｜第 35 章 · 初雪（November）
-
-In November the hill tried again, but not with Hale.  
-十一月，山上又来了，不过这次不是 Hale。
-
-A new company called Crestview Heights wanted to build three thousand homes on the empty slopes above the **reservoir**: a whole new suburb with its own school, shops and roads.  
-一家叫 Crestview Heights 的新公司，想在蓄水池上方的空山坡上建三千套住宅：一整片新郊区，有自己的学校、商店和道路。
-
-Their advertisements were everywhere, on buses, on the radio and on the side of the **arena**, made to **entice** young families with pictures of children on bicycles and the words "**Desirable** Homes, **Genuine** Community".  
-他们的广告到处都是，公交车上、电台里、冰场的外墙上，用孩子骑自行车的图片和“理想的住宅，真正的社区”这几个字来吸引年轻家庭。
-
-Nora said that a company which has to tell you its community is **genuine** has usually never met one.  
-Nora 说，一家公司要是得专门告诉你它的社区是真的，那它通常从没见过真正的社区。
-
-**Desirable** to whom, she asked; the pictures had been made to **entice** people who had never seen those slopes in winter.  
-她问，对谁来说是理想的？那些图片是用来吸引从没见过冬天那片山坡的人的。
-
-Their spokesman said that **suburbanization** was the future of every successful city, and that land in Lower Harbour was simply too **scarce** for the families who would come.  
-他们的发言人说，郊区化是每一座成功城市的未来，而下港的土地实在太稀少，容不下将要来的那些家庭。
-
-He talked about **suburbia** as if it were a kind of medicine: space, quiet, and a garden for every child.  
-他说起郊区，好像那是一种药：有空间，安静，每个孩子都有一个花园。
-
-Leo said that **suburbia** was fine, but that the new road it needed would go straight through the bottom of Pier Road.  
-Leo 说，郊区没什么不好，可它需要的那条新路，会直接从码头路下段穿过去。
-
-He said that **suburbanization** had **practically** emptied the old centres of other cities, and that a road which helped the hill only **marginally** could hurt the bottom of the hill a great deal.  
-他说，郊区化已经让别的城市的老城区几乎空了；一条对山上只有一点点好处的路，可能会让山脚下吃大亏。
-
-Elena did the numbers: the **advent** of the new road would **drastically** raise the value of every house on the street.  
-Elena 算了一笔账：新路的到来会让这条街上每栋房子的价格大幅上涨。
-
-Families who owned their houses would be **marginally** richer on paper, and families who rented would be **practically** unable to stay.  
-自己有房的人家，账面上会稍微富一点；租房的人家，就几乎住不下去了。
-
-**Scarce** land, she said, is only **scarce** for the people who cannot pay; the **advent** of money makes it **drastically** more scarce for everybody else.  
-她说，土地稀少，只是对付不起钱的人来说；钱一来，对其他所有人来说，土地就大大更少了。
-
-
-The first snow came early, in the second week of November, and on the morning of the **assembly** the **motorists** coming down from the hill had **clogged** every road again, this time with snow on their **windshields**.  
-初雪来得早，十一月第二周就下了；开大会那天早上，山上下来的司机又把每条路都堵住了，这一次他们的挡风玻璃上都是雪。
-
-A bus had **overturned** on the hill road in the night, and nobody could **steer** properly on the ice.  
-夜里，一辆公交车在山路上翻了，冰上谁都把不稳方向。
-
-Finn spent the morning helping drivers: he **inflated** a flat wheel, brushed the snow off a **hood**, and pulled a car with a broken front **rim** out of the snow at the side of the road.  
-Finn 一上午都在帮司机：给一个瘪了的轮子打气，扫掉一个引擎盖上的雪，还把一辆前轮圈撞坏的车从路边的雪堆里拉了出来。
-
-Eleanor covered her **compost** with old sacks, and the **orchard** family sent down one last box of apples, with a note this time: "See you at the **masquerade** next year."  
-Eleanor 用旧麻袋盖住了她的堆肥，果园那家人送下来最后一箱苹果，这次附了一张字条：“明年化装舞会见。”
-
-Tom's **poultry** spent the snow in his kitchen, which the **sanitation** inspector would not have liked, and his **hydro** bill went up again.  
-下雪那几天，Tom 的家禽都待在他的厨房里，环卫检查员要是知道了可不会高兴，他的电费又涨了。
-
-He stood at the sink **rubbing** the **grime** off the windows, so that the chickens could see out.  
-他站在水池边，擦掉窗户上的污垢，好让鸡能看到外面。
-
-
-Maya had asked for a general **assembly** of the city council, open to anyone, in the **cathedral**, because it was the only room big enough.  
-Maya 要求召开一次市议会全体大会，对所有人开放，地点在大教堂，因为只有那里够大。
-
-It was the first time in forty years that the council had met there, and the **clergy** of every church in the city came in their black coats and sat in the front rows.  
-这是四十年来议会第一次在那里开会，全城每座教堂的神职人员都穿着黑外套来了，坐在前几排。
-
-Brother Amos sat among them, the only one without a black coat, and said that the **clergy** had come because a city's homes were a matter for its conscience, not only for its bank.  
-Amos 兄弟坐在他们中间，是唯一没穿黑外套的人；他说神职人员之所以来，是因为一座城的住房关乎它的良心，不只关乎它的银行。
-
-The **theme** of the evening, the chair said, was "growth"; Maya said afterwards that it was the wrong theme, and that it should have been "who pays".  
-主持人说，今晚的主题是“发展”；Maya 后来说主题选错了，应该是“谁来买单”。
-
-
-Before the **assembly** began, in the corridor, Maya **overheard** the Crestview spokesman talking to one of his advisers.  
-大会开始前，Maya 在走廊里无意中听到Crestview 的发言人在跟他的一个顾问说话。
-
-"Lower Harbour people don't really care about the long term," he said; "give them a few jobs and a new school and they'll be grateful."  
-“下港的人不怎么在乎长远，”他说，“给他们几份工作、一所新学校，他们就会感恩戴德。”
-
-He had not seen her chair behind the door.  
-他没看见门后面她的轮椅。
-
-When he spoke to the **assembly** he was polite, and he smiled at the Pier Road families in a way that **patronized** every one of them: he explained things they already knew, slowly, as if to children.  
-他对大会讲话时很客气，冲码头路的人家微笑，那样子是在居高临下地对待他们每一个人：他把他们早就知道的事慢慢地讲给他们听，好像在跟孩子说话。
-
-Tom whispered that he had been **patronized** by better men than this, but not often in a church.  
-Tom 小声说，比这人强的人也这样居高临下地对待过他，只不过很少在教堂里。
-
-
-Then Maya spoke.  
-然后 Maya 发言了。
-
-She did not use notes; she told the **assembly** what she had **overheard** in the corridor, word for word, and then she said she was sure the spokesman had meant no harm.  
-她没用讲稿；她把在走廊里听到的话一字不差地告诉了大会，然后说，她相信发言人并没有恶意。
-
-The **cathedral** was so quiet that you could hear the snow against the windows.  
-大教堂里安静得能听见雪打在窗户上的声音。
-
-She said that a city which builds itself with other people's water and other people's land is planning its own **downfall**, and that the city had only just seen what that looks like.  
-她说，一座用别人的水、别人的地建起来的城，是在给自己的垮台做打算，而这座城刚刚才见识过那是什么样子。
-
-"Mr Hale's **downfall** took twenty years," she said; "I would rather we did not try for a faster one."  
-“Hale 先生的垮台花了二十年，”她说，“我宁愿我们别去试一个更快的。”
-
-She did not say no to Crestview; she said that any **undertaking** of that size should first build its own water, its own roads and its own drains, and should keep three homes in ten for families who could not afford the rest.  
-她没有对 Crestview 说不；她说，任何这么大规模的工程，都应该先修好自己的水、自己的路、自己的排水，并且每十套房子里留出三套，给买不起其余房子的家庭。
-
-It was a **remarkably** simple idea, and nobody could find a reason against it in public.  
-这是一个出奇地简单的主意，没人能当众找出反对它的理由。
-
-The vote went through **flawlessly**, with only the spokesman's two friends against, and Cho said afterwards that it was the most **remarkably** quiet victory she had ever seen.  
-表决顺顺当当地通过了，只有发言人的两个朋友反对；Cho 后来说，这是她见过的最出奇安静的一场胜利。
-
-Everything about the evening had worked **flawlessly** except the heating, and the **clergy** kept their coats on until the end.  
-那天晚上一切都进行得完美无缺，除了暖气，神职人员们一直穿着外套坐到最后。
-
-Crestview said the **undertaking** would now cost thirty per cent more, and that they would think about it; Elena said that meant they would do it, but slowly.  
-Crestview 说，这项工程现在要多花三成的钱，他们要考虑考虑；Elena 说，这意味着他们会做，只是会慢慢做。
-
-
-After the **assembly** Maya asked me to work for the council as an adviser on numbers: water, rents, houses, all the things that the hill had always been better at counting than we were.  
-大会结束后，Maya 请我去议会当数字顾问：水、房租、住房，所有那些山上一向比我们算得更清楚的东西。
-
-I **agonized** over it for a week.  
-我为这件事纠结了一个星期。
-
-I **adored** my desk at Bayline, the old one by the window with the mark from Leo's coffee, and I **readily** told anyone who asked that I was afraid of change.  
-我特别喜欢我在 Bayline 的那张桌子，靠窗的那张旧桌子，上面还有 Leo 的咖啡留下的印子；谁问我，我都坦然承认，我害怕变化。
-
-I had **agonized** over smaller things before, but never over something I wanted so much.  
-我以前也为小一点的事纠结过，可从没为一件我这么想要的事纠结过。
-
-Eleanor said that I should not **indulge** my fear, because she had spent two years trying to **instill** in me the habit of speaking up, and she was not going to waste the effort now.  
-Eleanor 说我不该纵容自己的害怕，因为她花了两年时间，想在我身上培养出开口说话的习惯，她可不打算现在白费力气。
-
-"You've **indulged** it long enough," she said; "go and count things for the city."  
-“你已经惯着它够久了，”她说，“去给这座城数数东西吧。”
-
-Maya said that what Eleanor had **instilled** in me was not courage but a hard head, which in a city adviser was much more useful.  
-Maya 说，Eleanor 在我身上培养出来的不是勇气，而是一颗硬脑袋，而对一个城市顾问来说，倔强有用得多。
-
-I said I would take the job if I could keep the attic, and Eleanor said I had never been in danger of losing it, and that the rent was going up.  
-我说，只要还能住阁楼，我就接这份工作；Eleanor 说我从来就没有丢掉阁楼的危险，还说房租要涨了。
-
-Elena let me go **readily**, which hurt a little, and then said she would hire me back the day the council fired me.  
-Elena 痛快地放我走了，这让我有点受伤，然后她说，议会哪天开除我，她就哪天把我雇回来。
-
-Marco said he would miss my **brochure**; I said he had never read it.  
-Marco 说他会想念我做的宣传册；我说他从来没读过。
-
-Maya said that the people who **adore** change the most are usually the ones it does not happen to.  
-Maya 说，最热爱变化的人，通常是变化落不到他们头上的人。
-
-
-On the night of the first snow, Cho held a standing reading on her roof, the last one of the year.  
-初雪那天夜里，Cho 在她的屋顶上做了一次站读，这是那一年的最后一次。
-
-Maya stood for the city, I stood for the record, and Ben, who was well now, stood for the creatures, because he had once sung their songs.  
-Maya 代表这座城，我代表记录，已经康复的 Ben 代表巨兽，因为他曾经唱过它们的歌。
-
-Maya closed her eyes, and when she opened them she was smiling, which she did not usually do in a reading.  
-Maya 闭上眼睛，再睁开的时候，她在笑，站读的时候她一般不笑。
-
-She said she saw a small, clear town by the sea, with no fog and no towers, poor and bright.  
-她说她看见了一座海边的小镇，又小又晴朗，没有雾，也没有塔楼，很穷，却很明亮。
-
-A very large ship was sailing away from its bay, and an old man on a front step was writing in a notebook, and the people around him were laughing.  
-一艘很大的船正从它的海湾开走，一个老人坐在门前台阶上往笔记本里写字，他周围的人在笑。
-
-"Their happiness is **genuine**," she said, "and they have almost nothing; I don't know how they do it."  
-“他们的快乐是真的，”她说，“可他们几乎什么都没有；我不知道他们是怎么做到的。”
-
-Cho said that perhaps that town had something we had lost, and Maya said that perhaps we had something it would need one day, and that this was what readings were for.  
-Cho 说，也许那座小镇有我们丢掉了的东西；Maya 说，也许我们也有它将来会需要的东西，站读就是为这个存在的。
-
-
-The next day the ice club at the **arena** held its first **curling** game of the winter, and Eleanor, who had never **curled** in her life, said she wanted to try.  
-第二天，冰场的冰上俱乐部办了那个冬天的第一场冰壶比赛；Eleanor 这辈子从没玩过冰壶，她说她想试试。
-
-In **curling**, Adebayo explained, you push a heavy stone across the ice and the stone **curls** slowly towards the target while your friends sweep in front of it.  
-Adebayo 解释说，冰壶就是把一块很重的石头推过冰面，石头会慢慢地弧线滑向目标，你的队友在它前面刷冰。
-
-Eleanor pushed her first stone with a **vigorous** push, as if she were arguing with it, and it went straight past the target and off the end of the ice.  
-Eleanor 推第一块石头的时候推得很猛，好像在跟它吵架，石头直接冲过了目标，滑出了冰面。
-
-Her second push was less **vigorous**, and the stone stopped right in the middle, and she said that was the whole secret of life, and refused to explain.  
-第二次她推得没那么猛，石头正好停在中间；她说这就是人生的全部秘诀，然后拒绝解释。
-
-Lily skated in the break with the same **artistry** as in October, but she did no **flip** this time, because her grandmother had fixed the **rip** in her costume and did not want to do it again.  
-中场休息时，Lily 滑得和十月一样有技艺，不过这次没有做翻转，因为她奶奶已经补好了演出服上的那道裂口，不想再补一次。
-
-The young **skater** was given a **bouquet** anyway, and Maya's bouquet from the fair was still hanging from a nail to dry in Eleanor's kitchen.  
-这位小滑冰运动员还是收到了一束花；Maya 在秋收节上收到的那束花，还挂在 Eleanor 厨房的钉子上晾着。
-
-
-Afterwards the children **crammed** into Tom's kitchen for hot soup, thirty of them in a room for twelve, their wet coats on the **hangers** by the door.  
-之后，孩子们挤满了 Tom 的厨房喝热汤，十二个人的屋子挤了三十个，湿外套挂在门边的衣架上。
-
-Some of them had exams the next week and were **cramming** at the table between bowls, with Lily reading the questions out loud.  
-有些孩子下周要考试，正趁着喝汤的空当在桌边突击复习，Lily 大声念着题目。
-
-Tom's cat **curled** up by the fire and refused to move for anyone.  
-Tom 的猫蜷在火边，谁来都不肯挪窝。
-
-The chairs from the fair were still **stacked** at the end of the street under the snow, and Elena had already promised the band from up the coast that they would play **salsa** again next year.  
-秋收节用过的椅子还摞在街尾，盖着雪；Elena 已经跟海岸北边那支乐队说好，明年再来演奏萨尔萨。
-
-The council had planned another **retreat** for December, and Maya said she would go to this one, because the **assembly** had shown her that you have to sit at the table to move it.  
-议会计划十二月再办一次静修会，Maya 说这次她会去，因为这次大会让她明白，你得先坐到桌边，才能挪动这张桌子。
-
-The last news of the year came from the court: Hale's appeal had been refused, and the last of his companies had been sold, which Nora said was not a **downfall** any more, only an ending.  
-这一年最后的消息来自法院：Hale 的上诉被驳回了，他的最后一家公司也卖掉了；Nora 说这已经算不上垮台了，只是一个结局。
-
-It was **aptly** timed, she said, because she needed a story for the last page of the year.  
-她说，这消息来得正是时候，因为她正需要一个故事放在这一年的最后一页。
-
-Cho said that the year's **theme** had been "after", and that the name was **aptly** chosen, since everything good this year had come after something bad.  
-Cho 说，这一年的主题是“之后”，这个名字起得很贴切，因为今年所有的好事，都是在坏事之后到来的。
-
-Outside, the snow fell on Pier Road, on the new stones and the gardens and the **shed** at the end of the street, and the creatures sang above it, quietly, the way they always had.  
-外面，雪落在码头路上，落在新铺的石头、菜园和街尾的棚子上，巨兽在上空轻轻地唱着，一如既往。
-
-
-**新词：** entice（v. 诱使，吸引），desirable（adj. 令人向往的；理想的，有加分的），genuine（adj. 真正的；真诚的），suburbanization（n. 郊区化），scarce（adj. 稀少的，缺乏的），suburbia（n. 郊区（及其生活方式）），practically（adv. 几乎；实际上），marginally（adv. 稍微，略微），advent（n. 出现，到来），drastically（adv. 大幅度地，剧烈地），assembly（n. 集会；组装；议会），clergy（n. （统称）神职人员），theme（n. 主题），overhear（v. 无意中听到），patronize（v. 居高临下地对待；光顾（商店）），downfall（n. 垮台；败因），undertaking（n. 大事，任务，工程），remarkably（adv. 非常，出奇地），flawlessly（adv. 完美地，毫无差错地），agonize（v. 苦苦思索，纠结），adore（v. 非常喜爱），readily（adv. 容易地；乐意地），indulge（v. 纵容；放纵（享受）），instill（v. 逐渐灌输，培养），curl（v. 卷曲；蜷缩 n. (curling) 冰壶），vigorous（adj. 剧烈的；有力的），cram（v. 塞满；考前突击），aptly（adv. 恰当地）
-
-**复习：** reservoir, arena, motorist, clog, windshield, overturn, steer, inflate, hood, rim, compost, orchard, masquerade, poultry, sanitation, hydro, rub, grime, cathedral, brochure, artistry, flip, rip, skater, bouquet, hanger, stack, salsa, retreat, shed
+**复习：** trainee, inhabit, spinal, arthritis, tray, cavity, mastication, antibody, prevalence, contagion, epidemic, microbiome, probiotic, appall, sauce, adversely, ineffective, susceptibility, deterioration, stimulate, compost, orchard, poultry, sanitation, pierce, cactus, plow, superintendent, stack, nomination
 
 ---

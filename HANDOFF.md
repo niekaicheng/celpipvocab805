@@ -198,3 +198,14 @@
 - 生成：Day 5–60 用 `node _tools/build.js`（自动带上）；Day 4 再跑 `node _tools/enrich_day4.js`；Day 1–3 旧页面跑 `python3 _tools/enrich_day1_3.py`（可重复运行）。
 - 显示代码在 `engine/day.js`（extraHtml、window.sayText）；Day 1–3 页面里也插了同样的代码和 `WORD_EXTRA`。
 - 新增 Day 时：先在 enrich txt 里写好这些词，再按上面顺序跑。改之前的备份在 `_to_delete/before_enrich/`。
+
+## v4 重写（2026-12-16，未提交）
+
+- Clear 第 11–18 章、Tide 第 13–30 章按 `clear_outline_v3.md` / `tide_outline_v4.md` 重写；第一部保留。Tide 现在共 31 章（t0–t30），原 t31–t35 删除。
+- 草稿在 `_source/v4/{clear,tide}/ch/`，已复制进 `_source/{clear,tide}/ch/`。旧章节、旧 plan.json、旧 bible、旧 html/md、旧图片（537 张）都在 `_to_delete/before_v4_swap/`。
+- 词汇分配：`_source/lines/alloc/`；每个词在 v4 章节里至少出现两次（复习块：`_source/v4/review_*.py`）。
+- Bible 由 `_source/v4/patch_bibles.py` 生成（在 `_source/lines` 下 `PYTHONPATH=. python3 ../v4/patch_bibles.py`，只能对旧 bible 跑一次）。
+- `build_line.py`：tide NCH=31；TOPIC_CH 更新；ACT 列表加了第五个；world 图片只用第一部的图。
+- 新章节暂时没有配图（line_shots2.json 里已清掉）。下一步：为 c11–c18、t13–t30 出新的图片提示词和 bat。
+- `make_md.py` 里的路径要用 `~/work/src/lines/build_line.py`，并加 `PYTHONPATH=src/lines`。
+- Clear 第 17–18 章改为"我"走出来（`_source/v4/walkout.py`；改之前的版本在 `_to_delete/before_walkout/`）：第 18 章"我"看出今年的"山上来的人"就是自己，风暴后去城里读书；第四个梦改为"骑过那棵树"。
