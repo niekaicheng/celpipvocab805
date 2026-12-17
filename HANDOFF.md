@@ -209,3 +209,5 @@
 - 新章节暂时没有配图（line_shots2.json 里已清掉）。下一步：为 c11–c18、t13–t30 出新的图片提示词和 bat。
 - `make_md.py` 里的路径要用 `~/work/src/lines/build_line.py`，并加 `PYTHONPATH=src/lines`。
 - Clear 第 17–18 章改为"我"走出来（`_source/v4/walkout.py`；改之前的版本在 `_to_delete/before_walkout/`）：第 18 章"我"看出今年的"山上来的人"就是自己，风暴后去城里读书；第四个梦改为"骑过那棵树"。
+- v4 配图：`sd/30_v4_pictures.bat`（prompts_lines2_r7.json，277 张 x 3 候选 u/v/w）。分镜写在 `_source/v4/shots_*_v4.txt`，已并入 shots_*2.txt；lines2_picks.json 里新章节的旧选择已清掉（备份在 `_to_delete/before_v4_shots/`）。跑完后用 lines2_pick.py 出联系表、挑图、apply。
+- **每日词汇 Day 61–68（2026-12-17）：** 来自 14 套真题统计的"答案常用词"（Day 61–63，评价/态度形容词、办事动词、副词）和"高频词组搭配"（Day 64–68：服务办事、日常口语、be+形容词+介词、动词+介词/名词、逻辑连接）。源文件 `_tools/src/day61–68.js`，近义/易混/词组在 `_tools/enrich/enrich_61_68.txt`；考频按 14 套（Set 1–11、2021、12、13）统计后写入 freq.json；curriculum 里 prio=5，目录新增"考题专项"分组，排在基础 Day 1–4 之后。分析报告见 `D:\games\celpip\apps\celpip-practice\docs\CELPIP_14套考点分析.md`。备份在 `_to_delete/before_day61/`。

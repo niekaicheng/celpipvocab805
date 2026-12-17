@@ -17,7 +17,7 @@ PLATE_BAD = {'t_cathedral', 't_well', 't_tunnel', 't_reservoir', 't_valve', 't_c
              'c_attic', 'c_marsh', 'c_seawall', 'c_cho_ext', 'c_hall', 'c_football', 'c_tom', 'c_boathouse', 'c_sea', 'c_beach',
              'villa_attic', 'hollis_study', 'dream_river', 't_lodge_ext', 'c_harbour', 't_sea', 't_fort', 't_island', 't_north_harbour', 't_arctic', 't_rink'}
 NOCITY = {'t_sea', 't_fort', 't_island', 't_north_harbour', 't_arctic'}   # far from the city: no towers or fog in the picture
-LETTERS = {1: 'abcdefgh', 2: 'defghijk', 3: 'ghijklmn', 5: 'jklmnopq', 6: 'mnopqrst'}.get(ROUND, 'ghijklmn')
+LETTERS = {1: 'abcdefgh', 2: 'defghijk', 3: 'ghijklmn', 5: 'jklmnopq', 6: 'mnopqrst', 7: 'uvwxyz'}.get(ROUND, 'ghijklmn')
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # ---------- characters: the same wording as the Story Bible portraits (image2/chars), so faces stay the same ----------

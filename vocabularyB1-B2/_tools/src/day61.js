@@ -1,0 +1,36 @@
+window.DAY_DATA = {
+  day: 61, level: 'B2', theme: '考题答案用词：人物性格与态度（1/2）', themeEn: 'Answer Words: Personality & Attitude (1/2)',
+  words: [
+    { word: 'apprehensive', pos: 'adj.', ipa: '/ˌæprɪˈhensɪv/', zh: '担心的、忐忑不安的', def: 'Worried or nervous that something bad will happen.', col: ['feel apprehensive about', 'a little apprehensive'], rel: ['apprehension (n.)'], tip: '听力问感受时的答案词：Why is the waitress apprehensive? 原文常说 nervous / worried。', ex: 'She felt apprehensive about her first day at the new job.', exZh: '她对新工作的第一天感到忐忑。' },
+    { word: 'dismissive', pos: 'adj.', ipa: '/dɪsˈmɪsɪv/', zh: '不屑一顾的、轻视的', def: 'Showing that you think something is not worth considering.', col: ['dismissive of', 'a dismissive attitude'], rel: ['dismiss (v.)'], tip: '阅读 P4 考态度：tersely dismissive（简短而不屑）。原文常是 "That idea is nonsense."', ex: 'The manager was dismissive of our suggestion and changed the subject.', exZh: '经理对我们的建议不屑一顾，转移了话题。' },
+    { word: 'tactful', pos: 'adj.', ipa: '/ˈtæktfl/', zh: '圆滑得体的、说话有分寸的', def: 'Careful not to upset people when you say something difficult.', col: ['a tactful way to', 'tactful reply'], rel: ['tact (n.)', 'tactless (adj.)'], tip: '口语 Task 6 要的就是 tactful：先体谅对方再说立场。', ex: 'Try to find a tactful way to tell him the plan has changed.', exZh: '想个得体的方式告诉他计划变了。' },
+    { word: 'considerate', pos: 'adj.', ipa: '/kənˈsɪdərət/', zh: '体贴的、考虑周到的', def: 'Always thinking of other people\'s feelings and needs.', col: ['considerate of others', 'very considerate'], rel: ['consider (v.)', 'inconsiderate (adj.)'], tip: '别和 considerable（相当大的）混淆。', ex: 'It was considerate of you to call before you came over.', exZh: '你来之前先打电话，真是体贴。' },
+    { word: 'unsympathetic', pos: 'adj.', ipa: '/ˌʌnsɪmpəˈθetɪk/', zh: '不同情的、冷漠的', def: 'Not showing that you understand or care about someone\'s problems.', col: ['unsympathetic to', 'an unsympathetic boss'], rel: ['sympathy (n.)', 'sympathetic (adj.)'], tip: '听力感受题选项。原文可能是 "That\'s not my problem."', ex: 'The landlord was unsympathetic when we told him the heater was broken.', exZh: '我们告诉房东暖气坏了，他却毫不同情。' },
+    { word: 'untrustworthy', pos: 'adj.', ipa: '/ʌnˈtrʌstwɜːrði/', zh: '不可信的、靠不住的', def: 'Not able to be trusted.', col: ['seem untrustworthy'], rel: ['trust (v./n.)', 'trustworthy (adj.)'], tip: 'un- + trust + worthy，拆开就懂。', ex: 'The seller seemed untrustworthy, so we did not buy the car.', exZh: '卖家看起来不可信，所以我们没买那辆车。' },
+    { word: 'dishonest', pos: 'adj.', ipa: '/dɪsˈɑːnɪst/', zh: '不诚实的', def: 'Not honest; willing to lie or cheat.', col: ['dishonest about', 'a dishonest seller'], rel: ['dishonesty (n.)'], tip: 'h 不发音：/dɪsˈɑːnɪst/。', ex: 'It would be dishonest to hide the damage from the buyer.', exZh: '向买家隐瞒损坏是不诚实的。' },
+    { word: 'self-centered', pos: 'adj.', ipa: '/ˌself ˈsentərd/', zh: '以自我为中心的、自私的', def: 'Thinking only about yourself and not about others.', col: ['selfish and self-centered'], rel: ['selfish (adj.)'], tip: '加拿大也写 self-centred。', ex: 'He is a bit self-centered and rarely asks how others feel.', exZh: '他有点以自我为中心，很少问别人感受如何。' },
+    { word: 'affectionate', pos: 'adj.', ipa: '/əˈfekʃənət/', zh: '充满爱意的、亲热的', def: 'Showing that you love or like someone.', col: ['very affectionate', 'an affectionate hug'], rel: ['affection (n.)'], tip: '常形容宠物、孩子：The cat is very affectionate.', ex: 'Our new kitten is very affectionate and sleeps on my lap.', exZh: '我们的新小猫很粘人，睡在我腿上。' },
+    { word: 'adventurous', pos: 'adj.', ipa: '/ədˈventʃərəs/', zh: '爱冒险的、大胆尝新的', def: 'Willing to try new or exciting things.', col: ['an adventurous eater', 'feel adventurous'], rel: ['adventure (n.)'], tip: '阅读 P2 蹦极题答案：John is adventurous。', ex: 'If you are adventurous, try the bungee jump over the river.', exZh: '你要是爱冒险，就试试河上的蹦极。' },
+    { word: 'fearful', pos: 'adj.', ipa: '/ˈfɪrfl/', zh: '害怕的、担心的', def: 'Afraid or worried about something.', col: ['fearful of', 'fearful that'], rel: ['fear (n./v.)'], tip: '= afraid / scared 的书面说法。', ex: 'Some parents are fearful of letting their children walk to school alone.', exZh: '有些家长不敢让孩子自己走路上学。' },
+    { word: 'knowledgeable', pos: 'adj.', ipa: '/ˈnɑːlɪdʒəbl/', zh: '知识渊博的、在行的', def: 'Knowing a lot about a subject.', col: ['knowledgeable about', 'knowledgeable staff'], rel: ['knowledge (n.)'], tip: '写作表扬店员可用：The staff were friendly and knowledgeable.', ex: 'The salesperson was very knowledgeable about garden plants.', exZh: '那位店员对园艺植物非常在行。' },
+    { word: 'relatable', pos: 'adj.', ipa: '/rɪˈleɪtəbl/', zh: '能引起共鸣的', def: 'Easy to understand and feel connected to.', col: ['a relatable character', 'relatable problems'], rel: ['relate to (v.)'], tip: '阅读真题：her struggles are relatable。', ex: 'The main character is relatable because she has ordinary problems.', exZh: '主角能引起共鸣，因为她的问题很普通。' },
+    { word: 'endearing', pos: 'adj.', ipa: '/ɪnˈdɪrɪŋ/', zh: '讨人喜欢的、惹人怜爱的', def: 'Making people feel love or affection.', col: ['an endearing smile', 'endearing quality'], rel: ['endear (v.)'], tip: 'endear sb to sb：使某人受喜爱。', ex: 'His shy smile was endearing, and everyone wanted to help him.', exZh: '他害羞的笑容很讨人喜欢，大家都想帮他。' }
+  ],
+  passage: { title: 'Two Neighbours', titleZh: '两个邻居', sentences: [
+    { en: 'When I moved to Halifax, I was apprehensive about meeting my new neighbours.', zh: '刚搬到哈利法克斯时，我对认识新邻居有些忐忑。' },
+    { en: 'The man on the left, Mr. Grant, was polite but a little self-centered: he talked only about himself.', zh: '左边的格兰特先生很客气，但有点以自我为中心：他只谈自己。' },
+    { en: 'When I mentioned that my car had been damaged in his driveway, he was dismissive and unsympathetic.', zh: '我提到我的车在他的车道上被刮坏时，他不屑一顾、毫不同情。' },
+    { en: 'Later I learned he had been dishonest with other neighbours too, so many people found him untrustworthy.', zh: '后来我才知道，他对别的邻居也不诚实，所以很多人觉得他靠不住。' },
+    { en: 'The woman on the right, Mrs. Leung, was the opposite: warm, considerate and very knowledgeable about the city.', zh: '右边的梁太太正相反：热情、体贴，对这座城市非常了解。' },
+    { en: 'She gave me tactful advice about Mr. Grant without saying anything rude.', zh: '她委婉地给了我一些关于格兰特先生的建议，没说一句难听话。' },
+    { en: 'Her dog was so affectionate that it ran to greet me every morning.', zh: '她的狗非常亲人，每天早上都跑来迎接我。' },
+    { en: 'At first I was fearful of big dogs, but its endearing face changed my mind.', zh: '起初我很怕大狗，但它惹人怜爱的样子改变了我的想法。' },
+    { en: 'Mrs. Leung is also adventurous: at seventy, she still goes kayaking every summer.', zh: '梁太太还很爱冒险：七十岁了每年夏天还去划皮划艇。' },
+    { en: 'I wrote a short story about the two neighbours, and my friends said it was very relatable.', zh: '我写了一篇关于这两个邻居的小故事，朋友们说很有共鸣。' }
+  ]},
+  questions: [
+    { q: 'How did Mr. Grant react when the writer mentioned the damaged car?', options: ['He was apologetic', 'He was dismissive', 'He was curious', 'He was angry'], answer: 1, explain: '第 3 句：he was dismissive and unsympathetic。' },
+    { q: 'Which word best describes Mrs. Leung\'s advice?', options: ['Rude', 'Simplistic', 'Tactful', 'Dishonest'], answer: 2, explain: '第 6 句：tactful advice… without saying anything rude。' },
+    { q: 'Why did the writer stop being afraid of the dog?', options: ['The dog was very small', 'The dog had an endearing face', 'Mrs. Leung kept it inside', 'The writer bought a dog too'], answer: 1, explain: '第 8 句：its endearing face changed my mind。' }
+  ]
+};

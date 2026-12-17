@@ -36,9 +36,9 @@ const OLD = [[1, 'celpip_clb_7_day_1_b1_16.html', '政府、法律、政策与�
 const items = OLD.map(([d, f, t, l, c]) => ({ day: d, file: f, theme: t, level: l, count: c, stage: 1, ready: true, words: [] }))
   .concat(CUR.map(c => ({ day: c.day, file: 'day' + String(c.day).padStart(2, '0') + '.html', theme: c.theme, level: c.level, count: c.words.length, stage: c.prio || (c.level === 'B1' ? 1 : c.tier === 1 ? 2 : c.tier === 2 ? 3 : 4), ready: ready.includes(c.day), words: c.words.map(w => w[0]) })));
 // 2026-12-15：Day 5–60 按学习优先顺序重新编号（_tools/reorder_map.json：旧天数 → 新天数）；学习进度按原来的天数（uid）保存，不会丢
-const STAGES = { 1: '基础 · Day 1–4（B1 核心词汇）', 2: '优先 1 · 你筛出的 CELPIP 高频 / 中频不会词', 3: '优先 2 · 含你不会的高频 / 中频词，或考题里出现较多的词', 4: '优先 3 · 其余词（考题里少见，靠读故事巩固）' };
+const STAGES = { 1: '基础 · Day 1–4（B1 核心词汇）', 2: '优先 1 · 你筛出的 CELPIP 高频 / 中频不会词', 3: '优先 2 · 含你不会的高频 / 中频词，或考题里出现较多的词', 4: '优先 3 · 其余词（考题里少见，靠读故事巩固）', 5: '考题专项 · Day 61–68：答案常用词与高频词组搭配（来自 14 套真题统计）' };
 let html = '';
-for (const st of [1, 2, 3, 4]) {
+for (const st of [1, 5, 2, 3, 4]) {
   html += '<h2 class="text-base font-extrabold text-slate-900 mt-8 mb-3">' + STAGES[st] + '</h2><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">';
   for (const d of items.filter(x => x.stage === st)) {
     const inner = '<div class="text-xs font-bold text-blue-700">Day ' + d.day + ' · ' + d.level + ' · ' + d.count + ' 词' + (d.ready ? '' : ' · 待生成') + '</div><div class="font-bold text-slate-900 mt-1">' + d.theme + '</div>' + (d.words.length ? '<div class="text-xs text-slate-500 mt-1 leading-relaxed">' + d.words.join(', ') + '</div>' : '');

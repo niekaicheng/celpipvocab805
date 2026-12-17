@@ -30912,5 +30912,4721 @@
 "走了正好"
 ]
 ]
+},
+"apprehensive": {
+"syn": [
+[
+"nervous",
+"紧张的",
+"nervous 更口语"
+],
+[
+"anxious",
+"焦虑的",
+"anxious 程度更重"
+]
+],
+"conf": [
+[
+"comprehensive",
+"全面的",
+"只差一个前缀"
+],
+[
+"apprehend",
+"逮捕",
+"动词另有\"逮捕\"义"
+]
+],
+"phr": [
+[
+"feel apprehensive about",
+"对……忐忑"
+],
+[
+"a little apprehensive",
+"有点不安"
+]
+]
+},
+"dismissive": {
+"syn": [
+[
+"scornful",
+"轻蔑的",
+"scornful 更强烈"
+],
+[
+"disdainful",
+"鄙视的",
+""
+]
+],
+"conf": [
+[
+"dismissal",
+"解雇",
+"名词意思不同"
+],
+[
+"dismiss",
+"不予理会/解雇",
+""
+]
+],
+"phr": [
+[
+"dismissive of",
+"对……不屑"
+],
+[
+"a dismissive wave",
+"不屑地一挥手"
+]
+]
+},
+"tactful": {
+"syn": [
+[
+"diplomatic",
+"圆滑的",
+"diplomatic 偏处理关系"
+],
+[
+"sensitive",
+"体贴的",
+""
+]
+],
+"conf": [
+[
+"tactical",
+"战术的",
+"拼写相近"
+],
+[
+"tactless",
+"不得体的",
+"反义词"
+]
+],
+"phr": [
+[
+"a tactful reply",
+"得体的答复"
+],
+[
+"tactful way to say",
+"委婉的说法"
+]
+]
+},
+"considerate": {
+"syn": [
+[
+"thoughtful",
+"体贴的",
+"最常用的近义词"
+],
+[
+"caring",
+"关心人的",
+""
+]
+],
+"conf": [
+[
+"considerable",
+"相当大的",
+"最易混"
+],
+[
+"considered",
+"经过深思的",
+""
+]
+],
+"phr": [
+[
+"considerate of others",
+"体谅他人"
+],
+[
+"It's considerate of you to…",
+"你……真体贴"
+]
+]
+},
+"unsympathetic": {
+"syn": [
+[
+"uncaring",
+"冷漠的",
+""
+],
+[
+"indifferent",
+"漠不关心的",
+"indifferent 是不在乎"
+]
+],
+"conf": [
+[
+"unsympathetic to",
+"对……不支持",
+"也可指\"不赞同\"某观点"
+],
+[
+"sympathetic",
+"同情的",
+"反义"
+]
+],
+"phr": [
+[
+"unsympathetic boss",
+"冷漠的老板"
+],
+[
+"unsympathetic response",
+"冷淡的回应"
+]
+]
+},
+"untrustworthy": {
+"syn": [
+[
+"unreliable",
+"不可靠的",
+"unreliable 偏能力，untrustworthy 偏人品"
+],
+[
+"dishonest",
+"不诚实的",
+""
+]
+],
+"conf": [
+[
+"trustworthy",
+"值得信赖的",
+"反义"
+],
+[
+"trusting",
+"轻信的",
+""
+]
+],
+"phr": [
+[
+"seem untrustworthy",
+"看起来不可信"
+],
+[
+"untrustworthy source",
+"不可靠的来源"
+]
+]
+},
+"dishonest": {
+"syn": [
+[
+"deceitful",
+"欺骗的",
+""
+],
+[
+"untruthful",
+"不说真话的",
+""
+]
+],
+"conf": [
+[
+"disloyal",
+"不忠的",
+""
+],
+[
+"dishonour",
+"耻辱",
+""
+]
+],
+"phr": [
+[
+"dishonest behaviour",
+"不诚实的行为"
+],
+[
+"be dishonest about",
+"在……上撒谎"
+]
+]
+},
+"self-centered": {
+"syn": [
+[
+"selfish",
+"自私的",
+"selfish 偏行为，self-centered 偏心态"
+],
+[
+"egotistic",
+"自我中心的",
+""
+]
+],
+"conf": [
+[
+"self-confident",
+"自信的",
+"都带 self-"
+],
+[
+"self-conscious",
+"难为情的",
+""
+]
+],
+"phr": [
+[
+"a self-centered person",
+"以自我为中心的人"
+],
+[
+"selfish and self-centered",
+"自私自利"
+]
+]
+},
+"affectionate": {
+"syn": [
+[
+"loving",
+"深情的",
+""
+],
+[
+"warm",
+"热情的",
+""
+]
+],
+"conf": [
+[
+"affected",
+"受影响的/做作的",
+""
+],
+[
+"affective",
+"情感的(术语)",
+""
+]
+],
+"phr": [
+[
+"very affectionate",
+"非常亲热"
+],
+[
+"an affectionate hug",
+"深情的拥抱"
+]
+]
+},
+"adventurous": {
+"syn": [
+[
+"daring",
+"大胆的",
+""
+],
+[
+"bold",
+"勇敢的",
+""
+]
+],
+"conf": [
+[
+"advantageous",
+"有利的",
+"拼写相近"
+],
+[
+"adventurer",
+"冒险家",
+""
+]
+],
+"phr": [
+[
+"an adventurous eater",
+"爱尝新的人"
+],
+[
+"feel adventurous",
+"想冒险一下"
+]
+]
+},
+"fearful": {
+"syn": [
+[
+"afraid",
+"害怕的",
+"afraid 不放名词前"
+],
+[
+"scared",
+"害怕的",
+"口语"
+]
+],
+"conf": [
+[
+"fearless",
+"无畏的",
+"反义"
+],
+[
+"fearsome",
+"可怕的",
+"让别人害怕"
+]
+],
+"phr": [
+[
+"fearful of",
+"害怕……"
+],
+[
+"fearful that",
+"担心……"
+]
+]
+},
+"knowledgeable": {
+"syn": [
+[
+"well-informed",
+"见多识广的",
+""
+],
+[
+"expert",
+"专业的",
+""
+]
+],
+"conf": [
+[
+"knowing",
+"会意的",
+""
+],
+[
+"acknowledgeable(✗)",
+"不存在的词",
+""
+]
+],
+"phr": [
+[
+"knowledgeable about",
+"对……很懂"
+],
+[
+"knowledgeable staff",
+"专业的员工"
+]
+]
+},
+"relatable": {
+"syn": [
+[
+"identifiable",
+"可认同的",
+""
+],
+[
+"familiar",
+"熟悉的",
+""
+]
+],
+"conf": [
+[
+"related",
+"有关的",
+""
+],
+[
+"reliable",
+"可靠的",
+"拼写相近"
+]
+],
+"phr": [
+[
+"relatable character",
+"有共鸣的角色"
+],
+[
+"relatable struggles",
+"能共情的困境"
+]
+]
+},
+"endearing": {
+"syn": [
+[
+"charming",
+"迷人的",
+""
+],
+[
+"lovable",
+"可爱的",
+""
+]
+],
+"conf": [
+[
+"enduring",
+"持久的",
+"只差一个字母"
+],
+[
+"endangered",
+"濒危的",
+""
+]
+],
+"phr": [
+[
+"an endearing smile",
+"讨喜的笑容"
+],
+[
+"endearing quality",
+"讨人喜欢的特点"
+]
+]
+},
+"preferable": {
+"syn": [
+[
+"better",
+"更好的",
+""
+],
+[
+"more desirable",
+"更理想的",
+""
+]
+],
+"conf": [
+[
+"preferential",
+"优惠的/优先的",
+""
+],
+[
+"preferably",
+"最好是",
+""
+]
+],
+"phr": [
+[
+"preferable to",
+"比……更好"
+],
+[
+"far preferable",
+"好得多"
+]
+]
+},
+"workable": {
+"syn": [
+[
+"feasible",
+"可行的",
+"更正式"
+],
+[
+"practical",
+"实际可行的",
+""
+]
+],
+"conf": [
+[
+"workaholic",
+"工作狂",
+""
+],
+[
+"working",
+"工作中的",
+""
+]
+],
+"phr": [
+[
+"a workable solution",
+"可行的办法"
+],
+[
+"workable plan",
+"可行的计划"
+]
+]
+},
+"unfeasible": {
+"syn": [
+[
+"impractical",
+"不实际的",
+""
+],
+[
+"impossible",
+"不可能的",
+""
+]
+],
+"conf": [
+[
+"unfeasible ≠ infeasible",
+"两种写法都对",
+""
+],
+[
+"feasible",
+"可行的",
+"反义"
+]
+],
+"phr": [
+[
+"financially unfeasible",
+"经济上不可行"
+],
+[
+"an unfeasible scheme",
+"不可行的方案"
+]
+]
+},
+"simplistic": {
+"syn": [
+[
+"oversimplified",
+"过于简化的",
+""
+],
+[
+"naive",
+"天真的",
+""
+]
+],
+"conf": [
+[
+"simple",
+"简单的",
+"中性无贬义"
+],
+[
+"simplified",
+"简化的",
+"中性"
+]
+],
+"phr": [
+[
+"a simplistic view",
+"过于简单的看法"
+],
+[
+"too simplistic",
+"太简单化"
+]
+]
+},
+"ineffectual": {
+"syn": [
+[
+"ineffective",
+"无效的",
+"最常用"
+],
+[
+"useless",
+"没用的",
+""
+]
+],
+"conf": [
+[
+"effectual",
+"有效的",
+"反义"
+],
+[
+"inefficient",
+"效率低的",
+"不同概念"
+]
+],
+"phr": [
+[
+"ineffectual leader",
+"无能的领导"
+],
+[
+"ineffectual in doing",
+"在……方面无效"
+]
+]
+},
+"undesirable": {
+"syn": [
+[
+"unwanted",
+"不想要的",
+""
+],
+[
+"harmful",
+"有害的",
+""
+]
+],
+"conf": [
+[
+"desirable",
+"理想的",
+"反义"
+],
+[
+"undesired",
+"不希望的",
+""
+]
+],
+"phr": [
+[
+"undesirable effects",
+"不良影响"
+],
+[
+"undesirable side effects",
+"不良副作用"
+]
+]
+},
+"negligible": {
+"syn": [
+[
+"minimal",
+"极小的",
+""
+],
+[
+"insignificant",
+"微不足道的",
+""
+]
+],
+"conf": [
+[
+"negligent",
+"疏忽的",
+"最易混"
+],
+[
+"negligence",
+"过失",
+""
+]
+],
+"phr": [
+[
+"a negligible amount",
+"微不足道的数量"
+],
+[
+"negligible risk",
+"可忽略的风险"
+]
+]
+},
+"tentative": {
+"syn": [
+[
+"provisional",
+"临时的",
+""
+],
+[
+"uncertain",
+"不确定的",
+""
+]
+],
+"conf": [
+[
+"tentacle",
+"触须",
+"拼写相近"
+],
+[
+"tense",
+"紧张的",
+""
+]
+],
+"phr": [
+[
+"a tentative plan",
+"暂定计划"
+],
+[
+"tentative date",
+"暂定日期"
+]
+]
+},
+"cognizant": {
+"syn": [
+[
+"aware",
+"意识到的",
+"最常用"
+],
+[
+"conscious",
+"意识到的",
+""
+]
+],
+"conf": [
+[
+"recognize",
+"认出",
+""
+],
+[
+"cognitive",
+"认知的",
+""
+]
+],
+"phr": [
+[
+"be cognizant of",
+"意识到"
+],
+[
+"fully cognizant",
+"完全清楚"
+]
+]
+},
+"addictive": {
+"syn": [
+[
+"habit-forming",
+"易成瘾的",
+""
+],
+[
+"compulsive",
+"强迫性的",
+""
+]
+],
+"conf": [
+[
+"addicted",
+"上瘾的",
+"说人"
+],
+[
+"additive",
+"添加剂",
+"拼写相近"
+]
+],
+"phr": [
+[
+"highly addictive",
+"极易上瘾"
+],
+[
+"addictive games",
+"让人上瘾的游戏"
+]
+]
+},
+"inexpensive": {
+"syn": [
+[
+"cheap",
+"便宜的",
+"可带贬义"
+],
+[
+"affordable",
+"负担得起的",
+""
+]
+],
+"conf": [
+[
+"expensive",
+"昂贵的",
+"反义"
+],
+[
+"priceless",
+"无价的≠便宜",
+""
+]
+],
+"phr": [
+[
+"inexpensive and convenient",
+"便宜又方便"
+],
+[
+"relatively inexpensive",
+"比较便宜"
+]
+]
+},
+"dissatisfied": {
+"syn": [
+[
+"unhappy",
+"不满的",
+""
+],
+[
+"displeased",
+"不高兴的",
+""
+]
+],
+"conf": [
+[
+"unsatisfied",
+"未满足的",
+"偏需求"
+],
+[
+"dissatisfying",
+"令人不满的",
+""
+]
+],
+"phr": [
+[
+"dissatisfied with",
+"对……不满"
+],
+[
+"dissatisfied customers",
+"不满的顾客"
+]
+]
+},
+"indecision": {
+"syn": [
+[
+"hesitation",
+"犹豫",
+""
+],
+[
+"uncertainty",
+"不确定",
+""
+]
+],
+"conf": [
+[
+"indecisive",
+"优柔寡断的",
+""
+],
+[
+"decision",
+"决定",
+"反义"
+]
+],
+"phr": [
+[
+"after weeks of indecision",
+"犹豫数周后"
+],
+[
+"moment of indecision",
+"犹豫的一刻"
+]
+]
+},
+"individuality": {
+"syn": [
+[
+"uniqueness",
+"独特性",
+""
+],
+[
+"personality",
+"个性",
+""
+]
+],
+"conf": [
+[
+"individualism",
+"个人主义",
+""
+],
+[
+"individual",
+"个人",
+""
+]
+],
+"phr": [
+[
+"express individuality",
+"展现个性"
+],
+[
+"limit individuality",
+"限制个性"
+]
+]
+},
+"suitability": {
+"syn": [
+[
+"appropriateness",
+"适当性",
+""
+],
+[
+"fitness",
+"适合度",
+""
+]
+],
+"conf": [
+[
+"suitable",
+"合适的",
+""
+],
+[
+"suite",
+"套房",
+"拼写相近"
+]
+],
+"phr": [
+[
+"suitability for",
+"对……的适合程度"
+],
+[
+"assess suitability",
+"评估是否合适"
+]
+]
+},
+"boldness": {
+"syn": [
+[
+"courage",
+"勇气",
+""
+],
+[
+"daring",
+"大胆",
+""
+]
+],
+"conf": [
+[
+"baldness",
+"秃顶",
+"只差一个字母"
+],
+[
+"bold",
+"粗体/大胆的",
+""
+]
+],
+"phr": [
+[
+"the boldness of the plan",
+"计划之大胆"
+],
+[
+"with boldness",
+"大胆地"
+]
+]
+},
+"modesty": {
+"syn": [
+[
+"humility",
+"谦卑",
+""
+],
+[
+"humbleness",
+"谦逊",
+""
+]
+],
+"conf": [
+[
+"modest",
+"谦虚的/适度的",
+""
+],
+[
+"modernity",
+"现代性",
+""
+]
+],
+"phr": [
+[
+"out of modesty",
+"出于谦虚"
+],
+[
+"false modesty",
+"假谦虚"
+]
+]
+},
+"liaise": {
+"syn": [
+[
+"coordinate",
+"协调",
+""
+],
+[
+"communicate",
+"沟通",
+""
+]
+],
+"conf": [
+[
+"liaison",
+"联络人(名词)",
+""
+],
+[
+"lease",
+"租约",
+"发音相近"
+]
+],
+"phr": [
+[
+"liaise with",
+"与……联络"
+],
+[
+"liaise between",
+"在……之间协调"
+]
+]
+},
+"brainstorm": {
+"syn": [
+[
+"think up",
+"想出",
+""
+],
+[
+"generate ideas",
+"产生想法",
+""
+]
+],
+"conf": [
+[
+"brainwash",
+"洗脑",
+""
+],
+[
+"brainstorming",
+"头脑风暴(名词)",
+""
+]
+],
+"phr": [
+[
+"brainstorm ideas",
+"集思广益"
+],
+[
+"brainstorming session",
+"头脑风暴会"
+]
+]
+},
+"troubleshoot": {
+"syn": [
+[
+"fix",
+"修理",
+""
+],
+[
+"diagnose",
+"诊断",
+""
+]
+],
+"conf": [
+[
+"trouble",
+"麻烦",
+""
+],
+[
+"troublemaker",
+"捣蛋鬼",
+""
+]
+],
+"phr": [
+[
+"troubleshoot a problem",
+"排查问题"
+],
+[
+"troubleshooting guide",
+"故障排除指南"
+]
+]
+},
+"customize": {
+"syn": [
+[
+"personalize",
+"个性化",
+""
+],
+[
+"tailor",
+"量身定做",
+""
+]
+],
+"conf": [
+[
+"customer",
+"顾客",
+""
+],
+[
+"custom",
+"习俗/定制的",
+""
+]
+],
+"phr": [
+[
+"customize your order",
+"定制订单"
+],
+[
+"customized plan",
+"定制计划"
+]
+]
+},
+"redecorate": {
+"syn": [
+[
+"renovate",
+"翻修",
+"renovate 改动更大"
+],
+[
+"refurbish",
+"翻新",
+""
+]
+],
+"conf": [
+[
+"decorate",
+"装饰",
+""
+],
+[
+"redevelop",
+"重新开发",
+"针对土地"
+]
+],
+"phr": [
+[
+"redecorate the room",
+"重新布置房间"
+],
+[
+"newly redecorated",
+"新装修的"
+]
+]
+},
+"redevelop": {
+"syn": [
+[
+"rebuild",
+"重建",
+""
+],
+[
+"regenerate",
+"复兴(城区)",
+""
+]
+],
+"conf": [
+[
+"redecorate",
+"重新装修",
+"针对房间"
+],
+[
+"develop",
+"开发",
+""
+]
+],
+"phr": [
+[
+"redevelop the site",
+"重新开发地块"
+],
+[
+"redevelopment plan",
+"再开发计划"
+]
+]
+},
+"enrol": {
+"syn": [
+[
+"register",
+"注册",
+""
+],
+[
+"sign up",
+"报名",
+"口语"
+]
+],
+"conf": [
+[
+"enroll",
+"美式拼法",
+""
+],
+[
+"enrolment",
+"注册(名词)",
+""
+]
+],
+"phr": [
+[
+"enrol in a course",
+"报名课程"
+],
+[
+"enrolled students",
+"注册学生"
+]
+]
+},
+"revisit": {
+"syn": [
+[
+"reconsider",
+"重新考虑",
+""
+],
+[
+"go back to",
+"回到",
+""
+]
+],
+"conf": [
+[
+"revise",
+"修改",
+""
+],
+[
+"visit",
+"参观",
+""
+]
+],
+"phr": [
+[
+"revisit the idea",
+"重新考虑这个想法"
+],
+[
+"revisit his hometown",
+"重游故乡"
+]
+]
+},
+"capitalize on": {
+"syn": [
+[
+"take advantage of",
+"利用",
+"最常用"
+],
+[
+"exploit",
+"利用(可带贬义)",
+""
+]
+],
+"conf": [
+[
+"capitalize",
+"大写",
+"另一个意思"
+],
+[
+"capital",
+"首都/资本",
+""
+]
+],
+"phr": [
+[
+"capitalize on the popularity",
+"借人气获利"
+],
+[
+"capitalize on an opportunity",
+"抓住机会"
+]
+]
+},
+"ratify": {
+"syn": [
+[
+"approve",
+"批准",
+""
+],
+[
+"confirm",
+"确认",
+""
+]
+],
+"conf": [
+[
+"rectify",
+"纠正",
+"拼写相近"
+],
+[
+"ratio",
+"比率",
+""
+]
+],
+"phr": [
+[
+"ratify a treaty",
+"批准条约"
+],
+[
+"ratify an agreement",
+"批准协议"
+]
+]
+},
+"fundraiser": {
+"syn": [
+[
+"charity event",
+"慈善活动",
+""
+],
+[
+"benefit",
+"义演/义卖",
+""
+]
+],
+"conf": [
+[
+"fundraising",
+"筹款(行为)",
+""
+],
+[
+"fund",
+"基金",
+""
+]
+],
+"phr": [
+[
+"hold a fundraiser",
+"办筹款活动"
+],
+[
+"school fundraiser",
+"学校筹款活动"
+]
+]
+},
+"beforehand": {
+"syn": [
+[
+"in advance",
+"提前",
+"最常见替换"
+],
+[
+"ahead of time",
+"提前",
+""
+]
+],
+"conf": [
+[
+"afterwards",
+"之后",
+"反义"
+],
+[
+"beforehead(✗)",
+"错误拼写",
+""
+]
+],
+"phr": [
+[
+"let me know beforehand",
+"提前告诉我"
+],
+[
+"discuss beforehand",
+"事先讨论"
+]
+]
+},
+"informally": {
+"syn": [
+[
+"casually",
+"随意地",
+""
+],
+[
+"unofficially",
+"非官方地",
+""
+]
+],
+"conf": [
+[
+"formally",
+"正式地",
+"反义"
+],
+[
+"informatively",
+"提供信息地",
+""
+]
+],
+"phr": [
+[
+"dress informally",
+"穿着随意"
+],
+[
+"meet informally",
+"非正式会面"
+]
+]
+},
+"inappropriately": {
+"syn": [
+[
+"improperly",
+"不当地",
+""
+],
+[
+"unsuitably",
+"不合适地",
+""
+]
+],
+"conf": [
+[
+"appropriately",
+"恰当地",
+"反义"
+],
+[
+"inadequately",
+"不充分地",
+""
+]
+],
+"phr": [
+[
+"act inappropriately",
+"举止不当"
+],
+[
+"dressed inappropriately",
+"穿着不得体"
+]
+]
+},
+"predictably": {
+"syn": [
+[
+"as expected",
+"不出所料",
+""
+],
+[
+"unsurprisingly",
+"不出所料",
+""
+]
+],
+"conf": [
+[
+"predictable",
+"可预测的",
+""
+],
+[
+"unpredictably",
+"出乎意料地",
+"反义"
+]
+],
+"phr": [
+[
+"predictably enough",
+"果不其然"
+],
+[
+"predictably, …",
+"可想而知，……"
+]
+]
+},
+"tersely": {
+"syn": [
+[
+"curtly",
+"简慢地",
+""
+],
+[
+"briefly",
+"简短地",
+"briefly 中性无贬义"
+]
+],
+"conf": [
+[
+"terse",
+"简短生硬的",
+""
+],
+[
+"tensely",
+"紧张地",
+"拼写相近"
+]
+],
+"phr": [
+[
+"reply tersely",
+"生硬地回答"
+],
+[
+"tersely worded",
+"措辞生硬的"
+]
+]
+},
+"look for": {
+"syn": [
+[
+"search for",
+"搜寻",
+"更正式"
+],
+[
+"seek",
+"寻求",
+"书面"
+]
+],
+"conf": [
+[
+"look after",
+"照顾",
+""
+],
+[
+"look up",
+"查找(资料)",
+""
+]
+],
+"phr": [
+[
+"I'm looking for…",
+"我在找……"
+],
+[
+"look for a job",
+"找工作"
+]
+]
+},
+"pick up": {
+"syn": [
+[
+"collect",
+"领取",
+"正式"
+],
+[
+"fetch",
+"去取",
+""
+]
+],
+"conf": [
+[
+"pick out",
+"挑选",
+""
+],
+[
+"pick on",
+"欺负",
+""
+]
+],
+"phr": [
+[
+"pick up an order",
+"取订单"
+],
+[
+"pick the kids up",
+"接孩子"
+]
+]
+},
+"find out": {
+"syn": [
+[
+"discover",
+"发现",
+""
+],
+[
+"learn",
+"得知",
+""
+]
+],
+"conf": [
+[
+"find",
+"找到(结果)",
+""
+],
+[
+"figure out",
+"想明白",
+"靠思考"
+]
+],
+"phr": [
+[
+"find out why",
+"查明原因"
+],
+[
+"find out more",
+"了解更多"
+]
+]
+},
+"let me know": {
+"syn": [
+[
+"inform me",
+"通知我",
+"正式"
+],
+[
+"tell me",
+"告诉我",
+""
+]
+],
+"conf": [
+[
+"let me see",
+"让我想想",
+""
+],
+[
+"let me go",
+"放我走",
+""
+]
+],
+"phr": [
+[
+"please let me know",
+"请告诉我"
+],
+[
+"let me know at your earliest convenience",
+"请尽早告知"
+]
+]
+},
+"make sure": {
+"syn": [
+[
+"ensure",
+"确保",
+"正式"
+],
+[
+"check",
+"核实",
+""
+]
+],
+"conf": [
+[
+"make certain",
+"确定",
+""
+],
+[
+"assure",
+"向……保证",
+"对人"
+]
+],
+"phr": [
+[
+"make sure that",
+"确保"
+],
+[
+"make sure to",
+"务必"
+]
+]
+},
+"figure out": {
+"syn": [
+[
+"work out",
+"想出/算出",
+""
+],
+[
+"solve",
+"解决",
+""
+]
+],
+"conf": [
+[
+"figure",
+"数字/身材",
+""
+],
+[
+"find out",
+"查明",
+"靠打听"
+]
+],
+"phr": [
+[
+"figure out how to",
+"想出怎么"
+],
+[
+"figure it out",
+"弄明白"
+]
+]
+},
+"I'm afraid": {
+"syn": [
+[
+"unfortunately",
+"不幸的是",
+""
+],
+[
+"I'm sorry, but",
+"抱歉，但……",
+""
+]
+],
+"conf": [
+[
+"I'm afraid of",
+"我害怕……",
+"真的害怕"
+],
+[
+"I'm worried",
+"我担心",
+""
+]
+],
+"phr": [
+[
+"I'm afraid not",
+"恐怕不行"
+],
+[
+"I'm afraid that…",
+"恐怕……"
+]
+]
+},
+"check out": {
+"syn": [
+[
+"have a look at",
+"看看",
+""
+],
+[
+"explore",
+"探索",
+""
+]
+],
+"conf": [
+[
+"check in",
+"办理入住",
+""
+],
+[
+"check up on",
+"查看/检查",
+""
+]
+],
+"phr": [
+[
+"check out our website",
+"看看我们的网站"
+],
+[
+"check-out time",
+"退房时间"
+]
+]
+},
+"sign up for": {
+"syn": [
+[
+"register for",
+"注册",
+""
+],
+[
+"enrol in",
+"报名入学",
+""
+]
+],
+"conf": [
+[
+"sign in",
+"签到/登录",
+""
+],
+[
+"sign off",
+"签字批准",
+""
+]
+],
+"phr": [
+[
+"sign up for a class",
+"报名课程"
+],
+[
+"sign up online",
+"在线报名"
+]
+]
+},
+"set up": {
+"syn": [
+[
+"arrange",
+"安排",
+""
+],
+[
+"establish",
+"建立",
+""
+]
+],
+"conf": [
+[
+"set off",
+"出发",
+""
+],
+[
+"setup",
+"设置(名词)",
+""
+]
+],
+"phr": [
+[
+"set up a meeting",
+"安排会议"
+],
+[
+"set up an account",
+"开户"
+]
+]
+},
+"in person": {
+"syn": [
+[
+"face-to-face",
+"面对面",
+""
+],
+[
+"personally",
+"亲自",
+""
+]
+],
+"conf": [
+[
+"in public",
+"公开地",
+""
+],
+[
+"per person",
+"每人",
+""
+]
+],
+"phr": [
+[
+"apply in person",
+"亲自申请"
+],
+[
+"meet in person",
+"见面"
+]
+]
+},
+"fill out": {
+"syn": [
+[
+"fill in",
+"填写",
+"英式更常用"
+],
+[
+"complete",
+"填完",
+""
+]
+],
+"conf": [
+[
+"fill up",
+"装满/加满油",
+""
+],
+[
+"fulfil",
+"履行",
+""
+]
+],
+"phr": [
+[
+"fill out a form",
+"填表"
+],
+[
+"fill out an application",
+"填申请"
+]
+]
+},
+"in advance": {
+"syn": [
+[
+"beforehand",
+"事先",
+""
+],
+[
+"ahead of time",
+"提前",
+""
+]
+],
+"conf": [
+[
+"advanced",
+"高级的",
+""
+],
+[
+"in advance of",
+"在……之前",
+""
+]
+],
+"phr": [
+[
+"book in advance",
+"提前预订"
+],
+[
+"pay in advance",
+"预付"
+]
+]
+},
+"take care of": {
+"syn": [
+[
+"deal with",
+"处理",
+""
+],
+[
+"look after",
+"照顾",
+""
+]
+],
+"conf": [
+[
+"care for",
+"照顾/喜欢",
+""
+],
+[
+"take care",
+"保重",
+""
+]
+],
+"phr": [
+[
+"take care of it",
+"处理此事"
+],
+[
+"take care of the kids",
+"照看孩子"
+]
+]
+},
+"on sale": {
+"syn": [
+[
+"discounted",
+"打折的",
+""
+],
+[
+"reduced",
+"降价的",
+""
+]
+],
+"conf": [
+[
+"for sale",
+"出售",
+"不一定打折"
+],
+[
+"sales",
+"销售额",
+""
+]
+],
+"phr": [
+[
+"on sale now",
+"正在打折"
+],
+[
+"go on sale",
+"开始发售"
+]
+]
+},
+"get back to": {
+"syn": [
+[
+"reply to",
+"回复",
+""
+],
+[
+"return a call",
+"回电",
+""
+]
+],
+"conf": [
+[
+"get back",
+"回来/取回",
+""
+],
+[
+"get back at",
+"报复",
+""
+]
+],
+"phr": [
+[
+"get back to you",
+"回复您"
+],
+[
+"get back to work",
+"回去工作"
+]
+]
+},
+"sold out": {
+"syn": [
+[
+"out of stock",
+"缺货",
+""
+],
+[
+"unavailable",
+"买不到",
+""
+]
+],
+"conf": [
+[
+"sell off",
+"甩卖",
+""
+],
+[
+"sellout",
+"背叛者/满座",
+""
+]
+],
+"phr": [
+[
+"completely sold out",
+"全部售罄"
+],
+[
+"sold out quickly",
+"很快卖光"
+]
+]
+},
+"run out of": {
+"syn": [
+[
+"use up",
+"用光",
+""
+],
+[
+"be short of",
+"短缺",
+""
+]
+],
+"conf": [
+[
+"run out",
+"(时间)用完/到期",
+""
+],
+[
+"run over",
+"撞倒/超时",
+""
+]
+],
+"phr": [
+[
+"run out of time",
+"没时间了"
+],
+[
+"run out of money",
+"没钱了"
+]
+]
+},
+"at least": {
+"syn": [
+[
+"no less than",
+"不少于",
+""
+],
+[
+"at the very least",
+"最起码",
+""
+]
+],
+"conf": [
+[
+"at last",
+"终于",
+"最易混"
+],
+[
+"at most",
+"最多",
+"反义"
+]
+],
+"phr": [
+[
+"at least once",
+"至少一次"
+],
+[
+"at least nobody was hurt",
+"至少没人受伤"
+]
+]
+},
+"be supposed to": {
+"syn": [
+[
+"should",
+"应该",
+""
+],
+[
+"be expected to",
+"被期望",
+""
+]
+],
+"conf": [
+[
+"suppose",
+"猜想",
+""
+],
+[
+"supposedly",
+"据说",
+""
+]
+],
+"phr": [
+[
+"was supposed to arrive",
+"本该到达"
+],
+[
+"you're supposed to",
+"你应该"
+]
+]
+},
+"look forward to": {
+"syn": [
+[
+"can't wait to",
+"迫不及待",
+""
+],
+[
+"anticipate",
+"期待",
+"正式"
+]
+],
+"conf": [
+[
+"look forward",
+"向前看(无 to)",
+""
+],
+[
+"look ahead",
+"展望",
+""
+]
+],
+"phr": [
+[
+"look forward to hearing from you",
+"期待回复"
+],
+[
+"look forward to seeing you",
+"期待见到你"
+]
+]
+},
+"as long as": {
+"syn": [
+[
+"provided that",
+"倘若",
+"正式"
+],
+[
+"if",
+"如果",
+""
+]
+],
+"conf": [
+[
+"as far as",
+"就……而言",
+""
+],
+[
+"so long",
+"再见",
+""
+]
+],
+"phr": [
+[
+"as long as you like",
+"想多久就多久"
+],
+[
+"as long as it's quiet",
+"只要安静就行"
+]
+]
+},
+"turn out": {
+"syn": [
+[
+"end up",
+"最后",
+""
+],
+[
+"prove to be",
+"证明是",
+""
+]
+],
+"conf": [
+[
+"turn up",
+"出现/调大",
+""
+],
+[
+"turn over",
+"翻转/营业额",
+""
+]
+],
+"phr": [
+[
+"turn out to be",
+"结果是"
+],
+[
+"it turned out that",
+"原来"
+]
+]
+},
+"take a look": {
+"syn": [
+[
+"have a look",
+"看一看",
+"英式"
+],
+[
+"glance at",
+"扫一眼",
+""
+]
+],
+"conf": [
+[
+"look after",
+"照顾",
+""
+],
+[
+"overlook",
+"忽略/俯瞰",
+""
+]
+],
+"phr": [
+[
+"take a look at",
+"看看"
+],
+[
+"let me take a look",
+"我来看看"
+]
+]
+},
+"no longer": {
+"syn": [
+[
+"not anymore",
+"不再",
+"口语"
+],
+[
+"no more",
+"不再(数量)",
+""
+]
+],
+"conf": [
+[
+"no later than",
+"不迟于",
+""
+],
+[
+"not any longer",
+"不再",
+""
+]
+],
+"phr": [
+[
+"no longer available",
+"不再供应"
+],
+[
+"no longer works here",
+"已不在这里工作"
+]
+]
+},
+"end up": {
+"syn": [
+[
+"wind up",
+"最终",
+""
+],
+[
+"finally",
+"最后",
+""
+]
+],
+"conf": [
+[
+"end",
+"结束",
+""
+],
+[
+"ending",
+"结局",
+""
+]
+],
+"phr": [
+[
+"end up doing",
+"最后做了"
+],
+[
+"end up in",
+"最后落得"
+]
+]
+},
+"to be honest": {
+"syn": [
+[
+"honestly",
+"说实话",
+""
+],
+[
+"frankly",
+"坦白说",
+""
+]
+],
+"conf": [
+[
+"to be fair",
+"说句公道话",
+""
+],
+[
+"honest",
+"诚实的",
+""
+]
+],
+"phr": [
+[
+"to be honest with you",
+"跟你说实话"
+],
+[
+"to tell the truth",
+"说实话"
+]
+]
+},
+"make sense": {
+"syn": [
+[
+"be reasonable",
+"合理",
+""
+],
+[
+"be logical",
+"合逻辑",
+""
+]
+],
+"conf": [
+[
+"make sense of",
+"理解",
+"后接宾语"
+],
+[
+"sense",
+"感觉",
+""
+]
+],
+"phr": [
+[
+"it makes sense to",
+"……是合理的"
+],
+[
+"that makes sense",
+"有道理"
+]
+]
+},
+"would rather": {
+"syn": [
+[
+"prefer",
+"更喜欢",
+""
+],
+[
+"would sooner",
+"宁愿",
+""
+]
+],
+"conf": [
+[
+"had better",
+"最好",
+"表建议"
+],
+[
+"rather",
+"相当",
+""
+]
+],
+"phr": [
+[
+"would rather not",
+"宁可不"
+],
+[
+"would rather stay home",
+"宁愿待在家"
+]
+]
+},
+"catch up": {
+"syn": [
+[
+"keep up",
+"跟上",
+""
+],
+[
+"make up",
+"补上",
+""
+]
+],
+"conf": [
+[
+"catch up on",
+"补做(某事)",
+""
+],
+[
+"catch on",
+"流行起来",
+""
+]
+],
+"phr": [
+[
+"catch up with",
+"赶上/与……叙旧"
+],
+[
+"catch up on work",
+"补做工作"
+]
+]
+},
+"show up": {
+"syn": [
+[
+"turn up",
+"出现",
+""
+],
+[
+"arrive",
+"到达",
+""
+]
+],
+"conf": [
+[
+"show off",
+"炫耀",
+""
+],
+[
+"show around",
+"带人参观",
+""
+]
+],
+"phr": [
+[
+"show up late",
+"迟到"
+],
+[
+"didn't show up",
+"没来"
+]
+]
+},
+"run into": {
+"syn": [
+[
+"bump into",
+"偶遇",
+""
+],
+[
+"come across",
+"偶然遇到",
+""
+]
+],
+"conf": [
+[
+"run out",
+"用完",
+""
+],
+[
+"run over",
+"碾过",
+""
+]
+],
+"phr": [
+[
+"run into an old friend",
+"偶遇老朋友"
+],
+[
+"run into problems",
+"遇到问题"
+]
+]
+},
+"come up with": {
+"syn": [
+[
+"think of",
+"想到",
+""
+],
+[
+"devise",
+"设计出",
+""
+]
+],
+"conf": [
+[
+"come up",
+"出现/被提及",
+""
+],
+[
+"come up against",
+"遇到(困难)",
+""
+]
+],
+"phr": [
+[
+"come up with an idea",
+"想出主意"
+],
+[
+"come up with a solution",
+"想出办法"
+]
+]
+},
+"come across": {
+"syn": [
+[
+"run into",
+"偶遇",
+""
+],
+[
+"stumble upon",
+"偶然发现",
+""
+]
+],
+"conf": [
+[
+"come across as",
+"给人……的印象",
+""
+],
+[
+"get across",
+"讲清楚",
+""
+]
+],
+"phr": [
+[
+"come across an article",
+"偶然看到文章"
+],
+[
+"come across as rude",
+"显得没礼貌"
+]
+]
+},
+"in that case": {
+"syn": [
+[
+"if so",
+"如果是这样",
+""
+],
+[
+"then",
+"那么",
+""
+]
+],
+"conf": [
+[
+"in any case",
+"无论如何",
+""
+],
+[
+"in case",
+"以防",
+""
+]
+],
+"phr": [
+[
+"in that case, let's…",
+"那样的话我们就……"
+],
+[
+"in which case",
+"在那种情况下"
+]
+]
+},
+"why don't we": {
+"syn": [
+[
+"how about",
+"……怎么样",
+""
+],
+[
+"let's",
+"我们……吧",
+""
+]
+],
+"conf": [
+[
+"why don't you",
+"你何不……",
+"建议对方"
+],
+[
+"why not",
+"为何不",
+""
+]
+],
+"phr": [
+[
+"why don't we try…",
+"我们试试……吧"
+],
+[
+"why don't we meet",
+"我们见个面吧"
+]
+]
+},
+"be interested in": {
+"syn": [
+[
+"be keen on",
+"热衷于",
+""
+],
+[
+"be into",
+"喜欢",
+"口语"
+]
+],
+"conf": [
+[
+"be interesting",
+"有趣的",
+"形容事物"
+],
+[
+"interest rate",
+"利率",
+""
+]
+],
+"phr": [
+[
+"be interested in doing",
+"有兴趣做"
+],
+[
+"very interested in",
+"很感兴趣"
+]
+]
+},
+"be concerned about": {
+"syn": [
+[
+"be worried about",
+"担心",
+"最常替换"
+],
+[
+"be anxious about",
+"焦虑",
+""
+]
+],
+"conf": [
+[
+"be concerned with",
+"与……有关",
+"意思不同"
+],
+[
+"concerning",
+"关于",
+""
+]
+],
+"phr": [
+[
+"be concerned about safety",
+"担心安全"
+],
+[
+"deeply concerned about",
+"非常担心"
+]
+]
+},
+"be unable to": {
+"syn": [
+[
+"cannot",
+"不能",
+""
+],
+[
+"be incapable of",
+"没能力",
+""
+]
+],
+"conf": [
+[
+"be disabled",
+"残疾的",
+""
+],
+[
+"unable ≠ disabled",
+"不是一个意思",
+""
+]
+],
+"phr": [
+[
+"be unable to attend",
+"无法出席"
+],
+[
+"be unable to help",
+"帮不上忙"
+]
+]
+},
+"be based on": {
+"syn": [
+[
+"be founded on",
+"建立在……上",
+""
+],
+[
+"come from",
+"来自",
+""
+]
+],
+"conf": [
+[
+"base",
+"基地",
+""
+],
+[
+"basis",
+"基础",
+""
+]
+],
+"phr": [
+[
+"be based on a true story",
+"根据真实故事"
+],
+[
+"based on research",
+"基于研究"
+]
+]
+},
+"be willing to": {
+"syn": [
+[
+"be ready to",
+"准备好",
+""
+],
+[
+"be happy to",
+"乐意",
+""
+]
+],
+"conf": [
+[
+"be wilful",
+"任性的",
+""
+],
+[
+"willingly",
+"心甘情愿地",
+""
+]
+],
+"phr": [
+[
+"be willing to pay",
+"愿意付"
+],
+[
+"be willing to help",
+"愿意帮忙"
+]
+]
+},
+"be allowed to": {
+"syn": [
+[
+"be permitted to",
+"被允许",
+"正式"
+],
+[
+"may",
+"可以",
+""
+]
+],
+"conf": [
+[
+"allow for",
+"考虑到",
+""
+],
+[
+"aloud",
+"大声地",
+"发音相同"
+]
+],
+"phr": [
+[
+"should be allowed to",
+"应被允许"
+],
+[
+"not allowed to",
+"不允许"
+]
+]
+},
+"be required to": {
+"syn": [
+[
+"must",
+"必须",
+""
+],
+[
+"be obliged to",
+"有义务",
+""
+]
+],
+"conf": [
+[
+"be requested to",
+"被请求",
+"较客气"
+],
+[
+"require",
+"需要",
+""
+]
+],
+"phr": [
+[
+"be required to vote",
+"必须投票"
+],
+[
+"be required to wear",
+"必须穿戴"
+]
+]
+},
+"be likely to": {
+"syn": [
+[
+"probably",
+"很可能",
+""
+],
+[
+"tend to",
+"往往",
+""
+]
+],
+"conf": [
+[
+"be liable to",
+"易于/有责任",
+""
+],
+[
+"likely",
+"可能的",
+""
+]
+],
+"phr": [
+[
+"be likely to succeed",
+"很可能成功"
+],
+[
+"more likely to",
+"更可能"
+]
+]
+},
+"be entitled to": {
+"syn": [
+[
+"deserve",
+"应得",
+""
+],
+[
+"have the right to",
+"有权",
+""
+]
+],
+"conf": [
+[
+"be titled",
+"题为",
+""
+],
+[
+"entitlement",
+"权利/特权感",
+""
+]
+],
+"phr": [
+[
+"be entitled to a refund",
+"有权退款"
+],
+[
+"be entitled to vacation",
+"享有假期"
+]
+]
+},
+"get used to": {
+"syn": [
+[
+"adapt to",
+"适应",
+""
+],
+[
+"get accustomed to",
+"习惯",
+""
+]
+],
+"conf": [
+[
+"used to do",
+"过去常常",
+""
+],
+[
+"be used to do",
+"被用来做",
+""
+]
+],
+"phr": [
+[
+"get used to the cold",
+"适应寒冷"
+],
+[
+"get used to working",
+"习惯工作"
+]
+]
+},
+"be tired of": {
+"syn": [
+[
+"be fed up with",
+"受够了",
+""
+],
+[
+"be sick of",
+"厌烦",
+""
+]
+],
+"conf": [
+[
+"be tired from",
+"因……而累",
+"累的原因"
+],
+[
+"tiring",
+"累人的",
+""
+]
+],
+"phr": [
+[
+"be tired of waiting",
+"等烦了"
+],
+[
+"sick and tired of",
+"厌烦透了"
+]
+]
+},
+"be responsible for": {
+"syn": [
+[
+"be in charge of",
+"负责",
+""
+],
+[
+"be to blame for",
+"应受责备",
+""
+]
+],
+"conf": [
+[
+"responsive",
+"反应快的",
+""
+],
+[
+"response",
+"回应",
+""
+]
+],
+"phr": [
+[
+"be responsible for the damage",
+"对损坏负责"
+],
+[
+"be responsible for training",
+"负责培训"
+]
+]
+},
+"be aware of": {
+"syn": [
+[
+"be conscious of",
+"意识到",
+""
+],
+[
+"realize",
+"意识到",
+""
+]
+],
+"conf": [
+[
+"beware of",
+"当心",
+""
+],
+[
+"be award(✗)",
+"award 是奖",
+""
+]
+],
+"phr": [
+[
+"be aware of the risks",
+"意识到风险"
+],
+[
+"well aware of",
+"很清楚"
+]
+]
+},
+"be eligible for": {
+"syn": [
+[
+"qualify for",
+"有资格",
+""
+],
+[
+"be entitled to",
+"有权",
+""
+]
+],
+"conf": [
+[
+"be illegible",
+"字迹难认",
+"拼写相近"
+],
+[
+"eligibility",
+"资格",
+""
+]
+],
+"phr": [
+[
+"be eligible for a discount",
+"有资格享受折扣"
+],
+[
+"eligible to apply",
+"有资格申请"
+]
+]
+},
+"depend on": {
+"syn": [
+[
+"rely on",
+"依靠",
+""
+],
+[
+"be determined by",
+"由……决定",
+""
+]
+],
+"conf": [
+[
+"depend upon",
+"同 depend on",
+"更正式"
+],
+[
+"dependent",
+"依赖的",
+""
+]
+],
+"phr": [
+[
+"it depends on",
+"取决于"
+],
+[
+"depending on",
+"根据"
+]
+]
+},
+"lead to": {
+"syn": [
+[
+"result in",
+"导致",
+""
+],
+[
+"cause",
+"引起",
+""
+]
+],
+"conf": [
+[
+"lead up to",
+"在……之前",
+""
+],
+[
+"led",
+"lead 的过去式",
+""
+]
+],
+"phr": [
+[
+"lead to problems",
+"导致问题"
+],
+[
+"lead to success",
+"带来成功"
+]
+]
+},
+"focus on": {
+"syn": [
+[
+"concentrate on",
+"集中于",
+""
+],
+[
+"pay attention to",
+"关注",
+""
+]
+],
+"conf": [
+[
+"focus",
+"焦点(名词)",
+""
+],
+[
+"focal",
+"焦点的",
+""
+]
+],
+"phr": [
+[
+"focus on studies",
+"专心学习"
+],
+[
+"focus on quality",
+"注重质量"
+]
+]
+},
+"benefit from": {
+"syn": [
+[
+"gain from",
+"从……获益",
+""
+],
+[
+"profit from",
+"获利",
+""
+]
+],
+"conf": [
+[
+"benefit",
+"使受益(动词，及物)",
+""
+],
+[
+"beneficial",
+"有益的",
+""
+]
+],
+"phr": [
+[
+"benefit from exercise",
+"从锻炼中受益"
+],
+[
+"benefit greatly from",
+"大大受益"
+]
+]
+},
+"rely on": {
+"syn": [
+[
+"depend on",
+"依靠",
+""
+],
+[
+"count on",
+"指望",
+""
+]
+],
+"conf": [
+[
+"reliable",
+"可靠的",
+""
+],
+[
+"relay",
+"接力",
+""
+]
+],
+"phr": [
+[
+"rely on public transit",
+"依靠公交"
+],
+[
+"can rely on",
+"可以信赖"
+]
+]
+},
+"result in": {
+"syn": [
+[
+"lead to",
+"导致",
+""
+],
+[
+"cause",
+"造成",
+""
+]
+],
+"conf": [
+[
+"result from",
+"由……引起",
+"因果方向相反"
+],
+[
+"as a result",
+"因此",
+""
+]
+],
+"phr": [
+[
+"result in delays",
+"导致延误"
+],
+[
+"result in savings",
+"带来节省"
+]
+]
+},
+"deal with": {
+"syn": [
+[
+"handle",
+"处理",
+""
+],
+[
+"cope with",
+"应付",
+""
+]
+],
+"conf": [
+[
+"deal in",
+"经营",
+""
+],
+[
+"a good deal",
+"划算",
+""
+]
+],
+"phr": [
+[
+"deal with complaints",
+"处理投诉"
+],
+[
+"hard to deal with",
+"难对付"
+]
+]
+},
+"complain about": {
+"syn": [
+[
+"make a complaint",
+"投诉",
+""
+],
+[
+"grumble about",
+"抱怨",
+""
+]
+],
+"conf": [
+[
+"complain to",
+"向……投诉",
+"接对象"
+],
+[
+"complaint",
+"投诉(名词)",
+""
+]
+],
+"phr": [
+[
+"complain about the noise",
+"投诉噪音"
+],
+[
+"complain to the manager",
+"向经理投诉"
+]
+]
+},
+"contribute to": {
+"syn": [
+[
+"help",
+"有助于",
+""
+],
+[
+"add to",
+"增加",
+""
+]
+],
+"conf": [
+[
+"attribute to",
+"归因于",
+"拼写相近"
+],
+[
+"distribute",
+"分发",
+""
+]
+],
+"phr": [
+[
+"contribute to society",
+"回馈社会"
+],
+[
+"contribute to pollution",
+"加剧污染"
+]
+]
+},
+"consist of": {
+"syn": [
+[
+"be made up of",
+"由……组成",
+""
+],
+[
+"comprise",
+"包括",
+""
+]
+],
+"conf": [
+[
+"consist in",
+"在于",
+"意思不同"
+],
+[
+"consistent",
+"一致的",
+""
+]
+],
+"phr": [
+[
+"consist of three parts",
+"由三部分组成"
+],
+[
+"consisting of",
+"包含"
+]
+]
+},
+"take advantage of": {
+"syn": [
+[
+"make use of",
+"利用",
+""
+],
+[
+"capitalize on",
+"借机获利",
+""
+]
+],
+"conf": [
+[
+"advantage",
+"优势",
+""
+],
+[
+"take part in",
+"参加",
+""
+]
+],
+"phr": [
+[
+"take advantage of the sale",
+"趁打折"
+],
+[
+"take advantage of someone",
+"占某人便宜"
+]
+]
+},
+"take into account": {
+"syn": [
+[
+"consider",
+"考虑",
+""
+],
+[
+"bear in mind",
+"记住",
+""
+]
+],
+"conf": [
+[
+"account for",
+"解释/占比",
+""
+],
+[
+"on account of",
+"因为",
+""
+]
+],
+"phr": [
+[
+"take the cost into account",
+"考虑成本"
+],
+[
+"taking everything into account",
+"综合考虑"
+]
+]
+},
+"make up for": {
+"syn": [
+[
+"compensate for",
+"补偿",
+""
+],
+[
+"offset",
+"抵消",
+""
+]
+],
+"conf": [
+[
+"make up",
+"编造/化妆/组成",
+""
+],
+[
+"make up with",
+"和好",
+""
+]
+],
+"phr": [
+[
+"make up for lost time",
+"弥补损失的时间"
+],
+[
+"make up for the mistake",
+"弥补错误"
+]
+]
+},
+"point out": {
+"syn": [
+[
+"indicate",
+"指出",
+""
+],
+[
+"mention",
+"提到",
+""
+]
+],
+"conf": [
+[
+"point at",
+"指着",
+""
+],
+[
+"point to",
+"表明",
+""
+]
+],
+"phr": [
+[
+"point out that",
+"指出"
+],
+[
+"point out a mistake",
+"指出错误"
+]
+]
+},
+"apply for": {
+"syn": [
+[
+"request",
+"申请",
+""
+],
+[
+"put in for",
+"申请",
+"口语"
+]
+],
+"conf": [
+[
+"apply to",
+"适用于/向……申请",
+""
+],
+[
+"apply",
+"涂抹",
+""
+]
+],
+"phr": [
+[
+"apply for a job",
+"申请工作"
+],
+[
+"apply for a permit",
+"申请许可"
+]
+]
+},
+"participate in": {
+"syn": [
+[
+"take part in",
+"参加",
+""
+],
+[
+"join",
+"加入",
+""
+]
+],
+"conf": [
+[
+"participant",
+"参与者",
+""
+],
+[
+"anticipate",
+"预期",
+"拼写相近"
+]
+],
+"phr": [
+[
+"participate in a program",
+"参加项目"
+],
+[
+"actively participate",
+"积极参与"
+]
+]
+},
+"make a decision": {
+"syn": [
+[
+"decide",
+"决定",
+""
+],
+[
+"make up one's mind",
+"下定决心",
+""
+]
+],
+"conf": [
+[
+"make a difference",
+"产生影响",
+""
+],
+[
+"decisive",
+"果断的",
+""
+]
+],
+"phr": [
+[
+"make a final decision",
+"做最终决定"
+],
+[
+"make a difficult decision",
+"做艰难决定"
+]
+]
+},
+"raise money": {
+"syn": [
+[
+"raise funds",
+"筹集资金",
+""
+],
+[
+"fundraise",
+"筹款",
+""
+]
+],
+"conf": [
+[
+"rise",
+"上升",
+"不及物"
+],
+[
+"raise a child",
+"养孩子",
+""
+]
+],
+"phr": [
+[
+"raise money for charity",
+"为慈善筹款"
+],
+[
+"raise awareness",
+"提高认识"
+]
+]
+},
+"according to": {
+"syn": [
+[
+"as stated by",
+"如……所说",
+""
+],
+[
+"in line with",
+"按照",
+""
+]
+],
+"conf": [
+[
+"accordingly",
+"相应地",
+""
+],
+[
+"accordance",
+"一致",
+""
+]
+],
+"phr": [
+[
+"according to the report",
+"据报告"
+],
+[
+"according to experts",
+"据专家说"
+]
+]
+},
+"due to": {
+"syn": [
+[
+"because of",
+"因为",
+""
+],
+[
+"owing to",
+"由于",
+""
+]
+],
+"conf": [
+[
+"due",
+"到期的/应付的",
+""
+],
+[
+"due date",
+"截止日期",
+""
+]
+],
+"phr": [
+[
+"due to the weather",
+"由于天气"
+],
+[
+"due to budget cuts",
+"由于预算削减"
+]
+]
+},
+"in fact": {
+"syn": [
+[
+"actually",
+"实际上",
+""
+],
+[
+"as a matter of fact",
+"事实上",
+""
+]
+],
+"conf": [
+[
+"in effect",
+"实际上/生效",
+""
+],
+[
+"fact",
+"事实",
+""
+]
+],
+"phr": [
+[
+"in fact, …",
+"事实上，……"
+],
+[
+"the fact that",
+"……的事实"
+]
+]
+},
+"not only": {
+"syn": [
+[
+"as well as",
+"以及",
+""
+],
+[
+"besides",
+"除了……还",
+""
+]
+],
+"conf": [
+[
+"not just",
+"不只",
+""
+],
+[
+"only if",
+"只有当",
+""
+]
+],
+"phr": [
+[
+"not only … but also …",
+"不仅……而且……"
+],
+[
+"not only that",
+"不仅如此"
+]
+]
+},
+"rather than": {
+"syn": [
+[
+"instead of",
+"而不是",
+""
+],
+[
+"as opposed to",
+"而不是",
+""
+]
+],
+"conf": [
+[
+"would rather",
+"宁愿",
+""
+],
+[
+"other than",
+"除了",
+""
+]
+],
+"phr": [
+[
+"rather than driving",
+"而不是开车"
+],
+[
+"prefer A rather than B",
+"宁要 A 不要 B"
+]
+]
+},
+"instead of": {
+"syn": [
+[
+"rather than",
+"而不是",
+""
+],
+[
+"in place of",
+"代替",
+""
+]
+],
+"conf": [
+[
+"instead",
+"代替(副词，放句末)",
+""
+],
+[
+"in spite of",
+"尽管",
+""
+]
+],
+"phr": [
+[
+"instead of paper",
+"代替纸张"
+],
+[
+"instead of driving",
+"不开车而是……"
+]
+]
+},
+"a variety of": {
+"syn": [
+[
+"a range of",
+"一系列",
+""
+],
+[
+"various",
+"各种的",
+""
+]
+],
+"conf": [
+[
+"variety",
+"多样性",
+""
+],
+[
+"variable",
+"变量",
+""
+]
+],
+"phr": [
+[
+"a variety of programs",
+"各种项目"
+],
+[
+"a wide variety of",
+"种类繁多的"
+]
+]
+},
+"even though": {
+"syn": [
+[
+"although",
+"虽然",
+""
+],
+[
+"despite the fact that",
+"尽管",
+""
+]
+],
+"conf": [
+[
+"even if",
+"即使",
+"假设"
+],
+[
+"even so",
+"即便如此",
+""
+]
+],
+"phr": [
+[
+"even though it was late",
+"尽管很晚了"
+],
+[
+"even though I tried",
+"尽管我尽力了"
+]
+]
+},
+"at the same time": {
+"syn": [
+[
+"meanwhile",
+"同时",
+""
+],
+[
+"however",
+"然而",
+""
+]
+],
+"conf": [
+[
+"at a time",
+"每次",
+""
+],
+[
+"at times",
+"有时",
+""
+]
+],
+"phr": [
+[
+"at the same time, …",
+"不过，……"
+],
+[
+"happen at the same time",
+"同时发生"
+]
+]
+},
+"after all": {
+"syn": [
+[
+"in the end",
+"最终",
+""
+],
+[
+"anyway",
+"反正",
+""
+]
+],
+"conf": [
+[
+"above all",
+"最重要的是",
+""
+],
+[
+"first of all",
+"首先",
+""
+]
+],
+"phr": [
+[
+"after all, …",
+"毕竟，……"
+],
+[
+"didn't come after all",
+"终究没来"
+]
+]
+},
+"so far": {
+"syn": [
+[
+"up to now",
+"到目前为止",
+""
+],
+[
+"until now",
+"直到现在",
+""
+]
+],
+"conf": [
+[
+"so far as",
+"就……而言",
+""
+],
+[
+"far from",
+"远非",
+""
+]
+],
+"phr": [
+[
+"so far, so good",
+"目前一切顺利"
+],
+[
+"so far this year",
+"今年到目前为止"
+]
+]
+},
+"in other words": {
+"syn": [
+[
+"that is to say",
+"也就是说",
+""
+],
+[
+"put simply",
+"简单说",
+""
+]
+],
+"conf": [
+[
+"in a word",
+"总之",
+""
+],
+[
+"word for word",
+"逐字地",
+""
+]
+],
+"phr": [
+[
+"in other words, …",
+"换句话说，……"
+],
+[
+"to put it another way",
+"换个说法"
+]
+]
+},
+"on the other hand": {
+"syn": [
+[
+"however",
+"然而",
+""
+],
+[
+"in contrast",
+"相比之下",
+""
+]
+],
+"conf": [
+[
+"on the one hand",
+"一方面",
+""
+],
+[
+"on hand",
+"在手边",
+""
+]
+],
+"phr": [
+[
+"on the one hand … on the other hand",
+"一方面……另一方面"
+],
+[
+"but on the other hand",
+"但另一方面"
+]
+]
+},
+"as a result": {
+"syn": [
+[
+"therefore",
+"因此",
+""
+],
+[
+"consequently",
+"结果",
+""
+]
+],
+"conf": [
+[
+"as a result of",
+"由于",
+"后接原因"
+],
+[
+"result in",
+"导致",
+""
+]
+],
+"phr": [
+[
+"as a result, …",
+"结果，……"
+],
+[
+"as a result of the storm",
+"由于暴风雨"
+]
+]
+},
+"in the long run": {
+"syn": [
+[
+"eventually",
+"最终",
+""
+],
+[
+"over time",
+"随着时间",
+""
+]
+],
+"conf": [
+[
+"in the short run",
+"短期内",
+"反义"
+],
+[
+"long-running",
+"长期的",
+""
+]
+],
+"phr": [
+[
+"in the long run",
+"从长远看"
+],
+[
+"save money in the long run",
+"长期省钱"
+]
+]
+},
+"in addition": {
+"syn": [
+[
+"moreover",
+"此外",
+""
+],
+[
+"furthermore",
+"而且",
+""
+]
+],
+"conf": [
+[
+"in addition to",
+"除……之外",
+"后接名词"
+],
+[
+"additional",
+"额外的",
+""
+]
+],
+"phr": [
+[
+"in addition, …",
+"此外，……"
+],
+[
+"in addition to cost",
+"除了成本之外"
+]
+]
 }
 }

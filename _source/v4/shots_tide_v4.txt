@@ -1,0 +1,197 @@
+# t13 After the Water (v4)
+t13|2|wide|dream_river||in a dream, a man standing on a stepping stone in the middle of a cold river, people standing on all the other stones around him, all calling out to him
+t13|4|medium|dream_river||in a dream, several people standing on stones in a river, all with exactly the same face, smiling kindly
+t13|8|wide|pier_road||a flooded harbour street being repaired in cold rain, lorries, workers carrying ruined furniture out of houses
+t13|13|medium|villa_kitchen|E|the sturdy old woman with short silver hair kneading bread dough in her kitchen, flour everywhere, many loaves cooling
+t13|16|mwide|clinic|R|the small quick doctor in a white coat moving between crowded narrow beds in a small harbour clinic
+t13|19|medium|clinic|F|the weathered fisherman lying on a clinic bed with his leg in a cast, in pain
+t13|23|insert|clinic||a small handwritten notebook open on a clinic desk beside a laptop, rows of numbers in pen
+t13|24|medium|clinic|I|a thin angry young man around 19 with a shaved head sitting in a clinic waiting room, his hand wrapped in a bandage
+t13|32|mwide|tom_cottage|J,N|in a crowded cook-shop kitchen, the tall man with silver temples shaking hands and praising the young man with glasses, everyone turning to look
+t13|34|insert|pier_road||a white envelope pushed under the door of a flood-damaged house, wet floor
+# t14 The Offer (v4)
+t14|1|wide|library_hall||a public meeting in an old library reading room, rows of worried residents, officials at a long table
+t14|15|medium|library_hall|O|the thin young man with messy light brown hair standing up holding a drawing of raised houses, speaking hopefully
+t14|18|medium|pier_road|J,N|outside at night, the tall man with silver temples in an expensive coat waiting for the young man with glasses, smiling warmly
+t14|21|close||N|the young man with glasses hearing a compliment, eyes bright, moved
+t14|27|insert|||a new brown leather bag on a desk, an expensive gift
+t14|28|close||J|the tall man with silver temples speaking as if casually, a small smile, eyes watching closely
+t14|31|medium|villa_kitchen|E,N|the sturdy old woman at her kitchen table speaking carefully to the young man with glasses, who looks defensive
+t14|35|medium|elena_office|L,N|the woman in the charcoal blazer in her glass office speaking gently to the young man with glasses, who answers coldly
+t14|38|mwide|tower_boardroom|J,N|a business lunch in an expensive restaurant on a hill, the tall man with silver temples introducing the young man with glasses to important people
+# t15 The Standing Reading (v4)
+t15|1|wide|t_basement|C,Y,O,N|a standing reading in a dim library basement full of candles, people standing in a circle, the small woman with a silver-streaked bob leading
+t15|11|medium|t_basement|C|the small woman with a silver-streaked bob holding up one finger, explaining rules by candlelight
+t15|15|insert|t_basement||a notebook open on a small table in a candlelit basement, a tide height written at the top of the page, a pencil
+t15|24|wide|dream_river||a vision of a man in a suit standing at the top of a glass tower, his back to a grey city in the fog
+t15|25|wide|dream_river||a vision of a man sitting on the wooden steps of a small house by a quiet clear bay, at peace
+t15|26|medium|t_basement|C|the small woman with a silver-streaked bob writing down the tide height in a notebook by candlelight
+t15|30|insert|t_basement||a single grey feather lying on a stone floor among candles
+t15|38|medium|tower_boardroom|J,N|in a bright office on a hill, the tall man with silver temples listening with complete attention to the young man with glasses, who is talking eagerly
+# t16 The Model (v4)
+t16|2|medium|tower_boardroom|N|the young man with glasses at a computer in a bright office above a city, building a flood map, working late
+t16|20|insert|tower_boardroom||a computer screen showing a coloured flood map of a harbour city, blue water spreading into streets
+t16|24|medium|tower_boardroom|J|the tall man with silver temples reading a printed report and smiling slowly
+t16|26|medium|tower_boardroom|J,N|the tall man with silver temples pointing at one number on a printed report, the young man with glasses confused
+t16|30|medium||N|the young man with glasses alone at night changing one number on his screen, unhappy
+t16|36|medium|villa_attic|N|the young man with glasses searching through bags and drawers in a small attic room, looking for a lost notebook
+t16|42|close||N|the young man with glasses holding a phone to his ear, frightened, silent
+t16|45|wide|dream_river||in a dream, a bare room with only one small high window, a man sitting on the bed, a closed door
+t16|48|medium|dream_river||in a dream, a man sitting on a bed waiting in a dark room while through the small window bright sunshine falls and children are laughing outside
+# t17 Two Stories (v4)
+t17|1|medium|tower_boardroom|J,N|lunch in an expensive restaurant, the tall man with silver temples looking concerned and speaking softly to the young man with glasses
+t17|14|medium|villa|J,E|the tall man with silver temples at the front door of an old white villa holding a box of cakes, speaking with false sadness to the old woman
+t17|17|mwide|villa_kitchen|E,N|the old woman and the young man with glasses eating at a kitchen table in cold silence, not looking at each other
+t17|21|wide|t_lodge||a smart new apartment building on a hill with a lounge like a hotel, looking down on a foggy harbour
+t17|26|insert|villa_attic||a knitted grey vest with a name sewn inside, lying in an open bag
+t17|28|insert|villa_attic||an old canvas bag with one broken strap at the bottom of an open wardrobe
+t17|30|insert|||a stack of drawings of houses propped on a rack above garden tools in a shed
+t17|31|mwide|villa|E,N|at the gate of an old white villa, the old woman clutching a bag of shopping as the young man with glasses leaves with his bags and bicycle
+t17|34|medium||N|the young man with glasses alone at night in a smart empty flat, lying awake
+t17|37|close||N|the young man with glasses looking at his phone at nine in the evening, waiting for a call
+# t18 The Second Reading (v4)
+t18|1|medium|t_radio|V|the smooth man with neat grey hair and a warm radio smile speaking into a big microphone in a radio studio
+t18|17|wide|villa_parlour|J,N|a grand sitting room in a house on a hill by firelight, the tall man with silver temples inviting the young man with glasses in
+t18|21|medium|villa_parlour|J|the tall man with silver temples sitting in a chair by the fire, leading the room, calm and in control
+t18|23|medium|villa_parlour|V|the smooth man with neat grey hair standing with his eyes closed, speaking in a deep slow voice
+t18|24|wide|dream_river||a vision of a young woman in a wheelchair in a café meeting two men in suits and signing a paper
+t18|27|close|villa_parlour|L|the woman in the charcoal blazer in a dark corner laughing once quietly, sharp tired eyes
+t18|31|close||N|the young man with glasses ignoring a ringing phone, his jaw tight
+t18|35|wide|pier_road|V|a small outdoor ceremony on a repaired harbour street, the smooth man with neat grey hair speaking at a microphone, a small crowd
+t18|37|medium|pier_road|E|the sturdy old woman walking out of a crowd in the middle of a speech, her head high
+t18|38|medium|t_chapel|Y|the young woman in a wheelchair alone in a small candlelit chapel, quiet
+# t19 Hot and Cold (v4)
+t19|3|close||N|the young man with glasses alone in a dim flat at nine in the evening staring at a silent phone, anxious
+t19|5|insert|tower_boardroom||a formal disciplinary letter lying on an office desk beside a cup of coffee
+t19|14|medium|tower_boardroom|J,N|the tall man with silver temples walking into an office carrying two coffees, smiling as if nothing happened, the young man with glasses relieved
+t19|17|wide|committee_room||a council committee room built like a small parliament, a high chair at the front, rows of members, a screen
+t19|21|medium|committee_room|B|the quiet older woman with short grey natural hair and reading glasses asking a sharp question at a committee table
+t19|24|medium|city_hall_lobby|B,N|in a marble corridor, the quiet older woman in a green cardigan speaking softly to the young man with glasses
+t19|28|medium|t_lodge|L|the woman in the charcoal blazer waiting on the steps of a modern apartment building in the evening
+t19|33|close|t_lodge|L|the woman in the charcoal blazer telling a painful story, calm, sharp tired eyes, a faint bitter smile
+t19|37|medium|t_lodge|L,N|on the steps of an apartment building at dusk, the young man with glasses speaking angrily, the woman in the charcoal blazer listening without anger
+# t20 North by Sea (v4)
+t20|12|wide|t_sea|M,I|a small old sailing boat leaving a grey harbour in the morning, the tall white-bearded old man at the wheel
+t20|13|insert|||an old atlas open on a boat's chart table, a route drawn in pencil along a rocky coast
+t20|17|medium|ship_cabin|M|the tall white-bearded old man bent over a dead old boat engine, oil on his hands, swearing
+t20|19|wide|t_sea||a small sailing boat in a dangerous night sea, high waves, wind from the east
+t20|22|mwide|t_sea|M,I|on the deck of a small sailing boat at night in big waves, the tall white-bearded old man pulling a thin young man with a shaved head out of the water by his jacket
+t20|23|medium|t_sea|M,I|the thin young man lying on a wet deck shaking, the tall white-bearded old man lying beside him laughing with relief
+t20|25|wide|t_island||a small rocky island bay, a sailing boat at anchor, fishermen in a small boat coming out to it
+t20|29|insert|ship_cabin||an old canvas bag with one broken strap open on a narrow bunk in a boat cabin, a small notebook at the bottom
+t20|31|close|ship_cabin|N|the young man with glasses reading a small handwritten notebook under a lamp in a boat cabin, shaken
+t20|35|wide|t_north_harbour|P|a small northern harbour, the Indian-Canadian woman with a long black braid climbing up the side of a huge white research ship
+t20|37|medium|t_sea|I|the thin young man with a shaved head steering a small boat, proud, focused, sea wind
+t20|39|insert|dream_river||in a dream, an old brass ship's compass with three needles, two pointing the same way, one spinning
+# t21 Split Brain (v4)
+t21|13|wide|t_basement|C,Y,L,O,F|a standing reading in a candlelit library basement, five people in a circle, a notebook on a small table
+t21|15|wide|t_lodge|N|a young man with glasses running up a hill road at night in a storm, trees bending
+t21|16|mwide|villa_parlour|J,V|a firelit sitting room on a hill, the smooth man with neat grey hair standing with his eyes closed, the tall man with silver temples leading from a chair
+t21|17|wide|dream_river||a vision of a man in a suit at the top of a glass tower, smiling and shaking hands with a tall man with silver temples
+t21|18|medium||N|the young man with glasses walking home alone at two in the morning, wet and confused
+t21|21|medium|t_basement|C,N|the small woman with a silver-streaked bob speaking honestly to the young man with glasses over tea
+t21|23|insert|t_basement||a long handwritten letter with Arctic stamps on a table beside photographs of strange glowing cells
+t21|25|insert|patel_lab||a microscope view of a strange glowing cell with two round nuclei side by side
+t21|30|insert|patel_lab||a scientific drawing of a strange animal brain in two separate halves
+t21|36|medium|t_basement|C|the small woman with a silver-streaked bob listening to recorded songs on a small speaker, eyes closed
+t21|40|insert|||a small handwritten notebook on a table beside a printed flood map, a desk lamp
+# t22 The Protocol (v4)
+t22|1|mwide||C,Y,W,L,N|in a warm kitchen, five people around a kitchen table at night, a notebook and papers in the middle, serious faces
+t22|12|insert|||several folded papers and pens on a kitchen table, nobody speaking
+t22|18|medium|ledger_newsroom|W,J|the sharp woman with curly grey-streaked hair asking a question with a recorder, the tall man with silver temples answering smoothly
+t22|20|medium|tower_boardroom|J,N|in an office, the young man with glasses asking a casual question, the tall man with silver temples answering with his warmest smile
+t22|24|insert|||three notes with three different answers laid side by side on a kitchen table
+t22|25|medium|ledger_archive|A|the young Nigerian-Canadian solicitor in a navy suit searching through old files in a city archive
+t22|26|insert|ledger_archive||an old stamped and dated city report open on an archive table, one number circled
+t22|35|medium|ledger_newsroom|W|the sharp woman with curly grey-streaked hair staring at a blank error page on her computer, angry
+t22|37|wide|villa||a grey car parked on a quiet street at night outside a house, a man waiting inside it
+t22|38|mwide|pier_road|M,I|the tall white-bearded old man and the thin young man with a shaved head walking a dark street at night, watching
+# t23 Standing for Myself (v4)
+t23|3|mwide|t_basement|C|a library basement with a cord tied in a circle on the floor and a small brass bell, candles
+t23|5|insert|t_basement||a box of folded papers with a closed lid on a table beside a small handwritten notebook
+t23|14|medium|t_basement|C,N|the small woman with a silver-streaked bob telling the young man with glasses to stand for himself, he looks surprised
+t23|18|wide|dream_river||a vision of a man in a suit going down in a glass lift from a tower, tired and calm, with a box of his things
+t23|22|wide|dream_river||a vision of a man on the steps of a small house by a quiet bay, a tall man with silver temples arriving at the gate
+t23|23|medium|dream_river||a vision of a man closing his front door politely, the visitor left outside
+t23|26|medium|t_basement|C|the small woman with a silver-streaked bob reading folded papers aloud one by one by candlelight
+t23|30|insert|t_basement||a hand-sized notebook lying on a table beside four folded papers, candlelight
+t23|32|close|t_basement|N|the young man with glasses breathing out, his shoulders dropping, a quiet relief
+t23|36|mwide||L,M,C,N|in a warm kitchen, a group making a plan at a kitchen table late at night
+# t24 First Snow (v4)
+t24|1|wide|arena||an old sports hall turned into a council meeting, rows of chairs on a carpet over the court, a full crowd
+t24|14|medium|pier_road|E|the sturdy old woman going door to door in the snow with papers, knocking
+t24|17|insert|villa_kitchen||the back of an envelope with 61 percent written in pen on a kitchen table
+t24|20|medium|arena|N|the young man with glasses at a microphone beside a screen with a flood map, holding up a small notebook, nervous but steady
+t24|24|wide|arena||a huge quiet crowd in a sports hall, everyone looking at one man sitting down
+t24|25|medium|arena|A|the young Nigerian-Canadian solicitor in a navy suit explaining papers to a council
+t24|27|medium|arena|Y|the young woman in a wheelchair speaking from the public seats, strong and calm
+t24|30|wide|arena||council members raising their hands to vote, the crowd cheering
+t24|36|wide|pier_road||families walking down a hill in the snow at night in a small happy parade, singing
+t24|38|close||N|the young man with glasses looking at a lit-up phone at night showing a name, not answering
+# t25 Building (v4)
+t25|1|wide|pier_road|E|the first dry spring day on a harbour street, the sturdy old woman holding a cup of tea in front of workers ready to start building
+t25|3|medium|villa_attic|N|the young man with glasses unpacking in a small attic room with a round window, at home again
+t25|12|insert|pier_road||a new wooden beam with a serial number stamped on it, sawdust
+t25|14|wide|pier_road||scaffolding along a whole harbour street, houses being raised on new legs, workers and ladders
+t25|17|medium|pier_road|f,I|the tall grey-haired carpenter with a neat moustache teaching a thin young man with a shaved head how to fit a door
+t25|20|medium|pier_road|f,I|the old carpenter inspecting a new wooden door for a long time, the thin young man waiting nervously
+t25|25|medium|tom_cottage|T|the bearded cook listening politely to a salesman with a bright brochure in his small kitchen
+t25|30|medium|pier_road|L|the woman in the charcoal blazer supervising a building site from a folding chair, a clipboard on her knee
+t25|32|wide|pier_road||the first raised house on a harbour street with a new roof and a new front door, evening light
+# t26 The Return (v4)
+t26|14|medium|t_pub|J|the tall man with silver temples standing up politely in an old pub, two pints on the table, looking thinner and sorry
+t26|23|medium|t_pub|J,N|in a dim pub, the tall man with silver temples speaking softly, the young man with glasses feeling the room close in
+t26|26|medium|villa_attic|N|the young man with glasses lying awake in a small attic bedroom, deciding not to decide tonight
+t26|28|mwide|villa_kitchen|L,C,I|three different people each giving a short honest answer, one at a time, in a kitchen
+t26|31|insert|||a phone screen showing a short message being sent, on a kitchen table beside a notebook
+t26|35|insert|||an open envelope with money and a handwritten note inside, on a table
+t26|36|medium|villa_kitchen|I,M|the thin young man with a shaved head handing an envelope to the tall white-bearded old man
+t26|38|wide|pier_road|N|the young man with glasses walking alone along the harbour water in the evening, walking slowly, calm
+# t27 The Trial (v4)
+t27|1|wide|courthouse||a grey stone provincial courthouse with broad steps, a small protest on both sides
+t27|5|medium|courthouse|E|the sturdy old woman on the courthouse steps being photographed, holding her bag, unbothered
+t27|13|medium|courtroom|o|the sharp woman lawyer with short black hair and red lipstick speaking confidently to a jury
+t27|19|medium|courtroom|o,N|the sharp woman lawyer asking a question in an almost kind voice, the young man with glasses in the witness box
+t27|23|medium|courtroom|N|the young man with glasses in the witness box holding up a small handwritten notebook, reading numbers steadily
+t27|26|insert|courtroom||an old stamped city report on a courtroom table beside a small handwritten notebook, the same number on both
+t27|30|medium|courtroom|I|the thin young man with a shaved head putting an envelope and a note on the witness table, calm
+t27|33|wide|courtroom|u|a jury standing in a high courtroom as the verdict is read, the stern judge watching
+t27|36|close|courtroom|J|the tall man with silver temples looking out of a courtroom window, his face empty
+t27|37|medium|courthouse|E,N|outside the courthouse, the sturdy old woman taking the young man's arm in silence
+# t28 Elena (v4)
+t28|1|medium|elena_office|L,N|the woman in the charcoal blazer telling a long story quietly at a table, the young man with glasses listening
+t28|15|close||L|the woman in the charcoal blazer on the phone, saying one hard sentence, calm
+t28|17|wide|library_hall|B|an exhibition in an old library about an old match factory, glass cases, photographs, the quiet older woman in a green cardigan opening it
+t28|18|wide|dream_river||a memory of a hundred years ago, women in long dresses in a match factory dipping thin wooden sticks, old faded colours
+t28|22|insert|library_hall||a glass case full of very old matchbooks and a long list of women's names
+t28|27|medium|library_hall|L|the woman in the charcoal blazer standing in front of a long list of names on a wall, thinking
+t28|28|medium|library_hall|P|the Indian-Canadian woman with a long black braid back from the Arctic giving a happy lecture with photographs of glowing creatures on ice
+t28|31|medium|library_hall|F|the weathered fisherman in the front row, his arm a little stiff, asking a question
+t28|34|mwide|pier_road|L,N|the woman in the charcoal blazer and the young man with glasses walking slowly along a new pavement by raised houses at evening
+# t29 Moving Day (v4)
+t29|1|wide|pier_road||families carrying boxes and furniture into new raised houses on a harbour street in September sunshine
+t29|2|wide|pier_road||new houses standing on tall legs like sea birds behind a green earth wall covered in grass
+t29|13|mwide|tom_cottage|R|a health day in a small cook-shop kitchen, the small quick doctor checking people at a table
+t29|14|medium|tom_cottage|F|the weathered fisherman in a green trainee paramedic jacket helping an old man sit down
+t29|16|medium|tom_cottage|R,E|the small quick doctor showing the sturdy old woman hand exercises
+t29|30|wide|pier_road||a street party on a harbour street, long tables, garden boxes on a green wall, lights strung between houses
+t29|33|medium|tom_cottage|T|the bearded cook pulling many roast chickens out of a small oven, sweating and happy
+t29|37|wide|pier_road||a man standing alone at the edge of the light by a door at night, a street party behind him
+t29|38|close|pier_road|L|the woman in the charcoal blazer seeing someone at the door, not going to him, not looking away
+t29|39|mwide|pier_road|T|a man sitting on the steps with a plate of food, the bearded cook handing it to him without a word
+# t30 The Attic (v4)
+t30|3|wide|pier_road||a delivery van turned over on its side on a hill road in a storm, rain
+t30|5|mwide|pier_road|I|young trainees pushing an overturned van back onto its wheels in the rain
+t30|14|wide|pier_road||a storm sea coming up a harbour street and stopping at a green earth wall, raised houses dry behind it
+t30|15|medium|pier_road|O|the thin young man with messy light brown hair clearing a blocked drain at midnight in the rain with a lamp
+t30|17|medium|pier_road|E|the sturdy old woman in rubber boots walking the street in the morning after a storm, touching the wall like a dog's head
+t30|20|wide|arena||a Christmas masquerade party in a new hall, everyone in sea costumes, a tall old man dressed as a fish
+t30|21|medium|arena|L|the woman in the charcoal blazer dancing salsa with a man, laughing, better than anyone
+t30|22|wide|t_rink|l|the skating girl doing a flip high in the air at a party, people cheering
+t30|31|wide|t_basement||a crowded candlelit library basement on the last night of the year, a circle, a small brass bell
+t30|32|medium|t_basement|I|the thin young man with a shaved head standing in a circle for the first time, afraid, his hands shaking
+t30|36|medium|pier_road|I|the thin young man with a shaved head fixing a van in the street himself, a new windshield, proud
+t30|42|medium|villa_attic|N|the young man with glasses climbing back into his small attic room at night, peaceful
+t30|43|wide|dream_river||in a dream, a man on a stepping stone in the middle of a high river, nobody on the other stones, quiet
+t30|45|wide|dream_river||in a dream, a man stepping onto the next stone in a river by himself, calm, morning light
+
